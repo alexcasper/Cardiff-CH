@@ -1331,3 +1331,83 @@ Five new organisation entries (ORG-028..ORG-032), verified 2026-12-03.
   scope (national; youth-focused; arts+sports+eisteddfod).
 - **Org_Type "Regional Archive Service"** (ORG-032 Glamorgan Archives): new
   type. Civic/Municipal archive not covered by any existing Org_Type.
+# Continuation batch 15 — sources (archives & resources, third round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-022…RES-026).
+All URLs accessed 2026-12-03.
+
+- **RES-022 Grangetown Local History Society Collection (Glamorgan Archives
+  D1026)** — Society site (live): society founded 1995; archive of donated
+  documents and photos "catalogued and properly archived", "available to view
+  online and also downloadable in Excel format"; "The catalogue has also been
+  made available online by Glamorgan Archives"; audio history project;
+  digitisation under way. http://www.grangetownhistory.co.uk/grangehistory1.htm
+  Excel catalogue: http://www.grangetownhistory.co.uk/GrangetownArchive.xlsx
+  Glamorgan Archives blog (8 Oct 2026): items "in the Grangetown Local History
+  Society Collection under reference D1026/6".
+  https://glamarchives.wordpress.com/2026/10/08/playing-for-cardiff-city-for-1-a-week/
+  Site is http-only (no https). No Welsh name → EN repeated; English.
+- **RES-023 Roath Local History Society Project Newsletters** — Society:
+  founded November 1978; "Project Newsletters, which ran to six volumes";
+  "have now been digitised and are also available to read via our website";
+  complete set at Cathays Branch and Heritage Library; "A list of material
+  deposited with Glamorgan Archives covering the period 1978 to approximately
+  1995". https://roathlocalhistorysociety.org/gallery/
+  Newsletter index: "The 28 editions … have now been digitised"; Vol 1 No 1
+  dated Sept/Oct 1983. https://roathlocalhistorysociety.org/local-history/project-newsletters/
+  Date note: the society page says 1984–1989, but the digitised Vol 1 issues
+  are dated 1983 → recorded as 1983–1989.
+- **RES-024 Chapter Arts Centre Archive** — Archives Wales ("Behind the
+  Curtain: Exploring Theatre Archives in Wales", partnership incl. Glamorgan
+  Archives and NLW; update 15/09/2026): will catalogue "the archive
+  collection of the Chapter Arts Centre in Cardiff".
+  https://archives.wales/project/behind-the-curtain-exploring-theatre-archives-in-wales/
+  Glamorgan Archives Annual Report 2023 (Cardiff Council): "an initial
+  deposit of records from Chapter Arts Centre, Canton, Cardiff including
+  programmes and other promotional material".
+  https://cardiff.moderngov.co.uk/documents/s80699/Report.pdf
+  NLW: "Chapter Art Centre papers", 1970–2001, 1 box, preferred citation NLW
+  ex 2526; donor Christine Kinsey, one of three founding directors
+  (search-result text; the NLW page returned HTTP 403 to the fetcher).
+  https://archives.library.wales/index.php/chapter-art-centre-papers
+  No catalogue reference yet for the Glamorgan deposit (cataloguing in
+  progress) — Access "Enquiry / Research Access".
+- **RES-025 Cardiff Bay Development Corporation Records (DCBDC)** — The
+  National Archives Discovery: CBDC records 1987–2000, held by Glamorgan
+  Archives, ref DCBDC, place Cardiff.
+  https://discovery.nationalarchives.gov.uk/details/c/F101025
+  Glamorgan Archives blog ("Time and Tide", 7 Sep 2020): cataloguing
+  complete under DCBDC; committee papers, community reports, plans incl.
+  Cardiff Bay Barrage; Archives Revealed funding.
+  https://glamarchives.wordpress.com/2020/09/07/time-and-tide-revealing-the-history-of-cardiff-bay/
+  Canfod record URL (title "Cardiff Bay Development Corporation Records" in
+  search index): https://canfod.glamarchives.gov.uk/en/records/DCBDC — the
+  fetcher refused the host, so content verified via Discovery + blog.
+- **RES-026 Associated British Ports (ABP) Records (DABP)** — Canfod
+  catalogue: 1791–2003; extent 84 boxes, 2,080 plans, 177 photographs;
+  arranged by dock incl. DABP/4 Cardiff Docks (1830–1990s); history of Bute
+  Docks / Cardiff Railway Company; access restriction for named individuals;
+  language English. https://canfod.glamarchives.gov.uk/en/records/DABP
+  TNA Discovery: ABP photo archive (DABP) and D406 plans at Glamorgan
+  Archives. https://discovery.nationalarchives.gov.uk/details/c/F166670
+  Scope note: South Wales-wide, included for its Cardiff Docks series.
+
+## Dropped / not added (batch 15)
+
+- **Cardiff Heritage and Local Studies Collection (Cathays Branch and
+  Heritage Library)** — verified (https://cardiffhubs.co.uk/hub/cathays-branch-and-heritage-library/)
+  but likely the SAME collection as RES-007 ("Cardiff Central Library Local
+  Studies Collection", The Hayes). Not added as a duplicate. Coordinator
+  note: RES-007's location may be stale — Cardiff Hubs places the Heritage
+  and Local Studies Collection at Cathays Heritage Library, Fairoak Road.
+- **Glamorgan Family History Society Records** (Canfod listing only) — not
+  Cardiff-specific enough; not pursued.
+
+## Candidate FAC terms (needs alex)
+
+- **Resource_Type**: "Community History Society Archive" (RES-022/023 mapped
+  to Civic Social History & Oral History Collection / Digital Community
+  Archive); "Corporate / Institutional Records" (RES-025/026 mapped to
+  Regional Public Archive).
+- **Maritime & Industrial Heritage** (Discipline): RES-026 (and RES-025).
+- **Intangible Heritage** — still used without a taxonomy term (RES-022).
