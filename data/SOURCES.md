@@ -3274,3 +3274,86 @@ Watch-Africa CIC Source_Provenance note: arts.wales lists "Registered Charity Nu
 Commission register may be a fiscal sponsor or predecessor entity, not Watch-Africa CIC
 (company 08789134) itself. The CIC registration (08789134) is confirmed as the operating
 entity; the charity reference needs coordinator verification.
+# Continuation batch 35 — sources (archives/resources, seventh round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-042…RES-046,
+sequential after RES-041). All URLs accessed 2026-12-03.
+
+- **RES-042 Cardiff School of Art & Design Archive (Cardiff Met)** —
+  Cardiff Met Library Special Collections (HTTP 200): prospectuses 1947 to
+  late 1970s (2 boxes); degree show catalogues 1986 to present (8 boxes);
+  ephemera incl. Cardiff Art in Time festival/lecture videos; PhD theses;
+  slide library; Howard Gardens Gallery Archive; uncatalogued, with
+  inventories; contact SpecialCollections@cardiffmet.ac.uk.
+  https://library.cardiffmet.ac.uk/special_collections/CSAD_archive
+  Howard Gardens Gallery Archive (early 1980s–2014; c.200 files, 5 m):
+  https://library.cardiffmet.ac.uk/special_collections/howard_gardens_archive
+  Slide library (95,000+ slides at peak; 2018 review kept Wales/Cardiff
+  material; Tom Hudson slides 1964-1977):
+  https://library.cardiffmet.ac.uk/special_collections/slide_library
+  EN is repeated in CY. The guide has a Cymraeg link, but no Welsh title was
+  verified.
+- **RES-043 Salisbury Library (Cardiff University)** — Cardiff University
+  Special Collections (via web_extract; curl got 403): c.13,000 books in
+  Welsh or related to Wales and the Border Counties; collector E. R. G.
+  Salisbury (1819-1890); acquired by the University College of South Wales
+  and Monmouthshire; nucleus of the University Library; ballads, almanacs,
+  hymnology. https://www.cardiff.ac.uk/special-collections/explore/salisbury-library
+  Almanacs (c.1,000 Welsh almanacs, from 1681):
+  https://www.cardiff.ac.uk/special-collections/explore/salisbury-library/almanacs
+  Bibles (Welsh Bibles from 1567):
+  https://www.cardiff.ac.uk/special-collections/explore/cardiff-rare-books/bibles
+  Special Collections blog (auction purchase 1886; county scrapbooks incl.
+  Glamorgan; books annotated by Iolo Morganwg):
+  https://scolarcardiff.wordpress.com/tag/salisbury-collection/
+  Date note: the university page says the books were acquired in 1885,
+  while the blog says they were bought at auction in 1886. Both are
+  recorded in the row.
+- **RES-044 BBC Scripts Archive / Archif Sgriptiau BBC (NLW)** — NLW
+  Archives and Manuscripts (HTTP 200): GB 0210 BBC; scripts 1931-2010;
+  2,200 boxes; creator BBC Cymru Wales; languages English and Welsh;
+  deposits 1960-1998 and 2019 donation, the latter "retained by the BBC in
+  Cardiff until they were transferred to NLW".
+  https://archives.library.wales/index.php/sgriptiau-bbc-scripts
+  Context, National Broadcast Archive (BBC Wales archive moved from Llandaff
+  to NLW; Cardiff hub):
+  https://www.gov.wales/welsh-government-confirms-funding-national-broadcast-archive-wales
+- **RES-045 Cardiff Municipal Musical Society Records (D905)** —
+  Glamorgan Archives catalogue (title "Cardiff Municipal Musical Society,
+  Records"; minutes 1942-1985; accounts 1943-1994; programmes 1963-1983;
+  photographs [1950-1980]): https://glamorgan.epexio.com/en/records/D905
+  Glamorgan Archives Joint Committee report, Jun–Aug 2012 (accession
+  2012.163; society formed 1942; Prince of Wales Theatre from 1945; New
+  Theatre from 1957; then Sherman Theatre):
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20120921/Agenda/Report%20on%20Period%201%20June%20-%2031%20August%202012%20(274k).pdf
+- **RES-046 SWICA Carnival Records (D1298)** — Glamorgan Archives catalogue
+  (fonds 1990-2015; board files; photograph albums, DVDs, videos; Cardiff
+  Camera Club photography; publicity 1990-2014):
+  https://glamorgan.epexio.com/en/records/D1298
+  Glamorgan Archives annual report 2015-16 (SWICA est. 1990, closed November
+  2015; organised Cardiff carnivals and parades incl. the National St
+  David's Day Parade):
+  https://glamarchives.gov.uk/wp-content/uploads/2016/05/Glamorgan-Archives-2016.pdf
+  Minority Ethnic History research guide (D1298 listed; first workshops at
+  Cardiff community venues):
+  https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf
+  People's Collection Wales SWICA profile (annual Cardiff Carnival; origins
+  in Grangetown community plays 1986-1989):
+  https://www.peoplescollection.wales/users/2620
+
+## Dropped / not added (batch 35)
+
+- **Sherman Theatre own archive** — no deposited fonds found (only stray
+  items in NLW and Swansea theatre collections). Not added.
+- **Butetown Free Open-air Carnival (D1789)** — a single programme item;
+  too thin for a resource row.
+- **Cardiff Met Ceramics Collection** — verifiable but not Cardiff-specific
+  in scope (national ceramics research collection). Not added.
+- No verification drops; five verified entries.
+
+## Candidate FAC terms (needs alex)
+
+- **Broadcasting** (Discipline): RES-044 is mapped to Performing Arts; Film;
+  Literature.
+- **Art Education / Art School Heritage** (theme): RES-042.
+- **Carnival Arts** (Intangible Heritage subtype): RES-046 (cf. EVT-023).
