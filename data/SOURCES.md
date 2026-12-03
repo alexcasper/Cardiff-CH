@@ -3468,3 +3468,89 @@ mentioned on rwcmd.ac.uk/how-to-find-us) has not been added.
 ## Candidate FAC terms (needs alex)
 
 No new taxonomy terms introduced. All vocabulary values reuse established spellings.
+# Continuation batch 37 — sources (events, eighth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-055…EVT-059,
+sequential after EVT-054). All URLs accessed 2026-12-03. Where no verified
+Welsh name exists, EN is repeated in CY.
+
+- **EVT-055 Christmas Traditions: The Mari Lwyd & Hunting of the Wren (St
+  Fagans)** — Museum Wales event page (organiser): performed by Cwmni Dawns
+  Werin Caerdydd; outside Cilewent Farmhouse; 5–6 & 12–13 December 2026;
+  free.
+  https://museum.wales/stfagans/whatson/12761/Christmas-Traditions-The-Mari-Lwyd--Hunting-of-the-Wren-Performances/
+  2025 edition (6–7 and 13–14 Dec 2025): Nation.Cymru, 6 Dec 2025.
+  https://nation.cymru/culture/traditional-welsh-festivities-take-centre-stage-at-st-fagans/
+  Annual pattern (second weekend of December): Folk Calendar (secondary).
+  https://folkcalendar.com/customs/st-fagans-mari-lwyd-and-hunting-of-the-wren/
+  Language "Bilingual" is inferred (performances of Welsh customs on a
+  bilingual museum site; flagged).
+- **EVT-056 Plygain Service at St Fagans** — Museum Wales event page: "Join
+  the congregation of Capel Minny Street at St Teilo's Church for a
+  'Plygain' Service … conducted in the Welsh language - all welcome";
+  10 January 2027, 2pm; free.
+  https://museum.wales/stfagans/whatson/12135/Plygain-Service/
+  2026 edition (11 January 2026, 2pm), Museum Wales what's-on archive:
+  https://museum.wales/stfagans/whatson/?date_range=2026-01-11
+- **EVT-057 Cardiff Mini Film Festival** — Official site (HTTP 200): est.
+  2012 by Bulldozer Films; BIFA and BAFTA Cymru qualifying.
+  https://www.cardiffminifilmfestival.co.uk/
+  2027 edition (16–17 January, Cardiff Masonic Hall; tickets from £7.50,
+  weekend pass £30): https://www.cardiffminifilmfestival.co.uk/2027-festival/
+  2026 programme PDF (thirteenth festival; The Angel Hotel; Sat 17 / Sun 18
+  January; 105 films), linked from the 2026 Festival page:
+  https://www.cardiffminifilmfestival.co.uk/2026-festival/ ;
+  https://cdnc.heyzine.com/files/uploaded/v3/143917bbd71e09f10f2c3af7ddb0244568da0677.pdf
+- **EVT-058 HADAU Welsh Arts Festival** — Official site (HTTP 200): "HADAU
+  2027, 9th & 10th April … Welsh Arts Exhibition & Conference in Roath,
+  Cardiff"; Urban Crofters Church with Morphē Arts.
+  https://www.hadau.cymru/
+  2026 conference (20–21 March 2026; theme "Holding the Future"):
+  https://www.hadau.cymru/conference-2026
+  Morphē Arts listing (2026 conference; 2024 festival 1–3 March 2024):
+  https://www.morphearts.org/whats-on/hadau-2026-conference
+  Timing: 2026 is the conference date (the exhibition ran 7 Mar–15 May).
+  The 2027 date is from the home page. Morphē's 2026-27 programme gives
+  exhibition opening 20 Mar 2027 and conference 10 Apr 2027, a minor
+  discrepancy (flagged). No 2025 edition was confirmed.
+- **EVT-059 Urban Wordsmiths** — Eventbrite organiser listing "By Urban
+  Wordsmiths": #13 A St David's celebration, Friday 26 February 2027,
+  Urban Crofters, CF24 3DZ; hosts Dai Woolridge and Megan Ludlow.
+  https://www.eventbrite.co.uk/e/urban-wordsmiths-13-a-st-davids-celebration-tickets-2004081651167
+  #9 World Poetry Day with HADAU, 20 Mar 2026:
+  https://www.eventbrite.co.uk/e/urban-wordsmiths-9-world-poetry-day-in-collaboration-with-hadau-tickets-1981938753163
+  Literature Wales listing (Language: Bilingual):
+  https://www.literaturewales.org/lw-event/urban-wordsmiths-2/
+  #12 Remembrance (6 Nov 2026): EventsList listing (aggregator) and The Edit
+  Wales review (sold out).
+  https://theeditwales.squarespace.com/theedit-articles/urban-wordsmiths-proves-that-great-art-happens-when-you-step-outside-your-comfort-zone
+  Timing uses the existing "Recurring (Seasonal; …)" pattern (cf. EVT-041).
+  No standalone organiser website was found; the Website column uses the
+  Eventbrite organiser page (flagged).
+
+## Dropped / not added (batch 37)
+
+- **LezDiff (Cardiff International Lesbian Film & Arts Festival)** —
+  verified (lezdiff.org; 2026 edition 30–31 Jan at USW Atrium). But the
+  festival runs irregularly (2022, 2024, 2026, with day events in between),
+  no 2027 edition has been announced, and the founder's USW profile gives
+  her curator role as "2022-26". Not added as a recurring event; revisit if
+  a 2027/28 edition is announced.
+- **Cardiff International Film Festival** (theciff.co.uk) — site still says
+  "In 2023 we will return to a physical festival". Stale; dropped.
+- **Ffresh Student Moving Image Festival** — historically Aberystwyth, and
+  no current-year organiser page confirming a Cardiff venue. Dropped.
+- **Meeting of Styles Cymru** (first edition 2026) and **TransDiff** (first
+  edition 2026) — not yet recurring.
+- **St Fagans Christmas Makers Market / Carols in the Chapel / Ghost
+  Tours** — commercial or third-party seasonal programming; not added, to
+  avoid over-weighting SITE-002.
+
+## Candidate FAC terms (needs alex)
+
+- **Faith & Cultural Calendar** (re-flag): EVT-056 (Plygain) and EVT-058
+  (arts and faith).
+- **Folk Custom / Seasonal Tradition** (Intangible Heritage for events):
+  EVT-055 is mapped to Performing Arts; Heritage & Archaeology, because
+  events do not use Intangible Heritage.
+- **Spoken Word** (Discipline): EVT-059 is mapped to Literature; Music.
