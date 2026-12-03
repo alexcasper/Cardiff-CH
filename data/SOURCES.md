@@ -3357,3 +3357,114 @@ sequential after RES-041). All URLs accessed 2026-12-03.
   Literature.
 - **Art Education / Art School Heritage** (theme): RES-042.
 - **Carnival Arts** (Intangible Heritage subtype): RES-046 (cf. EVT-023).
+
+---
+
+# Continuation batch 36 — sources
+
+Five new site entries (SITE-077..SITE-081).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-077 Sherman Theatre Studio** — shermantheatre.co.uk/visit-us/our-spaces/
+  confirmed: "The Studio: Immerse yourself in a whole world of imagination in the
+  Sherman Studio." Address: Senghennydd Road, Cathays, Cardiff CF24 4YE (same as
+  SITE-007). Creative Cardiff performance spaces list 2021 confirms: "Sherman Theatre:
+  Main house theatre with 452 capacity, plus a black box studio space." Parent_Site_ID
+  SITE-007 (Sherman Theatre / Sherman Cymru). Language_Provision Bilingual: Sherman
+  Cymru operates bilingually (ORG-019 Producing Theatre Charity). Discipline Performing
+  Arts (black box theatre studio space). Name_CY repeats EN: no confirmed Welsh form for
+  the specific studio name at time of access.
+  https://www.shermantheatre.co.uk/visit-us/ ;
+  https://www.shermantheatre.co.uk/visit-us/our-spaces/ ;
+  https://creativecardiff.org.uk/performance-spaces
+  Accessed: 2026-12-03
+
+- **SITE-078 Victoria Park Bandstand** — outdoorcardiff.com/parks/victoria-park/
+  confirmed: "Cast iron bandstand: Original installed February 1897, recast replica
+  installed in 1996." Victorian cast-iron bandstand within Victoria Park (SITE-057),
+  Canton Cardiff. Part of Cardiff Council's outdoor parks network (Civic/Municipal).
+  Cardiff Council's park information page (outdoorcardiff.com is the official Cardiff
+  Council park pages service). The bandstand is a historic performance structure used
+  for summer concerts and community performances. District Canton: Victoria Park is
+  in Canton. Access Free Entry (Some Paid Activities): public park with free bandstand
+  performances and occasional ticketed events. Parent_Site_ID SITE-057.
+  https://www.outdoorcardiff.com/parks/victoria-park/ ;
+  https://cardiffdaily.co.uk/area-guide/victoria-park-cardiff-guide-history-attractions-and-family-activities/
+  Accessed: 2026-12-03
+
+- **SITE-079 Grace Williams Studio** — Wikipedia WMC article (kiwix.nmihayl.com
+  mirror of Wikipedia 2026-06) confirms: "Capacity: Grace Williams Studio: 60" and
+  "Phase 2 also includes the 60 seat Grace Williams Studio, which is used by BBC NOW
+  and Chorus for workshops and rehearsals for its outreach work." Named after Welsh
+  composer Grace Williams (19 February 1906 – 10 February 1977); composer of Sea
+  Sketches and other Welsh classical works. Part of WMC Phase 2 (opened 31 January
+  2009). Parent_Site_ID SITE-003 (WMC). District Cardiff Bay (Bute Place CF10 5AL).
+  Access Ticketed (Some Free): primarily used for BBC NOW/WMC outreach education; some
+  public workshop events. Scale_Governance National Institution (BBC/WMC partnership).
+  Language_Provision Bilingual (WMC bilingual). Name_CY repeats EN: "Stiwdio Grace
+  Williams" would be the Welsh equivalent but no confirmed official Welsh name observed
+  at access date. Welsh name for BBC Hoddinott Hall IS confirmed from Wikipedia: "Welsh:
+  Neuadd Hoddinott y BBC" — the Grace Williams Studio Welsh name is NOT confirmed in
+  the same Wikipedia article.
+  https://kiwix.nmihayl.com/content/wikipedia_en_all_nopic_2026-06/Wales_Millennium_Centre
+  Accessed: 2026-12-03
+
+- **SITE-080 Cornerstone Cardiff** — spiros.co.uk/cornerstone/ confirmed: "Cornerstone
+  is a restored Grade II listed venue in the heart of Cardiff, opened in 2016 and
+  designed to host a wide range of events with ease and character. With a grand main hall,
+  licensed bar, stage, outdoor patio and on-site kitchens." Named sub-spaces: "Jane Hodge
+  Hall" and "David Neville Gallery." Address: "Cornerstone Cardiff, Charles Street,
+  Cardiff, Wales CF10 2GA." Active 2026 cultural programming confirmed: Candlelight
+  concert series (Candlelight: Christmas Classics Dec 2026 at Cornerstone Cardiff via
+  datathistle.com; Candlelight: Disney Journeys Jan-Feb 2027 via cardifftheater.co.uk);
+  Maggie's charity event 13 Dec 2026 at Cornerstone (maggies.org). Scale_Governance
+  Commercial: operated by Spiros Fine Dining & Events (spiros.co.uk). Discipline
+  Performing Arts; Visual Arts: stage for performances + David Neville Gallery.
+  Language_Provision English: website and event listings are English-language. Access
+  Ticketed (Some Free): Candlelight concerts ticketed; some charity/community events.
+  https://spiros.co.uk/cornerstone/ ;
+  https://www.datathistle.com/event/2974810-candlelight-christmas-classics/
+  Accessed: 2026-12-03
+
+- **SITE-081 Bute Theatre** — rwcmd.ac.uk/how-to-find-us confirmed: "It includes
+  three theatres: the Richard Burton Theatre, the Bute Theatre, and the Caird Studio."
+  Creative Cardiff performance spaces 2021 confirms: "Bute Theatre, RWCMD: Black box
+  space, 160 seated, 300 standing capacity." Parent_Site_ID SITE-017 (RWCMD, Castle
+  Grounds, Cathays Park, Cardiff CF10 3ER). Third named theatre at RWCMD after
+  SITE-073 (Richard Burton Theatre, 180 seats) and not to be confused with SITE-070
+  (Dora Stoutzker Hall, concert hall). The Bute Theatre is a larger black box theatre
+  for more flexible staging and production. Scale_Governance National Institution (RWCMD).
+  Language_Provision Bilingual (RWCMD bilingual). Name_CY repeats EN: no confirmed Welsh
+  form for "Bute Theatre" at time of access.
+  https://www.rwcmd.ac.uk/how-to-find-us ;
+  https://www.rwcmd.ac.uk/plan-your-visit/our-venues ;
+  https://creativecardiff.org.uk/performance-spaces
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **The Other Room (pub theatre)**: otherroomtheatre.com confirms "We used to have a
+  permanent home as part of Porter's Bar in Cardiff, but when the lease came to an end
+  in 2023, we wanted to find a new suitable home for TOR... We are very close to finding
+  the ideal place to call home." DROP: no current fixed Cardiff venue. Future candidate
+  when new home is confirmed.
+- **Mansion House Cardiff**: Cardiff Council Lord Mayor's official residence at Richmond
+  Road, Roath CF24 3UN. Confirmed from Cardiff Council mayoral duties (Citizenship
+  Ceremonies held there). DROP: primarily administrative/civic residence, not a public
+  cultural venue. The building is not primarily open to the public as a cultural venue.
+
+## Coordinator notes
+
+SITE-003 (WMC) now has FOUR named sub-sites: SITE-067 BBC Hoddinott Hall, SITE-072 Donald
+Gordon Theatre, SITE-076 Weston Studio Theatre, SITE-079 Grace Williams Studio. The
+remaining named WMC sub-venue (Cabaret space, 140 seats) has not been added. Coordinator
+may wish to review whether the Cabaret space and WMC Glanfa (atrium) warrant rows.
+
+SITE-017 (RWCMD) now has THREE named sub-sites: SITE-070 Dora Stoutzker Hall, SITE-073
+Richard Burton Theatre, SITE-081 Bute Theatre. The Caird Studio (50 capacity, also
+mentioned on rwcmd.ac.uk/how-to-find-us) has not been added.
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. All vocabulary values reuse established spellings.
