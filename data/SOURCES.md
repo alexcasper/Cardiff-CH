@@ -374,3 +374,86 @@ Not added to `taxonomy_facets.csv`:
   uses "Library & Curatorial Archive" and RES-016 "Public Local Studies
   Archive" as nearest existing types. Candidate terms: "Digitised Newspaper
   Archive" and "Digitised Record Series / Calendar".
+
+---
+
+# Continuation batch 06 — sources
+
+Five new data-source entries (SRC-014..SRC-018), verified 2026-12-03.
+No provenance column in data_sources.csv — all citations here.
+
+## data/seeds/data_sources.csv
+
+- **SRC-014 NLW Digital Collections — discover.library.wales (IIIF)** —
+  National Library of Wales (Llyfrgell Genedlaethol Cymru) digital collections
+  catalogue and IIIF delivery platform. URL confirmed live; catalogue at
+  discover.library.wales returns millions of digitised Welsh items. IIIF
+  manifests served at dams.llgc.org.uk/iiif/ (confirmed in NLW developer
+  training materials and IIIF.io guide for NLW). Bilingual interface confirmed
+  (Welsh / English toggle). Licence: OGL applies to NLW-originated metadata;
+  individual item rights vary.
+  https://discover.library.wales/ ;
+  https://iiif.io/guides/guides/discover.library.wales/
+  Accessed: 2026-12-03
+
+- **SRC-015 Welsh Newspapers Online (Papurau Newydd Cymru)** —
+  National Library of Wales newspaper digitisation project. URL confirmed live:
+  "Search 15 million Welsh newspaper articles". Welsh and English newspaper
+  titles from 1804 onwards. IIIF JSON-LD API at
+  dams.llgc.org.uk/iiif/newspapers/ confirmed from NLW developer wiki.
+  OCR full-text. Distinct from SRC-014 (NLW Digital Collections) — covers
+  specifically the newspaper corpus with its own IIIF endpoint. OGL / NLW.
+  https://newspapers.library.wales/ ;
+  https://dev.llgc.org.uk/dev.llgc.org.uk/wiki/index5acb.html?title=IIIF_Newspapers
+  Accessed: 2026-12-03
+
+- **SRC-016 Europeana API (Welsh and Cardiff cultural heritage)** —
+  Europeana REST API live endpoint confirmed: api.europeana.eu/record/v2/search.json
+  query for "Cardiff" returns 61,326 results (live test, 2026-12-03); SPARQL
+  at sparql.europeana.eu; IIIF support documented. CC0 for metadata, media
+  rights vary by contributing institution. Free API key required. Europeana
+  aggregates from 4,000+ European cultural institutions; Welsh material via
+  Amgueddfa Cymru, NLW, and other Welsh data partners.
+  https://api.europeana.eu/ ;
+  https://www.europeana.eu/en/research
+  Accessed: 2026-12-03
+
+- **SRC-017 StatsWales Public API v2 (Cultural Participation Data)** —
+  Welsh Government open statistics API. URL confirmed live:
+  api.stats.gov.wales/v2/ returns JSON index of 836 datasets (checked
+  2026-12-03, most recent updated same day). Swagger/OAS 3.1 at
+  api.stats.gov.wales/v2/docs/swagger.json; bilingual support (?lang=cy)
+  explicitly documented. Contains National Survey for Wales datasets on arts,
+  heritage sites, libraries and museums visits by local authority (including
+  Cardiff). OGL.
+  https://api.stats.gov.wales/v2/ ;
+  https://api.stats.gov.wales/docs/ ;
+  https://www.gov.wales/arts-heritage-sites-libraries-and-museums-national-survey-wales
+  Accessed: 2026-12-03
+
+- **SRC-018 Cardiff Council Open Data Portal** —
+  Cardiff City Council open data portal. URL confirmed live at
+  foi.cardiff.gov.uk/ENG/Pages/OpenData.aspx (confirmed with page content).
+  Datasets include Libraries Footfall (all Cardiff libraries, broken down by
+  month / calendar year), Land and Building Assets, Wedding Premises (licensed
+  cultural venues), and a Cardiff Council Dataset Register. All published under
+  OGL. API status uncertain (HTML portal, no REST API documented); CSV/XLS
+  download confirmed.
+  https://foi.cardiff.gov.uk/ENG/Pages/OpenData.aspx
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Amgueddfa Cymru Collections Online (museum.wales/collections/online/)**:
+  Web search interface confirmed live but NO documented open API (REST / IIIF /
+  OAI-PMH) found. museum.wales/collections/online/ provides HTML search only;
+  no machine-readable endpoint identified from official sources. Dropped
+  pending confirmation of an API or OAI-PMH harvest endpoint from Museum Wales.
+
+## Candidate FAC terms (needs alex)
+
+- **Pipeline_Layer value `4. Resources & Statistics`** (used for SRC-017
+  StatsWales): not present in any existing row. Added following the established
+  `4. Resources & X` sub-tier naming pattern (see `4. Resources & Orgs`
+  SRC-009, `4. Resources & Archives` SRC-010). Flag for alex to decide whether
+  to adopt this sub-tier label or remap SRC-017 to an existing Layer 4 value.
