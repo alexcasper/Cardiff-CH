@@ -2339,3 +2339,127 @@ coordinator decision; this batch leaves them untouched.
 - **Medieval Manuscript / Digitised Manuscript** (Resource_Type): RES-036 is
   mapped to Library & Curatorial Archive.
 - **Estate & Landed Family Papers** (Resource_Type): RES-034.
+
+---
+
+# Continuation batch 26 — sources
+
+Five new site entries (SITE-067..SITE-071).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-067 BBC Hoddinott Hall** — bbc.co.uk/programmes/articles confirmed (official
+  BBC directions page): "BBC HODDINOTT HALL, LEVEL 2, WALES MILLENNIUM CENTRE, BUTE
+  PLACE, CARDIFF, CF10 5AL." Concert hall is on Level 2 of WMC → Parent_Site_ID SITE-003.
+  2026-27 season confirmed at bbc.com/events/rp4fhn (multiple Nov-Dec 2026 concerts sold
+  out; BBC NOW ORG-027 is resident orchestra). Language_Provision Bilingual: BBC Wales
+  operates under Welsh Language Standards; BSL interpreter confirmed at selected concerts
+  (Tchaikovsky Nutcracker programme listing). District Cardiff Bay (Bute Place CF10 5AL =
+  WMC Cardiff Bay). No confirmed Welsh name for the hall specifically; Name_CY repeats EN.
+  https://www.bbc.co.uk/programmes/articles/32gq2bMNwtrTc7wXCnqjs7d/directions-to-bbc-hoddinott-hall ;
+  https://www.bbc.com/events/rp4fhn
+  Accessed: 2026-12-03
+
+- **SITE-068 The Old Library (Yr Hen Lyfrgell)** — Wikipedia confirmed Grade II* listed
+  building at The Hayes, Cardiff CF10 1BH: "Welsh: Yr Hen Lyfrgell"; "Current tenants:
+  Cardiff Story Museum, Bodlon Gift Shop, Menter Caerdydd, Tourist Information & Luggage
+  Storage, Virgin Money." Building owner: Cardiff Council. RWCMD leased in full November
+  2021. Phase One redevelopment (Sir Howard Stringer Studio, 250-seat venue): arts.wales
+  confirmed "Phase One is due to complete in Summer 2026." cardiffmuseum.com confirms
+  current Museum of Cardiff programming at this address (Dec 2026 events listed).
+  rwcmd.ac.uk/our-campus/the-old-library confirms ongoing transformation. Scale_Governance
+  National Institution: RWCMD (national conservatoire) is the lead cultural programming
+  institution for the building from 2026; Cardiff Council owns the fabric. Language_Provision
+  Bilingual: Menter Caerdydd (ORG-004, Welsh-language org) is confirmed tenant; RWCMD
+  bilingual; Museum of Cardiff bilingual. Access Free Entry (Some Paid Activities): Museum
+  of Cardiff is free; RWCMD concerts are ticketed; foyer and Foyle Stages (outdoor platforms)
+  are free for public. NOTE for coordinator: SITE-006 (Museum of Cardiff) is a sub-tenant
+  at the same address CF10 1BH and may warrant Parent_Site_ID = SITE-068.
+  https://en.wikipedia.org/wiki/Old_Library,_Cardiff ;
+  https://www.rwcmd.ac.uk/our-campus/the-old-library ;
+  https://arts.wales/news-jobs-opportunities/ps2-million-foyle-foundation-legacy-gift-rwcmd-begins-work-transform-2 ;
+  https://cardiffmuseum.com/events/
+  Accessed: 2026-12-03
+
+- **SITE-069 The Canopi** — thecanopi.org confirmed live; address "59-61 Tudor St,
+  Cardiff CF11 6AD" (Grangetown). "Set up as a Community Interest Company" (thecanopi.org
+  About section). Active 2026 programming confirmed: Tudor Lane Open Day 5 Dec 2026,
+  Tudor Lane Open & Market 6 Dec 2026, Open Mic 8 Dec 2026, live music shows (Liam C
+  29 Nov 2026, Blue Amber 11 Dec 2026). "Proudly part of Cardiff Music City Festival"
+  (thecanopi.org/events). Discipline Music; Visual Arts: live performances + exhibition
+  space + open studios. Access Free Entry (Some Paid Activities): Open Studios / Tudor
+  Lane Open Day are free; ticketed live shows. Language_Provision English: no Welsh
+  provision confirmed at time of access.
+  https://www.thecanopi.org/ ;
+  https://www.thecanopi.org/events
+  Accessed: 2026-12-03
+
+- **SITE-070 Dora Stoutzker Hall** — rwcmd.ac.uk confirmed: "the magnificent Dora
+  Stoutzker Hall has a capacity of 400 seats and has been host to many concerts and
+  high-profile events" and "the only purpose-built chamber recital hall in Wales"
+  (rwcmd.ac.uk/our-campus/dora-stoutzker-hall). Location: within the RWCMD main building
+  at Castle Grounds, Cathays Park, Cardiff CF10 3ER → Parent_Site_ID SITE-017. Language_Provision
+  Bilingual: RWCMD bilingual institution. Access Ticketed (Some Free): RWCMD concerts are
+  typically ticketed; some student concerts and open events are free. No confirmed Welsh
+  name for the hall; Name_CY repeats EN. Note: the hall's Wikipedia page (if one exists)
+  may carry a Welsh name in a future infobox — recommend checking when updating.
+  https://www.rwcmd.ac.uk/our-campus/dora-stoutzker-hall ;
+  https://www.rwcmd.ac.uk/how-to-find-us
+  Accessed: 2026-12-03
+
+- **SITE-071 Butetown Community Centre** — Multiple sources confirm an active cultural
+  venue at Loudoun Square, Cardiff CF10 5JA (Cardiff Bay / Butetown): (a) artcardiff.com
+  lists "Butetown Community Centre, Loudoun Square, Cardiff, CF10 5JA" as an art venue
+  with gallery space; (b) eventslist.co.uk confirms "Young, Black & Bold presents: BABYLON"
+  film screening at Butetown Community Centre, 14 Oct 2026 (Black History Month event
+  produced by Watch Africa Film Festival, funded by Ffilm Hub Wales); (c) musictheatre.wales
+  confirms opera workshops held at "Butetown Community Centre, Loudoun Square, Butetown,
+  Cardiff, CF10 5JA" (programme active Sep-Dec 2026); (d) the centre website
+  (butetowncommunitycentre.mystrikingly.com) states it has "a gallery houses an array of
+  photographs that show the colourful history of Tiger Bay and the Docks." Note: the
+  Loudoun Community & Media Centre (CMC) at Bute Rd CF10 5HW is a SEPARATE nearby venue
+  managed by Cardiff Community Housing Association; the community centre at Loudoun Square
+  CF10 5JA is the primary cultural venue row here. No confirmed dedicated official website
+  beyond the strikingly.com holding page; this entry relies on secondary sources — flag
+  for coordinator review.
+  https://www.artcardiff.com/venues/ ;
+  https://eventslist.co.uk/cardiff/events/young-black-bold-presents-babylon-2026-10-14 ;
+  https://musictheatre.wales/category/current/ ;
+  https://butetowncommunitycentre.mystrikingly.com/
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Tafwyl venue (Coopers Field / Bute Park)**: Tafwyl takes place in Bute Park (SITE-030);
+  Bute Park is already in the dataset. No new site needed.
+- **The Moon Cardiff** (Womanby Street CF10 1BR): CAMRA confirms "Closed Long Term" since
+  22/11/2024, became "Closed Long Term" 22/10/2025. Songkick shows "0 Upcoming concerts."
+  While the domain themooncardiff.com is live, no active 2026 programming confirmed. DROP:
+  closed/inactive.
+- **Llandaff Fields** (Grade II* registered parkland): primarily a recreational parkland
+  with no standing annual cultural programme (Tafwyl used it once in 2017; primary Tafwyl
+  venue is Bute Park/Coopers Field). DROP: too loosely-cultural.
+- **Melingriffith Water Pump** (Whitchurch, Cardiff; Cadw Scheduled Monument GM312):
+  industrial archaeology monument in Whitchurch. Coflein: "deteriorating." No active
+  cultural programming or visitor access. DROP: industrial heritage monument only.
+- **Penylan House / Penylan Library**: primarily a leisure/swimming pool/library facility
+  managed by Better (GLL). No distinct cultural arts identity. DROP.
+- **Great Hall / Y Plas (Cardiff University SU)**: SITE-032 "Cardiff University Students'
+  Union (Great Hall)" is already in the dataset. Y Plas is a sub-venue within the same
+  building. DROP: duplicate/sub-venue.
+
+## Coordinator notes (SITE-068 building overlap)
+
+SITE-006 "Museum of Cardiff" is at The Old Library, The Hayes, Cardiff CF10 1BH — the
+same address as new SITE-068. SITE-006 represents the Museum of Cardiff tenant; SITE-068
+represents the building level (which now also houses RWCMD Sir Howard Stringer Studio and
+Menter Caerdydd). The coordinator may wish to update SITE-006 with Parent_Site_ID=SITE-068
+to reflect this relationship.
+
+## Candidate FAC terms (needs alex)
+
+- SITE-068: "National Institution" used for a building owned by Cardiff Council but
+  primarily programmed by RWCMD (national conservatoire) — the Scale_Governance accurately
+  reflects the dominant cultural governance identity from 2026 onwards, but the ownership
+  is Civic/Municipal. The coordinator may consider whether a new FAC value like
+  "Public-Private Partnership" is needed for such hybrid governance.
