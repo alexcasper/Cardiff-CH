@@ -1794,3 +1794,102 @@ returned HTTP 200 on that date.
   ORG-031 Urdd).
 - **Opera** as a distinct Discipline: ORG-034 (cf. ORG-010 WNO), mapped to
   Music; Performing Arts.
+
+---
+
+# Continuation batch 20 — sources
+
+Five new archive/resource entries (RES-027..RES-031), verified 2026-12-03.
+
+## data/seeds/archives_resources.csv
+
+- **RES-027 NLW National Photographs Collection** — library.wales/catalogues-searching/about-our-collections/photographs
+  confirmed live: "The National Library of Wales houses over 950,000 photographs
+  connected to Wales. These range from works by pioneering photographers from the
+  earliest days of photography to portfolios by contemporary practitioners."
+  Geoff Charles photojournalism collection; Francis Frith (35,000+ views);
+  John Thomas Victorian portraits; many digitized. Welsh name "Casgliad Cenedlaethol
+  o Ffotograffau Cymreig" confirmed from NLW Welsh-language page at
+  llyfrgell.cymru/catalogau-chwilio/am-ein-casgliadau/ffotograffau (page text:
+  "Mae'r Casgliad Cenedlaethol o Ffotograffau Cymreig yn cynnwys dros 35,000 o
+  olygfeydd gan Francis Frith"). Access: Free Entry / Digital Open Access for
+  digitized material; physical prints require Reading Room access. Distinct from
+  RES-013 (Welsh Newspapers Online), RES-017 (NLW Screen and Sound Archive),
+  RES-018 (NLW Archives and Manuscripts).
+  https://www.library.wales/catalogues-searching/about-our-collections/photographs ;
+  https://www.llyfrgell.cymru/catalogau-chwilio/am-ein-casgliadau/ffotograffau
+  Accessed: 2026-12-03
+
+- **RES-028 Cardiff Naturalists' Society Collection (Glamorgan Archives, DCNS)** —
+  Glamorgan Archives blog (glamarchives.wordpress.com tag/cardiff-naturalists-society)
+  confirmed: "records of the Cardiff Naturalists' Society held at Glamorgan Archives...
+  ref. DCNS... dating back to 1867." Society founded 1867; helped create National
+  Museum Cardiff (SITE-001); contributed first objects to Cardiff Museum collection.
+  Photographs also available on People's Collection Wales (peoplescollection.wales/items/724801
+  Glamorgan Archives DCNS/4/4). Canfod URL: canfod.glamarchives.gov.uk/en/records/DCNS
+  (extractor blocked from cloud; site confirmed live per batch-10 precedent).
+  Language_Provision English: Society records are in English.
+  https://glamarchives.wordpress.com/tag/cardiff-naturalists-society/ ;
+  https://www.peoplescollection.wales/items/724801 ;
+  https://canfod.glamarchives.gov.uk/en/records/DCNS
+  Accessed: 2026-12-03
+
+- **RES-029 Cardiff Theatre Programmes Collection (Glamorgan Archives, D1826)** —
+  Glamorgan Archives Joint Committee quarterly report (cardiff.moderngov.co.uk,
+  November 2021 PDF) confirmed: "Collection of Cardiff Theatre Programmes. Accession
+  No: 2021/85. Reference No: D1826. Theatre programmes relating to New Theatre, Empire
+  Theatre, Sherman Theatre, St David's Hall, Gaumont Theatre and The Made In Wales
+  Stage Company. Date of records: 20th century." Canfod URL:
+  canfod.glamarchives.gov.uk/en/records/D1826 (extractor blocked; confirmed by report).
+  Cross-links: Sherman Theatre SITE-007; St David's Hall SITE-020. Language_Provision
+  English: 20th-century theatre programmes are in English.
+  https://cardiff.moderngov.co.uk/documents/s54064/GAJC_FinalReport_Nov21_completed.pdf
+  (p. accession list; confirms D1826) ;
+  https://canfod.glamarchives.gov.uk/en/records/D1826
+  Accessed: 2026-12-03
+
+- **RES-030 Urdd Gobaith Cymru Archive (NLW)** — archives.library.wales/index.php/
+  archifau-urdd-gobaith-cymru-2 confirmed live: "Fonds GB 0210 URDD - Archifau Urdd
+  Gobaith Cymru. 1910-2016. 2.899 metrau ciwbig (199 bocs, 70 cyfrol, 55 ffeil)."
+  Records include administrative papers, Committee records, Eisteddfod Genedlaethol
+  yr Urdd organisation records 1946-1996, theatre shows, camps. Welsh name "Archifau
+  Urdd Gobaith Cymru" confirmed as the page title. "LlGC" = Llyfrgell Genedlaethol
+  Cymru (NLW in Welsh). Relates to ORG-031 (Urdd Gobaith Cymru) added in batch 14.
+  Language_Provision Bilingual: NLW is bilingual; the Urdd itself is bilingual in its
+  records (Welsh primary with English translations in the catalogue description).
+  https://archives.library.wales/index.php/archifau-urdd-gobaith-cymru-2
+  Accessed: 2026-12-03
+
+- **RES-031 Morfydd Owen Score Collection (Cardiff University Special Collections)** —
+  cardiff.ac.uk/special-collections/explore/archives/morfydd-owen-scores confirmed
+  live: "The collection constitutes the totality of her musical output. The collection
+  comprises compositions including orchestral, choral, piano, and chamber works, songs,
+  operas, and the four volume Memorial Edition of Morfydd Owen's posthumously published
+  works. It also contains a collection of personal memorabilia – performance programmes,
+  her marriage certificate to psychoanalyst and Freud biographer, Ernest Jones, and a
+  large collection of press notices." Address: Arts and Social Studies Library Special
+  Collections, Colum Drive, Cardiff CF10 3EU. Distinct from RES-006 (Cardiff University
+  Special Collections generally) — this is a specific named sub-collection of musical
+  manuscripts. Same pattern as RES-020 (WNO Records) within RES-018 (NLW Archives).
+  Custodian_Agent: Cardiff University (same as RES-006). Language_Provision Bilingual:
+  Cardiff University operates bilingually. Access: Free Entry (Supervised Research
+  Access) — same as RES-006.
+  https://www.cardiff.ac.uk/special-collections/explore/archives/morfydd-owen-scores ;
+  http://discoverwelshmusic.com/composers/morfydd-owen/ (confirms manuscripts at Cardiff
+  University Special Collections)
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Llandaff Diocese Archives (Church in Wales)**: records at NLW (1465-2016) are
+  ecclesiastical administrative records (episcopal registers, marriage bonds, chapter
+  act books) primarily useful for genealogy and church history. Insufficient cultural/
+  arts focus for this dataset. Dropped: not primarily a cultural archive.
+- **Rubicon Dance Archive**: no confirmed archive deposit identified; the "Rubicon Dance
+  at 50" exhibition at Museum of Cardiff is an exhibition, not a named archival
+  collection. Dropped: insufficient evidence of a distinct archive resource.
+
+## Candidate FAC terms (needs alex)
+
+None new — all Resource_Type, Discipline, Language_Provision and Access values reuse
+established spellings from earlier batches. No new vocabulary introduced.
