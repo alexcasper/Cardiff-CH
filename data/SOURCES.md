@@ -1893,3 +1893,62 @@ Five new archive/resource entries (RES-027..RES-031), verified 2026-12-03.
 
 None new — all Resource_Type, Discipline, Language_Provision and Access values reuse
 established spellings from earlier batches. No new vocabulary introduced.
+# Continuation batch 21 — sources (data sources, fourth round)
+
+Four new data sources in `data/seeds/data_sources.csv` (SRC-029…SRC-032).
+SRC-033 was not used: no fifth verifiable, non-duplicate Cardiff cultural
+source was found (see drops). All URLs accessed and queries run 2026-12-03.
+
+- **SRC-029 Wikimedia Commons API** — Category page:
+  https://commons.wikimedia.org/wiki/Category:Cardiff
+  Query evidence: `api.php?action=query&prop=categoryinfo&titles=Category:Cardiff`
+  → size 513, files 491, subcats 21; `list=search&srsearch=incategory:Cardiff_Castle&srnamespace=6`
+  → totalhits 367. Licences are set per file (sample file uses an
+  own-work licence statement); structured data is CC0 → "CC0 (Metadata) /
+  Varies (Media)" (existing spelling from SRC-016).
+- **SRC-030 Wayback Machine CDX API** — API docs:
+  https://archive.org/developers/wayback-cdx-server.html ; endpoint
+  https://web.archive.org/cdx/search/cdx
+  Query evidence: `?url=stdavidsday.org.uk&limit=3&output=json` → captures
+  20140310001017, 20160110145327, 20231130165126 (all HTTP 200). This
+  supports the batch 03/08 finding that the parade's current domain is
+  squatted while earlier captures exist. Layer "3. Dynamic Events" with
+  Licence "Public Web Metadata" follows SRC-007 (web harvesting).
+- **SRC-031 OS Open Greenspace** — OS Data Hub download page (HTTP 200):
+  free OpenData "under the Open Government Licence"; formats Shapefile, GML,
+  GeoPackage, Vector Tiles; version date October 2026; custom-area option.
+  https://osdatahub.os.uk/downloads/open/OpenGreenspace
+  Documentation: https://docs.os.uk/os-downloads/products/land-and-terrain-portfolio/os-open-greenspace
+  No Cardiff feature count was taken (bulk download only; no cheap query).
+  Layer "1. Statutory Heritage (GIS)" is the nearest existing GIS layer,
+  although the data is not statutory heritage (flagged below).
+- **SRC-032 Companies House Free Company Data Product** — Official: "free of
+  charge", monthly snapshot "within 5 working days of the previous month
+  end", CSV in ZIP. https://download.companieshouse.gov.uk/en_output.html
+  GOV.UK guidance (page content under OGL v3.0; product includes SIC codes
+  and registered office): https://www.gov.uk/guidance/companies-house-data-products
+  Query evidence: Advanced Search
+  `find-and-update.company-information.service.gov.uk/advanced-search/get-results?registeredOfficeAddress=Cardiff&status=active&sicCodes=90030`
+  → "371 results" (sample names include HOLLOWPIXEL STUDIOS LIMITED).
+  Licence note: the OGL label is taken from the GOV.UK guidance page;
+  Companies House states the bulk product is free with no explicit licence
+  on the download page (flagged).
+
+## Dropped / not added (batch 21)
+
+- **Theatres Trust Theatres Database** — Theatres Trust: "Update June 2026:
+  We have taken the Theatres Database offline following a review"
+  (https://www.theatrestrust.org.uk/discover-theatres); the database host
+  did not respond to curl (2026-12-03), and site terms restrict reuse.
+  Dropped.
+- **Fifth slot (SRC-033)** — other candidates (Visit Wales attraction
+  listings, ONS non-language census tables, ModernGov council papers)
+  either had no machine endpoint, were weak on cultural relevance, or
+  duplicated SRC-017/SRC-018. Left empty rather than padded.
+
+## Candidate FAC terms (needs alex)
+
+- **Pipeline_Layer**: a general "Geospatial Base Layers" layer for non-heritage
+  GIS (SRC-031; SRC-023 WIMD is filed under Statistics).
+- **Pipeline_Layer**: a "Verification & Provenance Tools" layer for SRC-030
+  (and SRC-027/SRC-032 registers used to verify ORG rows).
