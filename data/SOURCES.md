@@ -3667,3 +3667,78 @@ includes bilingual funding org names (e.g. "Arts Council of Wales | Cyngor Celfy
 Cymru") and some Welsh-language project titles (confirmed in search results), but
 grant data fields are primarily in English. "Mostly English" is consistent with the
 existing established value.
+# Continuation batch 39 — sources (organisations, eighth round)
+
+Five new organisations in `data/seeds/organisations_agents.csv`
+(ORG-053…ORG-057, sequential after ORG-052). All URLs accessed 2026-12-03.
+No Welsh names were verified for these, so EN is repeated in CY. ORG-055's
+name is Welsh.
+
+- **ORG-053 Everyman Theatre Cardiff** — Charity Commission reg. 1082484
+  (Everyman Theatre Cardiff Limited; objects: literature and drama by public
+  performances; Chapter Arts Centre, Market Road CF5 1QE):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/3974694/full-print
+  Official About page (founded 1942 as Unity Theatre Group; helped open
+  Chapter in the 1970s; Cardiff Open Air Theatre Festival at Sophia Gardens
+  since 2013): https://everymantheatre.co.uk/about-everyman-theatre/
+  Links to EVT-011 (Cardiff Open Air Theatre Festival).
+- **ORG-054 Cardiff Polyphonic Choir** — Charity Commission reg. 512325
+  (registered 9 Feb 1982):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/512325/charity-overview
+  Official home page (formed autumn 1964; 65 singers; director Thomas Blunt
+  since 2022; St David's Hall; rehearses at Howells School, Llandaff):
+  https://cardiffpolyphonic.org.uk/
+- **ORG-055 Cwmni Dawns Werin Caerdydd** — Welsh Folk Dance Society teams
+  page (rehearsals Thursdays at Llandaf Memorial Hall, CF5 2DX):
+  https://dawnsio.cymru/teams/
+  Wicipedia (founded 1968 as Cwmni Dawns Werin Aelwyd Caerdydd; established
+  Gŵyl Ifan in 1977; member of the Welsh Folk Dance Society):
+  https://cy.wikipedia.org/wiki/Cwmni_Dawns_Werin_Caerdydd
+  St Fagans event page naming it as performer (EVT-055):
+  https://museum.wales/stfagans/whatson/12761/Christmas-Traditions-The-Mari-Lwyd--Hunting-of-the-Wren-Performances/
+  The official site https://www.cdwc.org/ is live (HTTP 200) but shows only
+  a logo linking to Facebook. The group is not on the Charity Commission
+  register (only the umbrella Welsh Folk Dance Society, 1023817, appears).
+  Language "Bilingual" is inferred (Welsh-medium folk group; Welsh-language
+  contacts), not stated (flagged).
+- **ORG-056 Bulldozer Films** — Companies House 08610761 (inc. 16 Jul 2013;
+  Active; SIC 59111/59112; Chapter Arts Centre, CF5 1QE):
+  https://find-and-update.company-information.service.gov.uk/company/08610761
+  Cardiff Mini Film Festival: "Established in 2012 by Bulldozer Films":
+  https://www.cardiffminifilmfestival.co.uk/
+  Scale "Commercial" (FAC-012 taxonomy label) is used for the first time in
+  this table: a private limited production company. Website column points
+  to the festival site (no separate Bulldozer site verified; flagged).
+- **ORG-057 The Canopi CIC** — Companies House 15444768 (CIC inc. 26 Jan
+  2024; SIC 90030/90040; 59-61 Tudor Street, CF11 6AD):
+  https://find-and-update.company-information.service.gov.uk/company/15444768
+  Official About page (grassroots space; coffee bar, co-working, gallery;
+  first gigs, pop-up exhibitions, spoken word):
+  https://www.thecanopi.org/about
+  Cardiff Third Sector Council member listing:
+  https://membership.c3sc.org.uk/charity/the-canopi-cic/
+  Meeting of Styles 2026 hub at Canopi:
+  https://cathays.org.uk/2026/05/29/meeting-of-styles-makes-its-debut-in-wales/
+  District: Tudor Street is in Riverside, which is not an established
+  District value. Canton is the nearest established value (flagged). The
+  Companies House page shows accounts overdue (due 31 Oct 2026).
+
+## Dropped / not added (batch 39)
+
+- **Cardiff Camera Club** (est. 1896) — verified (cardiffcameraclub.co.uk;
+  People's Collection Wales), but it meets at Rumney Partnership Hub and
+  Rumney is not an established District value. Not added; re-flag the
+  district list.
+- **Cathays & Central Youth & Community Project** — community centre
+  charity; cultural role secondary. Not added.
+- **Urban Crofters** (church) and **Capel Minny Street** (chapel) — faith
+  congregations; already referenced as hosts in EVT-058/059 and EVT-056.
+  Not added as cultural organisations.
+
+## Candidate FAC terms (needs alex)
+
+- **District values**: Riverside (ORG-057) and Rumney (Cardiff Camera Club)
+  (re-flag; cf. Pontprennau, Fairwater in batch 29).
+- **Amateur / Volunteer Arts Group** (Scale_Governance nuance): ORG-054,
+  ORG-055 and ORG-053 sit under Independent / Grassroots.
+- **Folk Dance** (Intangible Heritage subtype): ORG-055.
