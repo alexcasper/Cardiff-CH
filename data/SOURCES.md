@@ -553,3 +553,59 @@ accessed 2026-12-03. Each row's Source_Provenance summarises the facts below.
 - **Geography**: SITE-048's Allensbank Road gate is in Heath and SITE-049
   extends into Cyncoed/Penylan; neither is a taxonomy district. The rows use
   Cathays and Roath.
+
+## Extraction corrections audit (coordinator, commit 0b8dc7e)
+
+The source PDF draws a cell's text flush against the next column when it
+overflows; the first extraction pass merged those runs, so some PDF-era
+(extracted) rows had a neighbouring column's value glued onto their own,
+with the true column left empty. `scripts/extract_pdf.py` now splits runs at
+glyph overlaps and repairs absorbed values (longest known-value suffix /
+single camel-joint fallback); every repaired cell below was audited against
+the PDF's character stream. Before -> after, per corrected cell:
+
+### events_festivals.csv
+- **EVT-006** `Venue_Notes`: `Multi-venue across Cardiff Bay & City CentreMusic` -> `Multi-venue across Cardiff Bay & City Centre`
+- **EVT-006** `Discipline`: `` -> `Music`
+- **EVT-008** `Discipline`: `Visual Arts; Heritage & ArchaeologyCivic / Municipal` -> `Visual Arts; Heritage & Archaeology`
+- **EVT-008** `Scale_Governance`: `` -> `Civic / Municipal`
+- **EVT-008** `Timing_Recurrence`: `Annual (Nov–Dec; 12 Nov–23 Dec 2026)Free Entry (Attractions Ticketed)` -> `Annual (Nov–Dec; 12 Nov–23 Dec 2026)`
+- **EVT-008** `Access`: `` -> `Free Entry (Attractions Ticketed)`
+- **EVT-009** `Timing_Recurrence`: `Annual (Nov–Dec; 19 Nov–31 Dec 2026)Ticketed` -> `Annual (Nov–Dec; 19 Nov–31 Dec 2026)`
+- **EVT-009** `Access`: `` -> `Ticketed`
+- **EVT-012** `Venue_Notes`: `Wales Millennium Centre & St David's HallMusic` -> `Wales Millennium Centre & St David's Hall`
+- **EVT-012** `Discipline`: `` -> `Music`
+- **EVT-017** `Discipline`: `Heritage & Archaeology; ArchitectureNational Institution` -> `Heritage & Archaeology; Architecture`
+- **EVT-017** `Scale_Governance`: `` -> `National Institution`
+
+### archives_resources.csv
+- **RES-001** `Discipline`: `Heritage & Archaeology; Visual ArtsBilingual` -> `Heritage & Archaeology; Visual Arts`
+- **RES-001** `Language_Provision`: `` -> `Bilingual`
+- **RES-001** `URL`: `https://museum.wales/curatorial/library/Based at Cathays Park, CF10 3NP; includes Collections Online` -> `https://museum.wales/curatorial/library/`
+- **RES-001** `Notes`: `` -> `Based at Cathays Park, CF10 3NP; includes Collections Online`
+- **RES-002** `Language_Provision`: `Welsh-first (Cymraeg); BilingualEnquiry / Research Access` -> `Welsh-first (Cymraeg); Bilingual`
+- **RES-002** `Access`: `` -> `Enquiry / Research Access`
+- **RES-003** `Resource_Name_EN`: `Glamorgan Archives (Canfod Catalogue)Archifau Morgannwg (Catalog Canfod)` -> `Glamorgan Archives (Canfod Catalogue)`
+- **RES-003** `Resource_Name_CY`: `` -> `Archifau Morgannwg (Catalog Canfod)`
+- **RES-005** `Resource_Name_EN`: `Arts Council of Wales / 360Giving GrantsCyngor Celfyddydau Cymru / 360Giving` -> `Arts Council of Wales / 360Giving Grants`
+- **RES-005** `Resource_Name_CY`: `` -> `Cyngor Celfyddydau Cymru / 360Giving`
+- **RES-006** `Resource_Type`: `University Rare Books & ArchivesLiterature; Heritage & Archaeology` -> `University Rare Books & Archives`
+- **RES-006** `Discipline`: `` -> `Literature; Heritage & Archaeology`
+- **RES-008** `Resource_Name_EN`: `Museum of Cardiff Social History CollectionCasgliad Hanes Cymdeithasol Amgueddfa Caerdydd` -> `Museum of Cardiff Social History Collection`
+- **RES-008** `Resource_Name_CY`: `` -> `Casgliad Hanes Cymdeithasol Amgueddfa Caerdydd`
+- **RES-009** `Discipline`: `Heritage & Archaeology; ArchitectureBilingual` -> `Heritage & Archaeology; Architecture`
+- **RES-009** `Language_Provision`: `` -> `Bilingual`
+- **RES-011** `Custodian_Agent`: `Royal Welsh College of Music & DramaPerforming Arts Archive & LibraryMusic; Performing Arts` -> `Royal Welsh College of Music & Drama`
+- **RES-011** `Resource_Type`: `` -> `Performing Arts Archive & Library`
+- **RES-011** `Discipline`: `` -> `Music; Performing Arts`
+
+### data_sources.csv
+- **SRC-001** `Licence`: `Open Government Licence (OGL)High` -> `Open Government Licence (OGL)`
+- **SRC-001** `Priority`: `` -> `High`
+- **SRC-011** `Format_Endpoint`: `Web / Open API & Media CollectionsYes` -> `Web / Open API & Media Collections`
+- **SRC-011** `Bilingual_Support`: `` -> `Yes`
+- **SRC-013** `Format_Endpoint`: `ArcGIS Hub / GeoJSON / ShapefileYes (Bilingual)` -> `ArcGIS Hub / GeoJSON / Shapefile`
+- **SRC-013** `Bilingual_Support`: `` -> `Yes (Bilingual)`
+- **SRC-013** `Licence`: `Open Government Licence (OGL)High` -> `Open Government Licence (OGL)`
+- **SRC-013** `Priority`: `` -> `High`
+
