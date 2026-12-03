@@ -1,0 +1,16 @@
+# beads tracking lives in the dolt server db (onto), not in this public repo
+.beads/
+# python
+__pycache__/
+*.pyc
+.venv/
+# editor
+*.swp
+.DS_Store
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
