@@ -2759,3 +2759,120 @@ Five new organisations in `data/seeds/organisations_agents.csv`
 - **Choral / Male Voice Tradition** (Intangible Heritage subtype): ORG-047.
 - **District values**: Pontprennau / Cardiff Gate (ORG-045 contact
   address), Fairwater (Disability Arts Cymru).
+
+---
+
+# Continuation batch 30 — sources
+
+Five new site entries (SITE-072..SITE-076).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-072 Donald Gordon Theatre** — wmc.org.uk confirmed as the main theatre at Wales
+  Millennium Centre (SITE-003), Bute Place, Cardiff CF10 5AL. Wikipedia WMC infobox
+  (tyfsadik.org/content/wikipedia_en_all_maxi_2026-02/Wales_Millennium_Centre): "Donald
+  Gordon Theatre: 1,897" and "The main theatre, the Donald Gordon Theatre, has 1,896 seats,
+  and is the second-largest stage in Europe." Theatre-Wales.co.uk: "1900 seat Donald Gordon
+  Theatre." wmc.org.uk (meetinwales.com): Theatre capacity 1,897. Parent_Site_ID SITE-003.
+  Named in the founding of WMC; primary home of Welsh National Opera (ORG-010), National
+  Dance Company Wales (ORG-011) productions, and major touring productions. Bilingual:
+  WMC operates fully bilingual (charity 1060458). Name_CY repeats EN: no confirmed Welsh
+  form "Theatr Donald Gordon" observed directly (would require Welsh WMC site visit).
+  https://www.wmc.org.uk/en/your-visit/our-spaces/ ;
+  https://wiki.tyfsadik.org/content/wikipedia_en_all_maxi_2026-02/Wales_Millennium_Centre
+  Accessed: 2026-12-03
+
+- **SITE-073 Richard Burton Theatre** — rwcmd.ac.uk/plan-your-visit/our-venues and
+  rwcmd.ac.uk/hire-us/performance-and-summer-schools confirmed: "The Richard Burton Theatre
+  seats 180 people and boasts state-of-the-art facilities" and "named after one of Wales'
+  greatest actors." Parent_Site_ID SITE-017 (RWCMD, Castle Grounds, Cathays Park CF10 3ER).
+  Flagship theatre at the national conservatoire; used for RWCMD student productions and
+  professional visiting companies. Bilingual: RWCMD bilingual institution. Name_CY repeats
+  EN: no confirmed Welsh form observed at time of access.
+  https://www.rwcmd.ac.uk/plan-your-visit/our-venues ;
+  https://www.rwcmd.ac.uk/hire-us/performance-and-summer-schools
+  Accessed: 2026-12-03
+
+- **SITE-074 Y Mochyn Du (The Black Pig)** — crafthousepubs.com/pubs/y-mochyn-du
+  confirmed live (Christmas 2026 events listed Dec 2026; address Sophia Close Cardiff
+  CF11 9HW). CAMRA camra.org.uk/pubs/y-mochyn-du-cardiff-132873 (last updated 27/09/2026)
+  confirms: "reverted to its former name, Y Mochyn Du (meaning The Black Pig) following
+  a refurbishment in September 2026." Heritage dimension confirmed by CAMRA: "originally
+  was a lodge at the western entrance to the Marquis of Bute's Cardiff Castle estate."
+  Tafwyl origin: Wikipedia en.wikipedia.org/wiki/Tafwyl confirms "The event was set up
+  in 2006 and initially took place on a small scale outside the Mochyn Du pub near the
+  city centre." Live music events confirmed (designmynight.com: Gingerbread House
+  Decorating 16 Dec 2026, XMAS Movie Night 21 Dec 2026 at Y Mochyn Du). Language_Provision
+  Bilingual: trading name is Welsh (Y Mochyn Du = The Black Pig), pub is associated with
+  Welsh cultural life and Menter Caerdydd activity. District Pontcanna confirmed (Sophia
+  Close CF11 9HW = Pontcanna). Name_CY: "Y Mochyn Du" is the confirmed Welsh trading name.
+  https://www.crafthousepubs.com/pubs/y-mochyn-du ;
+  https://camra.org.uk/pubs/y-mochyn-du-cardiff-132873 ;
+  https://en.wikipedia.org/wiki/Tafwyl
+  Accessed: 2026-12-03
+
+- **SITE-075 BBC Cymru Wales at Central Square** — bbc.co.uk/showsandtours confirmed:
+  "BBC Cymru Wales, 3 Central Square, Cardiff, CF10 1FT. Step into the future of
+  broadcasting at BBC's newest and most advanced studios... BBC Central Square has
+  received a coveted Visit Wales gold award for the quality of its tours." Tours run
+  Wed-Sun at 10:30am, 12:30pm, 3pm; £17.50 adult. forcardiff.com confirms tours active
+  12 January 2023 – 31 December 2026. Welsh language tours explicitly offered: "Cliciwch
+  yma ar gyfer teithiau Cymraeg / Click here for Welsh language tours." Address confirmed
+  at bbc.co.uk/aboutthebbc/cymruwales/contactus (page built Aug 2026): "BBC Cymru Wales,
+  3 Central Square, Cardiff, CF10 1FT." NOTE: This is DISTINCT from BBC Hoddinott Hall
+  (SITE-067, Level 2 Wales Millennium Centre, Bute Place CF10 5AL, Cardiff Bay) — BBC
+  Hoddinott Hall is the concert hall at WMC; this is the BBC Wales headquarters broadcast
+  building in City Centre with public studio tours. Discipline "Film; Heritage & Archaeology":
+  the tours cover TV/radio production (film/broadcast heritage); "Broadcasting" is not in
+  the taxonomy — flagged as Candidate FAC term below. Name_CY repeats EN: "Central Square"
+  in Welsh is "Sgwâr Canolog" but this was not confirmed as the official Welsh name for
+  the building; repeating EN per FORMAT.md no-coin rule.
+  https://www.bbc.co.uk/showsandtours/tours/bbc-cymru-wales-central-square-cardiff ;
+  https://www.forcardiff.com/events/bbc-cymru-wales-tours/ ;
+  https://www.bbc.co.uk/aboutthebbc/cymruwales/contactus
+  Accessed: 2026-12-03
+
+- **SITE-076 Weston Studio Theatre** — wmc.org.uk/en/your-visit/our-spaces/weston-studio
+  confirmed: "The Weston Studio is an intimate venue, perfect for getting up-close-and-
+  personal to small-scale productions, critically-acclaimed theatre and great live music.
+  The 250-seating capacity is unreserved... reached by taking the stairs or the lift in
+  the Glanfa Foyer up to Level 1." Named after the Weston family (£2.25 million donation).
+  Wikipedia WMC infobox confirms "Weston Studio Theatre: 250." Productions confirmed:
+  Phoebe Waller-Bridge's Fleabag, Minefield by Lola Arias, Festival of Voice 2018 artists.
+  Parent_Site_ID SITE-003 (WMC, Bute Place CF10 5AL). Bilingual: WMC bilingual. Name_CY
+  repeats EN: no confirmed Welsh form for "Weston Studio" at time of access.
+  https://www.wmc.org.uk/en/your-visit/our-spaces/weston-studio ;
+  https://wiki.tyfsadik.org/content/wikipedia_en_all_maxi_2026-02/Wales_Millennium_Centre
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Canolfan Cymraeg Caerdydd / Welsh Language Centre Cardiff**: no specific standalone
+  physical cultural venue distinct from existing entries found; Welsh language learning in
+  Cardiff is at Cardiff University's John Percival Building (a university academic building,
+  not an open cultural venue); Menter Caerdydd (ORG-004) operates from SITE-068 (The Old
+  Library). No separate "Welsh Language Centre" with cultural venue status confirmed. DROP.
+- **Whitchurch Memorial Hall**: the "Whitchurch & Ganarew Memorial Hall" (whitchurch-
+  ganarew-hall.co.uk) is in Whitchurch-on-Wye, near Ganarew, Herefordshire/Monmouthshire —
+  NOT Cardiff's Whitchurch (CF14). Cardiff's Whitchurch Community Centre
+  (whitchurchcommunitycentre.co.uk) confirmed but programming shows only fitness/wellbeing
+  classes (yoga, pilates, Slimming World, Krav Maga) with no cultural/arts programme.
+  DROP: geography error (Ganarew) + no cultural programme (Cardiff Whitchurch).
+
+## Coordinator notes (sub-site accumulation at WMC)
+
+WMC (SITE-003) now has three named sub-sites: SITE-067 BBC Hoddinott Hall, SITE-072 Donald
+Gordon Theatre, SITE-076 Weston Studio Theatre. Wikipedia also names two further sub-venues:
+Grace Williams Studio (60 seats) and Cabaret space (140 seats). These have not been added.
+Coordinator may wish to review whether further WMC sub-venues are within scope.
+
+## Candidate FAC terms (needs alex)
+
+- SITE-075: Discipline "Film; Heritage & Archaeology" uses "Film" from the taxonomy for
+  BBC Cymru Wales broadcast studios. "Broadcasting" or "Media Production" would be a more
+  accurate FAC term for a live broadcast facility. Candidate: "Broadcasting" Discipline FAC.
+- SITE-074: "Commercial" Scale_Governance for a cultural pub/historic venue with strong
+  Welsh cultural programming (Tafwyl origin, live music, Welsh language). Coordinator may
+  wish to consider whether Welsh cultural pubs with verified heritage and bilingual identity
+  should use "Independent / Grassroots" (since the cultural programming is grassroots even
+  though the pub itself is commercial). Flag for alex.
