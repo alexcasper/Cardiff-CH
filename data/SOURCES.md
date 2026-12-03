@@ -1411,3 +1411,117 @@ All URLs accessed 2026-12-03.
   Regional Public Archive).
 - **Maritime & Industrial Heritage** (Discipline): RES-026 (and RES-025).
 - **Intangible Heritage** — still used without a taxonomy term (RES-022).
+
+---
+
+# Continuation batch 16 — sources
+
+Five new event entries (EVT-037..EVT-041), verified 2026-12-03.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-037 NEW Writing Festival (RWCMD)** — rwcmd.ac.uk/news/rwcmd-ground-breaking-annual-new-writing-festival
+  and rwcmd.ac.uk/whats-on/our-events/new-26: "RWCMD receives significant new
+  funding for its ground-breaking annual NEW writing festival"; "NEW '26: 5 - 12 June,
+  RWCMD and Sherman Theatre, Cardiff" — 2026 dates confirmed. Annual status confirmed
+  ("annual NEW writing festival" verbatim on RWCMD news page). The festival is produced
+  by the Richard Burton Company at RWCMD, with some productions at Sherman Studio
+  (SITE-007). "NEW '23" mentioned in the same article confirms prior editions exist
+  (recurrence verified). Bilingual: RWCMD lists "NEW '26" on both English
+  (rwcmd.ac.uk/whats-on/our-events/new-26) and Welsh (rwcmd.ac.uk/cy/...) pages.
+  Language_Provision Bilingual inferred from RWCMD's bilingual operation (confirmed
+  from earlier AmserJazzTime batch). No distinct Welsh event name confirmed; EN name
+  repeated in Name_CY.
+  https://www.rwcmd.ac.uk/news/rwcmd-ground-breaking-annual-new-writing-festival ;
+  https://www.rwcmd.ac.uk/whats-on/our-events/new-26 ;
+  https://www.rwcmd.ac.uk/news/summer-at-rwcmd
+  Accessed: 2026-12-03
+
+- **EVT-038 Kotatsu Japanese Animation Festival** — chapter.cymru/seasons/kotatsu-japanese-animation-festival
+  and Japan Foundation / lo.jpf.go.jp: "Kotatsu returns for its 15th anniversary!"
+  confirmed at chapter.cymru. Japan Foundation page confirmed: "26 September 2026 to
+  18 October 2026, Cardiff, Aberystwyth." 15th anniversary = festival started 2011 or
+  2012, confirming multi-year recurrence. Chapter event pages confirmed: 26 September
+  2026 (Jero11 Live performance, GBP 5-9) at SITE-004. Chapter hosts Cardiff programme;
+  Aberystwyth Arts Centre hosts Aberystwyth programme. Access: some screenings ticketed
+  (GBP 5-9 from Chapter page), some free events (family corner). "Ticketed (Some Free)"
+  following established pattern. No confirmed Welsh event name; EN repeated in Name_CY.
+  https://www.chapter.cymru/seasons/kotatsu-japanese-animation-festival ;
+  https://www.chapter.cymru/whats-on/kotatsu-japanese-animation-festival-2026-jero11-live-peformance-dojoji-short-film ;
+  https://lo.jpf.go.jp/whats-on/kotatsu-japanese-animation-festival-2026/
+  Accessed: 2026-12-03
+
+- **EVT-039 Dydd Miwsig Cymru (Welsh Language Music Day)** — gov.wales/welsh-language-music-day
+  confirmed live (shows 2027 date as "5 February 2027", confirming annual pattern).
+  2026 date 13 February confirmed from nation.cymru and learnwelsh.cymru. Cardiff
+  programme confirmed: "a mammoth, multi-artist gig took place across three venues in
+  the Welsh capital, including the legendary Clwb Ifor Bach" (wales.com). Cardiff
+  multi-venue details from nation.cymru: "Clwb Ifor Bach, Boho Cardiff and Tiny Rebel";
+  "Tickets can be purchased for GBP 5 and allow audiences to move between" all three.
+  Annual since 2013 ("Launched in 2013 by broadcaster Huw Stephens... Held annually
+  for over a decade" nation.cymru). Welsh-first confirmed: event celebrates
+  Welsh-language music exclusively. Primary_Site_ID SITE-008 Clwb Ifor Bach as main
+  Cardiff anchor venue per all sources.
+  https://www.gov.wales/welsh-language-music-day ;
+  https://nation.cymru/culture/dydd-miwsig-cymru-returns-with-celebration-of-welsh-language-music ;
+  https://www.wales.com/news/united-kingdom/dydd-miwsig-cymru-2026-saw-welsh-language-music-celebrated-across-wales
+  Accessed: 2026-12-03
+
+- **EVT-040 Jools Holland and His Rhythm & Blues Orchestra (Cardiff)** —
+  utilitaarenacardiff.co.uk/all-events/jools-holland-tickets-ae163 confirmed live:
+  "Sunday 20 December 2026" at Utilita Arena Cardiff (SITE-015). Annual status confirmed
+  from itsoncardiff.co.uk ("The annual favourite returns with an evening of jazz, blues,
+  boogie-woogie and live music") and visitcardiff.com listing. Access: Ticketed (GBP
+  62.35 advertised per itsoncardiff.co.uk). Discipline Music. Scale_Governance
+  Commercial (commercial touring show at commercial arena). Note: Jools Holland tours
+  multiple UK cities; this row records the annual Cardiff leg. No Welsh event name;
+  EN repeated.
+  https://www.utilitaarenacardiff.co.uk/all-events/jools-holland-tickets-ae163 ;
+  https://itsoncardiff.co.uk/whats-on-in-cardiff-this-december-2026/ ;
+  https://www.visitcardiff.com/events/jools-holland-and-his-rhythm-blues-orchestra/
+  Accessed: 2026-12-03
+
+- **EVT-041 Movies at the Museum (National Museum Cardiff)** —
+  museum.wales/cardiff/whatson/12976/Movies-at-the-Museum/ confirmed live: "Amgueddfa
+  Cymru invites you to a unique and immersive series of films in the golden age of
+  cinema!" Three confirmed dates spanning Oct 2026 to Feb 2027 (31 Oct 2026 The Birds
+  & Psycho; 13 Dec 2026 Miracle on 34th Street; 27 Feb 2027 Singin' in the Rain),
+  confirming it is an ongoing recurring series. VisitBritain confirmed late-evening
+  events at National Museum Cardiff in 2026. The programme "blends iconic cinema with
+  live performance, atmosphere and nostalgia" distinguishing it from standard cinema.
+  Venue: Reardon Smith Lecture Theatre at rear of SITE-001. Scale_Governance National
+  Institution (Amgueddfa Cymru). Language_Provision Bilingual (Amgueddfa Cymru is a
+  bilingual institution per ORG-001). No confirmed Welsh event name; EN repeated.
+  Timing_Recurrence follows EVT-020 pattern (Recurring/Seasonal).
+  https://museum.wales/cardiff/whatson/12976/Movies-at-the-Museum/
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **WOW Wales One World Film Festival**: 2026 edition (25th anniversary) held at Pontio
+  Bangor, Aberystwyth Arts Centre, Taliesin Swansea and Theatr Gwaun Fishguard —
+  NOT Cardiff. Dropped: not a Cardiff event in 2026.
+- **Tafwyl**: already EVT-003.
+- **Llais Festival**: already EVT-005.
+- **Cardiff's Winter Wonderland**: already EVT-008 (Cardiff Christmas Market & Winter
+  Wonderland).
+- **BAFTA Cymru Awards 2026**: held at ICC Wales, Newport on 4 October 2026 — not
+  Cardiff. Dropped: not a Cardiff venue.
+- **Wales Festival of Remembrance**: held at ICC Wales, Newport on 31 October 2026 —
+  not Cardiff. Dropped: not a Cardiff venue.
+- **Wales Book of the Year 2026 Ceremony**: held at Galeri Caernarfon on 9 July 2026 —
+  not Cardiff. Dropped: not a Cardiff venue.
+- **Roath Park Festival**: mentioned in AI-generated articles (cardiffdaily.co.uk)
+  but no primary organiser page or official source found. Dropped: unverified.
+- **Tiger Bay Rocks / Bay Series**: Bay Series was 2021-2022; no active Cardiff Bay
+  annual music festival under these names confirmed in 2026. Dropped.
+- **Cardiff Science Festival / Maker Faire**: no distinct annual standalone festival
+  identified from official sources. Dropped.
+- **Museums at Night Wales**: no 2026 primary source for Cardiff-specific edition found.
+  Dropped: unverified for 2026.
+
+## Candidate FAC terms (needs alex)
+
+None new — all Discipline, Scale_Governance, Language_Provision and Access values reuse
+established spellings. Timing_Recurrence "Recurring (Seasonal; Oct 2026-Feb 2027)"
+(EVT-041) follows the EVT-020 "Recurring (Monthly / Seasonal)" pattern for ongoing series.
