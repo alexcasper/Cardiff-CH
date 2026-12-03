@@ -2876,3 +2876,79 @@ Coordinator may wish to review whether further WMC sub-venues are within scope.
   wish to consider whether Welsh cultural pubs with verified heritage and bilingual identity
   should use "Independent / Grassroots" (since the cultural programming is grassroots even
   though the pub itself is commercial). Flag for alex.
+# Continuation batch 31 — sources (archives/resources, sixth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-037…RES-041,
+sequential after RES-036). All URLs accessed 2026-12-03.
+
+- **RES-037 Cardiff Rare Books** — Cardiff University Special Collections:
+  built up by Cardiff City Council at Central Library "in a bid to become
+  home to a national library for Wales"; acquired by Cardiff University in
+  2010 with Welsh Government and HEFCW support; incunabula, Bibles,
+  Restoration drama, atlases, private presses.
+  https://www.cardiff.ac.uk/special-collections/explore/cardiff-rare-books
+  Size (c.14,000 items) and housing in the Arts and Social Studies Library:
+  Cardiff Book History blog (Cardiff University research project).
+  https://cardiffbookhistory.wordpress.com/2012/01/12/cardiff-rare-books/
+  A named sub-collection of RES-006 (precedent: RES-031 Morfydd Owen
+  scores). EN is repeated in CY (no Welsh title found).
+- **RES-038 New Theatre, Cardiff Collection (DTHN)** — Glamorgan Archives
+  catalogue (title "New Theatre, Cardiff Collection"; programmes 1904-2022;
+  flyers, playbills 1968-2016; newscuttings 1935-2012; photographs
+  1940s-2010s; autograph books): https://glamorgan.epexio.com/en/records/DTHN
+  Accession reports to the Glamorgan Archives Joint Committee (2020/32;
+  2023/144 incl. panto files, New Theatre Society):
+  https://cardiff.moderngov.co.uk/documents/s38136/Full%20report.pdf ;
+  https://cardiff.moderngov.co.uk/documents/s74878/Item%204%20Report.pdf
+  TNA accessions 2020 (Film, Media and Performing Arts):
+  https://www.nationalarchives.gov.uk/accessions/2020/20digests/cinema.htm
+- **RES-039 Howard Llewellyn, Cardiff Gay Liberation Front Papers (D1778)**
+  — Glamorgan Archives catalogue (speech on the story of Cardiff GLF;
+  accounts of meetings 1971-1972 …): https://glamorgan.epexio.com/en/records/D1778
+  TNA accessions to repositories 2020 (Wales): "Howard Llewellyn (fl1971-2020),
+  gay liberation activist: records rel to Cardiff Gay Liberation Front …
+  minutes of Wales TUC Lesbian and Gay Steering Committee … Cardiff Lesbian
+  and Gay Mardi Gras … 1971-2020 (D1778)".
+  https://www.nationalarchives.gov.uk/accessions/2020/20digests/wales.htm
+  Mardi Gras → Pride Cymru (EVT-021) link: Amgueddfa Cymru Collections
+  Online agent record.
+  https://museum.wales/collections/online/agent/a4a6aed7-bc1c-3cf1-8e1e-6935f7365eac/Cardiff-Lesbian-and-Gay-Mardi-Gras/
+- **RES-040 Cardiff Rugby Digital Archive** — Official site (HTTP 200):
+  memorabilia owned by Cardiff Athletic Club and Cardiff Rugby; season
+  results from 1876; "over 149 years of history"; physical items mostly in
+  storage. https://cardiffrugbymuseum.org/
+  Sporting Heritage collection entry (created by CF10 Arms Park Rugby Trust
+  with Cardiff Athletic Club and Cardiff Rugby; "over 142 years", i.e.
+  launched 2018):
+  https://www.sportingheritage.org.uk/content/collection/cardiff-rugby-museum
+  Cardiff Rugby launch news ("Wednesday 21st March"; 800+ items; Cardiff
+  University conservation students). The page returned 403 to curl, so the
+  content is taken from search-index text:
+  https://www.cardiffrugby.wales/news/cf10-trust-launch-rugby-heritage-website/
+- **RES-041 Museum of Welsh Cricket Collection / Amgueddfa Criced Cymru** —
+  Official (HTTP 200; bilingual title; Glamorgan CCC, Sophia Gardens CF11
+  9XR; podcast series): https://www.cricketmuseum.wales/
+  Welsh Government: first fully accredited cricket museum in the UK;
+  curator and Glamorgan CCC archivist Andrew Hignell; collection "housed at
+  Sophia Gardens and in store at Glamorgan Archives".
+  https://www.gov.wales/minister-announces-accreditation-museum-welsh-cricket-during-30th-anniversary-scheme
+  Visit Wales (opened 2012; accredited 2018; visited via stadium tours;
+  archive site glamorgancricketarchives.com, HTTP 200):
+  https://www.visitwales.com/attraction/museum/cc4-museum-welsh-cricket-533411
+  Access "Enquiry / Appointment" approximates tour/match-day access (flagged).
+
+## Dropped / not added (batch 31)
+
+- **Ivor Novello papers (NLW)** — Cardiff-born subject, but the papers
+  (NLW MS 23204D; W. Macqueen-Pope Papers) concern his London career and
+  are held in Aberystwyth. Weak Cardiff relevance, so not added.
+- None dropped for verification failure.
+
+## Candidate FAC terms (needs alex)
+
+- **Sport-as-Culture in resources**: RES-040 and RES-041 are the first
+  resource rows to use the existing taxonomy Discipline "Sport-as-Culture"
+  (FAC-008). The label is reused; no new term is added.
+- **LGBTQ+ Heritage** (Discipline/theme): RES-039 is mapped to Heritage &
+  Archaeology; Intangible Heritage.
+- **Sports Club / Supporters' Trust** (custodian type): RES-040.
