@@ -2465,11 +2465,10 @@ to reflect this relationship.
   "Public-Private Partnership" is needed for such hybrid governance.
 # Continuation batch 27 — sources (events, sixth round)
 
-Five new events in `data/seeds/events_festivals.csv` (EVT-047…EVT-051), using
-the ID range assigned by the coordinator. EVT-045 and EVT-046 are not used on
-this branch. All URLs accessed 2026-12-03.
+Five new events in `data/seeds/events_festivals.csv` (EVT-045…EVT-049),
+renumbered from EVT-047…EVT-051 to keep IDs sequential after EVT-044. All URLs accessed 2026-12-03.
 
-- **EVT-047 Lunar New Year at The Red Dragon Centre (Cardiff Confucius
+- **EVT-045 Lunar New Year at The Red Dragon Centre (Cardiff Confucius
   Institute)** — Cardiff University events page: Sunday 22 February 2026,
   12:00–17:00, free, "Join the staff from Cardiff Confucius Institute at The
   Red Dragon Centre … don't miss the Lion Dance!"
@@ -2486,7 +2485,7 @@ this branch. All URLs accessed 2026-12-03.
   It was described in search results as "our much-loved annual signature
   celebration", but it is not cited. Scale "Commercial" = host venue
   co-presents (flagged).
-- **EVT-048 Lisvane Bookfest** — Organiser (Lisvane Community Library,
+- **EVT-046 Lisvane Bookfest** — Organiser (Lisvane Community Library,
   volunteer-run, independent of Cardiff Council libraries), listing "Lisvane
   Bookfest 2026": https://lisvanecommunity.org.uk/the-community/lisvane-community-library/
   Literature Wales listing: 5/6/7 June 2026; Lisvane Old School Community
@@ -2498,7 +2497,7 @@ this branch. All URLs accessed 2026-12-03.
   Recurrence: 2024 edition (7–8 Jun 2024), which followed "last year's highly
   successful Bookfest": https://www.literaturewales.org/lw-event/lisvane-bookfest-2024/ ;
   2025 edition: https://www.literaturewales.org/lw-event/lisvane-bookfest-2025/
-- **EVT-049 Vintage For Victory (V4V) Festival** — Organiser page: "2026 V4V
+- **EVT-047 Vintage For Victory (V4V) Festival** — Organiser page: "2026 V4V
   Festival, Thursday 9th -> Sunday 12th July 2026 … Annual Vintage For
   Victory weekend at The Library Gardens in Whitchurch Village … now in its
   10th year".
@@ -2506,7 +2505,7 @@ this branch. All URLs accessed 2026-12-03.
   The live page (HTTP 200) now reads "2027 V4V Festival, Thursday 8th ->
   Sunday 11th July 2027 … now in its 11th year". The 2026 dates come from the
   same page's 2026 version, returned by web_extract on 2026-12-03 (flagged).
-- **EVT-050 Rhiwbina Christmas Festival** — Rhiwbina Info (local community
+- **EVT-048 Rhiwbina Christmas Festival** — Rhiwbina Info (local community
   site), published 2026-11-29: "the hard-working volunteers at the Rhiwbina
   Events Team, who organised another successful Christmas Festival yesterday
   (Saturday 28 November) … switching on the village Christmas lights".
@@ -2520,7 +2519,7 @@ this branch. All URLs accessed 2026-12-03.
   https://happeningnext.com/event/rhiwbina-christmas-festival-2026-eid3a0e5dn530
   No standalone organiser website was found. The Website column uses the
   community news report (flagged).
-- **EVT-051 Cardiff School of Art and Design Degree Show** — Cardiff Met
+- **EVT-049 Cardiff School of Art and Design Degree Show** — Cardiff Met
   news (2026): "Cardiff School of Art and Design Degree Show between Friday,
   12 June to Friday, 19 June 2026. It is free to visit"; annual Community
   Day Sunday 14 June 2026; Llandaff Campus, CF5 2YB.
@@ -2552,9 +2551,9 @@ this branch. All URLs accessed 2026-12-03.
 
 ## Candidate FAC terms (needs alex)
 
-- **Faith & Cultural Calendar** (Discipline): EVT-047 (Lunar New Year)
+- **Faith & Cultural Calendar** (Discipline): EVT-045 (Lunar New Year)
   mapped to Performing Arts; Music. The dropped Eid and Hanukkah candidates
   would also need it.
-- **Student / Graduate Showcase** (event type): EVT-051.
-- **University / HE-linked** (Scale_Governance): EVT-051 and EVT-047 are
+- **Student / Graduate Showcase** (event type): EVT-049.
+- **University / HE-linked** (Scale_Governance): EVT-049 and EVT-045 are
   currently forced into Independent / Grassroots and Commercial.
