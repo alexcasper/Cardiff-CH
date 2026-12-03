@@ -1525,3 +1525,75 @@ Five new event entries (EVT-037..EVT-041), verified 2026-12-03.
 None new — all Discipline, Scale_Governance, Language_Provision and Access values reuse
 established spellings. Timing_Recurrence "Recurring (Seasonal; Oct 2026-Feb 2027)"
 (EVT-041) follows the EVT-020 "Recurring (Monthly / Seasonal)" pattern for ongoing series.
+# Continuation batch 17 — sources (data sources, third round)
+
+Five new data sources in `data/seeds/data_sources.csv` (SRC-024…SRC-028).
+All URLs accessed 2026-12-03; live queries run the same day.
+
+- **SRC-024 Standard Welsh Place-names Dataset (Welsh Language
+  Commissioner)** — DataMapWales layer + CSW metadata: published list of
+  standard Welsh place-names; GeoJSON and Excel WFS downloads; "The
+  Commissioner has also developed an API". https://datamap.gov.wales/layers/geonode:wg_placenames
+  Commissioner: OGL 3.0 licence; contains OS data.
+  https://www.welshlanguagecommissioner.wales/policy-and-research/standardisation-of-welsh-place-names
+  Query evidence: WFS `typename=geonode:wg_placenames&resultType=hits&CQL_FILTER=awdurdod_lleol_saesneg='Cardiff'`
+  → numberOfFeatures=61; sample features (ffurf_safonol / ffurf_saesneg):
+  Radur/Radyr, Rhath Y/Roath, Rhiwbeina/Rhiwbina.
+  Layer "2. Linked Open Data" follows SRC-005 SNARC (name-authority role).
+- **SRC-025 List of Historic Place Names of Wales (RCAHMW)** — DataMapWales:
+  statutory List under Part 6 s193 Historic Environment (Wales) Act 2023;
+  OGL attribution text; WMS/WFS endpoints.
+  https://datamap.gov.wales/layers/geonode:rcahmw_historicplacenames_wales_recordednames
+  Site: bilingual website; downloads up to 4,000 geo-located records per
+  search; live WFS. https://historicplacenames.rcahmw.gov.uk/about
+  Query evidence: WFS `resultType=hits&BBOX=310000,170000,325000,185000,EPSG:27700`
+  → numberOfFeatures=6498 (bbox approximates Cardiff, includes fringe);
+  sample: Grange Tannery / Pager / Penarth Road (Glamorganshire; OS 2nd
+  Edition Maps). Records carry bilingual fields (enw_name, math_o_enw,
+  url_cy).
+- **SRC-026 Census 2021 TS032 Welsh Language Skills (ONS / Nomis)** — Nomis
+  dataset page (API ref C2021TS032). https://www.nomisweb.co.uk/datasets/c2021ts032
+  ONS dataset (CSV/XLSX, LTLA to LSOA): https://www.ons.gov.uk/datasets/TS032/editions/2021/versions/1
+  Query evidence: Nomis API search `def.sdmx.json?search=*TS032*` → NM_2050_1
+  "TS032 - Welsh language skills (detailed)";
+  `NM_2050_1.data.csv?geography=W06000015&measures=20100` → Cardiff rows
+  (351240 total; 35578 can speak, read and write Welsh — matches ONS XLSX).
+  Licence OGL (ONS/Nomis outputs; Nomis marks values "Free (free for
+  publication)"). Bilingual "Mostly English" (Nomis interface English).
+- **SRC-027 Charity Commission Register — Data Extract and API** — Official:
+  "daily extract of publicly available data in both JSON and tab delimited
+  formats"; tables listed incl. charity_area_of_operation,
+  charity_classification, charity_other_names.
+  https://register-of-charities.charitycommission.gov.uk/en/register/full-register-download
+  Register home: real-time API for charity data; content under OGL v3.0.
+  https://register-of-charities.charitycommission.gov.uk/
+  Live check: download page HTTP 200 (2026-12-03). Cardiff relevance:
+  register records used for ORG-023..026 (batch 09) and ORG-025's Welsh/
+  former names. Welsh names only where registered → Partial.
+- **SRC-028 Amgueddfa Cymru Images (Open Access Picture Library)** —
+  Official help page: picture library of the national collection; free
+  medium-resolution downloads "via Creative Commons open licences; either
+  CC0 or CC BY-SA"; full catalogue at Collections Online.
+  https://images.museumwales.ac.uk/help ; home https://images.museumwales.ac.uk/
+  Welsh site (Bilingual): https://delweddau.amgueddfacymru.ac.uk/
+  No public API documented → Status Planned, Priority Low; site runs on
+  iBase DAM (footer). Cardiff relevance via National Museum Cardiff / St
+  Fagans collections; complements RES-001 (Collections Online).
+
+## Dropped / not added (batch 17)
+
+- **Amgueddfa Cymru Collections Online as an API source** — web catalogue
+  only; no API documented; already referenced via RES-001. Not added.
+- **Cardiff Heritage and Local Studies / Canfod catalogue** — no machine
+  endpoint verified (Canfod host refused by fetcher in batch 15); already
+  covered via Archives Wales SRC-010. Not added.
+- **DataMapWales conservation areas** — overlaps SRC-002 (Cardiff Council
+  Conservation Areas & Local Heritage List). Not added.
+
+## Candidate FAC terms (needs alex)
+
+- **Pipeline_Layer**: a "Language & Naming Authority" layer (SRC-005,
+  SRC-024, SRC-025 currently split across "2. Linked Open Data" and
+  "1. Statutory Heritage (GIS)").
+- **Licence vocabulary**: "CC0 / CC BY-SA" (SRC-028) is a new licence
+  string; Licence values are free text today.
