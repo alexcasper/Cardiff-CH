@@ -2562,12 +2562,12 @@ renumbered from EVT-047…EVT-051 to keep IDs sequential after EVT-044. All URLs
 
 # Continuation batch 28 — sources
 
-Five new data source entries (SRC-034..SRC-038). SRC-033 intentionally unused per
-prior batch instructions; this batch starts at SRC-034 as directed.
+Five new data source entries (SRC-033..SRC-037). SRC-033 intentionally unused per
+prior batch instructions; this batch starts at SRC-033 as directed.
 
 ## data/seeds/data_sources.csv
 
-- **SRC-034 MusicBrainz API (Cardiff artists, venues and events)** —
+- **SRC-033 MusicBrainz API (Cardiff artists, venues and events)** —
   musicbrainz.org/ws/2/ confirmed live (bytetools.bytevancer.com: "Endpoint tested and
   returned HTTP 200 on 20 Aug 2026"; direct probe on 2026-12-03 also returns HTTP 200).
   Cardiff-specific evidence: /ws/2/place/?query=area:Cardiff returns 66 total places
@@ -2583,7 +2583,7 @@ prior batch instructions; this batch starts at SRC-034 as directed.
   https://bytetools.bytevancer.com/public-apis/music/musicbrainz-api
   Accessed: 2026-12-03
 
-- **SRC-035 OpenPlaques Cardiff (Heritage Commemorative Plaques GeoJSON/JSON)** —
+- **SRC-034 OpenPlaques Cardiff (Heritage Commemorative Plaques GeoJSON/JSON)** —
   openplaques.org/data confirmed: "Available as Open Data in .geojson, .json, and .csv
   format." (openplaques.org/data). Cardiff area endpoint probed:
   /places/gb/areas/cardiff/plaques.json → HTTP 200, 54 Cardiff plaque records (accessed
@@ -2599,7 +2599,7 @@ prior batch instructions; this batch starts at SRC-034 as directed.
   https://openplaques.org/pages/data
   Accessed: 2026-12-03
 
-- **SRC-036 Senedd Record of Proceedings XML Export (Cofnod y Trafodion)** —
+- **SRC-035 Senedd Record of Proceedings XML Export (Cofnod y Trafodion)** —
   cofnod.senedd.cymru/XMLExport confirmed live with Nov 2026 session index (accessed
   2026-12-03); shows "Dwyieithog" (bilingual) transcripts for all plenary and committee
   sessions including "Pwyllgor Diwylliant, Cyfathrebu, y Gymraeg a Chwaraeon" (Committee
@@ -2616,7 +2616,7 @@ prior batch instructions; this batch starts at SRC-034 as directed.
   https://opensenedd.com/cy/about
   Accessed: 2026-12-03
 
-- **SRC-037 UKRI Gateway to Research (Cardiff arts and humanities research grants)** —
+- **SRC-036 UKRI Gateway to Research (Cardiff arts and humanities research grants)** —
   gtr.ukri.org/gtr/api/ confirmed live; GET /gtr/api/organisations?q=cardiff returns HTTP 200,
   61,567 bytes, with 9,421+ total organisations; first 20 include Cardiff University ×2,
   Cardiff Metropolitan University, Royal Welsh College of Music and Drama, and other Welsh
@@ -2632,7 +2632,7 @@ prior batch instructions; this batch starts at SRC-034 as directed.
   https://github.com/api-evangelist/cardiff
   Accessed: 2026-12-03
 
-- **SRC-038 ISNI OCLC SRU (International Standard Name Identifier for Welsh cultural creators)** —
+- **SRC-037 ISNI OCLC SRU (International Standard Name Identifier for Welsh cultural creators)** —
   isni.oclc.org/sru/DB=1.2 confirmed live; query bath.name = "Shirley Bassey" (Cardiff-born
   singer) returned HTTP 200 with 677-byte MARC21plus XML response containing the Shirley
   Bassey ISNI record (accessed 2026-12-03). ISNI (International Standard Name Identifier,
@@ -2667,13 +2667,13 @@ prior batch instructions; this batch starts at SRC-034 as directed.
   machine-readable Cardiff-specific endpoint.
 - **ISNI SRU direct** (isni.org/sru): isni.org itself does not appear to operate a public
   SRU endpoint separate from the OCLC-hosted version; resolution is via
-  https://isni.org/isni/{ISNI}. The OCLC-hosted SRU (SRC-038) is the verified live API.
+  https://isni.org/isni/{ISNI}. The OCLC-hosted SRU (SRC-037) is the verified live API.
 
 ## Candidate FAC terms (needs alex)
 
-- SRC-034 MusicBrainz: "2. Linked Open Data" Pipeline_Layer is an established value.
+- SRC-033 MusicBrainz: "2. Linked Open Data" Pipeline_Layer is an established value.
   Music-specific LOD source (artists, venues, events) could warrant a sub-tier like
   "2. Linked Open Data & Music" in future, but no new FAC value needed for this row.
-- SRC-034 Licence: "CC0 / CC BY-NC-SA (supplemental user annotations)" — new licence
+- SRC-033 Licence: "CC0 / CC BY-NC-SA (supplemental user annotations)" — new licence
   pattern (closest precedent: SRC-029 "CC0 / CC BY-SA (Medium-resolution images)").
   Flag for alex: should this be normalised as a standard Licence FAC value?
