@@ -3148,3 +3148,129 @@ sequential after SRC-037). All URLs accessed and queries run 2026-12-03.
   layer. Re-flags the "Geospatial Base Layers" suggestion from batch 21.
 - **Biographical / People Authority** source type: SRC-042 (with SRC-022
   VIAF and SRC-037 ISNI).
+
+---
+
+# Continuation batch 34 — sources
+
+Five new organisation entries (ORG-048..ORG-052).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-048 Pride Cymru** — pridecymru.com confirmed live with 2026 event details
+  (13-14 June 2026 at Coopers Field and Cardiff Castle; "Pride Cymru 2026 will be on
+  the 13th-14th of June... Coopers Field and Cardiff Castle"). Charity Commission reg.
+  1137744 (company 7217979) confirmed from pride cymru footer: "© Pride Cymru
+  (Cardiff-Wales LGBT Mardi Gras) is a Registered Company (no. 7217979) and Registered
+  Charity (no. 1137744)." Charity page (accessed 24/09/2026 per site footer) confirms:
+  "In 2014, Cardiff Mardi Gras was officially renamed Pride Cymru." Scale_Governance
+  Independent / Grassroots: "volunteer-led charity" and "We're independent and
+  community-led, not owned by a large festival operator" (pridecymru.com/get-involved/
+  parade/ accessed 29/11/2026). Language_Provision Bilingual: "Caerdydd - Cymru LHDT
+  Mardi Gras yn Cofrestredig Cwmni (rhif 7217979) ac Elusen Gofrestredig (rhif 1137744)"
+  on site footer confirming bilingual Welsh-English footer text. Runs EVT-021. Org_Type
+  "LGBTQ+ Festival & Community Charity" is new — flagged below.
+  https://pridecymru.com/ ;
+  https://pridecymru.com/charity/
+  Accessed: 2026-12-03
+
+- **ORG-049 Makers Guild in Wales** — makersguildinwales.org.uk confirmed live with
+  2026 events. Charity Commission reg. 1113675 (company 5608888) confirmed from
+  official site: "The Makers Guild in Wales is a Registered Charity Reg No. 1113675
+  Registered in England and Wales as a company limited by guarantee. Reg No. 05608888."
+  Address: "The Makers Guild in Wales, The Flourish, Lloyd George Avenue, Cardiff CF10 4QH"
+  (Charity Commission contact page also confirmed). Bilingual gallery name confirmed:
+  "Craft in the Bay/Crefft yn y Bae, Open daily/ar agor pob dydd" (makersguildinwales.org.uk
+  footer). "The Guild became an Incorporated Charity in 2006 progressing out of the Guilds
+  Co-operative origins when set up 1984" (about-the-guild.html). "40th Anniversary 1984-2024."
+  Operates SITE-044 (Craft in the Bay / Crefft yn y Bae, Lloyd George Avenue Cardiff Bay).
+  Org_Type "National Applied Arts & Craft Membership Charity" is new — flagged below.
+  https://www.makersguildinwales.org.uk/about-the-guild.html ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/4022307/contact-information
+  Accessed: 2026-12-03
+
+- **ORG-050 tactileBOSCH CIC** — Companies House company 12178349 confirmed Active:
+  status "Active"; SIC 90030 "Artistic creation"; registered address "Flat 20 Pendyris
+  Street, Cardiff, Wales, CF11 6BH" (Grangetown). Last confirmation statement 24 August
+  2025. Description from cictools.co.uk: "Creates experimental exhibition spaces in
+  Cardiff, focusing on performance art, multi-media, and site-specific installations."
+  "ArtsCardiff" label (cictools.co.uk) confirms Cardiff arts sector classification.
+  Co-presents Experimentica (EVT-050): chapter.cymru/whats-on/experimentica-26-
+  tactilebosch-the-thursday-show confirms "Experimentica and tactileBOSCH join forces
+  for a special edition of The Thursday Show" (22 Oct 2026). "Since 2001, it has
+  reactivated disused and marginal spaces across Cardiff" (chapter.cymru). No public
+  website confirmed beyond Companies House. Website = Companies House URL.
+  Org_Type "Experimental Performance & Live Art CIC" is new — flagged below.
+  https://find-and-update.company-information.service.gov.uk/company/12178349 ;
+  https://www.chapter.cymru/news/experimentica-2026
+  Accessed: 2026-12-03
+
+- **ORG-051 Watch-Africa CIC** — Companies House company 08789134 confirmed Active
+  (PSC change filed 7 September 2026 for Fadhili Maghiya — confirming active governance).
+  Address: 24 Windsor Place, Windsor Place, Cardiff, Wales, CF10 3BY (City Centre).
+  Incorporated 25 November 2013. arts.wales/news-jobs-opportunities/watch-africa-film-
+  festival-1 (Sep 2026): confirms "Author: Watch-Africa CIC" and footer reference to
+  "Registered Charity Number 1034245" (which may be a fiscal sponsor or predecessor
+  entity — not the CIC registration; noted for coordinator verification). watch-africa.co.uk
+  confirmed live (batch 32 research): "Three days of film, conversation, music and making
+  — Wales's annual celebration of African cinema and storytelling. 11-13 September 2026,
+  Chapter Arts Centre, Cardiff." Runs EVT-033 Watch Africa Film Festival. Language_Provision
+  English (English-language website and event communications). Org_Type "African Cinema &
+  Cultural CIC" is new — flagged below.
+  https://find-and-update.company-information.service.gov.uk/company/08789134 ;
+  https://arts.wales/news-jobs-opportunities/watch-africa-film-festival-1 ;
+  https://www.watch-africa.co.uk/
+  Accessed: 2026-12-03
+
+- **ORG-052 Eisteddfod Genedlaethol Cymru (National Eisteddfod of Wales)** — Charity
+  Commission reg. 1155539 confirmed: "EISTEDDFOD GENEDLAETHOL CYMRU, CIO registration
+  29 January 2014; working name: NATIONAL EISTEDDFOD OF WALES." Address confirmed:
+  "EISTEDDFOD GENEDLAETHOL CYMRU, 40 PARC TY GLAS, LLANISHEN, CARDIFF CF14 5DU"
+  (Charity Commission). eisteddfod.wales/about/contact-us: "National Eisteddfod of Wales,
+  40 Parc Ty Glas, Llanishen, Cardiff CF14 5DU." eisteddfod.wales confirmed live.
+  Language_Provision Welsh-first: the Eisteddfod is entirely Welsh-language (all competitions,
+  ceremonies and official communications conducted in Welsh). The festival rotates around
+  Wales annually; previous Cardiff/Caerdydd editions include 2008 and 2016 (held at Roath
+  Park area and Cardiff Bay). Scale_Governance National Institution: the Eisteddfod is
+  THE national cultural institution for Welsh language and culture, funded by Welsh
+  Government and ACW. Org_Type "National Welsh Cultural Festival Organisation" is new
+  — flagged below. District_Base "Cathays" is a proxy for the administrative address in
+  Llanishen CF14 5DU (closest established value); see Candidate FAC terms below.
+  https://eisteddfod.wales/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5041201/full-print
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Cwmni Dawns Werin Caerdydd (CDWC)**: cdwc.org not confirmed live in search; CDWC
+  has no independent charity/CIC registration — it is a member dance group within
+  Cymdeithas Ddawns Werin Cymru (Welsh Folk Dance Society, charity 1023817, based in
+  Ammanford SA18). The Society's annual report lists CDWC as a member group at a Plasmawr
+  Road Cardiff address. Without an independent registered entity, Source_Provenance
+  cannot be anchored to an authoritative register. DROP; note as future candidate if
+  CDWC registers independently.
+- **BayArt / Butetown Artists Ltd** (company 03327894): endole.co.uk shows the company
+  as active, registered at Cardiff Bay CF10 5AF with bayart.org.uk; however, the latest
+  Companies House filing history was not directly confirmed as current and no charity
+  registration exists. Deferred to future batch pending direct CH status verification.
+
+## Candidate FAC terms (needs alex)
+
+New Org_Type values not in references/org-types.md — all flagged for alex:
+- "LGBTQ+ Festival & Community Charity" (ORG-048 Pride Cymru)
+- "National Applied Arts & Craft Membership Charity" (ORG-049 Makers Guild in Wales)
+- "Experimental Performance & Live Art CIC" (ORG-050 tactileBOSCH CIC)
+- "African Cinema & Cultural CIC" (ORG-051 Watch-Africa CIC)
+- "National Welsh Cultural Festival Organisation" (ORG-052 Eisteddfod Genedlaethol Cymru)
+
+District_Base edge case: ORG-052 Eisteddfod Genedlaethol Cymru admin address is in
+Llanishen (CF14 5DU, North Cardiff). "Cathays" used as the nearest established org
+District_Base value. If the ontology is extended to cover North Cardiff sub-districts
+(Llanishen, Heath, Cyncoed, Rhiwbina), a "Llanishen / North Cardiff" District_Base FAC
+would be needed. Flag for alex.
+
+Watch-Africa CIC Source_Provenance note: arts.wales lists "Registered Charity Number
+1034245" in the Watch Africa Film Festival entry. Charity 1034245 on the Charity
+Commission register may be a fiscal sponsor or predecessor entity, not Watch-Africa CIC
+(company 08789134) itself. The CIC registration (08789134) is confirmed as the operating
+entity; the charity reference needs coordinator verification.
