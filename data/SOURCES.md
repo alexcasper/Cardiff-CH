@@ -1717,3 +1717,80 @@ Five new site entries (SITE-057..SITE-061), verified 2026-12-03.
   not found verbatim in an official source. Wikipedia uses "Gerddi Sophia" for the
   park but does not give a Welsh name for the cricket ground. If the translation is
   incorrect, recommend trimming Name_CY to "Gerddi Sophia" only.
+# Continuation batch 19 — sources (organisations, fourth round)
+
+Five new organisations in `data/seeds/organisations_agents.csv`
+(ORG-033…ORG-037). All URLs accessed 2026-12-03; all official domains
+returned HTTP 200 on that date.
+
+- **ORG-033 Theatr Iolo** — Official: "Theatr Iolo c/o Chapter, Market Road,
+  Canton, Cardiff, CF5 1QE"; charity number 1067810; "nearly 40 years";
+  work "in both English and Welsh"; co-production with Hijinx (The Merry
+  Adventures of Maid Marian) and Sherman (Annwn).
+  https://theatriolo.com/ ; https://theatriolo.com/about ; Welsh site
+  https://theatriolo.com/cy ("Creu Theatr i Feddyliau Ifanc")
+  Register record (charitable company, registered 28 Jan 1998), via
+  OpenCharities reproducing Charity Commission data:
+  https://opencharities.uk/ew/1067810
+- **ORG-034 Music Theatre Wales** — Official: Chapter, Market Rd, Cardiff
+  CF5 1QE; company 02815692; registered charity 1039757.
+  https://musictheatre.wales/ ; Welsh site https://musictheatre.wales/cy/
+  Charity Commission contact page: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/1039757/contact-information
+  Companies House (registered office Chapter Arts Centre, Canton):
+  https://find-and-update.company-information.service.gov.uk/company/02815692
+  Tŷ Cerdd partnership (Street Art Opera; Tuag Opera): Tŷ Cerdd annual
+  report 2023/24 on the Charity Commission register (charity 1152853).
+  No distinct Welsh name → EN repeated.
+- **ORG-035 National Youth Arts Wales / Celfyddydau Cenedlaethol Ieuenctid
+  Cymru** — Official: The Maltings, East Tyndall Street, Cardiff CF24 5EA;
+  charity 1170643; company 10449512; national youth orchestra, choir, brass
+  band, dance and theatre ensembles; bursary fund.
+  https://www.nyaw.org.uk/ ; Welsh site https://www.ccic.org.uk/
+  Charity Commission (Welsh name in 2024-25 accounts: "also known as
+  Celfyddydau Cenedlaethol Ieuenctid Cymru"):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5090759/contact-information
+  Address conflict: the 2024-25 accounts give Trafalgar House, 5 Fitzalan
+  Place (CF24 0ED); the register's current contact page and the website give
+  The Maltings. The Maltings is used, mapped to District "Cardiff Bay"
+  (Atlantic Wharf/Butetown).
+  Scale "National Institution": national youth ensembles for Wales (an
+  ACW-funded national company), following ORG-011/ORG-020.
+- **ORG-036 Two Rhythms (formerly Touch Trust)** — Charity Commission:
+  1078995, working name Two Rhythms, previous name Touch Trust Ltd, address
+  Wales Millennium Centre, Bute Place, CF10 5AL.
+  https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities/-/charity-details/3965809/full-print
+  Official: accessible arts charity offering music, dance and movement
+  programmes for people with profound physical and learning disabilities;
+  "we remain a resident at the WMC"; founded 1998 by Dilys Price OBE.
+  https://www.tworhythms.co.uk/aboutus ; https://www.tworhythms.co.uk/faq ;
+  https://www.tworhythms.co.uk/our-history
+  2023-24 accounts: rebrand began Dec 2023 and was completed Spring 2024.
+  WMC tenant list: https://en.wikipedia.org/wiki/Wales_Millennium_Centre
+  Language English (no Welsh-language site found).
+- **ORG-037 Artes Mundi** — Official: mission and biennial exhibition and
+  prize; founded 2002 by William Wilkins CBE; founding partners include
+  Arts Council of Wales and Cardiff Council. https://artesmundi.org/about/
+  Welsh site https://artesmundi.org/cy/ (Welsh content verified:
+  "arddangosfa", "Gwobrau").
+  Charity Commission: Artes Mundi Prize Limited, 1097377, address National
+  Museum & Gallery Wales, Cathays Park, CF10 3NP.
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/3997471/contact-information
+  The "basedAt SITE-001" relation reflects the registered office at
+  National Museum Cardiff.
+
+## Dropped / not added (batch 19)
+
+- **Gentle/Radical (Riverside)** — the company exists (Companies House
+  10434281), but its own site (2026) says it has stepped back as a funded
+  organisation and chose to "hospice much of what the organisation has
+  been"; its website is being turned into an archive. Not a current active
+  organisation. Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Disability & Deaf Arts / Arts & Health** (Discipline): ORG-036 (cf.
+  ORG-026 Taking Flight), mapped to Music; Performing Arts.
+- **Children & Young People's Arts** (thematic facet): ORG-033, ORG-035 (cf.
+  ORG-031 Urdd).
+- **Opera** as a distinct Discipline: ORG-034 (cf. ORG-010 WNO), mapped to
+  Music; Performing Arts.
