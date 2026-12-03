@@ -2260,3 +2260,82 @@ Edge case: ORG-039 Cardiff Naturalists' Society has no fixed cultural venue of i
 District_Base "City Centre" is a nominal assignment for a Cardiff-wide voluntary society.
 If the dataset later needs a "Cardiff-wide" or "Pan-Cardiff" District_Base value, this
 row is a candidate for that change.
+# Continuation batch 25 — sources (archives/resources, fifth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-032…RES-036).
+All URLs accessed 2026-12-03.
+
+**Domain note (affects existing rows; not changed here):**
+`canfod.glamarchives.gov.uk` no longer resolves. Cloudflare DoH returned
+NXDOMAIN (Status 3) on 2026-12-03, and curl and firecrawl both fail DNS.
+Glamorgan Archives' home page (https://glamarchives.gov.uk/, HTTP 200) now
+links "Search our Catalogue" to https://glamorgan.epexio.com/en/ . The same
+record references resolve there with matching titles (BC, DJR, D765, D1856,
+DCBDC → HTTP 200). New rows therefore use `glamorgan.epexio.com`. Existing
+canfod URLs in RES-021, RES-025, RES-026, RES-028 and RES-029 need a
+coordinator decision; this batch leaves them untouched.
+
+- **RES-032 Cardiff Borough Council Records (BC)** — Glamorgan Archives
+  catalogue: https://glamorgan.epexio.com/en/records/BC (title "Cardiff
+  Borough Council, Records"; description lists charters 1338-1608 and
+  committee records 1835-1974). The full catalogue entry, captured by the
+  search index from the former canfod page, gives: 1338-1991; 1,488 boxes;
+  registers of building plans 1857-1958; Parks and Open Spaces Department;
+  pictorial 1870-1973; transferred by Cardiff Borough Council and successors;
+  "Items containing information on named individuals may be restricted".
+  TNA Discovery fonds description (PDF, HTTP 200):
+  https://discovery.nationalarchives.gov.uk/download/GB%200214%20BC(vA2595036)
+- **RES-033 Cardiff Jewish Community Records (DJR and D765)** — Glamorgan
+  Archives catalogue: https://glamorgan.epexio.com/en/records/DJR (title
+  "Cardiff Jewish Community Records and Papers"; description "Henry Samuel
+  papers, 1929-1976; CAJEX 1907-1991; photographs, c. 1920-1980 …") and
+  https://glamorgan.epexio.com/en/records/D765 ("Cardiff United Synagogue
+  Records").
+  TNA Discovery list (PDF, HTTP 200; 1845-1991; access under 30 years
+  restricted): https://discovery.nationalarchives.gov.uk/download/GB%200214%20DJR
+  TNA Discovery record-creator page (D765 1909-2022 at Glamorgan Archives):
+  https://discovery.nationalarchives.gov.uk/details/c/F92044
+  Nation.Cymru on the D765 project with the Jewish History Association of
+  South Wales:
+  https://nation.cymru/news/records-of-south-wales-jewish-community-to-be-made-available-online/
+  People's Collection Wales digitised selection (HTTP 200):
+  https://www.peoplescollection.wales/collections/2052231
+- **RES-034 Bute Estate Records (NLW)** — NLW Archives and Manuscripts
+  (HTTP 200): GB 0210 BUTE; 1319-1936; 6.046 cubic metres (500 boxes, 143
+  vols, 4 outsize rolls); Cardiff estate rentals 1842-1895; Cardiff railway,
+  dock and harbour papers; Cardiff Castle history incl. inventories 1581 and
+  1585; deposited by the fifth Marquess July 1950; material English and Latin.
+  https://archives.library.wales/index.php/bute-estate-records
+  The NLW Welsh interface keeps the English title, so EN is repeated in CY.
+- **RES-035 Diocese of Llandaff Records (NLW)** — NLW Archives and
+  Manuscripts (HTTP 200): GB 0210 LLANDAFF; 1465-2016; 23.10 cubic metres
+  (736 boxes); diocese and Dean and Chapter of Llandaff Cathedral; language
+  notes "English, Welsh"; accruals expected.
+  https://archives.library.wales/index.php/diocese-of-llandaff-records
+  EN is repeated in CY, as the NLW Welsh interface keeps the English title.
+  "Bilingual" reflects English/Welsh material and the bilingual catalogue.
+- **RES-036 The Book of Llandaff / Llyfr Llandaf (NLW MS 17110E)** — NLW
+  page: 128 vellum pages, written c.1120-1140 under Bishop Urban, digitised
+  after disbinding in 2006.
+  https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/the-book-of-llandaff
+  NLW catalogue: "Access to the original manuscript by authorised permission
+  only"; "Digital version available http://hdl.handle.net/10107/4388358"
+  (resolves HTTP 200 to https://viewer.library.wales/4388358).
+  https://archives.library.wales/index.php/liber-landavensis
+  The Welsh name "Llyfr Llandaf" is used in NLW catalogue descriptions
+  ("facsimile of 'Llyfr Llandaf'").
+
+## Dropped / not added (batch 25)
+
+- None dropped. Glamorgan Archives' own Bute collections (DB, D629, DA) were
+  not added separately. They are folded into the RES-034 note as related
+  material, to avoid near-duplicate estate rows.
+
+## Candidate FAC terms (needs alex)
+
+- **Faith & Religious Heritage** (Discipline): RES-033 (Jewish community),
+  RES-035 and RES-036 (Diocese and Book of Llandaff) are mapped to Heritage &
+  Archaeology for now.
+- **Medieval Manuscript / Digitised Manuscript** (Resource_Type): RES-036 is
+  mapped to Library & Curatorial Archive.
+- **Estate & Landed Family Papers** (Resource_Type): RES-034.
