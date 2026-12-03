@@ -717,3 +717,94 @@ Events table has no provenance column; all citations below.
   names not found on organiser websites; FORMAT.md "never coin translations" rule applied;
   EN names repeated in CY column. Future batch could add verified CY names if organizers
   publish them.
+# Continuation batch 09 — sources (organisations, second round)
+
+Five new organisations in `data/seeds/organisations_agents.csv`
+(ORG-023…ORG-027). All URLs accessed 2026-12-03.
+
+- **ORG-023 Iris Prize / Gwobr Iris** — Charity Commission: Iris Prize
+  Outreach Limited, reg. 1149914, "other name: Iris Prize", address Chapter,
+  Market Road, Cardiff CF5 1QE; supports films by winners of "Cardiff's
+  international lesbian and gay short film prize".
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5032973
+  Official: annual Iris Prize LGBTQ+ Film Festival; £40,000 prize (Michael
+  Bishop Foundation); Documentary Film Fund. https://irisprize.org/about/
+  2026 = 20th edition, 12–18 Oct 2026, Cineworld Cardiff (first home 2007);
+  bilingual EN/CY release ("Gwobr Iris").
+  https://irisprize.org/news/cineworld-cardiff-to-host-the-20th-anniversary-edition-of-iris-prize/
+  BFI Audience Projects Fund support: https://irisprize.org/news/magid-zafar-by-luis-hindman-wins-the-prestigious-iris-prize/
+  Links to EVT-001 (Iris Prize festival). District Canton = Chapter address.
+- **ORG-024 Cymru Global (formerly WCIA)** — Charity Commission: "Welsh
+  Centre for International Affairs / Canolfan Materion Rhyngwladol Cymru",
+  reg. 1156822 (the registered name still reads WCIA).
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5045583
+  Official: founded 1973 as a charitable trust; renamed WCIA → Cymru Global;
+  HQ Temple of Peace, King Edward VII Ave, Cardiff CF10 3AP.
+  https://cymru.global/about/our-story/
+  CIO since April/May 2014, previous charity 259701: https://cymru.global/about/our-impact/
+  Brand launch "CARDIFF, 5 March 2026": https://cymru.global/get-involved/
+  (the story page says the rename followed engagement "In 2025", hence
+  "2025-26" in Source_Provenance).
+  Free monthly Temple Tours; archives and collections:
+  https://cymru.global/our-work/temple-of-peace/temple-tours/
+  Bilingual: Welsh site https://cymru.global/cy/ein-gwaith/teml-heddwch/
+  Name_CY "Cymru Global (Canolfan Materion Rhyngwladol Cymru gynt)" combines
+  the brand with the Welsh registered name; "gynt" (= formerly) mirrors the
+  EN parenthetical. Links to SITE-047.
+- **ORG-025 Tiger Bay and the World** — Charity Commission: reg. 1174349,
+  CIO registered 23 Aug 2017, "Previously The Heritage & Cultural Exchange",
+  principal address Butetown Community Centre, Loudoun Square, Cardiff CF10
+  5JA; object: education in the history and heritage of Cardiff docklands.
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5100545
+  Collection site / about page: https://www.hcearchive.org.uk/about ;
+  archive deposit at Glamorgan Archives (D1856):
+  https://www.tigerbay.org.uk/collection/archive
+  No Welsh name → EN repeated; Language English (English-only sites).
+  Links to RES-012. District Cardiff Bay = Butetown (per taxonomy FAC-014).
+- **ORG-026 Taking Flight Theatre Company** — Charity Commission: reg.
+  1131762; theatre with embedded access, Deaf, disabled and non-disabled
+  creatives. https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5001399
+  Accounts (company 06690647; Unit 8, Market House, Chapter Arts Centre,
+  CF5 1QE; "trilingual language policy"; Deaf youth theatre) — filed accounts
+  on the Charity Commission register (organisation 5001399).
+  Official: Chapter Arts Centre address; Wales' first and only youth theatre
+  for Deaf and Hard of Hearing young people; founded 2008; Welsh-language
+  site. https://www.takingflighttheatre.org.uk/ ;
+  https://www.takingflighttheatre.org.uk/who-we-are/ ;
+  https://www.takingflighttheatre.org.uk/cy/
+  Conflict noted: an Arts Council of Wales news post cites charity no.
+  1034245 (https://arts.wales/news-jobs-opportunities/taking-flights-mab-first-large-scale-production-its-20-year-history-now-on);
+  the Charity Commission register (1131762) is used.
+  No Welsh brand name found → EN repeated.
+- **ORG-027 BBC National Orchestra of Wales / Cerddorfa Genedlaethol Gymreig
+  y BBC** — Wikipedia: founded 1928; one of the BBC's five professional
+  radio orchestras; administrative base BBC Hoddinott Hall (Wales Millennium
+  Centre site) since January 2009; orchestra-in-residence at St David's Hall;
+  BBC Proms. https://en.wikipedia.org/wiki/BBC_National_Orchestra_of_Wales
+  BBC: "Based at BBC Hoddinott Hall, Cardiff Bay".
+  https://www.bbc.com/programmes/profiles/3YV0XMLfSTrsrtT8PdfYPNV/about-the-orchestra
+  Official site + Welsh-language version (Bilingual): https://www.bbc.co.uk/now/ ;
+  http://bbc.co.uk/bbcnow?lang=cy
+  Scale National Institution (BBC national orchestra). The "residentAt
+  SITE-020" relation reflects Wikipedia; not separately confirmed on
+  stdavidshall.co.uk.
+
+## Dropped / not added (batch 09)
+
+- **Butetown Arts & Culture (BACA)** — two overlapping Companies House
+  entities: Butetown Arts and Culture CIC (15249576, incorporated Oct 2023)
+  and Butetown Carnival C.I.C. (14131365, proposal to strike off). No
+  official page links either number to BACA, so the identity/governance
+  fields could not be verified. Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **International Affairs / Peace & Civic Education** (Discipline): ORG-024
+  mapped to Heritage & Archaeology; Architecture (peace heritage + Temple).
+- **Disability & Deaf Arts / Access** (Discipline or Language Provision
+  extension, e.g. Audio Description, Creative Captioning): ORG-026; only
+  BSL-Interpreted exists today.
+- **Intangible Heritage** (already flagged in batch 05) used again by ORG-025.
+- **District_Base** is not a taxonomy facet for orgs beyond the
+  Geography terms; existing non-taxonomy values (Caerau & Ely, Llandaff) are
+  in use. No new district values introduced in this batch.
