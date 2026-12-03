@@ -1,0 +1,28 @@
+Term_ID,Facet,Label_EN,Label_CY,Standards_Mapping,Scope_Notes
+FAC-001,Discipline / Domain,Performing Arts,Celfyddydau Perfformio,schema:PerformingArtsTheater / CIDOC E7,"Theatre, opera, dance, live comedy"
+FAC-002,Discipline / Domain,Visual Arts,Celfyddydau Gweledol,schema:ArtGallery,"Galleries, exhibitions, photography, murals"
+FAC-003,Discipline / Domain,Heritage & Archaeology,Treftadaeth ac Archaeoleg,CIDOC E22 / E27,"Listed buildings, castles, monuments, historic parks"
+FAC-004,Discipline / Domain,Music,Cerddoriaeth,schema:MusicVenue,"Live music venues, grassroots clubs, concert halls"
+FAC-005,Discipline / Domain,Film,Ffilm,schema:MovieTheater,"Independent cinemas, film festivals, screening spaces"
+FAC-006,Discipline / Domain,Literature,Llenyddiaeth,schema:Library,"Libraries, spoken word, literary festivals"
+FAC-007,Discipline / Domain,Architecture,Pensaernïaeth,CIDOC E22,"Historic arcades, civic architecture, conservation areas"
+FAC-008,Discipline / Domain,Sport-as-Culture,Chwaraeon fel Diwylliant,schema:SportsActivityLocation,Iconic cultural sporting venues and traditions
+FAC-009,Scale & Governance,National Institution,Sefydliad Cenedlaethol,schema:GovernmentOrganization,National museums and flagship Welsh institutions
+FAC-010,Scale & Governance,Civic / Municipal,Dinesig / Bwrdeistrefol,schema:CivicStructure,"Council-run museums, libraries, civic spaces"
+FAC-011,Scale & Governance,Independent / Grassroots,Annibynnol / Llawr Gwlad,schema:NGO / PerformingGroup,"Artist-led spaces, community arts centres, indie venues"
+FAC-012,Scale & Governance,Commercial,Masnachol,schema:LocalBusiness,"Commercial arenas, touring theatres, private galleries"
+FAC-013,Geography / Cultural Quarter,City Centre,Canol y Ddinas,GeoNames / OSM,"Cathays Park, The Hayes, Womanby Street, Arcades"
+FAC-014,Geography / Cultural Quarter,Cardiff Bay,Bae Caerdydd,GeoNames / OSM,"Butetown, Tiger Bay historic quarter, waterfront"
+FAC-015,Geography / Cultural Quarter,Canton,Treganna,GeoNames / OSM,Chapter Arts Centre and independent cultural hub
+FAC-016,Geography / Cultural Quarter,Pontcanna,Pontcanna,GeoNames / OSM,"Studios, galleries, and Welsh-language cultural scene"
+FAC-017,Geography / Cultural Quarter,Roath,Y Rhath,GeoNames / OSM,"Community arts venues (e.g., The Gate), independent spaces"
+FAC-018,Geography / Cultural Quarter,Grangetown,Grangetown,GeoNames / OSM,"Community heritage, riverside and grassroots hubs"
+FAC-019,Geography / Cultural Quarter,St Fagans,Sain Ffagan,GeoNames / OSM,St Fagans National Museum of History and village
+FAC-020,Geography / Cultural Quarter,Cathays,Cathays,GeoNames / OSM,"University quarter, Sherman Theatre, Students' Union"
+FAC-021,Language Provision,Welsh-first (Cymraeg),Cymraeg yn Gyntaf,ISO 639-1: cy,Primary programming and signage in Welsh
+FAC-022,Language Provision,Bilingual,Dwyieithog,"ISO 639-1: cy, en",Equal Welsh and English provision
+FAC-023,Language Provision,English,Saesneg,ISO 639-1: en,Primarily English-language programming
+FAC-024,Language Provision,BSL-Interpreted,Deongliad BSL,schema:accessibilityFeature,Signed performances or events
+FAC-025,Temporal / Access,Free Entry,Mynediad am Ddim,schema:isAccessibleForFree=true,Permanent or open-access free admission
+FAC-026,Temporal / Access,Ticketed,Tocynnau,schema:Offer,Paid admission or booking required
+FAC-027,Temporal / Access,Digital / Open Access,Digidol / Mynediad Agored,schema:DigitalDocument,"Online archives, virtual exhibitions, open catalogues"
