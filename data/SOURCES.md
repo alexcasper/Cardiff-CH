@@ -808,3 +808,103 @@ Five new organisations in `data/seeds/organisations_agents.csv`
 - **District_Base** is not a taxonomy facet for orgs beyond the
   Geography terms; existing non-taxonomy values (Caerau & Ely, Llandaff) are
   in use. No new district values introduced in this batch.
+
+---
+
+# Continuation batch 10 — sources
+
+Five new archive/resource entries (RES-017..RES-021), verified 2026-12-03.
+No provenance column in archives_resources.csv; all citations below.
+
+## data/seeds/archives_resources.csv
+
+- **RES-017 NLW Screen and Sound Archive (Archif Sgrin a Sain Cymru)** —
+  library.wales/catalogues-searching/about-our-collections/screen-sound-archive:
+  URL confirmed live; "Welcome to Screen and Sound Archive, home to a comprehensive
+  and unequalled collection of films, television programmes, videos, sound recordings
+  and music relating to Wales and the Welsh." Est. 2001 (merger of Wales Film and
+  Television Archive with NLW Sound and Moving Image Collection). Funded by NLW and
+  Welsh Government. 700+ films online via BFI Unlocking Film Heritage project
+  (confirmed in Discover sub-page). Welsh name "Archif Sgrin a Sain Cymru" confirmed
+  from NLW/Facebook handle "Archif Sgrin a Sain Cymru LlGC | NLW Screen and Sound
+  Archive of Wales". Physical Reading Room at NLW Aberystwyth but serves Cardiff
+  cultural footage, Welsh broadcast and music recordings.
+  Distinct from RES-002 (St Fagans Sound, Film & Manuscript Archives, Amgueddfa Cymru).
+  https://www.library.wales/catalogues-searching/about-our-collections/screen-sound-archive ;
+  https://www.library.wales/catalogues-searching/about-our-collections/screen-sound-archive/discover
+  Accessed: 2026-12-03
+
+- **RES-018 NLW Archives and Manuscripts** — archives.library.wales: URL confirmed live;
+  page title "NLW Archives and Manuscripts – National Library of Wales Archives and
+  Manuscripts"; note "Mae'r Catalog hwn hefyd ar gael yn y Gymraeg" (This Catalogue
+  is also available in Welsh). Welsh name "Archifau a Llawysgrifau LlGC" confirmed
+  from archivestest.library.wales Welsh interface. Holds Welsh National Opera Records
+  (1944–2004, 420 boxes), composer archives, Welsh cultural society papers and Cardiff
+  political/arts archives. Free online catalogue; physical items require reader
+  registration (free for Welsh residents). Distinct from RES-013 (Welsh Newspapers
+  Online at NLW) and RES-017 (Screen and Sound Archive at NLW) — covers manuscript,
+  archival and administrative records.
+  https://archives.library.wales/ ;
+  https://archivestest.library.wales/index.php/?sf_culture=cy (Welsh-language interface)
+  Accessed: 2026-12-03
+
+- **RES-019 Ffotogallery Archive and Library** — ffotogallery.org/archive: URL
+  confirmed live; "In September 1978, the first gallery in Wales dedicated to
+  photography opened in Charles Street, Cardiff"; "extensive collection of
+  Ffotogallery history — documentation, materials and prints"; "The Valleys Project"
+  among key commissions; digitisation funded by National Heritage Lottery Fund
+  ("Thanks to the National Heritage Lottery Fund, we now have the funding to work on
+  digitising and cataloguing our archive over the next two years"); specialist
+  photographic library available during gallery hours (Wed–Sat 12–5pm); archive by
+  appointment Wed–Fri 12–4pm. The Old Sunday School, Fanny Street, Cathays CF24 4EH.
+  Custodian: Ffotogallery Wales (ORG-014). Event_Name_CY repeats EN: no verified
+  Welsh name for the archive found on ffotogallery.org.
+  https://www.ffotogallery.org/archive ;
+  https://www.ffotogallery.org/gallery-history
+  Accessed: 2026-12-03
+
+- **RES-020 Welsh National Opera Records (NLW Archives)** — archives.library.wales
+  collection page confirmed live: "Welsh National Opera Records" catalogue entry;
+  "1944–2004 (Creation)"; "12.012 cubic metres (420 boxes, 3 large folio envelopes)";
+  "Records, 1944–2004, of the Welsh National Opera including administrative files and
+  correspondence, 1943–1999; grant applications; vocal scores, 1956–1997; stage
+  management records, 1959–2001; marketing material, 1944–2004; committee material
+  and papers relating to the proposed Cardiff Bay Opera House, 1986–1996". Deposited
+  at NLW by WNO 1987 and 2004. Online catalogue accessible via archives.library.wales.
+  Welsh name "Cofnodion Opera Cenedlaethol Cymru" uses the confirmed Welsh name for
+  WNO ("Opera Cenedlaethol Cymru" per ORG-010). Distinct from RES-018 (NLW Archives
+  generally) — this is a specific named collection within that repository. Precedent:
+  RES-012 is a specific collection within People's Collection Wales / hcearchive.org.uk.
+  https://archives.library.wales/index.php/welsh-national-opera-records
+  Accessed: 2026-12-03
+
+- **RES-021 BHAC Collection at Glamorgan Archives (Canfod D1856)** —
+  canfod.glamarchives.gov.uk/en/records/D1856: URL confirmed live (bilingual Canfod
+  catalogue record). "Butetown History and Arts Centre Collection, 1885–2011; 3 bays
+  (55 boxes)"; 7,000+ photographs, slides and negatives; oral history interviews (tapes
+  held separately at NLW); Butetown and Cardiff Docks social history; "57 nationalities
+  among the 10,000 people living in Butetown" (1950s). Creator: Butetown History and
+  Arts Centre. Archives transferred from Heritage and Cultural Exchange to Glamorgan
+  Archives. Welsh name "Casgliad Canolfan Hanes a Chelfyddydau Butetown" confirmed
+  from Glamorgan Archives Welsh research guide PDF (glamarchives.gov.uk, accessed
+  2026-12-03); note: guide uses "Butetown" rather than "Tre-biwt" (the form used in
+  SITE-038 and ORG-008 in this dataset) — flagged for coordinator awareness but the
+  official Glamorgan Archives Welsh text is used here without alteration.
+  Distinct from RES-012 (Tiger Bay and the World Collection at hcearchive.org.uk,
+  the digital community archive): RES-021 is the physical archival collection held at
+  Glamorgan Archives including undigitised items.
+  https://canfod.glamarchives.gov.uk/en/records/D1856 ;
+  https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-CYMRAEG-1.pdf
+  (p.1, confirms D1856 Welsh collection title)
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+None — all 5 candidates verified against official pages before commit.
+
+## Candidate FAC terms (needs alex)
+
+- **RES-021 Welsh name "Butetown" vs "Tre-biwt"**: the Glamorgan Archives official
+  Welsh research guide uses "Butetown" in the Welsh text ("Casgliad Canolfan Hanes a
+  Chelfyddydau Butetown") while SITE-038 and ORG-008 use "Tre-biwt". Both forms are
+  attested; this is a naming-convention decision for alex, not a vocab-column issue.
