@@ -106,3 +106,99 @@ Five new site entries, verified 2026-12-03.
   https://en.wikipedia.org/wiki/Coal_Exchange ;
   https://www.bbc.com/news/uk-wales-39984877
   Accessed: 2026-12-03
+# Continuation batch 03 — sources (events)
+
+Five new recurring Cardiff events in `data/seeds/events_festivals.csv`
+(EVT-022…EVT-026). All URLs accessed 2026-12-03.
+
+- **EVT-022 Cardiff Food & Drink Festival** — official site: bilingual
+  heading "Gŵyl Bwyd a Diod Caerdydd / Cardiff Food & Drink Festival,
+  Gorffennaf 3-5 July 2026", "returns to its regular venue in Roald Dahls
+  Plass, Cardiff Bay", "full programme of music throughout each of the three
+  days". https://www.cardifffoodanddrinkfestival.com/
+  Cardiff Council newsroom (4.6.26, EN + CY releases): run by the council
+  (Cabinet Member for Culture, Parks and Events quoted), Roald Dahl Plass,
+  Fri 3 – Sun 5 July; "Entry … is free and no ticket is needed" →
+  Civic / Municipal, Bilingual, Free Entry.
+  https://www.cardiffnewsroom.co.uk/releases/c25/37291.html ;
+  https://www.newyddioncaerdydd.co.uk/releases/w66/37292.html ;
+  Visit Cardiff https://www.visitcardiff.com/food-drink-festival/
+  Discipline "Music" reflects the Bandstand live-music programme; the
+  festival's core subject (food) has no taxonomy term (see candidate FAC
+  terms below).
+- **EVT-023 Butetown Carnival** — Visit Cardiff: 30–31 Aug 2026, 12:00–21:00,
+  "Starts from Loudoun Community & Media Centre, Bute Rd CF10 5HW";
+  "Produced by Butetown Arts & Culture CIC… a community-led celebration";
+  music, dance, carnival arts. https://www.visitcardiff.com/events/butetown-carnival/
+  Welsh name "Carnifal Butetown" per Croeso Caerdydd:
+  https://www.croesocaerdydd.com/events/butetown-carnival/
+  Arts Council of Wales (BACA post): "Butetown Carnival … returns 30–31 August
+  2026". https://arts.wales/news-jobs-opportunities/production-manager-butetown-carnival
+  Official site (BACA; carnival resurrected 2014, BACA formed 2015):
+  https://butetowncarnival.co.uk/
+  Free Entry: BACA's own event listing ("FREE ENTRY", host/publisher BACA),
+  republished at https://happeningnext.com/event/butetown-carnival-2026-eid3a0dxoqgbg
+  (secondary aggregator of the organiser's text; the official site still shows
+  2024 content). Language_Provision "English" reflects BACA's own published
+  communications. Primary_Site_ID left empty: parade route, no single
+  dataset site.
+- **EVT-024 St Fagans Food Festival** — Museum Wales: "an annual event held at
+  St Fagans National Museum of History… 12-13 September 2026", site-wide,
+  over 80 food, drink and craft stalls among the historic buildings, live
+  music; FAQ: "Entry to the Museum is free! Most of the festival programme is
+  free, with some paid-for activities such as the traditional fairground."
+  https://museum.wales/whatson/food-festival/ ;
+  https://museum.wales/whatson/food-festival/about-the-festival/
+  Welsh name "Gŵyl Fwyd Sain Ffagan" (Welsh page, "12-13 Medi 2026"):
+  https://amgueddfa.cymru/digwyddiadau/gwyl-fwyd/
+  National Institution / Bilingual consistent with SITE-002.
+- **EVT-025 Film & Comic Con Cardiff** — Showmasters (organiser): "Film & Comic
+  Con Cardiff returns to Cardiff in September 2026", 12–13 Sep 2026, venue
+  National Indoor Athletics Centre, Cyncoed Campus, CF23 6XD.
+  https://www.showmastersevents.com/event/film-comic-con-cardiff-4/
+  Official site: paid ticket tiers (Early Entry £18, Standard £11, etc.) →
+  Ticketed; next editions Spring 20–21 Mar 2027 (NIAC) and Autumn Sep 2027
+  (Utilita Arena Cardiff). https://filmandcomicconcardiff.com/ ;
+  https://filmandcomicconcardiff.com/autumn/ticket-info/
+  No distinct Welsh name found → EN name repeated (FORMAT.md). Some
+  aggregators list the 2026 edition at Utilita Arena; the organiser's event
+  page gives NIAC, which is used here. Primary_Site_ID empty (NIAC not in
+  sites table).
+- **EVT-026 Ffoto Cymru – Wales International Festival of Photography** —
+  Ffotogallery: "Wales' International Festival of Photography… Taking place
+  from 2–31 October 2026 across 17+ locations throughout Wales"; Ffotogallery
+  (Cathays, Cardiff) hosts the lead exhibitions.
+  https://www.ffotogallery.org/ffoto-cymru-2026-about ;
+  https://www.ffotogallery.org/whats-on
+  Biennial and successor to Diffusion (five editions): "Ffoto Cymru is a
+  biennial photography festival delivered by Ffotogallery".
+  https://www.ffotogallery.org/news/ffotocymrutheme
+  Welsh title "Ffoto Cymru – Gŵyl Ffotograffiaeth Ryngwladol Cymru" from
+  Ffotogallery's Welsh-language announcement (Arts Council of Wales):
+  https://arts.wales/cy/newyddion-swyddi-chyfleoedd/ffoto-cymru-2026-galwad-agored
+  Access: public installations "free to view"
+  (https://www.ffotogallery.org/whats-on-listings/jamila-fadhlaoui-msitua);
+  Ffotogallery Free Entry per SITE-011. Free entry at every partner venue
+  across Wales was not verified, so Access is scoped to Ffotogallery & public
+  installations. Primary_Site_ID SITE-011 (Ffotogallery).
+
+## Dropped / not added (batch 03)
+
+- **National St David's Day Parade** — the parade's former official domain
+  (stdavidsday.org.uk) now serves unrelated gambling content; no official
+  source for 2026 details, so dropped.
+- **Cardiff Science Festival** — official site still shows a past edition;
+  2026 dates only in secondary sources; also no matching Discipline term.
+  Not added.
+- **Cardiff Book Festival** — 2026 dates not published. Not added.
+
+## Candidate FAC terms (needs alex)
+
+Not added to `taxonomy_facets.csv`; flagged for an ontology decision:
+
+- **Food & Drink** (Discipline / Domain) — EVT-022 and EVT-024 are food
+  festivals mapped to the nearest existing terms (Music; Heritage &
+  Archaeology), as EVT-008 already does for the Christmas Market.
+- **Science & Technology** (Discipline / Domain) — would cover Cardiff
+  Science Festival and Techniquest (SITE-013).
+- **Pop Culture / Fan Conventions** — EVT-025 mapped to Film.
