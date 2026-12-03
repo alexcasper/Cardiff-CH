@@ -2463,3 +2463,98 @@ to reflect this relationship.
   reflects the dominant cultural governance identity from 2026 onwards, but the ownership
   is Civic/Municipal. The coordinator may consider whether a new FAC value like
   "Public-Private Partnership" is needed for such hybrid governance.
+# Continuation batch 27 — sources (events, sixth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-047…EVT-051), using
+the ID range assigned by the coordinator. EVT-045 and EVT-046 are not used on
+this branch. All URLs accessed 2026-12-03.
+
+- **EVT-047 Lunar New Year at The Red Dragon Centre (Cardiff Confucius
+  Institute)** — Cardiff University events page: Sunday 22 February 2026,
+  12:00–17:00, free, "Join the staff from Cardiff Confucius Institute at The
+  Red Dragon Centre … don't miss the Lion Dance!"
+  https://events.cardiff.ac.uk/view/lunar-new-year-at-the-red-dragon-centre/
+  Companion day, Sat 21 Feb 2026 at Cardiff Central Library:
+  https://events.cardiff.ac.uk/view/lunar-new-year-at-cardiff-central-library/
+  Recurrence: Cardiff University news on the 2024 celebration (Central
+  Library and Red Dragon Centre, 10–11 Feb 2024; 6,000+ visitors)
+  https://www.cardiff.ac.uk/news/view/2800050-cardiff-confucius-institute-celebrates-chinese-new-year
+  and on 2025 (Red Dragon Centre, 2 Feb 2025; over 3,300 visitors)
+  https://www.cardiff.ac.uk/news/view/2900341-cardiff-confucius-institute-celebrates-spring-festival-2025-year-of-the-snake
+  The Red Dragon Centre's own event page
+  (thereddragoncentre.co.uk/lunar-new-year-celebrations) now returns 404.
+  It was described in search results as "our much-loved annual signature
+  celebration", but it is not cited. Scale "Commercial" = host venue
+  co-presents (flagged).
+- **EVT-048 Lisvane Bookfest** — Organiser (Lisvane Community Library,
+  volunteer-run, independent of Cardiff Council libraries), listing "Lisvane
+  Bookfest 2026": https://lisvanecommunity.org.uk/the-community/lisvane-community-library/
+  Literature Wales listing: 5/6/7 June 2026; Lisvane Old School Community
+  Centre, CF14 0SZ; English; £7.50; organised by Lisvane Community Library;
+  supported by Inspiring Communities / Literature Wales.
+  https://www.literaturewales.org/lw-event/lisvane-bookfest-2026/
+  TicketSource programme (Sarah Waters, Jeremy Bowen, Tessa Hadley, 5–7 Jun
+  2026): https://www.ticketsource.co.uk/lisvanebookfest
+  Recurrence: 2024 edition (7–8 Jun 2024), which followed "last year's highly
+  successful Bookfest": https://www.literaturewales.org/lw-event/lisvane-bookfest-2024/ ;
+  2025 edition: https://www.literaturewales.org/lw-event/lisvane-bookfest-2025/
+- **EVT-049 Vintage For Victory (V4V) Festival** — Organiser page: "2026 V4V
+  Festival, Thursday 9th -> Sunday 12th July 2026 … Annual Vintage For
+  Victory weekend at The Library Gardens in Whitchurch Village … now in its
+  10th year".
+  https://www.vintageforvictory.co.uk/vintage-festival-wales/
+  The live page (HTTP 200) now reads "2027 V4V Festival, Thursday 8th ->
+  Sunday 11th July 2027 … now in its 11th year". The 2026 dates come from the
+  same page's 2026 version, returned by web_extract on 2026-12-03 (flagged).
+- **EVT-050 Rhiwbina Christmas Festival** — Rhiwbina Info (local community
+  site), published 2026-11-29: "the hard-working volunteers at the Rhiwbina
+  Events Team, who organised another successful Christmas Festival yesterday
+  (Saturday 28 November) … switching on the village Christmas lights".
+  https://www.rhiwbina.info/post/rhiwbina-christmas-festival-in-pictures-2
+  Beulah URC Christmas 2026 programme: "Saturday 28 November – Rhiwbina
+  Christmas Festival 4-7 pm: … Local choirs … In Canolfan: Craft stalls".
+  https://livingmags.co.uk/christmas-at-beulah-2026/
+  2025 edition (29 Nov 2025): https://www.victoriafearngallery.wales/events
+  Road-closure and stall details are from the HappeningNext listing (host
+  "Rhiwbina Events Team"; aggregator, secondary):
+  https://happeningnext.com/event/rhiwbina-christmas-festival-2026-eid3a0e5dn530
+  No standalone organiser website was found. The Website column uses the
+  community news report (flagged).
+- **EVT-051 Cardiff School of Art and Design Degree Show** — Cardiff Met
+  news (2026): "Cardiff School of Art and Design Degree Show between Friday,
+  12 June to Friday, 19 June 2026. It is free to visit"; annual Community
+  Day Sunday 14 June 2026; Llandaff Campus, CF5 2YB.
+  https://www.cardiffmet.ac.uk/news/2026/local-community-invited-to-cardiff-mets-annual-art-and-design-community-day.php
+  Degree Show page ("Class of 2026", "Each year, we bring our degree show to
+  the city"; 2025 archive):
+  https://www.cardiffmet.ac.uk/school-of-art-and-design/csad-degree-show/
+  Scale "Independent / Grassroots" follows the precedent for
+  university-linked rows (SITE-032, EVT-016); flagged.
+
+## Dropped / not added (batch 27)
+
+- **Cardiff Science Festival** — `cardiffsciencefestival.co.uk` now
+  redirects to `www.cardiff-hotels.co.uk/en/cardiffsciencefestival/`, which
+  shows stale 2022 content. The domain has been taken over, and no
+  current-year organiser source was found (only a Cardiff University blog
+  mention of a Feb 2026 "Be a Scientist!" event). Dropped.
+- **WOW Wales One World Film Festival** — the 2026 edition (20–28 Mar)
+  was held in Bangor, Aberystwyth, Swansea and Fishguard, not Cardiff.
+- **Eid al-Fitr open-air prayers (Blackweir Fields / Roath Park)** — only
+  press and student-media coverage; no organiser page with dates. Dropped.
+- **Cardiff United Synagogue Hanukkah menorah lighting (Senedd)** — 2025
+  edition evidenced by an MS press release only; no organiser page or 2026
+  date. Dropped.
+- **Meeting of Styles Cymru** — first edition in July 2026, so it has no
+  recurrence yet. **Railway Gardens Community Summer Supper** — a community
+  supper, weakly cultural. **Great Welsh Beer & Cider Festival** — CAMRA
+  listing ambiguous about its Cardiff 2026/2027 venue. Not added.
+
+## Candidate FAC terms (needs alex)
+
+- **Faith & Cultural Calendar** (Discipline): EVT-047 (Lunar New Year)
+  mapped to Performing Arts; Music. The dropped Eid and Hanukkah candidates
+  would also need it.
+- **Student / Graduate Showcase** (event type): EVT-051.
+- **University / HE-linked** (Scale_Governance): EVT-051 and EVT-047 are
+  currently forced into Independent / Grassroots and Commercial.
