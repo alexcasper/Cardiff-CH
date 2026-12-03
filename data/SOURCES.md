@@ -2677,3 +2677,85 @@ prior batch instructions; this batch starts at SRC-033 as directed.
 - SRC-033 Licence: "CC0 / CC BY-NC-SA (supplemental user annotations)" — new licence
   pattern (closest precedent: SRC-029 "CC0 / CC BY-SA (Medium-resolution images)").
   Flag for alex: should this be normalised as a standard Licence FAC value?
+# Continuation batch 29 — sources (organisations, sixth round)
+
+Five new organisations in `data/seeds/organisations_agents.csv`
+(ORG-043…ORG-047, sequential after ORG-042). All URLs accessed 2026-12-03.
+
+- **ORG-043 Arts & Business Cymru / Celfyddydau & Busnes Cymru** —
+  Charity Commission reg. 1143772 (charitable company 07767380, registered
+  12 Sep 2011; 16 Museum Place, Cardiff CF10 3BH):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5022068/full-print
+  About page: membership organisation and charity promoting business–arts
+  partnerships; Cardiff office opened 1988 as ABSA Wales; independent Welsh
+  charity from 1 Nov 2011. https://aandb.cymru/about/
+  Welsh name "Celfyddydau & Busnes Cymru" (C&B Cymru):
+  https://aandb.cymru/amdanom-ni/
+  District Cathays: Museum Place is in the Cathays Park civic centre
+  (cf. ORG-037). CultureStep appears on the aandb.cymru home page; Heritage
+  Forward appears on the About team page.
+- **ORG-044 Jukebox Collective** — Companies House 08389489 (inc. 5 Feb
+  2013; Active; SIC 90030; Butetown Community Hub, 40 Loudoun Square
+  CF10 5UZ):
+  https://find-and-update.company-information.service.gov.uk/company/08389489
+  Official: founded by Liara Barussi; youth-led collective with classes,
+  academy, agency and productions; based in Butetown.
+  https://jukeboxcollective.com/info/about-us/
+  Creative Cardiff spotlight (Black-led; first Black-led organisation in the
+  Arts Council of Wales portfolio):
+  https://creativecardiff.org.uk/creative-spotlight-community-organisation-jukebox-collective
+  ACW Annual Report 2024-25 (Jukebox Collective £273,000):
+  https://arts.wales/sites/default/files/2026-02/Arts%20Council%20of%20Wales_Annual%20Report%202024-25.pdf
+  Not a registered charity (company limited by guarantee). District Cardiff
+  Bay follows the Butetown precedent (ORG-042). No Welsh name found, so EN
+  is repeated.
+- **ORG-045 Cardiff Philharmonic Orchestra** — Charity Commission reg.
+  1145130 (registered 19 Dec 2011; funds received from predecessor charity
+  1049952; activity "The provision of orchestral concerts to the public"):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5023882/full-print
+  About page (formed 1982 by Michael Bell MBE; regular St David's Hall
+  seasons): https://www.cardiffphilharmonic.com/about-us
+  2026-27 season (New Theatre Cardiff; Llandaff Cathedral 20 Mar; BBC
+  Hoddinott Hall 19 Jun 2027): https://www.cardiffphilharmonic.com/future-concerts
+  The 2023-24 trustees' report notes St David's Hall's closure. District
+  City Centre reflects its performance base; the registered contact address
+  is at Cardiff Gate Business Park, Pontprennau, which is not an established
+  District value (flagged). No Welsh name found, so EN is repeated.
+- **ORG-046 Re-Live** — Charity Commission reg. 1162546 (CIO registered
+  6 Jul 2015; "an inspirational programme of Life Story Theatre"):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5060874/full-print
+  Official: life story arts organisation since 2006; "Re-Live, Chapter,
+  Market Road, Cardiff, CF5 1QE"; bilingual production Belonging/Perthyn.
+  https://www.re-live.org.uk/who-we-are ; https://www.re-live.org.uk/belonging/
+  ACW multi-year funding 2024-25 (£78,000; Cardiff):
+  https://arts.wales/funding-records?page=53
+  Flag: the Charity Commission contact address is now in Penarth (Vale of
+  Glamorgan). The website and 2023 accounts give Chapter, Cardiff as the
+  base, and District Canton follows that.
+- **ORG-047 Cardiff Arms Park Male Choir / Côr Meibion Parc yr Arfau
+  Caerdydd** — Charity Commission reg. 1210585 (registered 21 Oct 2024;
+  working name "COR MEIBION PARC YR ARFAU CAERDYDD"; music education and
+  public concerts):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5245903/full-print
+  Official join page: choir 1966-2026; rehearses Tue/Thu at Cardiff Arms
+  Park, Westgate Street; 20-30 concerts a year; male voice classics in
+  Welsh. https://www.cardiffarmsparkmalechoir.com/join
+  Language "Bilingual" reflects English-medium organisation with
+  Welsh-language repertoire (flagged). Circumflex added to "Côr" in Name_CY
+  (register shows uppercase without diacritics).
+
+## Dropped / not added (batch 29)
+
+- **Disability Arts Cymru** — the charity (1176578) lists its principal
+  address as both Sbectrwm, Fairwater, Cardiff and Yr Atom, Carmarthen in
+  the 2025 accounts. Its base is ambiguous, and Fairwater is not an
+  established District value. Not added; revisit if alex adds districts.
+- **Aftab Theatre** — no registry or organiser source found. Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Arts & Health / Life Story Arts** (Discipline): ORG-046.
+- **Arts Philanthropy & Sponsorship Intermediary** (role): ORG-043.
+- **Choral / Male Voice Tradition** (Intangible Heritage subtype): ORG-047.
+- **District values**: Pontprennau / Cardiff Gate (ORG-045 contact
+  address), Fairwater (Disability Arts Cymru).
