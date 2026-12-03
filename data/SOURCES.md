@@ -2063,3 +2063,87 @@ remaining Cardiff recurring cultural events that could have been candidates are
 either already in EVT-001..041, not primarily Cardiff-based, on pause (Cardiff
 Triathlon), awaiting their first full recurrence track record (Eisteddfod Grangetown),
 or too loosely-cultural for this dataset (Love Grangetown, Grangetown World Market).
+# Continuation batch 23 — sources (sites, fifth round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-062…SITE-066). All URLs
+accessed 2026-12-03.
+
+- **SITE-062 Cathays Branch and Heritage Library / Llyfrgell Treftadaeth
+  Cathays** — Cardiff Hubs (Cardiff Council): library service and "access to
+  the Cardiff Heritage and Local Studies Collection, where you can view
+  historic documents, maps and photographs".
+  https://cardiffhubs.co.uk/hub/cathays-branch-and-heritage-library/
+  Cadw listing 13681: Grade II*, 19/05/1975; Carnegie library 1906–7 by
+  Speir & Bevan; "pioneering butterfly plan".
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13681
+  Wikipedia: https://en.wikipedia.org/wiki/Cathays_Library ; Welsh label
+  "Llyfrgell Treftadaeth Cathays" from Wikidata Q17741298 (API
+  wbgetentities, cy label).
+  Note: this is the site/building record. The collection itself overlaps
+  RES-007 (see the batch 15 note on RES-007's location).
+- **SITE-063 Tabernacle Welsh Baptist Chapel / Y Tabernacl** — Cadw listing
+  13722: Grade II*, 1865 rebuild by J Hartland and Son, "particularly fine
+  interior". https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13722
+  Wikipedia: Welsh name "Y Tabernacl"; Welsh-language chapel on The Hayes;
+  first Songs of Praise broadcast, 1 Oct 1961.
+  https://en.wikipedia.org/wiki/Tabernacle_Chapel,_Cardiff
+  Cadw Open Doors 2026 (19 Sep): "all services are conducted in the Welsh
+  language"; organ recital; free, no booking.
+  https://cadw.gov.wales/open-doors-tabernacle-baptist-church-hayes-cardiff
+  Concerts: Eventbrite listings by the chapel (organiser "Tabernacl, Yr Ais"),
+  e.g. RWCMD concert and spring festival with WNO.
+  https://www.eventbrite.co.uk/e/gwyl-gerdd-y-gwanwyn-spring-music-festival-tickets-1982292301636
+  Official site live (HTTP 200): https://tabernacl.cymru/
+  Language "Welsh-first (Cymraeg)" per Cadw (Welsh-language services).
+  Access "Free Entry" refers to visiting and Open Doors; concerts may be
+  ticketed (flagged).
+- **SITE-064 The Glee Club Cardiff** — Official: what's-on programme of
+  comedy, music, cabaret, spoken word and family shows, Nov 2026 onwards.
+  https://www.glee.co.uk/cardiff/
+  Venue history: "in 2001 we opened in Cardiff".
+  https://www.glee.co.uk/cardiff/venue-history/
+  Address Unit 7A Mermaid Quay, CF10 5BZ: Songkick / evenitto listings
+  (secondary). Commercial; English; Ticketed. No Welsh name → EN repeated.
+- **SITE-065 Thompson's Park (Sir David's Field) / Parc Thompson (Cae Syr
+  David)** — Outdoor Cardiff: opened 1891 by Charles Thompson; Goldring
+  c.1895; gifted 1911; Cadw-registered; Joyance by Goscombe John; open all
+  year. https://www.outdoorcardiff.com/parks/thompsons-park/
+  Cadw register PGW(Gm)71(CDF), Grade II, community Canton; Welsh report
+  name "Parc Thompson (Cae Syr David)".
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=382 ;
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=cy&id=382
+  Wikipedia: https://en.wikipedia.org/wiki/Thompson's_Park
+  Date note: Outdoor Cardiff says gifted 1911, while Wikipedia says it passed
+  to public ownership in 1912. The council date is used.
+  Visual Arts = public sculpture (Joyance).
+- **SITE-066 Gorsedd Gardens and Gorsedd Stone Circle / Gerddi'r Orsedd** —
+  Outdoor Cardiff (Welsh page, Cathays Park): "Gerddi'r Orsedd: Codwyd cerrig
+  yr Orsedd ar gyfer Eisteddfod 1899 ym Mharc Cathays" (the Gorsedd stones
+  were erected for the 1899 Eisteddfod); statues mainly by Goscombe John.
+  https://www.outdoorcardiff.com/cy/parciau/parc-cathays-canolfan-ddinesig-caerdydd/
+  Wikipedia (Cathays Park): circle constructed 1899 for the National
+  Eisteddfod, re-erected in the garden 1905. https://en.wikipedia.org/wiki/Cathays_Park
+  Cardiff Council conservation area appraisal (Welsh) naming "Gerddi'r
+  Orsedd", south of the National Museum.
+  https://www.caerdydd.gov.uk/media/647/Canol-Dinas-Asesiad/pdf/n3Canol_Dinas_Asesiad.pdf
+  The URL column points to the Welsh-language Cathays Park page. No
+  separate English garden page was found, and the English Cathays Park page
+  is the same resource in English. District Cathays follows SITE-042 and
+  SITE-053 (Cathays Park).
+
+## Dropped / not added (batch 23)
+
+- **Cardiff Bay Barrage** — re-considered again; infrastructure rather than
+  a cultural venue. Not added.
+- **Theatres Trust database-backed venues** — no new venues pursued via the
+  Theatres Trust database (offline since June 2026; see batch 21).
+- No other drops; five verified candidates found.
+
+## Candidate FAC terms (needs alex)
+
+- **Intangible Heritage for sites** — the Gorsedd circle (SITE-066) relates
+  to Eisteddfod and Gorsedd tradition. "Intangible Heritage" is used only by
+  RES/ORG rows, so SITE-066 is mapped to Heritage & Archaeology; Visual Arts.
+- **Comedy** (Discipline): SITE-064 mapped to Performing Arts; Music.
+- **Faith / Sacred Heritage** (re-flag): SITE-063.
+- **Parks & Historic Landscapes** (re-flag): SITE-065, SITE-066.
