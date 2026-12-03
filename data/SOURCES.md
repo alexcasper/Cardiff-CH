@@ -287,3 +287,90 @@ secondary sources before commit.
 - **Ffilm Cymru Wales District_Base**: Wellington Street CF11 sits on the Canton/Pontcanna
   boundary; both FAC-015 (Canton) and FAC-016 (Pontcanna) are plausible. Mapped to Canton
   pending alex's decision on whether to refine this boundary.
+# Continuation batch 05 — sources (archives & resources)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-012…RES-016;
+new seed file, header identical to `data/archives_resources.csv`). All URLs
+accessed 2026-12-03.
+
+- **RES-012 Tiger Bay and the World Collection** — online collection site:
+  "Tiger Bay and the World (formerly The Heritage & Cultural Exchange) is a
+  community based organisation that aims to fully chronicle the heritage …
+  of Tiger Bay and Cardiff Docklands"; photographs and oral history
+  recordings; "Our collection is deposited with Glamorgan Archives … under
+  Butetown History and Arts Centre Collection 1885-2011".
+  https://www.hcearchive.org.uk/about ; https://www.hcearchive.org.uk/
+  Organisation's archive page: "over 7,000 Images"; c.800 cassette tapes,
+  c.60 VHS tapes, seamen's discharge books etc.; material "mostly collected by
+  the now closed Butetown History and Arts Centre"; catalogue at Glamorgan
+  Archives ref D1856. https://www.tigerbay.org.uk/collection/archive
+  No Welsh name for the collection found → EN repeated. Language "English":
+  the site is English, with one bilingual exhibit (Jack Sullivan).
+  Access "Digital / Open Access" is for the online collection; originals are
+  consulted at Glamorgan Archives (RES-003).
+- **RES-013 Welsh Newspapers Online / Papurau Newydd Cymru Arlein** — National
+  Library of Wales: "a free online resource … over 1,100,000 pages from nearly
+  120 newspaper publications generally up to 1910"; the title list includes
+  Cardiff Times 1858-1910, Western Mail 1869-1900, South Wales Daily News
+  1872-1900 and South Wales Echo.
+  https://www.library.wales/digitisation-projects/historical-newspapers-and-journals
+  Welsh name and Welsh-language page (Bilingual):
+  https://www.llyfrgell.cymru/index.php?id=4723
+  Resource home ("Search 15 million Welsh newspaper articles"):
+  https://newspapers.library.wales/
+  "1804-1919" span: https://www.library.wales/catalogues-searching/catalogues/specialist-catalogues/e-periodicals-wales
+- **RES-014 Archwilio — Historic Environment Record for Wales** — Cadw:
+  Sections 194-195 of the Historic Environment (Wales) Act 2023 require a
+  public HER for each local authority area; "Heneb: the Trust for Welsh
+  Archaeology maintains the historic environment records on behalf of the
+  Welsh Ministers"; "Archwilio provides free, online access".
+  https://cadw.gov.wales/advice-support/placemaking/historic-environment-records
+  Heneb (Welsh page): c. 420,000 records; public enquiries "rhad ac am ddim"
+  (free); Welsh term "Cofnod Amgylchedd Hanesyddol".
+  https://heneb.org.uk/cy/cofnod-amgylchedd-hanesyddol/
+  Resource URL used: https://heneb.org.uk/archwilio/ . The database itself is
+  at archwilio.org.uk. Its WordPress front page carries unrelated
+  third-party spam links in the footer (as fetched 2026-12-03), so the Heneb
+  page is cited instead.
+  Welsh name built from Heneb's own term (Archwilio + "Cofnod Amgylchedd
+  Hanesyddol" + Cymru), not a translation coined here.
+- **RES-015 Tŷ Cerdd Welsh Music Collection / Casgliad Cerddoriaeth Cymru Tŷ
+  Cerdd** — Tŷ Cerdd: "a substantial resource for information on Welsh
+  classical music and composers … hundreds of published and unpublished
+  scores"; recordings, programmes; "a collection of cinema sheet music from
+  the Cardiff Capitol Theatre"; library use only, "viewable by appointment";
+  address Wales Millennium Centre, Bute Place, Cardiff CF10 5AL.
+  https://www.tycerdd.org/welsh-music-collection
+  Welsh page with the Welsh name: https://www.tycerdd.org/casgliad-cerdd
+  "Over 10,000 items": IAMIC member profile
+  https://iamic.net/members-detail/ty-cerdd-music-centre-wales/
+  (secondary listing, organisation-supplied text).
+- **RES-016 Cardiff Records (British History Online)** — BHO series page:
+  "calendars and transcripts of records related to the city of Cardiff for
+  the period 1147-1897"; Volumes 1-5.
+  https://www.british-history.ac.uk/series/cardiff-records
+  Volume 1: ed. John Hobson Matthews (Cardiff, 1898), "This free content was
+  digitised by double rekeying. All rights reserved." (free to read, not an
+  open licence). https://www.british-history.ac.uk/cardiff-records/vol1
+  Volume 5 dated 1905: https://www.british-history.ac.uk/cardiff-records/vol5
+  No Welsh name → EN repeated.
+
+## Dropped / not added (batch 05)
+
+None of the five researched candidates was dropped. Not pursued:
+
+- BHAC archive as a separate resource: already in the dataset as SITE-038 /
+  ORG-008, and its holdings are now covered by RES-012 and Glamorgan Archives.
+- National Screen and Sound Archive of Wales: held at Aberystwyth, so not
+  Cardiff-based.
+
+## Candidate FAC terms (needs alex)
+
+Not added to `taxonomy_facets.csv`:
+
+- **Intangible Heritage** (Discipline / Domain): used by RES-002, -004, -008,
+  -010 and now RES-012, but missing from the taxonomy table.
+- **Resource_Type vocabulary**: types are free text, one per PDF row. RES-013
+  uses "Library & Curatorial Archive" and RES-016 "Public Local Studies
+  Archive" as nearest existing types. Candidate terms: "Digitised Newspaper
+  Archive" and "Digitised Record Series / Calendar".
