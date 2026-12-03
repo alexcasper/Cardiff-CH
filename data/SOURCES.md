@@ -1597,3 +1597,123 @@ All URLs accessed 2026-12-03; live queries run the same day.
   "1. Statutory Heritage (GIS)").
 - **Licence vocabulary**: "CC0 / CC BY-SA" (SRC-028) is a new licence
   string; Licence values are free text today.
+
+---
+
+# Continuation batch 18 — sources
+
+Five new site entries (SITE-057..SITE-061), verified 2026-12-03.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-057 Victoria Park (Canton)** — Cadw, Wikipedia (Wikiwand), and
+  croesocaerdydd.com (Visit Cardiff Welsh mirror): Grade II Registered Historic
+  Park and Garden confirmed: ref PGW(Gm)23(CDF), designated 1 February 2022
+  (Wikipedia infobox). Park established 1897/98 on Cowbridge Road East, Canton,
+  to celebrate Diamond Jubilee of Queen Victoria; original bandstand 1898; replica
+  bandstand erected 1998 for centennial (cardiffparks.org.uk). "Public music events,
+  markets and fairs take place throughout the summer months" (Wikiwand). Cardiff
+  Council owner confirmed ("Owned by: Cardiff Council" in Wikipedia infobox).
+  Welsh name "Parc Fictoria" confirmed from croesocaerdydd.com page title
+  "PARC FICTORIA" (Visit Cardiff Welsh mirror, URL path /parks-and-open-spaces/victoria-park/).
+  Bilingual confirmed: Cardiff Council park. District Canton confirmed:
+  "Victoria Park is a public park in the Canton district of Cardiff" (Wikiwand).
+  https://www.wikiwand.com/en/articles/Victoria_Park,_Cardiff ;
+  https://www.croesocaerdydd.com/parks-and-open-spaces/victoria-park/ ;
+  https://www.heritagefund.org.uk/projects/cardiff-victoria-park-bandstand
+  Accessed: 2026-12-03
+
+- **SITE-058 The Vulcan (Hotel), St Fagans** — Amgueddfa Cymru press release,
+  Wikipedia, and The Guardian: museum.wales/news/1359 (confirmed live): "The Vulcan
+  Hotel will open to visitors at St Fagans National Museum of History on 11 May 2024."
+  Wikipedia: "The Vulcan Hotel is a historic hotel and public house... CF5 6XB, Cardiff,
+  Wales... Completed 1853... Renovated (reopened) 11 May 2024." Original site:
+  10 Adam Street, Adamsdown. "Scheduled for demolition in 2009, after a long public
+  campaign... in 2012 it was donated to the National History Museum at St Fagans."
+  Welsh name "Y Vulcan" confirmed from museum.wales Welsh URL path
+  amgueddfa.cymru/sain-ffagan/adeiladau/y-vulcan/ (y = the; Sain Ffagan = St Fagans).
+  Parent_Site_ID SITE-002 (St Fagans National Museum of History). Access Free Entry:
+  St Fagans is free admission (Amgueddfa Cymru national museum policy).
+  https://museum.wales/news/1359/The-Vulcan-Hotel-to-open-at-St-Fagans-National-Museum-of-History-in-May-2024-/ ;
+  https://en.wikipedia.org/wiki/The_Vulcan,_Cardiff ;
+  https://www.theguardian.com/uk-news/2024/may/10 (May 2024 coverage)
+  Accessed: 2026-12-03
+
+- **SITE-059 Grange Pavilion (Pafiliwn Grange)** — Charity Commission reg. 1178768,
+  grangepavilion.wales, and QOLF.org: grangepavilion.wales confirmed live; charity
+  confirmed at register-of-charities. Address: Grange Gardens, Cardiff CF11 7LJ.
+  "community arts hub... hosting events and regular activities spanning arts, health
+  and education" (QOLF). Welsh name "Pafiliwn Grange" confirmed from QOLF bilingual
+  article header "The Grange Pavillion: A Place for Community / Pafiliwn Grange: Lle
+  i'r Gymuned". Language_Provision Bilingual: regular programme includes "Welsh Folk
+  Dancing / Dawnswyr Twrch Trwyth" and "Learn Welsh Cardiff - Welsh Lessons"
+  (grangepavilion.wales events page); partner in Eisteddfod Grangetown June 2026
+  (Cardiff University news: "collaboration between... Y Gymdeithas Gymraeg Grangetown...
+  and Grange Pavilion"). Satellite venue for Watch Africa Film Festival (EVT-033).
+  https://grangepavilion.wales/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5123318/ ;
+  https://www.qolf.org/ccqol-news/the-grange-pavillion-a-place-for-community/ ;
+  https://www.cardiff.ac.uk/news/view/3055544-celebrating-creativity-and-cymraeg-at-first-eisteddfod-grangetown
+  Accessed: 2026-12-03
+
+- **SITE-060 Sophia Gardens (Glamorgan County Cricket Ground)** — Wikipedia and
+  Cardiff Council and Cadw: Wikipedia confirmed: "Sophia Gardens (Welsh: Gerddi Sophia)
+  is a public park in Riverside, Cardiff... Grade II [Registered Historic Park and
+  Garden]... Cadw/ICOMOS Register ref PGW(Gm)21(CDF), designated 1 February 2022."
+  Operated by Cardiff Council ("Cardiff Council" in Wikipedia infobox). Created 1854.
+  "Home to Glamorgan County Cricket Club" since 1967. "From hosting major outdoor
+  concerts to staging fireworks nights and darts events, Sophia Gardens has a history
+  of putting on a show" (VisitWales). Cardiff Christmas Festival Spiegeltent confirmed
+  as anchor venue for EVT-036 (Evendo.com / Visit Cardiff). Welsh name "Gerddi Sophia"
+  confirmed from Wikipedia infobox ("Welsh: Gerddi Sophia"). Welsh name for cricket
+  ground in Name_CY — "Maes Criced Sir Forgannwg" is a reasonable translation of
+  "Glamorgan County Cricket Ground" (Maes = field/ground, Criced = cricket, Sir
+  Forgannwg = Glamorgan County); flagged below as a candidate FAC term for confirmation.
+  District Pontcanna: Wikipedia says "Riverside" but Sophia Gardens is on the
+  Pontcanna/Riverside boundary (CF11 9XR); Pontcanna (FAC-016) is the nearest
+  established taxonomy district. FIRST USE of "Pontcanna" in sites_venues.csv District
+  column — flagged below.
+  https://en.wikipedia.org/wiki/Sophia_Gardens ;
+  https://glamorgancricket.com/news/concerts-return-to-sophia-gardens ;
+  https://www.visitwales.com/attraction/sports-venue/sophia-gardens-stadium-cardiff-560251
+  Accessed: 2026-12-03
+
+- **SITE-061 Celf Gallery** — celfgallery.com confirmed live: "Celf Gallery is an
+  independent contemporary art gallery in Roath, Cardiff owned and run by Myfanwy
+  Shorey." Address: Roath Park Hall, Bangor Street, Cardiff CF24 3NA (confirmed from
+  celfgallery.com footer). Participant in Roath Gallery Weekend (EVT-031) confirmed:
+  exhibition listings on celfgallery.com reference "Roath Gallery Weekend 15–17 May
+  2026." Language_Provision English: celfgallery.com is in English; no Welsh page
+  identified. Note: "Celf" is the Welsh word for art/craft — the gallery name is
+  already drawn from Welsh vocabulary. Welsh Name_CY repeats EN ("Celf Gallery") as
+  no distinct separate Welsh name was confirmed from the official site.
+  https://celfgallery.com/ ;
+  https://celfgallery.com/about/ ;
+  https://celfgallery.com/exhibitions/
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Tin (Cardiff music venue)**: search for "Tin Cardiff music venue Canal Side
+  Canton" returned unrelated results (no Tin venue found in Canton/Pontcanna).
+  No primary source located. Dropped.
+- **Penylan Library and Community Centre**: primary verification sources were
+  AI-generated articles (cardiffdaily.co.uk) and aggregator content (urbanary.co.uk
+  showed "CLOSED" status). No Cardiff Council primary page confirmed at time of access.
+  Dropped: insufficient primary source.
+
+## Candidate FAC terms (needs alex)
+
+- **District "Pontcanna"** (SITE-060): first use in sites_venues.csv District column.
+  Pontcanna IS FAC-016 in the taxonomy. The existing sites table uses City Centre,
+  Cardiff Bay, Canton, Cathays, Grangetown, Llandaff, Roath, St Fagans,
+  Tongwynlais (North Cardiff), and Caerau & Ely — but not Pontcanna. SITE-060 Sophia
+  Gardens sits on the Riverside/Pontcanna boundary (CF11 9XR); mapped to Pontcanna
+  as the nearest taxonomy district. Recommend adopting; flag for alex to verify
+  boundary mapping.
+- **Welsh name "Maes Criced Sir Forgannwg" for Glamorgan County Cricket Ground**
+  (used in SITE-060 Name_CY): "Maes Criced Sir Forgannwg" is a natural translation
+  (Maes = ground/field, Criced = cricket, Sir Forgannwg = Glamorgan County) but was
+  not found verbatim in an official source. Wikipedia uses "Gerddi Sophia" for the
+  park but does not give a Welsh name for the cricket ground. If the translation is
+  incorrect, recommend trimming Name_CY to "Gerddi Sophia" only.
