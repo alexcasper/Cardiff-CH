@@ -609,3 +609,111 @@ the PDF's character stream. Before -> after, per corrected cell:
 - **SRC-013** `Licence`: `Open Government Licence (OGL)High` -> `Open Government Licence (OGL)`
 - **SRC-013** `Priority`: `` -> `High`
 
+
+---
+
+# Continuation batch 08 — sources
+
+Five new event entries (EVT-027..EVT-031), verified 2026-12-03.
+Events table has no provenance column; all citations below.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-027 Welsh Proms Cymru** — Wikipedia (kiwix/owiki) and owainarwelhughes.co.uk:
+  "week long series of classical music performances which take place at the national
+  concert hall of Wales, St David's Hall, Cardiff in July each year"; founded 1986 by
+  Owain Arwel Hughes CBE; rebranded Welsh Proms Cymru after losing Welsh Government
+  funding in 2018. 2026 dates confirmed from Lewis Merthyr Band engagements:
+  "Welsh Proms Cymru: Brass & Voices... Wednesday July 24th... St David's Hall".
+  welshproms.com is the official domain (referenced in Lewis Merthyr Band page and
+  Wikipedia) but was not accessible from the web extractor (blocked/private); Visit
+  Wales confirms "Home to the annual Welsh Proms Cardiff" at St David's Hall. No 2026
+  programme page directly read; Timing_Recurrence set to Annual (July; Jul 2026)
+  without specific start date. Language_Provision Bilingual inferred from Welsh
+  institutional context, Cymru name, and historical Welsh Language Standards
+  obligations; not directly confirmed from welshproms.com.
+  https://owainarwelhughes.co.uk/welsh-proms/ ;
+  https://en.wikipedia.org/wiki/Welsh_Proms ;
+  https://www.visitwales.com/attraction/theatre-or-performing-arts-venue/st-davids-hall-560681 ;
+  https://www.lewismerthyrband.com/engagements.html (2026 July 24 engagement confirmed)
+  Accessed: 2026-12-03
+
+- **EVT-028 AmserJazzTime (RWCMD Jazz Festival)** — RWCMD official website (English and
+  Welsh pages) and Jazzwise Jazz Festival Guide 2026: annual festival edition at RWCMD
+  (SITE-017) in May; "RWCMD's AmserJazzTime Festival returns to Cardiff this May with
+  Mercury Prize nominated pianist Joe Webb and a Miles Davis centenary celebration with
+  Jay Phelps from Thursday 21 – Sunday 24 May 2026." Welsh language confirmed from
+  rwcmd.ac.uk/cy/events/amserjazztime: festival listed in Welsh as "AmserJazzTime".
+  DISTINCT from the free weekly AmserJazzTime jazz-night series (Sep–Dec, Carne Foyer).
+  Scale_Governance National Institution because RWCMD is the Royal Welsh College of
+  Music & Drama, a national arts institution.
+  https://www.rwcmd.ac.uk/news/artists-for-amserjazztime-festival-announced ;
+  https://www.rwcmd.ac.uk/cy/events/amserjazztime ;
+  https://www.jazzwise.com/content/features/jazz-festival-guide-2026-uk-europe
+  Accessed: 2026-12-03
+
+- **EVT-029 National St David's Day Parade** — wales247.co.uk (1 March 2026 event report)
+  and gbnews.com (25 February 2026 preview) and stdavidsday.org.uk (official organiser
+  website) and cardiffmummysays.com (Feb 2026 events guide): annual civic parade;
+  assembles Cardiff City Hall from 11am; departs 12pm via Queen Street to The Hayes;
+  National Anthem outside St David's Hall. stdavidsday.org.uk confirmed live (shows 2025
+  edition as most recent at time of access; 2026 edition confirmed via wales247.co.uk
+  post-event report March 1 2026). Parade on pavement in 2026 (no road closures due to
+  funding shortfall — confirmed gbnews.com). Cardiff Council facilitates but does not
+  fund (Cardiff Council spokesperson quote: "facilitating the parade from its starting
+  point outside our Edwardian City Hall... through our bustling city centre streets").
+  Scale_Governance Independent / Grassroots (National St David's Day Parade Committee
+  is independent). Event_Name_CY repeats EN: no official Welsh name found on
+  stdavidsday.org.uk.
+  http://stdavidsday.org.uk/ ;
+  https://www.wales247.co.uk/national-st-davids-day-parade-fills-cardiff-with-colour-and-pride ;
+  https://www.gbnews.com/news/st-davids-day-cardiff-wales-parade-council-funding
+  Accessed: 2026-12-03
+
+- **EVT-030 Llandaf Festival** — llandaff-festival.com (official website, 2026 programme
+  listed) and visitcardiff.com and Llandaff Cathedral Annual Report 2025–26 (PDF,
+  accessed June 2026): "30 Jun 2026 – 05 Jul 2026 at Llandaff Cathedral" (Visit Cardiff);
+  official site confirms "29 June – 4 July 2027" for 2027 (shows forward booking), with
+  "Discover our 2026 programme" indicating 2026 edition delivered. Cathedral annual report
+  confirms 26 events, 16 free, 1000+ concert goers (2025 edition) and Welsh-language
+  concert (Cor CF1); "originally started in 1958 and running for 30 years... regenerated
+  2022" (official site). Bilingual confirmed from annual report Welsh-language concert
+  strand. Event_Name_CY repeats EN; no official Welsh festival name on website (tagline
+  'Egin llais Caerdydd' is Welsh but is not the festival's Welsh proper name).
+  https://www.llandaff-festival.com/ ;
+  https://www.visitcardiff.com/events/llandaf-festival/ ;
+  https://www.llandaffcathedral.org.uk/app/uploads/2026/06/Llandaf-Cathedral-AR2026-english-Web.pdf
+  Accessed: 2026-12-03
+
+- **EVT-031 Roath Gallery Weekend** — ffotogallery.org event listings (confirmed live):
+  Spring edition "15–17 May 2026" (Celf Gallery and associated EAST galleries) and
+  Winter Edition "Friday 20 – Sunday 22 November 2026" (Ffotogallery and EAST galleries).
+  "Organised by EAST and its associated galleries, the weekend brings together independent
+  galleries, artists, studios and creative spaces across the neighbourhood." First
+  edition was May 2024; this is the fourth collective event (3rd Spring + 1st Winter
+  2024, 2nd Spring + 2nd Winter 2025, etc.). Primary_Site_ID SITE-011 Ffotogallery is
+  the most prominent named participant. No dedicated EAST website found; organizers use
+  Instagram @__________EAST; ffotogallery.org is the most reliable web citation.
+  Language_Provision Bilingual: Ffotogallery (the main host) is a bilingual institution.
+  Event_Name_CY repeats EN: no Welsh event name confirmed from EAST or Ffotogallery.
+  https://www.ffotogallery.org/whats-on-listings/roath-gallery-weekend-2026-winter-edition ;
+  https://celfgallery.com/exhibitions/ (Spring 2026 edition dates) ;
+  https://www.ffotogallery.org/whats-on-listings?category=Roath+Gallery+Weekend
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Cardiff Science Festival**: No distinct annual Cardiff Science Festival found.
+  Techniquest (SITE-013) runs ongoing seasonal programming but no separate named
+  annual science festival was identified from official sources. Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Timing_Recurrence value "Bi-annual"** (used for EVT-031 Roath Gallery Weekend):
+  event runs twice yearly (May + November). Existing dataset has "Annual" and "Biennial"
+  (every two years) but no "Bi-annual" (twice per year). Flagged for alex to decide
+  whether to adopt this value or remap EVT-031 to "Annual (Spring and Autumn editions)".
+- **Welsh names deferred** for EVT-027, EVT-029, EVT-030, EVT-031: official Welsh event
+  names not found on organiser websites; FORMAT.md "never coin translations" rule applied;
+  EN names repeated in CY column. Future batch could add verified CY names if organizers
+  publish them.
