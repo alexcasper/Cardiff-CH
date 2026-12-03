@@ -457,3 +457,99 @@ No provenance column in data_sources.csv — all citations here.
   `4. Resources & X` sub-tier naming pattern (see `4. Resources & Orgs`
   SRC-009, `4. Resources & Archives` SRC-010). Flag for alex to decide whether
   to adopt this sub-tier label or remap SRC-017 to an existing Layer 4 value.
+# Continuation batch 07 — sources (sites, second round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-047…SITE-051). All URLs
+accessed 2026-12-03. Each row's Source_Provenance summarises the facts below.
+
+- **SITE-047 Temple of Peace and Health / Teml Heddwch ac Iechyd**
+  - Wikipedia: civic building in Cathays Park, built 1937–38 to designs by
+    Sir Percy Thomas; Grade II listed 19 May 1975 (ref 13740); Welsh name
+    "Y Deml Heddwch ac Iechyd".
+    https://en.wikipedia.org/wiki/Temple_of_Peace,_Cardiff
+  - Cymru Global (the manager): founded 1938; monthly guided tours that are
+    "free" but must be booked via Eventbrite; venue hire.
+    https://cymru.global/our-work/temple-of-peace/ ;
+    https://cymru.global/our-work/temple-of-peace/temple-tours/
+  - The organiser's Welsh pages are the Bilingual evidence and give the name
+    "Teml Heddwch ac Iechyd" ("Ymweld â Theml Heddwch ac Iechyd").
+    https://cymru.global/cy/ein-gwaith/teml-heddwch/teithiau-deml/
+  - Rename: "In 2025 … we renamed ourselves from the Welsh Centre of
+    International Affairs to Cymru Global". https://cymru.global/about/our-story/
+    The old venue domain templeofpeace.wales now redirects to cymru.global.
+  - Ownership: Cardiff University since December 2017, with WCIA/Cymru Global
+    as occupier under the founding covenant. This is from the organisation's
+    own history page:
+    https://cymru.global/cymru-global-news/cymru-global-history/temple-architecture/
+  - Scale "Independent / Grassroots": run by a charity, the same pattern as
+    Insole Court (SITE-034).
+- **SITE-048 Cathays Cemetery / Mynwent Cathays**
+  - Cardiff Bereavement Services (part of Cardiff Council): opened July 1859;
+    over 224,000 burials; Friends group formed 2006; "a varied and expanding
+    programme of events". It is one of eight cemeteries run by Cardiff
+    Council → Civic / Municipal.
+    https://www.cardiffbereavement.co.uk/cemetery/cathays-cemetery/ ;
+    https://www.cardiffbereavement.co.uk/cemeteries/
+  - Welsh-language page "Mynwent Cathays" (Bilingual):
+    https://profedigaethcaerdydd.co.uk/cemetery/mynwent-cathays/
+  - Cadw: Registered Historic Park & Garden, Grade II*, PGW(Gm)19(CDF).
+    https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=210
+  - Wikipedia gives the location as Cathays and the owner as Cardiff Council.
+    https://en.wikipedia.org/wiki/Cathays_Cemetery
+  - Access "Free Entry": public opening hours are listed and no admission
+    charge is mentioned on the council page.
+- **SITE-049 Roath Park / Parc y Rhath**
+  - Outdoor Cardiff (Cardiff Council): opened 1894; Grade I on the Cadw
+    register; Scott Memorial Lighthouse; Roath Park Conservatory; public
+    opening hours. https://www.outdoorcardiff.com/parks/roath-park/
+  - Cadw: Grade I, PGW(Gm)24(CDF), designated 1 Feb 2022.
+    https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=215
+  - Wikipedia: Welsh name "Parc y Rhath"; located in Roath; operated by
+    Cardiff Council. https://en.wikipedia.org/wiki/Roath_Park
+  - Croeso Caerdydd (Welsh): Green Heritage Site accreditation (Bilingual).
+    https://www.croesocaerdydd.com/2026/07/roath-park-receives-heritage-award-as-cardiff-retains-21-green-flags/
+- **SITE-050 St John the Baptist City Parish Church / Eglwys Sant Ioan
+  Fedyddiwr**
+  - Wikipedia: Grade I listed in 1952; c. 1180, Perpendicular Gothic; 1894
+    "Father" Henry Willis organ with a BIOS Grade I Historic Organ
+    Certificate (2013); Welsh name; infobox language "English".
+    https://en.wikipedia.org/wiki/St_John_the_Baptist_Church,_Cardiff
+  - Parish site: 12th-century church "at the heart of Cardiff City Centre";
+    "welcomes a thousand visitors each week"; "usually open between 10am and
+    3.30pm each day". https://stjohnscardiff.wales/
+  - Music: concerts are listed on third-party ticketing sites (e.g.
+    concerts50.com). These are used only as supporting evidence for the Music
+    discipline, alongside the organ certificate.
+  - Weak point: Access "Free Entry" is inferred from open drop-in hours. The
+    parish site does not state an admission policy.
+- **SITE-051 BayArt**
+  - Official site: "an artist-led gallery and studio complex located in
+    Cardiff Bay"; 54B/C Bute Street, CF10 5AF; Butetown Artist Studios opened
+    1999 and BayArt Gallery opened publicly in 2002.
+    https://www.bayart.org.uk/about ; current programme
+    https://www.bayart.org.uk/
+  - Visit Wales: 16 studios above the gallery.
+    https://www.visitwales.com/attraction/art-gallery/bay-art-gallery-528261
+  - Access "Free Entry": the official site says "Free entry" for exhibition
+    events, and a Nov 2026 listing ("Dream Systems") says "Admission free".
+    https://share.sender.net/campaigns/iYNr/cbp-newsletter-november-2026
+  - No Welsh name found → EN repeated; Language "English" (English-only site).
+
+## Dropped / not added (batch 07)
+
+- **The Moon (Womanby Street)**: closed permanently in 2024 ("handed our keys
+  back"). https://www.themooncardiff.com/
+- **Cardiff Metropolitan Cathedral** and **Cardiff Bay Barrage**: researched
+  as reserves, not needed for the five-row batch. Both are verifiable
+  (Wikipedia / cardiffcathedral.org.uk; cardiffharbour.com).
+
+## Candidate FAC terms (needs alex)
+
+- **Faith / Sacred Heritage** (Discipline / Domain): SITE-050 (like
+  SITE-033 Llandaff Cathedral) is mapped to Heritage & Archaeology;
+  Architecture; Music.
+- **Parks & Historic Landscapes** (Discipline / Domain): SITE-048 and SITE-049
+  are Cadw-registered parks and gardens, mapped to Heritage & Archaeology.
+- **Geography**: SITE-048's Allensbank Road gate is in Heath and SITE-049
+  extends into Cyncoed/Penylan; neither is a taxonomy district. The rows use
+  Cathays and Roath.
