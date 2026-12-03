@@ -1008,3 +1008,99 @@ accessed 2026-12-03.
 - **Commemoration / Memorial** (Discipline): SITE-053 mapped to Heritage &
   Archaeology; Architecture.
 - **Faith / Sacred Heritage** (re-flag from batch 07): SITE-055.
+
+---
+
+# Continuation batch 12 — sources
+
+Five new data-source entries (SRC-019..SRC-023), verified 2026-12-03.
+
+## data/seeds/data_sources.csv
+
+- **SRC-019 DataMapWales — Cadw Scheduled Ancient Monuments (SAM)** —
+  datamap.gov.wales/layers/inspire-wg:Cadw_SAM: URL confirmed live; layer title
+  "Scheduled Monuments" (Cadw / DataMapWales). Description confirmed: "In Wales
+  there are over 4000 examples of Scheduled Monuments... This is the current, live
+  version of the dataset." GeoJSON WFS endpoint confirmed from DataMapWales metadata:
+  https://datamap.gov.wales/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature&typename=inspire-wg%3ACadw_SAM&outputFormat=json
+  OGL licence confirmed: "licensed under the Open Government Licence
+  http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  Bilingual confirmed: Cadw provides bilingual GIS data; same DataMapWales platform
+  as SRC-001 (Listed Buildings). Distinct from SRC-001 (Listed Buildings), SRC-003
+  (Coflein text DB), and SRC-013 (Historic Wales Portal).
+  https://datamap.gov.wales/layers/inspire-wg:Cadw_SAM ;
+  https://datamap.gov.wales/layers/inspire-wg:Cadw_SAM/metadata_detail
+  Accessed: 2026-12-03
+
+- **SRC-020 DataMapWales — Cadw Registered Historic Parks and Gardens (RHPG)** —
+  datamap.gov.wales/layers/geonode:GWC21_Royal_Historic_Parks_and_Gardens: URL
+  confirmed live; "Cadw has undertaken a comprehensive survey of historic parks
+  and gardens in Wales... almost 400 sites on the Register. The register is
+  statutory from 2021 (Historic Environment (Wales) Act 2016)." WFS and WMS
+  endpoints confirmed ("Copy WFS endpoint link" available on layer page). OGL licence
+  confirmed. Attributes include sitename, grade, localautho, unitary enabling Cardiff
+  filtering. Cardiff entries include Bute Park and Roath Park. Distinct from SAM
+  (SRC-019), Listed Buildings (SRC-001), and Historic Wales Portal (SRC-013).
+  https://datamap.gov.wales/layers/geonode:GWC21_Royal_Historic_Parks_and_Gardens ;
+  https://datamap.gov.wales/layers/geonode:GWC21_Royal_Historic_Parks_and_Gardens/metadata_detail
+  Accessed: 2026-12-03
+
+- **SRC-021 National Lottery Heritage Fund — Open Grants Data** —
+  heritagefund.org.uk/about/insight/open-data: URL confirmed live; "we support open
+  data which is... provided in machine-readable formats (such as CSV)... available for
+  re-use (we publish under the Open Government Licence)"; "updated quarterly"; CSV
+  download confirmed: "View The National Lottery Heritage Fund projects funded with
+  an initial decision between 1 April 2013 and 30 September 2026 as CSV (9.65 MB)."
+  Also available on 360Giving GrantNav. Cardiff grants confirmed from findthatcharity.uk:
+  "Cardiff Market Restoration Project" (GBP 2,215,900 Nov 2019) and other Cardiff
+  heritage entries. Distinct from SRC-009 (Arts Council of Wales / 360Giving which
+  covers ACW specifically); NLHF covers broader heritage and community grants.
+  https://www.heritagefund.org.uk/about/insight/open-data ;
+  https://grantnav.threesixtygiving.org/datasets/ (360Giving GrantNav datasets list)
+  Accessed: 2026-12-03
+
+- **SRC-022 VIAF REST API (Welsh cultural authority records)** —
+  viaf.org: VIAF (Virtual International Authority File) is documented at
+  developer.api.oclc.org/viaf-api (OAS 3.0 schema confirmed live). AutoSuggest
+  endpoint https://viaf.org/viaf/AutoSuggest?query= is documented and widely used;
+  direct web extractor returned CRAWL_EMPTY_CONTENT (expected: JSON API, not HTML)
+  — not an error. NLW is a confirmed VIAF participant (NLW source code used in SNARC
+  integration and academic literature). Full record JSON: viaf.org/viaf/{id}/viaf.json;
+  SRU search: viaf.org/viaf/search. Data is CC0; API has OCLC terms (free tier).
+  Useful for disambiguating Welsh cultural persons/organisations against Wikidata
+  (SRC-004), SNARC (SRC-005) and NLW catalogue IDs.
+  https://viaf.org/ ;
+  https://developer.api.oclc.org/viaf-api (OAS 3.0 API schema)
+  Accessed: 2026-12-03
+
+- **SRC-023 DataMapWales — WIMD 2019 (Welsh Index of Multiple Deprivation)** —
+  datamap.gov.wales/layers/inspire-wg:wimd2019_overall: URL confirmed live; "WIMD is
+  currently made up of eight separate domains... Income 22%, Employment 22%, Health
+  15%, Education 14%, Access to Services 10%..." WFS and WMS endpoints confirmed:
+  "Copy WFS endpoint link" on layer page. GeoJSON and CSV formats confirmed from
+  metadata. OGL licence confirmed: "Open Government Licence for Public Sector
+  Information (OGL)." Layer language shown as English in GIS; Welsh labels available
+  via StatsWales API (SRC-017). Relevant to Cardiff cultural pipeline for identifying
+  deprivation-linked cultural access gaps; "Access to Services" domain directly
+  relevant. Individual domain layers at /layergroups/inspire-wg:
+  WelshIndexOfMultipleDeprivationWIMD2019. Pipeline_Layer 4. Resources & Statistics
+  reuses the sub-tier introduced at SRC-017 (already in existing rows — not new).
+  https://datamap.gov.wales/layers/inspire-wg:wimd2019_overall ;
+  https://datamap.gov.wales/catalogue/csw?request=GetRecordById&service=CSW&version=2.0.2&id=ae7d3f3a-0651-4075-9126-7ad44325ffe4&outputschema=http://gcmd.gsfc.nasa.gov/Aboutus/xml/dif/&elementsetname=full (CSW metadata confirming WFS endpoints)
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Glamorgan Archives Canfod (OAI-PMH)**: No OAI-PMH or REST API endpoint found
+  for canfod.glamarchives.gov.uk; it is an HTML search catalogue only. Canfod uses
+  ArchivesSpace-style frontend but no machine-readable endpoint was confirmed from
+  official sources. Dropped per data_sources strict endpoint rule.
+
+## Candidate FAC terms (needs alex)
+
+None. All five entries reuse established Pipeline_Layer values:
+SRC-019/020: `1. Statutory Heritage (GIS)` (pre-existing);
+SRC-021: `4. Resources & Orgs` (pre-existing);
+SRC-022: `2. Linked Open Data` (pre-existing);
+SRC-023: `4. Resources & Statistics` (pre-existing since SRC-017).
+No new vocabulary introduced.
