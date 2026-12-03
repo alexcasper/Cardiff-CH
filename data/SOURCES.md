@@ -3074,3 +3074,77 @@ established spellings. EVT-054 "Gŵyl Ifan" uses "Heritage & Archaeology" for tr
 Welsh folk dance (which is Intangible Cultural Heritage). Note for alex: if a "Intangible
 Heritage" Discipline FAC is created, EVT-054 (and EVT-034 Diwali Mela) would be
 candidates for update.
+# Continuation batch 33 — sources (data sources, sixth round)
+
+Five new data sources in `data/seeds/data_sources.csv` (SRC-038…SRC-042,
+sequential after SRC-037). All URLs accessed and queries run 2026-12-03.
+
+- **SRC-038 The National Archives Discovery API** — Endpoint (live JSON):
+  https://discovery.nationalarchives.gov.uk/API/search/records
+  Query evidence: `?sps.searchQuery=New%20Theatre%20Cardiff&sps.resultsPageSize=2`
+  → count 24. First hits are YLG/C/36/2/15 "Cardiff, New Theatre" (TNA Kew)
+  and MS 1366/B/6/381 (Birmingham Archives).
+  Terms (OGL for most Crown copyright information; 3,000 calls/day guideline;
+  register IP by email; do not cache):
+  https://www.nationalarchives.gov.uk/terms-and-conditions/discovery-for-developers-about-the-application-programming-interface-api/
+- **SRC-039 Welsh Journals Online (NLW)** — Live site (HTTP 200):
+  https://journals.library.wales/
+  Query evidence: search "Cardiff" returns Cardiff Naturalists' Society
+  Reports and Transactions volumes, Archaeologia Cambrensis (1912 Cardiff
+  meeting; "Cardiff Castle, 1775") and Welsh History Review hits.
+  https://journals.library.wales/search?query=Cardiff
+  About page: free access to 450+ journals 1735-2006; reuse terms vary by
+  publication; Crown copyright items excluded from reuse.
+  https://www.library.wales/digitisation-projects/welsh-journals-online/about-welsh-journals-online
+  Licence "Public / Institutional" (existing spelling) reflects per-title
+  terms. No machine API was found (web search plus PDF/JPG download only;
+  flagged). The Welsh-language page title is also "Welsh Journals", so no
+  Welsh name is given.
+- **SRC-040 DataMapWales — NRW LANDMAP Cultural Landscape Services** —
+  Layer page (HTTP 200) and metadata (OGL; NRW; published 17 March 2026;
+  CSV/GeoJSON/GML/GPKG downloads; WMS/WFS):
+  https://datamap.gov.wales/layers/inspire-nrw:NRW_LANDMAP_Cultural_Landscape_Services
+  https://datamap.gov.wales/layers/inspire-nrw:NRW_LANDMAP_Cultural_Landscape_Services/metadata_detail
+  Query evidence: GeoServer WFS GetFeature,
+  `CQL_FILTER=region ILIKE '%Cardiff%'` → 129 features (CRDFFCLS001
+  "Creigiau- north west", survey 05/03/2019 …).
+- **SRC-041 DataMapWales — NRW LANDMAP Historic Landscape** — Layer page
+  (HTTP 200): https://datamap.gov.wales/layers/inspire-nrw:NRW_LANDMAP_Historic_Landscape
+  Metadata (historic landscape classification polygons; OGL):
+  https://datamap.gov.wales/showmetadata/xsl/2477
+  Query evidence: WFS, `region ILIKE '%Cardiff%'` → 63 features
+  (CRDFFHL001 St Fagans and River Ely Corridor; CRDFFHL003 River Taff
+  Corridor).
+- **SRC-042 Dictionary of Welsh Biography / Y Bywgraffiadur Cymreig** —
+  English site (static; 5,000+ biographies; new articles via CAWCS):
+  https://biography.wales/search?query=Cardiff&lang[]=en
+  Welsh site title "Y Bywgraffiadur Cymreig" (HTTP 200):
+  https://bywgraffiadur.cymru/
+  Sample article with In Copyright rights statement:
+  https://biography.wales/article/s2-NOVE-IVO-1893
+  Query evidence: Wikidata SPARQL `?p wdt:P1648 ?dwb ; wdt:P19 wd:Q10690`
+  → 39 Cardiff-born people with DWB IDs. https://query.wikidata.org/
+  Machine access is via the Wikidata crosswalk (SRC-004); the site itself
+  has no API (flagged).
+
+## Dropped / not added (batch 33)
+
+- **Theatricalia** — the database has no API or raw download (DataHub
+  record), the host failed to connect from curl, and web_extract returned
+  an anti-scraper decoy page instead of content. Dropped.
+- **Archives Hub (Jisc)** — live (162 collections for "Cardiff theatre"
+  via web_extract), but curl got HTTP 403 and no clear data licence or open
+  API terms were found (licences are set per contributor). Dropped pending a
+  licence check.
+- **Library Hub Discover** — behind a Cloudflare challenge, so the endpoint
+  could not be verified. Dropped.
+- **DataMapWales Conservation Areas (Wales)** (`geonode:conservation_areas_wales`)
+  — live, but overlaps SRC-002 for Cardiff. Not added.
+
+## Candidate FAC terms (needs alex)
+
+- **Pipeline_Layer**: SRC-040 and SRC-041 (LANDMAP) are not statutory
+  designations but sit in "1. Statutory Heritage (GIS)" as the nearest GIS
+  layer. Re-flags the "Geospatial Base Layers" suggestion from batch 21.
+- **Biographical / People Authority** source type: SRC-042 (with SRC-022
+  VIAF and SRC-037 ISNI).
