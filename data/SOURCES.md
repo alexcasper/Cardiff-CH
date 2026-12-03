@@ -908,3 +908,103 @@ None — all 5 candidates verified against official pages before commit.
   Welsh research guide uses "Butetown" in the Welsh text ("Casgliad Canolfan Hanes a
   Chelfyddydau Butetown") while SITE-038 and ORG-008 use "Tre-biwt". Both forms are
   attested; this is a naming-convention decision for alex, not a vocab-column issue.
+# Continuation batch 11 — sources (sites, third round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-052…SITE-056). All URLs
+accessed 2026-12-03.
+
+- **SITE-052 The Golden Cross** — Cadw listing 13647: Grade II, designated
+  19/05/1975, "Public house; circa 1903", tiled bar and pictorial panels of
+  Cardiff Castle and Town Hall by Craven Dunnill; address given as 282 Bute
+  Street "at junction with Customhouse Street, on corner with Hayes Bridge
+  Road". https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13647
+  Cadw (LGBTQ+ history): "Cardiff's oldest surviving gay bar and still one
+  of the most popular LGBTQ+ social spots in the city".
+  https://cadw.gov.wales/gay-cardiff-1970s ;
+  https://cadw.gov.wales/about-us/news/seven-listed-buildings-links-to-wales-proud-lgbtq-history
+  Wikipedia: pub on site since 1849, renamed 1863; rebuilt 1903 for Brains;
+  regular drag acts and entertainment (→ Performing Arts).
+  https://en.wikipedia.org/wiki/Golden_Cross,_Cardiff
+  BBC: 1978–79 demolition threat, restored and reopened 1986.
+  https://www.bbc.co.uk/news/uk-wales-62674718
+  No official venue website found; Wikipedia used as URL. No Welsh name →
+  EN repeated; Commercial (trading pub); Free Entry (no admission to pub;
+  ticketed shows not verified). Address conflict: Cadw 282 Bute Street vs
+  Wikipedia 283 Hayes Bridge Road — same corner site.
+- **SITE-053 Welsh National War Memorial / Cofeb Ryfel Genedlaethol Cymru** —
+  Cadw listing 13742: Grade II*, designated 25/01/1966, "In centre of
+  Alexandra Gardens", "major national monument by a leading architect".
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13742
+  Wikipedia: Welsh name; unveiled 12 June 1928; Sir Ninian Comper; Welsh
+  inscription on outer frieze. https://en.wikipedia.org/wiki/Welsh_National_War_Memorial
+  Cadw register Cathays Park PGW(Gm)26(CDF) Grade II includes Alexandra
+  Gardens with the memorial at its centre.
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=216
+  Cardiff Council newsroom (30/10/26): National Service of Remembrance for
+  Wales held at the memorial, jointly organised by Cardiff Council and Welsh
+  Government with the Royal British Legion; choirs and bands; public welcome.
+  https://www.cardiffnewsroom.co.uk/releases/c25/38073.html
+  Civic / Municipal (council park; council-organised ceremony), Bilingual
+  (bilingual monument inscription + council bilingual service), Free Entry
+  (public gardens).
+- **SITE-054 Canton Library / Llyfrgell Treganna** — Cardiff Hubs (Cardiff
+  Council): Library Street, Canton CF5 1QD; full library service; Welsh
+  language publications; community activities; opening hours.
+  https://cardiffhubs.co.uk/hub/canton-library/
+  Cadw listing 25856: Grade II, 08/11/2001; built 1906 by the Carnegie
+  Trust, designed by R M Bruce Vaughan.
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=25856
+  Welsh name: https://en.wikipedia.org/wiki/Libraries_in_Cardiff
+  Discipline Literature (public library; matches SITE-014 Central Library
+  pattern) + Architecture (listed Carnegie building).
+- **SITE-055 Cardiff Metropolitan Cathedral of St David / Eglwys Gadeiriol
+  Fetropolitan Dewi Sant** — Official: seat of the RC Archbishop of
+  Cardiff-Menevia "in the heart of Cardiff City Centre"; "home to the
+  Metropolitan Cathedral Choir, who sing at liturgies and perform concerts".
+  https://www.cardiffcathedral.org.uk/
+  Wikipedia: Welsh name; Charles Street.
+  https://en.wikipedia.org/wiki/Cardiff_Metropolitan_Cathedral
+  Coflein 9311 (citing Cadw): built 1884–87 by Pugin and Pugin; cathedral
+  status 1920; gutted by incendiary bomb 1941. https://coflein.gov.uk/en/site/9311/
+  Cadw ref 13671 Grade II (19/05/1975) with reason "rare example of
+  large-scale Roman Catholic church by important C19 Catholic architect" —
+  via Taking Stock (Catholic Churches of England & Wales) reproducing the
+  list entry: https://taking-stock.org.uk/building/cardiff-metropolitan-cathedral-church-of-st-david/
+  Date conflict: Wikipedia infobox gives 1839–42 (the earlier church) and
+  1950s rebuild; Coflein/Cadw give 1884–87 — dates omitted from
+  Source_Provenance except the 1941/1950s events common to both.
+  Language English (no Welsh provision evidenced on the site);
+  Independent / Grassroots + Free Entry follow SITE-033 / SITE-050 pattern
+  (open church, no admission charge stated — inferred, flagged).
+- **SITE-056 Old Bishop's Palace, Llandaff / Palas yr Esgob, Llandaf** —
+  Outdoor Cardiff (Cardiff Council): Grade I listed building and scheduled
+  ancient monument; 13th-century fortified residence; transferred 1971,
+  opened as public garden 1972; 2025–26 conservation works funded by Cardiff
+  Council and a Cadw grant. https://www.outdoorcardiff.com/parks/old-bishops-palace/
+  Cadw listing 13718 (Grade I) and scheduled monument GM073.
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13718 ;
+  https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=&id=225
+  Welsh name + Welsh visitor page (Bilingual): Croeso Caerdydd "Palas yr
+  Esgob" https://www.croesocaerdydd.com/highlights/palas-esgob/ ;
+  Llandaf neighbourhood page https://www.croesocaerdydd.com/darganfod/cymdogaethau/llandaf/
+  District "Llandaff" reuses the existing value from SITE-033/SITE-034 (not
+  a taxonomy label — flagged below). Free Entry: public park; gates locked
+  outside opening hours.
+
+## Dropped / not added (batch 11)
+
+- **Cardiff Bay Barrage** — verifiable reserve but more infrastructure than
+  cultural venue; not needed.
+- **King's Cross / Blue Anchor (1970s gay bars, Cadw)** — no longer
+  operating as those venues (King's Cross closed 2011; Blue Anchor now a
+  cocktail bar/restaurant). Not added as current venues.
+
+## Candidate FAC terms (needs alex)
+
+- **Geography: Llandaff** (and Caerau & Ely) — used as District values by
+  SITE-033/034/035 and now SITE-056 but absent from taxonomy_facets.csv.
+- **LGBTQ+ Heritage** (Discipline or thematic facet): SITE-052 (cf. EVT-001,
+  EVT-021, ORG-023).
+- **Commemoration / Memorial** (Discipline): SITE-053 mapped to Heritage &
+  Archaeology; Architecture.
+- **Faith / Sacred Heritage** (re-flag from batch 07): SITE-055.
