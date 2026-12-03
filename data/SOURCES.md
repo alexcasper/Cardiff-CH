@@ -2952,3 +2952,125 @@ sequential after RES-036). All URLs accessed 2026-12-03.
 - **LGBTQ+ Heritage** (Discipline/theme): RES-039 is mapped to Heritage &
   Archaeology; Intangible Heritage.
 - **Sports Club / Supporters' Trust** (custodian type): RES-040.
+
+---
+
+# Continuation batch 32 — sources
+
+Five new event entries (EVT-050..EVT-054).
+
+## data/seeds/events_festivals.csv
+
+- **EVT-050 Experimentica** — chapter.cymru/news/experimentica-2026 confirmed: "Wales'
+  only festival dedicated to live art returns for its 25th anniversary edition this October.
+  Cardiff's only festival dedicated to live art returns for its 25th edition, bringing artists
+  from across Wales and the UK together to take over Chapter from 22 to 24 October." Annual:
+  "On a cold weekend in October 2001, Chapter presented a 'hot mix' of experimental live art
+  under the name Experimentica and for the past 25 years, it's been a wellspring of strange
+  and wonderful delights." creativecardiff.org.uk also confirms: "Cardiff's only festival
+  dedicated to live art returns for its 25th edition" (22/10/2026 at Chapter). Tickets
+  confirmed £5–£18 (chapter.cymru/whats-on/experimentica-26-tactilebosch-the-thursday-show);
+  Welcome dinner free. Language_Provision Bilingual: chapter.cymru operates bilingually.
+  Discipline "Performing Arts; Visual Arts": live art = performing arts; installations and
+  spatial works = visual arts.
+  https://www.chapter.cymru/news/experimentica-2026 ;
+  https://www.creativecardiff.org.uk/experimentica-2026
+  Accessed: 2026-12-03
+
+- **EVT-051 Llandaff Cathedral Winter Fair (Ffair Aeaf Cadeirlan Llandaf)** —
+  llandaff-festival.com/winterfair confirmed: "Wednesday 25th November 4pm-8pm —
+  Llandaff Cathedral — Free Entry. Start the festive season at Llandaff Cathedral's
+  Winter Craft Fair! With free entry, everyone is welcome to step inside the Cathedral
+  on a crisp November evening to explore over 30 stalls of locally handmade crafts."
+  Bilingual title confirmed: "Winter Fair | Ffair aeaf" (official event heading on
+  llandaff-festival.com/winterfair). Name_CY "Ffair Aeaf Cadeirlan Llandaf" uses the
+  confirmed Welsh equivalent. Annual track record: llandaffcathedral.org.uk annual report
+  (2025) mentions the Winter Fair; llandaffcathedral.org.uk/app/uploads/2025/11/30-November-
+  Notices.pdf confirms "our Winter Fair on Tuesday... spotted us live on ITV Wales just
+  before 6.30pm!" — ITV Wales live coverage confirms significant public annual event.
+  visitcardiff.com also lists: "Winter Fair, 25 Nov 2026, Llandaff Cathedral, Cathedral
+  Close, Llandaff, Cardiff CF5 2LA." Discipline "Visual Arts; Heritage & Archaeology":
+  handmade crafts (visual arts) + historic cathedral venue (heritage). Note: distinct from
+  EVT-030 Llandaf Festival (summer, June–July); this is the winter edition at SITE-033.
+  https://www.llandaff-festival.com/winterfair ;
+  https://www.visitcardiff.com/events/winter-fair/
+  Accessed: 2026-12-03
+
+- **EVT-052 Chapter Queer Short Film Prize** — chapter.cymru/news/chapter-queer-film-
+  prize-2026 confirmed: "Entries for the Chapter Queer Short Film Prize 2026 are now open!
+  This June, we celebrate the best LGBTQIA+ films shorts made in Wales. Shortlisted films
+  will be shown at this special Chapter MovieMaker screening on Thursday 11 June."
+  Annual track record confirmed with two consecutive editions: 2025 screening "Tuesday 3rd
+  June 2025" (chaptermoviemaker.blogspot.com, 2025) and 2026 screening "Thursday 11th June
+  2026" (chaptermoviemaker.blogspot.com, 2026). Winners both years documented. Chapter is
+  "a nominating partner of the Iris Prize Best British Short" — the prize feeds EVT-001
+  (Iris Prize LGBTQ+ Film Festival) but is a distinct June event focused on Wales-only
+  films (not EVT-001's October international festival). Winning film shown on Channel 4
+  and Film4. Access Free Entry confirmed: "Tickets to the screening will be free and we
+  recommend booking in advance." Language_Provision English: event communication primarily
+  English-language (chapter.cymru news in English). Distinct from EVT-001 (Iris Prize).
+  https://www.chapter.cymru/news/chapter-queer-film-prize-2026 ;
+  https://chaptermoviemaker.blogspot.com/
+  Accessed: 2026-12-03
+
+- **EVT-053 WNO Orchestra: A New Year's Celebration** — rwcmd.ac.uk/events/wno-orchestra-
+  a-new-years-celebration confirmed as past event (Cardiff leg): "Fri 16 Jan 2.30pm &
+  7.30pm, Venue: Dora Stoutzker Hall." 2027 edition also confirmed at same venue:
+  rwcmd.ac.uk/events/a-new-years-celebration-with-wno-orchestra: "Fri 15 Jan, 2.30pm and
+  7.30pm, Venue: Dora Stoutzker Hall, Tickets: £5-£22." Annual confirmed: wno.org.uk/press
+  (2 July 2025): "In what has become an annual tradition, WNO Orchestra will ring in the
+  New Year with their popular tour of Viennese music which will tour to venues in Wales and
+  the Southwest of England. The concert tour will... Cardiff at RWCMD's Dora Stoutzker Hall
+  for two performances on Friday 16 January [2026]." Primary_Site_ID SITE-070 (Dora
+  Stoutzker Hall within RWCMD). Language_Provision Bilingual: WNO operates under Welsh
+  Language Standards; RWCMD bilingual institution. Timing: "Annual (January; 16 Jan 2026)"
+  — 2027 Cardiff leg on 15 Jan 2027 confirms annual January recurrence.
+  https://www.rwcmd.ac.uk/events/wno-orchestra-a-new-years-celebration ;
+  https://wno.org.uk/press/welsh-national-opera-announce-annual-orchestra-concert-season-alongside-new-associate-artists/
+  Accessed: 2026-12-03
+
+- **EVT-054 Gŵyl Ifan (Welsh Folk Dancing Festival, St Fagans)** — museum.wales/
+  stfagans/whatson/11876/Gyl-Ifan/ confirmed: "Gŵyl Ifan is a festival that celebrates
+  traditional folk dancing, primarily from Wales, but also other European countries. The
+  festival is celebrating its 50th year this year. Each year, dancers and musicians from
+  across Wales come together to entertain the public with traditional rituals, colourful
+  costumes and lively music." Date: 27 June 2026, 10.30am-12pm at St Fagans National
+  Museum of History (SITE-002). 50th anniversary 2026 → started 1976; track record
+  unambiguously confirmed. Organised by Cwmni Dawns Werin Caerdydd (Cardiff Folk Dance
+  Company; cdwc.org). "Raise the 'pawl haf' (summer pole) and perform their 'dawnsio
+  gwerin'" — intangible Welsh heritage tradition. Free Entry: St Fagans has free admission.
+  Language_Provision Bilingual: museum.wales is bilingual; Welsh folk tradition event;
+  Cwmni Dawns Werin Caerdydd is a Welsh-medium dance company. Event_Name_CY = "Gŵyl Ifan"
+  (Welsh: festival of [St] John; Ifan = Welsh form of John; confirmed from museum.wales).
+  https://museum.wales/stfagans/whatson/11876/Gyl-Ifan/
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Festival of Voice (WMC)**: WMC rebranded Festival of Voice to "Llais" (Welsh for voice);
+  Llais Festival is already EVT-005. DROP: same event.
+- **WOW Wales One World Film Festival**: wowfilmfestival.com 2026 programme confirms venues
+  as "Pontio, Bangor; Aberystwyth Arts Centre; Taliesin Arts Centre, Swansea; Theatr Gwaun,
+  Fishguard" — NO Cardiff venues in 2026. DROP: not Cardiff-based.
+- **Cardiff Design Festival**: Wikipedia confirms annual but offyougo.uk: "2026: date not
+  announced" (checked 2026-11-10). DROP: no current-year primary source.
+- **Penwythnos Cymraeg Caerdydd**: no specific standalone named annual "Welsh language
+  weekend" event in Cardiff distinct from existing entries found; Menter Caerdydd runs
+  St David's Day programme activities (linked to EVT-029). DROP: not found as distinct event.
+- **Cardiff Bay Dragon Boat Festival**: greatbritain.com confirms the annual Cardiff Dragon
+  Boat Festival is at Cosmeston Country Park — which is in Penarth (Vale of Glamorgan), NOT
+  Cardiff. DROP: venue outside Cardiff.
+- **National Museum Cardiff Lates**: Museum Lates at National Museum Cardiff in 2026 are
+  tied to the specific "Helios" exhibition (Jul-Aug 2026); no standing annually-named Museum
+  Lates festival series confirmed. DROP: exhibition-specific, not a standing annual festival.
+- **WNO outdoor Cardiff Bay concert**: no named annual WNO outdoor Cardiff Bay concert found;
+  WNO touring productions perform at the Donald Gordon Theatre (SITE-072) as seasonal
+  programme, not a distinct named festival. DROP.
+
+## Candidate FAC terms (needs alex)
+
+None new — all Discipline, Scale_Governance, Language_Provision and Access values reuse
+established spellings. EVT-054 "Gŵyl Ifan" uses "Heritage & Archaeology" for traditional
+Welsh folk dance (which is Intangible Cultural Heritage). Note for alex: if a "Intangible
+Heritage" Discipline FAC is created, EVT-054 (and EVT-034 Diwali Mela) would be
+candidates for update.
