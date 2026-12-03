@@ -1104,3 +1104,95 @@ SRC-021: `4. Resources & Orgs` (pre-existing);
 SRC-022: `2. Linked Open Data` (pre-existing);
 SRC-023: `4. Resources & Statistics` (pre-existing since SRC-017).
 No new vocabulary introduced.
+# Continuation batch 13 — sources (events, third round)
+
+Five new recurring events in `data/seeds/events_festivals.csv`
+(EVT-032…EVT-036). All URLs accessed 2026-12-03. Timing_Recurrence uses EN
+dashes per FORMAT.md.
+
+- **EVT-032 National Service of Remembrance for Wales / Gwasanaeth Coffa
+  Cenedlaethol Cymru** — Cardiff Council newsroom (30/10/26): Sunday 8
+  November 2026 at the Welsh National War Memorial, Alexandra Gardens,
+  Cathays Park; "jointly organised by Cardiff Council and the Welsh
+  Government, in partnership with The Royal British Legion"; Canton Salvation
+  Army Band, Cardiff Arms Park Choir, Cardiff Military Wives Choir; public
+  welcome to lay wreaths. https://www.cardiffnewsroom.co.uk/releases/c25/38073.html
+  Welsh release (Welsh name, Bilingual):
+  https://prnewslink.net/releases/e1966/38074.html (council Welsh newsroom feed
+  https://www.newyddioncaerdydd.co.uk/rss_welsh.xml)
+  Recurrence: 2024 edition (10 Nov 2024) on Visit Cardiff
+  https://www.visitcardiff.com/2024/11/national-service-remembrance/
+  Held 8 Nov 2026 (BBC Cymru Fyw): https://www.bbc.com/cymrufyw/erthyglau/cqkg5xgjn0kro
+  Site SITE-053 (batch 11).
+- **EVT-033 Watch Africa Film Festival** — Official site: "11–13 September
+  2026 · Chapter Arts Centre, Cardiff"; "Wales's annual celebration of
+  African cinema and storytelling"; "Since 2013, in Cardiff"; tickets via
+  Eventbrite. https://www.watch-africa.co.uk/ ;
+  https://www.watch-africa.co.uk/about/ ;
+  https://www.watch-africa.co.uk/programme/ ("All festival screenings,
+  workshops and events take place at Chapter Arts Centre")
+  Film Hub Wales (2 Sep 2026): "over 10 years of delivery" (Africine Cardiff
+  project). https://filmhubwales.org/national-lottery-funding-to-reach-communities-wales-wide-through-cinema-in-2026/
+  Conflict: an older page on the same site (/film-festival-2026/) gives
+  11–13 June 2026 with Cardiff University venues; homepage, about and
+  programme pages all give September at Chapter — used. Language English
+  (English-only site); no Welsh name → EN repeated.
+- **EVT-034 Diwali Mela at St Fagans / Diwali Mela** — Museum Wales: 14
+  November 2026, partnership with the Hindu Cultural Association Wales India
+  Centre; music, dance, food market, crafts; "Entry is FREE and open to
+  everyone!" https://museum.wales/stfagans/whatson/13074/Diwali-Mela/
+  Welsh page (Bilingual; Welsh title "Diwali Mela", "Pris Am Ddim"):
+  https://amgueddfa.cymru/sainffagan/digwyddiadau/13074/Diwali-Mela/
+  Track record: 2025 "Diwali Mela 20th Celebration" — "20 years of Diwali
+  celebrations in partnership with the Hindu Cultural Association Wales"
+  (11 Oct 2025) https://museum.wales/stfagans/whatson/12648/Diwali-Mela-2025-20th-Celebration/ ;
+  2024 edition (19 Oct 2024) https://museum.wales/stfagans/whatson/12413/Diwali-Mela/
+  Timing month varies with the lunar calendar (Oct 2024/2025, Nov 2026) →
+  "October–November". Discipline Music; Performing Arts = nearest terms
+  (festival/faith celebration has no taxonomy term — see below).
+- **EVT-035 Black History Wales Music Festival** — Black History Wales (Race
+  Council Cymru, ORG-009, organiser): Friday 13 November 2026, Y Plas,
+  Cardiff Students' Union; live music, Afro food, community.
+  https://blackhistorywales.org.uk/events/black-history-music-festival-x-afrowales/
+  Organiser's Eventbrite (Race Council Cymru): "returns to Cardiff"; family
+  programme 6–9pm. https://www.eventbrite.co.uk/e/black-history-wales-music-festival-2026-tickets-2002917858231
+  Access "Ticketed / Mixed": "Free with code / £11.25" per Sound and Music
+  listing https://soundandmusic.org/events/events/black-history-wales-music-festival-x-afrowales/
+  (secondary; page timed out on full fetch, snippet only — flagged).
+  Earlier edition: Black History Month listing for Sat 4 October at Y Plas
+  https://www.blackhistorymonth.org.uk/article/listings/region/cardiff/black-history-wales-music-festival/
+  (year not stated on page — supports recurrence only loosely; flagged).
+  Language English; no Welsh name found.
+- **EVT-036 Cardiff Christmas Festival (Spiegeltent)** — Official: "returns
+  to the iconic Spiegeltent this December"; "Now in its fifth year";
+  December 2026 programme (shows from 26 Nov); address Spiegeltent, Sophia
+  Gardens, Pontcanna, CF11 9FH; ticketed, reserved seating.
+  https://cardiffchristmasfestival.co.uk/
+  Bute Park listing: 26 Nov – 24 Dec 2026, Sophia Gardens.
+  https://bute-park.com/major_event/cardiff-christmas-festival-in-the-speigeltent/
+  Distinct from EVT-008 (Christmas Market & Winter Wonderland). Sophia
+  Gardens is not in the sites table → Primary_Site_ID empty. Scale
+  Commercial (ticketed private promoter); Language English.
+
+## Dropped / not added (batch 13)
+
+- **Grangetown Festival** (Grangetown Community Action, since 1978) — only
+  Wikipedia and a local site with "details tbc"; no current-year primary
+  source. Dropped.
+- **Eisteddfod Grangetown** — first edition 7 June 2026 (Newyddion S4C;
+  Cardiff University); no track record yet. Not added.
+- **Cardiff Bay Family Fun Park** — commercial funfair (Sayers Events);
+  not a cultural programme. Not added.
+- **Cardiff Dance Festival** — official site shows CDF19 as latest edition;
+  stale. Dropped.
+- **IVSA Film Festival 2026 (USW ATRiuM)** — touring international
+  conference festival, not a recurring Cardiff event. Not added.
+- **Cardiff's Winter Wonderland** — already covered by EVT-008.
+
+## Candidate FAC terms (needs alex)
+
+- **Faith & Cultural Celebrations** (Discipline): EVT-034 (Diwali) mapped
+  to Music; Performing Arts.
+- **Commemoration / Memorial** (re-flag from batch 11): EVT-032.
+- **Black & Diaspora Heritage** (thematic facet): EVT-033, EVT-035 (cf.
+  EVT-023 Butetown Carnival, ORG-025).
