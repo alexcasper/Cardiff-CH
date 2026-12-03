@@ -2557,3 +2557,123 @@ renumbered from EVT-047…EVT-051 to keep IDs sequential after EVT-044. All URLs
 - **Student / Graduate Showcase** (event type): EVT-049.
 - **University / HE-linked** (Scale_Governance): EVT-049 and EVT-045 are
   currently forced into Independent / Grassroots and Commercial.
+
+---
+
+# Continuation batch 28 — sources
+
+Five new data source entries (SRC-034..SRC-038). SRC-033 intentionally unused per
+prior batch instructions; this batch starts at SRC-034 as directed.
+
+## data/seeds/data_sources.csv
+
+- **SRC-034 MusicBrainz API (Cardiff artists, venues and events)** —
+  musicbrainz.org/ws/2/ confirmed live (bytetools.bytevancer.com: "Endpoint tested and
+  returned HTTP 200 on 20 Aug 2026"; direct probe on 2026-12-03 also returns HTTP 200).
+  Cardiff-specific evidence: /ws/2/place/?query=area:Cardiff returns 66 total places
+  including Cardiff Arms Park, Principality Stadium, Stir Studios; /ws/2/artist/?query=area:Cardiff
+  returns 478 total artists including Los Campesinos!, Gruff Rhys, Boy Azooga. API root is
+  https://musicbrainz.org/ws/2/ with entities: area, artist, event, genre, place,
+  recording, release, release-group, work. No key required; User-Agent header mandatory per
+  rate-limit policy. Licence: CC0 (core data) / CC BY-NC-SA (supplemental user annotations
+  such as ratings and tags); confirmed at musicbrainz.org/doc/MusicBrainz_API and
+  apis.io/providers/musicbrainz/. Bilingual_Support: community members add Welsh aliases
+  (e.g. 'Stiwdio Maida Fale' for Maid A Vale Studio); no dedicated @cy field.
+  https://musicbrainz.org/doc/MusicBrainz_API ;
+  https://bytetools.bytevancer.com/public-apis/music/musicbrainz-api
+  Accessed: 2026-12-03
+
+- **SRC-035 OpenPlaques Cardiff (Heritage Commemorative Plaques GeoJSON/JSON)** —
+  openplaques.org/data confirmed: "Available as Open Data in .geojson, .json, and .csv
+  format." (openplaques.org/data). Cardiff area endpoint probed:
+  /places/gb/areas/cardiff/plaques.json → HTTP 200, 54 Cardiff plaque records (accessed
+  2026-12-03); GeoJSON variant /plaques.geojson?area_slug=cardiff&country_slug=gb → HTTP 200,
+  20 georeferenced features. Register.app data confirms Cardiff plaques with bilingual
+  Welsh & English inscriptions (e.g. Queens Arcade plaque, language alpha2 'we'). Licence
+  CC0 (effectively): "We love it when you acknowledge Open Plaques and link back to us —
+  but you are under no obligation to do so" (openplaques.org/pages/data). Dataset covers
+  cultural heritage and civic commemorative plaques across Cardiff including artists,
+  musicians, writers, and historical figures.
+  https://openplaques.org/data ;
+  https://openplaques.org/places/gb/areas/cardiff/plaques.json ;
+  https://openplaques.org/pages/data
+  Accessed: 2026-12-03
+
+- **SRC-036 Senedd Record of Proceedings XML Export (Cofnod y Trafodion)** —
+  cofnod.senedd.cymru/XMLExport confirmed live with Nov 2026 session index (accessed
+  2026-12-03); shows "Dwyieithog" (bilingual) transcripts for all plenary and committee
+  sessions including "Pwyllgor Diwylliant, Cyfathrebu, y Gymraeg a Chwaraeon" (Committee
+  on Culture, Communication, Welsh Language and Sport) on 09/11/2026 13:30 and earlier
+  dates. Per-session XML download confirmed at:
+  /XMLExport/Download?meetingID=XXXXX&xmlDownloadType=BilingualTranscript (direct download
+  of bilingual XML verified via sample call). OpenSenedd.com data inventory (opensenedd.com/cy/about)
+  confirms: "Allforio XML Cofnod y Trafodion — Trwydded Llywodraeth Agored v3.0" = "XML
+  Export of Record of Proceedings — Open Government Licence v3.0." Alternative English
+  mirror: record.senedd.wales/XMLExport. Bilingual: "mae'n gofnod dwyieithog" (bilingual
+  record). Directly relevant to Cardiff cultural governance; debates on arts funding,
+  Welsh language in cultural institutions, and heritage policy are part of this dataset.
+  https://cofnod.senedd.cymru/XMLExport ;
+  https://opensenedd.com/cy/about
+  Accessed: 2026-12-03
+
+- **SRC-037 UKRI Gateway to Research (Cardiff arts and humanities research grants)** —
+  gtr.ukri.org/gtr/api/ confirmed live; GET /gtr/api/organisations?q=cardiff returns HTTP 200,
+  61,567 bytes, with 9,421+ total organisations; first 20 include Cardiff University ×2,
+  Cardiff Metropolitan University, Royal Welsh College of Music and Drama, and other Welsh
+  cultural institutions (accessed 2026-12-03). REST API v7 with JSON (Accept:
+  application/vnd.rcuk.gtr.json-v7) or JSON (plain Accept: application/json). Endpoints:
+  /gtr/api/projects, /gtr/api/organisations, /gtr/api/persons, /gtr/api/outcomes.
+  Filterable by subject area, funder (AHRC for arts/humanities), lead organisation (Cardiff
+  institutions). Data published under Open Government Licence; confirmed from UKRI's data
+  sharing policy. GitHub/api-evangelist/cardiff profile also documents the API structure.
+  AHRC grants to Cardiff University (Welsh history, language, heritage research), RWCMD,
+  Literature Wales, and other Welsh cultural institutions are retrievable from this endpoint.
+  https://gtr.ukri.org/gtr/api/ ;
+  https://github.com/api-evangelist/cardiff
+  Accessed: 2026-12-03
+
+- **SRC-038 ISNI OCLC SRU (International Standard Name Identifier for Welsh cultural creators)** —
+  isni.oclc.org/sru/DB=1.2 confirmed live; query bath.name = "Shirley Bassey" (Cardiff-born
+  singer) returned HTTP 200 with 677-byte MARC21plus XML response containing the Shirley
+  Bassey ISNI record (accessed 2026-12-03). ISNI (International Standard Name Identifier,
+  ISO 27729) assigns 16-digit unique identifiers to natural persons and organisations
+  involved in creative activities. ISNI linked data page (isni.org/page/linked-data/)
+  confirms SRU API and RDF/XML / JSON-LD downloads. Welsh cultural practitioners (musicians,
+  authors, visual artists) are registered via National Library of Wales (NLW) and British
+  Library (BL) contributions to the ISNI corpus. ISNI resolution: https://isni.org/isni/{ISNI}.
+  Complements VIAF SRC-022 (entity clustering) with ISNI (unique identifier assignment).
+  Licence: CC0 (core metadata) / OCLC API Terms per OCLC WorldCat infrastructure; same
+  pattern as SRC-022.
+  https://isni.oclc.org/sru/DB=1.2 ;
+  https://isni.org/page/linked-data/
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Cardiff University ORCA OAI-PMH** (orca.cardiff.ac.uk/cgi/oai2): apis.io lists the
+  endpoint but api-evangelist/cardiff profile confirms "HTTP 403" for automated access and
+  notes "ORCA OAI-PMH could not be verified via automated probe." Per skill rules "the URL
+  must be live and match the dataset" — a 403 response does not qualify. DROP: access
+  blocked for automated harvesting.
+- **Nomis API** (nomisweb.co.uk/api/v01/): searched for "creative*" datasets with Cardiff
+  geography code 1816133693 — returned 0 matching datasets (568-byte SDMX response with
+  empty keyFamilies). NM_189_1 (BRES) returned 24,324 bytes in non-JSON format (parse
+  failed). No Cardiff-specific creative industries dataset confirmed. DROP: unverifiable
+  Cardiff cultural dataset.
+- **BFI Film Statistics** (gov.uk/government/statistics): film production, certification
+  and box office data published by BFI as official statistics. No Cardiff/Wales-specific
+  persistent REST endpoint; data released as static Excel/CSV publications on gov.uk with
+  regional breakdowns. DROP: UK-wide static publication releases, not a persistent
+  machine-readable Cardiff-specific endpoint.
+- **ISNI SRU direct** (isni.org/sru): isni.org itself does not appear to operate a public
+  SRU endpoint separate from the OCLC-hosted version; resolution is via
+  https://isni.org/isni/{ISNI}. The OCLC-hosted SRU (SRC-038) is the verified live API.
+
+## Candidate FAC terms (needs alex)
+
+- SRC-034 MusicBrainz: "2. Linked Open Data" Pipeline_Layer is an established value.
+  Music-specific LOD source (artists, venues, events) could warrant a sub-tier like
+  "2. Linked Open Data & Music" in future, but no new FAC value needed for this row.
+- SRC-034 Licence: "CC0 / CC BY-NC-SA (supplemental user annotations)" — new licence
+  pattern (closest precedent: SRC-029 "CC0 / CC BY-SA (Medium-resolution images)").
+  Flag for alex: should this be normalised as a standard Licence FAC value?
