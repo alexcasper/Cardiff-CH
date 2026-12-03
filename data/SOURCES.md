@@ -2147,3 +2147,116 @@ accessed 2026-12-03.
 - **Comedy** (Discipline): SITE-064 mapped to Performing Arts; Music.
 - **Faith / Sacred Heritage** (re-flag): SITE-063.
 - **Parks & Historic Landscapes** (re-flag): SITE-065, SITE-066.
+
+---
+
+# Continuation batch 24 — sources
+
+Five new organisation entries (ORG-038..ORG-042).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-038 Clwb Ifor Bach** — clwb.net confirmed live; "Clwb Ifor Bach is an independent
+  live music venue in Cardiff... In 2019 we took the natural step to becoming a Registered
+  Charity" (clwb.net/about-us/). Charity Commission reg. 1186136 (CIO registration
+  4 November 2019; address 11 Womanby Street Cardiff CF10 1BR). Language_Provision
+  Bilingual: (a) venue "founded forty years ago as a member's club for Welsh language
+  speakers in Cardiff" and "commitment to supporting the growth of the Welsh language
+  continues across our work" (clwb.net/about-us/); (b) partners include National Eisteddfod
+  and Welsh Government ("formed incredible partnerships with Cardiff Council, Welsh
+  Government" ibid.); Welsh Government relationship → Welsh Language Standards apply
+  (noted per skill convention). Runs Sŵn Festival (confirmed: "In 2018 we took over
+  responsibility for Sŵn Festival; a multi venue music festival held annually in Cardiff
+  since 2007" ibid.). Org_Type "Grassroots Music Venue Charity" is new — flagged below.
+  https://clwb.net/about-us/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5134061/full-print
+  Accessed: 2026-12-03
+
+- **ORG-039 Cardiff Naturalists' Society (Cymdeithas Naturiaethwyr Caerdydd)** —
+  cardiffnaturalists.org.uk confirmed live; Charity Commission reg. 1092496. Welsh name
+  "Cymdeithas Naturiaethwyr Caerdydd" confirmed on homepage as bilingual subtitle
+  ("Cardiff Naturalists' Society / Cymdeithas Naturiaethwyr Caerdydd") with bilingual
+  welcome text "Croeso i'r Gwefan Cymdeithas Naturiaethwyr Caerdydd" (cardiffnaturalists.org.uk).
+  Founded 1867 (150th anniversary 2017; ibid. history page). Holds RES-028 "Cardiff
+  Naturalists' Society Collection" at Glamorgan Archives (confirmed from seeds table
+  RES-028). District_Base "City Centre" chosen as the society operates Cardiff-wide
+  with no fixed cultural venue of its own — flagged below as edge case. Org_Type
+  "Natural History & Cultural Heritage Society" is new — flagged below.
+  https://cardiffnaturalists.org.uk/ ;
+  https://cardiffnaturalists.org.uk/htmfiles/history.htm
+  Accessed: 2026-12-03
+
+- **ORG-040 Made in Roath (Pam Common Art Collective)** — Charity Commission reg. 1206985
+  (CIO, registered 12 February 2024; legal name "Pam Common Art Collective"; working name
+  "Made in Roath"; address 1a Inverness Place Caerdydd CF24 4RU). Website
+  pamcommonartcollective.org confirmed by 360Giving / Charity Commission metadata.
+  360Giving GrantNav confirms: "Made in Roath (GB-CHC-1206985)... National Lottery Awards
+  for All Wales 2025 grant £19,300 to hold a summer festival... Plasnewydd Roath Cardiff"
+  (grantnav.threesixtygiving.org/grant/360G-tnlcomfund-a0rP200000XDQxpIAH). Runs EVT-018
+  Made in Roath community arts festival. Language_Provision English: no Welsh page or
+  provision confirmed at time of access. Org_Type "Community Arts Festival CIO" is new —
+  flagged below. District_Base Roath (Plasnewydd ward = Roath area).
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5134061/ ;
+  https://grantnav.threesixtygiving.org/grant/360G-tnlcomfund-a0rP200000XDQxpIAH
+  Accessed: 2026-12-03
+
+- **ORG-041 Grange Pavilion** — grangepavilion.wales confirmed live; Charity Commission
+  reg. 1178768 (CIO registration 13 June 2018; address Grange Pavilion Grange Gardens
+  Grangetown Cardiff CF11 7LJ). "Registered charity no. 1178768" on grangepavilion.wales
+  footer. Operates SITE-059 Grange Pavilion. Charitable objects: "TO ESTABLISH OR SECURE
+  THE ESTABLISHMENT OF A COMMUNITY CENTRE IN THE AREA KNOWN AS GRANGE BOWLS PAVILION
+  AND GREEN WITHIN GRANGE GARDENS CARDIFF" (Charity Commission). Language_Provision English:
+  grangepavilion.wales is primarily English with no /cy path confirmed. Org_Type
+  "Community Centre Charity" is new — flagged below.
+  https://grangepavilion.wales/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5123318/full-print
+  Accessed: 2026-12-03
+
+- **ORG-042 Butetown Arts and Culture CIC** — Companies House company 15249576 confirmed
+  Active (data updated Aug 2026 per Lursoft IT). Incorporated 31 October 2023. Last
+  confirmation statement 30 October 2025 (filed 12 November 2025). SIC codes: 90010
+  Performing arts + 90020 Support activities to performing arts. Prior First Gazette
+  compulsory strike-off (Sep 2025) was discontinued Oct 2025 (DISS40 filed Oct 2025);
+  company is current. Registered address: 121 Sovereign Quay, Havannah Street, Cardiff
+  CF10 5SF (Cardiff Bay). Visit Cardiff 2026 listing confirms: "Produced by Butetown Arts
+  & Culture CIC, Butetown Carnival is a community-led celebration... 30–31 Aug 2026"
+  (visitcardiff.com/events/butetown-carnival/). Runs EVT-023 Butetown Carnival. No
+  dedicated website found at time of access — Website field points to Companies House
+  record. Language_Provision English. Org_Type "Carnival & Community Performing Arts CIC"
+  is new — flagged below.
+  https://find-and-update.company-information.service.gov.uk/company/15249576 ;
+  https://www.visitcardiff.com/events/butetown-carnival/
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Gate Trust Limited** (charity 1090915): sold The Gate Arts Centre (SITE-010) to
+  Cardiff Vineyard on 1 August 2022. Charity remains on register but no longer operates
+  the arts centre. DROP: not an active arts organisation. Note for coordinator: SITE-010
+  row in dataset may be stale (now a church-managed community arts centre, not Gate Trust).
+- **Artis Community / Cymuned Ltd** (charity 1150201): based in Pontypridd (Taff Street
+  RCT CF37 4TS); "community art activities in Rhondda Cynon Taf." Operates in Cardiff but
+  primary base is not Cardiff. DROP: non-Cardiff principal base.
+- **Diversify Music Foundation**: not found as a Cardiff-registered charity or company.
+  DROP: unverified.
+- **BayArt** (bayart.org.uk): artist-led gallery at 54B/C Bute Street Cardiff Bay CF10 5AF
+  (SITE-051); reconstituted as "company limited by guarantee" (bayart.org.uk/about).
+  No charity number found on register. Without a charity or CIC number, Source_Provenance
+  cannot be anchored to an authoritative register entry. Deferred to future batch pending
+  Companies House number retrieval.
+
+## Candidate FAC terms (needs alex)
+
+New Org_Type values not in references/org-types.md — all flagged for alex to decide whether
+to add to the reference file:
+
+- "Grassroots Music Venue Charity" (ORG-038 Clwb Ifor Bach)
+- "Natural History & Cultural Heritage Society" (ORG-039 Cardiff Naturalists' Society)
+- "Community Arts Festival CIO" (ORG-040 Made in Roath / Pam Common Art Collective)
+- "Community Centre Charity" (ORG-041 Grange Pavilion)
+- "Carnival & Community Performing Arts CIC" (ORG-042 Butetown Arts and Culture CIC)
+
+Edge case: ORG-039 Cardiff Naturalists' Society has no fixed cultural venue of its own;
+District_Base "City Centre" is a nominal assignment for a Cardiff-wide voluntary society.
+If the dataset later needs a "Cardiff-wide" or "Pan-Cardiff" District_Base value, this
+row is a candidate for that change.
