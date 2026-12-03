@@ -1196,3 +1196,138 @@ dashes per FORMAT.md.
 - **Commemoration / Memorial** (re-flag from batch 11): EVT-032.
 - **Black & Diaspora Heritage** (thematic facet): EVT-033, EVT-035 (cf.
   EVT-023 Butetown Carnival, ORG-025).
+
+---
+
+# Continuation batch 14 — sources
+
+Five new organisation entries (ORG-028..ORG-032), verified 2026-12-03.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-028 Welsh National Theatre** — Charity Commission reg. 1211635 and
+  nationaltheatrewales.org: URL confirmed live. The Welsh National Theatre
+  (WNT) emerged from the dissolution of National Theatre Wales (NTW):
+  NTW closed December 2024 (after ACW funding ceased April 2024); NTW's
+  board requested transition funds be transferred to WNT; TEAM Collective
+  Cymru (charity 1127952, former NTW entity) separately closed on 10 June
+  2026 (The Stage, 2026-06-16; Wikipedia NTW article confirmed with refs).
+  WNT charity 1211635 is confirmed at Charity Commission: "WELSH NATIONAL
+  THEATRE", Address: Unit D TRAMSHED Pendyris Street Cardiff CF11 6BH —
+  Tramshed is SITE-018 in this dataset. Website nationaltheatrewales.org
+  (same domain as former NTW; confirmed live with About page content).
+  Org_Type "Producing Theatre Charity" reuses established value from
+  ORG-019 Sherman Cymru. District_Base "Grangetown" is a first use in
+  this column; it IS FAC-018 in the taxonomy. DISTINCT from Theatr
+  Genedlaethol Cymru (the Welsh-language national theatre). Language_Provision
+  English per NTW's founding objects "primarily through the English language".
+  Name_CY repeats EN: no confirmed Welsh trading name observed on website.
+  https://nationaltheatrewales.org/about/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5247178 ;
+  https://en.wikipedia.org/wiki/National_Theatre_Wales (dissolution timeline)
+  Accessed: 2026-12-03
+
+- **ORG-029 Rubicon Dance** — Charity Commission reg. 269068 (company
+  1195345) and rubicondance.co.uk: URL confirmed live. Legal name Welsh Dance
+  Theatre Trust Limited; trades as Rubicon Dance; incorporated 1975 (second
+  oldest community dance organisation in the UK; oldest in Wales). Based at
+  Nora Street Adamsdown Cardiff CF24 1ND (confirmed from annual accounts in
+  Charity Commission). District_Base mapped to Roath (Adamsdown is not in
+  the taxonomy; Roath FAC-017 is the nearest established taxonomy district).
+  Language_Provision English: website ?locale=cy returns same English content;
+  no Welsh-language service confirmed. Arts & Business Cymru Award winner 2025
+  (confirmed from rubicondance.co.uk homepage). 50-year history exhibition at
+  Museum of Cardiff (RES-008) confirmed from Arts Council of Wales news.
+  Name_CY repeats EN: no Welsh name found on official site.
+  https://rubicondance.co.uk/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/269068/ ;
+  https://arts.wales/news-jobs-opportunities/explore-50-years-rubicon-dance-museum-cardiff
+  Accessed: 2026-12-03
+
+- **ORG-030 Community Foundation Wales (Sefydliad Cymunedol Cymru)** —
+  communityfoundationwales.org.uk and Charity Commission reg. 1074655
+  (company 03670680): both URLs confirmed live. Welsh name "Sefydliad
+  Cymunedol Cymru" confirmed from bilingual Welsh site sefydliadcymunedolcymru.org.uk
+  ("Sefydliad Cymunedol Cymru yw enw masnachu The Community Foundation in Wales").
+  Address: 1st Floor Hastings House Fitzalan Place Cardiff CF24 0BL (confirmed
+  from both sites and Charity Commission contact page). "Since 1999 awarded
+  over GBP 50m in grants" (Welsh site). District_Base City Centre: Fitzalan
+  Place CF24 0BL is immediately east of Cardiff Central station; mapped to
+  City Centre (closest established taxonomy district). Bilingual confirmed
+  from bilingual website pair. 360Giving publisher confirmed from
+  communityfoundationwales.org.uk About Us (360Giving badge visible).
+  Org_Type "Community Philanthropic Grantmaking Charity" is new; flagged
+  below under Candidate FAC terms.
+  https://communityfoundationwales.org.uk/ ;
+  https://sefydliadcymunedolcymru.org.uk/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/3102879/
+  Accessed: 2026-12-03
+
+- **ORG-031 Urdd Gobaith Cymru (Welsh League of Youth)** — Charity Commission
+  reg. 524481 (company 263310) and urdd.cymru: both confirmed live. Cardiff
+  Residential Centre confirmed at "Cardiff Residential Centre" page:
+  "located in Cardiff Bay; under the iconic roof of Wales Millennium Centre"
+  (SITE-003). Cardiff/Fro region Youth Officer confirmed from Urdd Cardiff
+  area page (urdd.cymru/en/my-area/caerdydd-r-fro). "Wales' largest youth
+  organisation... ensures opportunities and experiences through the Welsh
+  language" (urdd.cymru). Incorporated 1932; charity 524481 (urdd.cymru
+  footer confirmed "Registered charity number 524481. Company number 263310").
+  Eisteddfod yr Urdd "400+ competitions" confirmed from urdd.cymru. Welsh-first
+  Language_Provision confirmed: organisation always uses Welsh name and
+  programmes through Welsh medium. Org_Type "Welsh-Language Youth Arts
+  Organisation" is new; flagged below.
+  https://urdd.cymru/ ;
+  https://urdd.cymru/en/residentialcentres/cardiff-residential-centre/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/524481/
+  Accessed: 2026-12-03
+
+- **ORG-032 Glamorgan Archives (Archifau Morgannwg)** — glamarchives.gov.uk
+  confirmed live; Welsh interface at glamarchives.gov.uk/?lang=cy confirmed
+  live with Welsh name "Archifau Morgannwg" and Welsh address "Clos Parc
+  Morgannwg Lecwydd Caerdydd CF11 8AW". Serves "County Borough Councils of
+  Bridgend Caerphilly Merthyr Tydfil Rhondda Cynon Taf Vale of Glamorgan and
+  the City and County of Cardiff" (glamarchives.gov.uk homepage). Email
+  GlamRO@cardiff.gov.uk confirms Cardiff Council operation. Archives Wales
+  listing confirms address and opening hours. District_Base Grangetown:
+  Leckwith CF11 8AW is south of Grangetown; mapped to Grangetown as the
+  nearest established taxonomy district (FAC-018). Grangetown is a first use
+  in this column; flagged below. Custodian of RES-003 and RES-021 confirmed
+  from earlier batches. Org_Type "Regional Archive Service" is new; flagged.
+  https://glamarchives.gov.uk/ ;
+  https://glamarchives.gov.uk/?lang=cy ;
+  https://archives.wales/organisation/glamorgan-archives/
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **National Theatre Wales (charity 1127952 / TEAM Collective Cymru)**: NTW
+  CLOSED December 2024 (ACW funding ceased April 2024); successor entity
+  TEAM Collective Cymru (charity 1127952) CLOSED entirely on 10 June 2026
+  ("Former National Theatre Wales closes entirely" The Stage 2026-06-16;
+  Wikipedia NTW article confirmed with references). Dropped: closed
+  organisation. Replaced by ORG-028 (Welsh National Theatre charity 1211635,
+  the ACTIVE successor).
+- **National Library of Wales / RCAHMW**: both based in Aberystwyth; not
+  Cardiff-based organisations. No Cardiff-area registered address. Dropped
+  per Cardiff-based scope.
+
+## Candidate FAC terms (needs alex)
+
+- **District_Base "Grangetown"** (used for ORG-028 WNT and ORG-032 Glamorgan
+  Archives): first use in the organisations_agents District_Base column. It
+  IS FAC-018 in the taxonomy but not yet established in this column.
+  Recommend adopting; both entries have clear CF11 addresses in the
+  Grangetown area.
+- **Org_Type "Community Dance Charity"** (ORG-029 Rubicon Dance): new type.
+  Potential alternative: "Community Performing Arts Charity" (more general)
+  or "Inclusive Performing Arts Charity" (established, used for ORG-005
+  Hijinx — but Rubicon has no disability-specific focus).
+- **Org_Type "Community Philanthropic Grantmaking Charity"** (ORG-030
+  Community Foundation Wales): new type. Potential shorter form:
+  "Philanthropic Grantmaking Charity" or "Community Grantmaking Foundation".
+- **Org_Type "Welsh-Language Youth Arts Organisation"** (ORG-031 Urdd):
+  new type. Potential alternative: "Welsh-Language Community Enterprise"
+  (ORG-004 Menter Caerdydd pattern) but Urdd is significantly larger in
+  scope (national; youth-focused; arts+sports+eisteddfod).
+- **Org_Type "Regional Archive Service"** (ORG-032 Glamorgan Archives): new
+  type. Civic/Municipal archive not covered by any existing Org_Type.
