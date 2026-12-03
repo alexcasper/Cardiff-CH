@@ -43,7 +43,14 @@ TABLES = [
 
 # CSV column separators for run segmentation (tuned to the PDF's ~3pt Arial):
 MAX_KERN_BACKWARD = 0.4      # chars overlap slightly within a word
-MAX_GAP_FORWARD = 1.8        # larger gap with no space char -> new run
+MAX_GAP_FORWARD = 0.55       # larger gap with no space glyph -> new run (a
+                             # space glyph in the stream keeps a run together;
+                             # over-splitting is benign, under-splitting merges
+                             # columns, so this is deliberately tight)
+MAX_GLYPH_OVERLAP = 0.5      # next glyph starting more than this far inside
+                             # the previous glyph -> separate text run (cell
+                             # generators overlap columns; real kerning stays
+                             # under ~0.3pt at this font size)
 LINE_TOL = 1.0               # top delta within the same line
 
 
@@ -71,7 +78,10 @@ def segment_runs(chars):
             same_line = abs(ch["top"] - prev["top"]) <= LINE_TOL
             backward = ch["x0"] < prev["x0"] - MAX_KERN_BACKWARD
             gap = ch["x0"] - prev["x1"]
-            if not same_line or backward or gap > MAX_GAP_FORWARD:
+            overlap = prev["x1"] - ch["x0"]
+            if not same_line or backward or gap > MAX_GAP_FORWARD or (
+                prev["text"] != " " and overlap > MAX_GLYPH_OVERLAP
+            ):
                 runs.append(cur)
                 cur = []
         cur.append(ch)
@@ -173,6 +183,72 @@ def assign_runs(page, table, header_row_idx):
     return header_vals, rows
 
 
+def repair_absorbed_columns(headers, rows, taxonomy):
+    """Repair cells where column k's value absorbed column k+1's text (the PDF
+    draws the next cell flush against an overflowing one; both runs merge).
+
+    Detection: column k+1 is empty while column k's value ends with a known
+    value of column k+1 (longest-suffix match). Values known = taxonomy labels
+    plus that column's values in the other rows. Two passes to stabilise.
+    Splits are audited against the source dump before commit.
+    """
+    idx = {h: i for i, h in enumerate(headers)}
+
+    def pool_for(col_i, skip):
+        vals = set(taxonomy)
+        for r_i, r in enumerate(rows):
+            if r_i != skip and len(r) > col_i:
+                for v in r[col_i].split("; "):
+                    if v:
+                        vals.add(v)
+        return vals
+
+    for _ in range(2):
+        for r_i, r in enumerate(rows):
+            for k in range(len(headers) - 1):
+                if k + 1 >= len(r) or not r[k] or (k + 1 < len(r) and r[k + 1]):
+                    continue
+                pool = pool_for(k + 1, r_i)
+                # absorb tails can be '; '-joined sequences of known values
+                candidates = set(pool)
+                pv = [v for v in pool if v]
+                for a in pv:
+                    for b in pv:
+                        candidates.add(f"{a}; {b}")
+                for a in pv:
+                    for b in pv:
+                        for c in pv:
+                            candidates.add(f"{a}; {b}; {c}")
+                best = None
+                for v in candidates:
+                    if v and r[k].endswith(v) and len(r[k]) > len(v):
+                        if best is None or len(v) > len(best):
+                            best = v
+                if best:
+                    prefix = r[k][: -len(best)].rstrip()
+                    if prefix:
+                        r[k] = prefix
+                        r[k + 1] = best
+
+    # Fallback: a single camel-joint ([a-z][A-Z]) marks two cells' text run
+    # together when the absorbed value is not in any known pool. Only split on
+    # exactly one transition; audited against the source dump.
+    import re as _re
+    for r in rows:
+        for k in range(len(headers) - 1):
+            if k + 1 >= len(r) or not r[k] or r[k + 1]:
+                continue
+            joints = list(_re.finditer(r"[a-z][A-Z]", r[k]))
+            if len(joints) != 1:
+                continue
+            j = joints[0]
+            prefix, tail = r[k][: j.start() + 1], r[k][j.start() + 1:]
+            if prefix and tail and tail[:1].isupper() and not prefix.endswith(";"):
+                r[k] = prefix
+                r[k + 1] = tail
+    return rows
+
+
 def find_header_row(page, table):
     """Index of the table row whose first cell starts with a *_ID header."""
     for r_idx, row in enumerate(table.rows):
@@ -241,9 +317,20 @@ def main():
                 w = csv.writer(f)
                 w.writerow(headers)
                 w.writerows(rows)
-            report.append((name, len(headers), len(rows), path.name))
+            report.append((name, len(headers), len(rows), path.name, headers, rows))
 
-    for name, ncols, nrows, fname in report:
+    taxonomy = {r[2] for _, _, _, _, _, rows in report if rows for r in rows}
+    for name, ncols, nrows, fname, headers, rows in report:
+        if name == "taxonomy_facets":
+            continue
+        rows = repair_absorbed_columns(headers, rows, taxonomy)
+        path = out_dir / fname
+        with open(path, "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(headers)
+            w.writerows(rows)
+
+    for name, ncols, nrows, fname, _, _ in report:
         print(f"{fname}: {ncols} columns x {nrows} data rows")
 
     merge_seeds(out_dir)
