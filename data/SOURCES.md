@@ -1952,3 +1952,114 @@ source was found (see drops). All URLs accessed and queries run 2026-12-03.
   GIS (SRC-031; SRC-023 WIMD is filed under Statistics).
 - **Pipeline_Layer**: a "Verification & Provenance Tools" layer for SRC-030
   (and SRC-027/SRC-032 registers used to verify ORG rows).
+
+---
+
+# Continuation batch 22 — sources
+
+Three new event entries (EVT-042..EVT-044); verifiable candidates ran dry at 3.
+Events table has no provenance column; all citations below.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-042 Artes Mundi (International Visual Arts Exhibition and Prize)** —
+  artesmundi.org and arts.wales: artesmundi.org confirmed live (copyright 2026);
+  charity 1097377 (from artesmundi.org footer). "The Artes Mundi exhibition and
+  prize takes place biennially... Since 2003, the Artes Mundi art prize has been
+  held every two years at the National Museum Cardiff" (Wikipedia, confirmed).
+  AM11 dates: "24 October 2025 to 1 March 2026, across Wales" (arts.wales,
+  27 Oct 2025). AM11 Prize winner (Antonio Paucar, 2025) confirmed at artesmundi.org/prizes.
+  AM12 nominations call opened April 2026 (arts.wales, 7 Apr 2026). Language_Provision
+  Bilingual confirmed from: (a) artesmundi.org/cy confirmed live with Welsh-language
+  content ("Prif sefydliad celfyddydau gweledol rhyngwladol Cymru..."); (b) Welsh
+  Language Commissioner Cynnig Cymraeg listing confirms bilingual materials for all
+  exhibitions, bilingual website, bilingual learning resources.
+  Primary_Site_ID SITE-001: "Artes Mundi, National Museum Cardiff, Cathays Park,
+  Cardiff, CF10 3NP" is the registered address (artesmundi.org/cy/amdanom-ni).
+  Access: Free Entry (Some Paid Activities) — National Museum Cardiff is free
+  admission; associated events and special performances may be ticketed.
+  Event_Name_CY repeats EN: "Artes Mundi" is a Latin name, unchanged between languages.
+  https://artesmundi.org/ ;
+  https://artesmundi.org/cy ;
+  https://arts.wales/news-jobs-opportunities/artes-mundi-11-presenting-partner-bagri-foundation-here ;
+  https://www.welshlanguagecommissioner.wales/organisations-with-the-cynnig-cymraeg
+  Accessed: 2026-12-03
+
+- **EVT-043 Sophiaworks (Sophia Gardens Bonfire Night)** — Glamorgan Cricket official
+  website and ticket portal: glamorgancricket.com/news/sophiaworks-2025-tickets-now-on-sale
+  (Oct 2025): "Having sold out three years in a row, Sophiaworks returns to Sophia
+  Gardens this Bonfire Night" — confirms at least 4 consecutive annual editions
+  (2023, 2024, 2025, and now 2026). 2026 edition confirmed from live ticket page:
+  tickets.glamorgancricket.com confirms "Sophiaworks 2026, Thursday, 5 November 2026
+  19:00, Sophia Gardens Glamorgan County Cricket Club." Venue SITE-060 (Sophia
+  Gardens) confirmed as the site. Discipline Music; Performing Arts: "choreographed
+  pyrotechnics, live music, family activities, and street food across Sophia Gardens"
+  (cardiffrocks.co.uk). Scale_Governance Commercial (Glamorgan Cricket commercial
+  event). Language_Provision English. Event_Name_CY repeats EN: no Welsh event name
+  confirmed from official site.
+  https://glamorgancricket.com/news/sophiaworks-set-to-light-up-sophia-gardens-this-bonfire-night ;
+  https://glamorgancricket.com/news/sophiaworks-2025-tickets-now-on-sale ;
+  https://tickets.glamorgancricket.com/selection/event/date?productId=10229369422720
+  Accessed: 2026-12-03
+
+- **EVT-044 National Youth Theatre of Wales Annual Cardiff Showcase** —
+  nyaw.org.uk confirmed live (National Youth Arts Wales, East Tyndall Street,
+  Cardiff CF24 5EA). "The annual summer residency will culminate in a showcase of
+  key scenes and musical numbers brought to life on the stage in Cardiff in July"
+  (nyaw.org.uk, NYTW 50th anniversary 2026 article). Annual recurrence confirmed:
+  "THE annual summer residency" (emphasis theirs) and NYTW has been running since
+  1976 (50th anniversary 2026). Language_Provision Bilingual: 2026 production is
+  "ambitious new 'State of the Youth Nation' bilingual theatre commission" (nyaw.org.uk);
+  NYAW as an ACW-funded national agency also operates under Welsh Language Standards.
+  Primary_Site_ID empty: venue varies annually; NYAW uses RWCMD (SITE-017) confirmed
+  for Boys Dance Day 2026; Sherman Theatre (SITE-007) also used historically. 2026
+  also features 50th Anniversary Gala. Timing_Recurrence Annual (July; Jul 2026)
+  — exact 2026 July dates not specified on nyaw.org.uk at time of access; month
+  confirmed from text.
+  https://www.nyaw.org.uk/ ;
+  https://www.nyaw.org.uk/news-articles/national-youth-theatre-of-wales-launch-auditions-for-50th-anniversary-year-ensemble
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+- **Butetown Carnival**: already EVT-023.
+- **Llais Festival**: already EVT-005.
+- **Cardiff's Winter Wonderland**: already EVT-008.
+- **Cardiff Comedy Festival**: 2026 date not announced (offyougo.uk confirmed
+  "2026: date not announced"). Dropped: no current-year primary source.
+- **Love Grangetown**: described as "a co-design and engagement event" (Cardiff
+  University/Community Gateway) — primarily a community planning engagement session,
+  not a cultural festival. Dropped: too loosely-cultural per the brief's no-padding rule.
+- **Grangetown World Market**: regular community market at Grange Pavilion; not a
+  distinct named annual cultural festival. Dropped.
+- **Green Man Festival**: in the Brecon Beacons, not Cardiff (Cardiff University
+  participates but the venue is not Cardiff). Dropped.
+- **Victoria Park Canton summer events**: "public music events, markets and fairs"
+  (Wikipedia) are informal ongoing summer programming at the bandstand, not a
+  distinct named annual festival. Dropped.
+- **Cardiff Triathlon & Duathlon**: alwaysaimhighevents.com (Oct 2026) confirmed a
+  "temporary break... cannot take place next year" due to Cardiff Bay construction.
+  No confirmed 2026 edition identified (findarace.com shows last confirmed edition
+  was June 2025). Dropped: on pause.
+- **Llandaff Cathedral Choir Christmas Concert**: annual but not a distinct named
+  "festival" — it is one event in the cathedral's December Christmas programme. The
+  Llandaf Festival (summer, EVT-030) already represents Llandaff Cathedral. Adding
+  a second Christmas concert from the same venue risks padding. Dropped.
+- **Eisteddfod Grangetown**: first edition June 2026 — no prior-year track record.
+  Dropped per recurrence rule; note as future candidate.
+- **Tudor Lane Open Day (The Canopi)**: mentioned for Dec 2026 but no confirmed
+  prior-year edition found. Dropped: unverified recurrence track record.
+
+## Candidate FAC terms (needs alex)
+
+None new — all Discipline, Scale_Governance, Language_Provision and Access values
+reuse established spellings. EVT-042 "Biennial (Autumn–Spring; AM11: 24 Oct 2025–
+1 Mar 2026)" follows the established Biennial timing pattern with specific edition dates.
+
+## Shortfall note
+
+5 entries were requested; 3 added. The events pool genuinely ran dry at 3 — the
+remaining Cardiff recurring cultural events that could have been candidates are
+either already in EVT-001..041, not primarily Cardiff-based, on pause (Cardiff
+Triathlon), awaiting their first full recurrence track record (Eisteddfod Grangetown),
+or too loosely-cultural for this dataset (Love Grangetown, Grangetown World Market).
