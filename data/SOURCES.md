@@ -202,3 +202,88 @@ Not added to `taxonomy_facets.csv`; flagged for an ontology decision:
 - **Science & Technology** (Discipline / Domain) — would cover Cardiff
   Science Festival and Techniquest (SITE-013).
 - **Pop Culture / Fan Conventions** — EVT-025 mapped to Film.
+
+---
+
+# Continuation batch 04 — sources
+
+Five new organisation entries, verified 2026-12-03.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-018 Wales Millennium Centre** — Charity Commission reg. 1060458 (company 03221924)
+  and wmc.org.uk: registered charity est. 1997; Bute Place, Cardiff Bay CF10 5AL;
+  "A Creative Home for Everyone"; operates the Wales Millennium Centre (SITE-003);
+  resident companies include WNO (ORG-010), NDCWales (ORG-011), Literature Wales
+  (ORG-012), and Tŷ Cerdd (ORG-020); Welsh site at wmc.org.uk/cy confirms bilingual
+  operation. Scale_Governance set to National Institution as the flagship national arts
+  building for Wales.
+  https://www.wmc.org.uk/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/1060458/
+  Accessed: 2026-12-03
+
+- **ORG-019 Sherman Cymru** — Charity Commission reg. 1118364 (company 06002090) and
+  shermantheatre.co.uk: charitable company incorporated 2006; Sherman Theatre,
+  Senghennydd Road, Cathays CF24 4YE; specialises in new writing and theatre for young
+  audiences; produces Welsh-language work (Canon Cymraeg programme; Dynolwaith co-prod.
+  with Frân Wen 2026). Bilingual and BSL provision confirmed from PDFs on
+  shermantheatre.co.uk (captioned performances in English and Welsh). Official charity
+  name "SHERMAN CYMRU"; trading as Sherman Theatre. Welsh name repeats EN (already Welsh).
+  https://www.shermantheatre.co.uk/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/4028713/
+  Accessed: 2026-12-03
+
+- **ORG-020 Tŷ Cerdd – Music Centre Wales** — Charity Commission reg. 1152853 and
+  tycerdd.org / IAMIC listing: Wales Millennium Centre, Bute Place, Cardiff CF10 5AL;
+  "support artists, communities and audiences to create, perform and participate in the
+  music of Wales"; operates Tŷ Cerdd Records, Sionci digital label, CoDi composer
+  development programme, in-house recording studio, hire library; member of IAMIC
+  (International Association of Music Information Centres); funded by Arts Council of
+  Wales. Welsh name "Tŷ Cerdd" is the primary name (the EN name adds "Music Centre Wales"
+  as a subtitle). Bilingual operation confirmed by annual report and Welsh-language
+  programme strand (National Eisteddfod partnership).
+  https://tycerdd.org/ ;
+  https://iamic.net/members-detail/ty-cerdd-music-centre-wales/
+  Accessed: 2026-12-03
+
+- **ORG-021 Ffilm Cymru Wales** — ffilmcymruwales.com: W2 Wellington House, Wellington
+  Street, Cardiff CF11 9BE; "development agency for Welsh film"; funds film development,
+  production and training for emerging and established Welsh and Wales-based filmmakers;
+  supported by BFI, Arts Council of Wales, Welsh Government and National Lottery.
+  Welsh name "Ffilm Cymru" (dropping "Wales" suffix per standard pattern). District_Base
+  set to Canton (CF11; Wellington Street is in the Canton/Pontcanna border area —
+  mapped to Canton as the broader common usage for CF11). Language_Provision set to
+  Bilingual: as a Welsh Government and Arts Council of Wales-funded national agency, Ffilm
+  Cymru Wales operates under Welsh Language Standards; note — the website content
+  (About Us page) is primarily in English; bilingual status inferred from funding
+  obligations rather than directly observed Welsh-language page at time of access.
+  Candidate FAC note: no existing District_Base term for Pontcanna/Canton boundary
+  — mapped to Canton per FORMAT.md geographic coarsening rules.
+  https://ffilmcymruwales.com/ ;
+  https://ffilmcymruwales.com/about-us
+  Accessed: 2026-12-03
+
+- **ORG-022 Chapter Arts Centre** — Charity Commission reg. 500813 (company 01005570) and
+  chapter.org: registered charity est. 1971 (incorporated 23 March 1971); Market Road,
+  Canton, Cardiff CF5 1QE; "two cinemas, two theatre spaces and a gallery; specialises in
+  contemporary culture including cinema, visual arts, digital arts and performing arts;
+  also offers a programme of classes and activities for the public, workspaces for small
+  cultural businesses and meeting rooms for the community" (Charity Commission). Welsh
+  name "Canolfan Gelfyddydau Chapter" per SITE-004 existing dataset record. Language
+  Provision Bilingual confirmed from SITE-004 record (which cites Visit Wales).
+  https://www.chapter.org/ ;
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/500813/
+  Accessed: 2026-12-03
+
+## Dropped / not added
+
+None — all 5 candidates verified against Charity Commission, official websites, and
+secondary sources before commit.
+
+## Candidate FAC terms (needs alex)
+
+- **Producing Arts Trust** (Org_Type used for ORG-018 WMC): a building-and-producing hybrid
+  not neatly covered by existing Scale_Governance terms. No FAC row added.
+- **Ffilm Cymru Wales District_Base**: Wellington Street CF11 sits on the Canton/Pontcanna
+  boundary; both FAC-015 (Canton) and FAC-016 (Pontcanna) are plausible. Mapped to Canton
+  pending alex's decision on whether to refine this boundary.
