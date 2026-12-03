@@ -46,3 +46,63 @@ without a `Source_Provenance` column (events) cite their sources here.
   SITE-037; Cardiff Central Market SITE-041 this batch); County Hall,
   Atlantic Wharf, Cardiff Bay; Welsh name "Cyngor Caerdydd".
   https://www.cardiff.gov.uk/
+
+---
+
+# Continuation batch 02 — sources
+
+Five new site entries, verified 2026-12-03.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-042 Cardiff City Hall** — cardiffcityhall.com and Wikipedia:
+  Grade I listed Edwardian Baroque civic building, opened 1906, Cathays Park;
+  designed by Lanchester, Stewart & Rickards; "amongst the finest examples of
+  Edwardian civic architecture in Britain" (Cadw ref 13744); Welsh name
+  "Neuadd y Ddinas" per Wikipedia and the City Hall's own Welsh-language site.
+  Hosts exhibitions, conferences, and public events.
+  https://www.cardiffcityhall.com/ ;
+  https://en.wikipedia.org/wiki/City_Hall,_Cardiff ;
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13744
+  Accessed: 2026-12-03
+
+- **SITE-043 Spillers Records** — Wikipedia (citing Guinness World Records)
+  and spillersrecords.uk: established 1894 by Henry Spiller; Guinness World
+  Records-certified world's oldest record shop; currently at 27 The Morgan
+  Arcade, Cardiff CF10 1AF (moved from The Hayes to Morgan Arcade ~2010).
+  Welsh name: none distinct; EN brand name repeated per FORMAT.md convention.
+  https://spillersrecords.uk/ ;
+  https://en.wikipedia.org/wiki/Spillers_Records
+  Accessed: 2026-12-03
+
+- **SITE-044 Craft in the Bay (Makers Guild in Wales)** — Makers Guild in
+  Wales official site: "Craft in the Bay / Crefft yn y Bae", est. 1984 (40th
+  anniversary 2024), registered charity 1113675; The Flourish, Lloyd George
+  Avenue, Cardiff CF10 4QH; free admission daily 10–5; "recognised by Cardiff
+  Council as one of the Capital's most significant Cultural and Heritage
+  destinations"; opposite Wales Millennium Centre, Cardiff Bay.
+  Welsh name "Crefft yn y Bae" confirmed on official bilingual signage.
+  https://www.makersguildinwales.org.uk/ ;
+  https://www.makersguildinwales.org.uk/about-the-guild.html
+  Accessed: 2026-12-03
+
+- **SITE-045 DEPOT** — depotcardiff.com: live music and events venue, Unit 8
+  Curran Road, Cardiff CF10 5DF (Butetown/Cardiff Bay area); "10 Years of
+  DEPOT Cardiff"; capacity approx. 2,100; "Cardiff's natural home for live
+  music, DJ-led club nights, and large-scale events"; no distinct Welsh name —
+  EN brand name repeated per FORMAT.md. District mapped to Cardiff Bay
+  (FAC-014 covers Butetown).
+  https://depotcardiff.com/
+  Accessed: 2026-12-03
+
+- **SITE-046 The Coal Exchange (Exchange Hotel)** — Wikipedia and
+  exchangehotelcardiff.co.uk: Grade II* listed building (1888; Seward &
+  Thomas architects); Mount Stuart Square, Butetown, Cardiff CF10 5FQ; first
+  million-pound business deal signed here (1904); major music venue 2001–2013
+  (Arctic Monkeys, Manic Street Preachers, Stereophonics); closed 2013;
+  refurbished by Signature Living and reopened ~2017 as Exchange Hotel with
+  events programme. Welsh name "Y Gyfnewidfa Lo" per Wikipedia.
+  https://exchangehotelcardiff.co.uk/ ;
+  https://en.wikipedia.org/wiki/Coal_Exchange ;
+  https://www.bbc.com/news/uk-wales-39984877
+  Accessed: 2026-12-03
