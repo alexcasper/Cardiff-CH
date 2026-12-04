@@ -3742,3 +3742,112 @@ name is Welsh.
 - **Amateur / Volunteer Arts Group** (Scale_Governance nuance): ORG-054,
   ORG-055 and ORG-053 sit under Independent / Grassroots.
 - **Folk Dance** (Intangible Heritage subtype): ORG-055.
+
+---
+
+# Continuation batch 40 — sources
+
+Four new event entries (EVT-060..EVT-063). Pool ran dry at 4; see shortfall note.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-060 RSAW Design Week** — riba.org/news/rsaw-design-week-2026/ confirmed (published
+  11/09/2026): "RSAW Design Week returns this autumn." Cardiff-specific 2026 events:
+  "Thu 15 Oct: The Versatile Architect — Cornerstone, Cardiff CF10 2GA (SITE-080)";
+  "Fri 16 Oct: RSAW Design Week Celebration Evening 2026, The Parkgate Hotel, Westgate
+  Street, Cardiff CF10 1DA." Annual recurrence confirmed with THREE consecutive editions:
+  2024 (riba.org/knowledge-and-resources/rsaw-design-week-2024; Fri 11 Oct student awards
+  at Sparc, Cardiff University); 2025 (riba.org/news/rsaw-design-week-2025; published
+  09/09/2025; Fri evening at Parkgate Hotel); 2026 (Thu 15 Oct + Fri 16 Oct Cardiff hub).
+  Language_Provision Bilingual: 2024 programme includes bilingual event headings "Monday
+  7 October | Dydd Llun 7 Hydref" and "Friday 11 October | Dydd Gwener 11 Hydref."
+  Discipline Architecture: "celebrating architectural excellence, innovation and the
+  future of the built environment in Wales." Public dimension: student awards, public
+  exhibitions, design competitions open to community.
+  https://www.riba.org/news/rsaw-design-week-2026/ ;
+  https://www.riba.org/news/rsaw-design-week-2025/ ;
+  https://www.architecture.com/knowledge-and-resources/knowledge-landing-page/rsaw-design-week-2024
+  Accessed: 2026-12-03
+
+- **EVT-061 Being Human Festival Cardiff** — cardiff.ac.uk/news/latest-news confirms
+  "Being Human Festival kicks off in Cardiff — 3 November 2026 — Welsh capital is in
+  its fourth year of celebrating arts, humanities and social science research." Annual
+  recurrence confirmed: 2023 (Cardiff University chosen as one of five flagship hubs;
+  13 events over 10 days; cardiff.ac.uk/stories/being-human-festival); 2024 (programme
+  confirmed at cardiff.ac.uk/being-human-festival); 2025; 2026 ("fourth year" = 2023,
+  2024, 2025, 2026). Cardiff University events page (events.cardiff.ac.uk) lists: "7 Nov
+  2026 — Explore Being Human — 10:00-16:00 — Free interactive public activities and
+  exhibitions"; "13 Nov 2026 — Being Human Festival of Walks — 10:00-15:30 — Free public
+  talks, guided walks and workshops exploring the city." Funded by UKRI/AHRC + British
+  Council. Partner: Amgueddfa Cymru – National Museum Wales (SITE-001). Access Free:
+  "free activities and exhibitions" explicitly stated. Scale_Governance National
+  Institution: Cardiff University (funded by AHRC national research council). Discipline
+  "Literature; Heritage & Archaeology" encompasses humanities research (history, language
+  studies, archaeology, literary studies) made public through festival activities.
+  https://www.cardiff.ac.uk/being-human-festival ;
+  https://www.cardiff.ac.uk/news/latest-news/latest-news-feed (3 November 2026 entry)
+  Accessed: 2026-12-03
+
+- **EVT-062 Tudor Lane Open Day** — thecanopi.org/events/open-day confirmed PRIOR-YEAR
+  (2025) EDITION: "OPEN DAY — Sunday 7 December 2025 — Ever wondered what goes on inside
+  Cardiff's most creative spaces? Now's your chance! Join us for an Open Day! Explore
+  The Canopi, The Sustainable Studio and Tudor Lane Studios where you can meet the
+  makers." 2026 edition confirmed: thecanopi.org/events/open-day1-dec: "TUDOR LANE
+  OPEN DAY — Saturday 5 December 2026, 11:00–16:00" and "TUDOR LANE OPEN & MARKET —
+  Sunday 6 December 2026." Two consecutive December editions (2025 + 2026) confirm
+  annual recurrence as required by the skill's track-record rule. Primary_Site_ID
+  SITE-069 (The Canopi, 59-61 Tudor St, Grangetown CF11 6AD). Access Free Entry (open
+  studios entry is free). Discipline Visual Arts (artists, makers, fashion designers,
+  animators in studios). Scale_Governance Independent / Grassroots (CIC). Note: in
+  batch 22 this event was dropped as lacking track record; now confirmed with 2025
+  prior-year edition.
+  https://www.thecanopi.org/events/open-day (2025 edition) ;
+  https://www.thecanopi.org/events/open-day1-dec (2026 edition)
+  Accessed: 2026-12-03
+
+- **EVT-063 Blackweir Live** — blackweirlive.com/aboutus confirmed: "Blackweir is back
+  for its second year — the dynamic outdoor concert series returns to Blackweir Fields,
+  Cardiff in Summer 2026." Address confirmed: "2 Blackweir Terrace, Cardiff, CF10 3EA."
+  Annual recurrence confirmed: organiser explicitly states "back for its second year"
+  proving 2025 was first edition. Lineup confirmed from theriffreport.co.uk (22/06/2026):
+  "Blackweir Live 2026 Concert List — 24 Jun: The Cure (Sold Out); 26 Jun: Teddy Swims;
+  30 Jun: Lewis Capaldi (Sold Out); 1 Jul: Lewis Capaldi; 4 Jul: Pitbull; all Blackweir
+  shows marked as BSL interpreted." 2025 prior-year confirmed by visitcardiff.com (Sep
+  2026): "has seen headline performances from... Stevie Wonder, Alanis Morissette, Noah
+  Kahan and Slayer since its inception in 2025." 2027 continuation confirmed by
+  visitcardiff.com: "Alex Warren [Sun June 20 2027] and Fontaines DC" at Blackweir
+  Fields. Scale_Governance Commercial (private concert promoter). Language_Provision
+  English (BSL-interpreted shows; no Welsh provision confirmed from website). District:
+  CF10 3EA postcode = City Centre area; Blackweir Fields is an outdoor venue adjacent
+  to Bute Park, east of River Taff.
+  https://www.blackweirlive.com/aboutus ;
+  https://theriffreport.co.uk/22/06/2026/blackweir-cardiff-summer-concerts-list-2026 ;
+  https://www.visitcardiff.com (Sep 2026 Alex Warren announcement confirming 2025 and 2027)
+  Accessed: 2026-12-03
+
+## Dropped / not added — EVT-064 (pool ran dry)
+
+- **Cwmni Theatr yr Urdd annual Cardiff production**: 2026 Calon at WMC Donald Gordon
+  Theatre (SITE-072) confirmed (Aug 2026). BUT the annual production is NOT consistently
+  at Cardiff/WMC every year — 2024 "tours Wales," 2025 Ceridwen venue unspecified,
+  2023 Deffro'r Gwanwyn venue unspecified. Only 2015 Les Misérables and 2026 Calon
+  confirmed at WMC. DROP: Cardiff recurrence not established as annual pattern.
+- **Wales Book of the Year Awards Ceremony**: 2026 ceremony at Galeri Caernarfon.
+  NOT Cardiff. DROP.
+- **Urdd Eisteddfod 2026**: at Ynys Môn (Anglesey). NOT Cardiff. 2019 was last
+  Cardiff Bay edition; not annually at Cardiff. DROP.
+- **BBC Proms in the Park Wales**: no confirmed 2026 Cardiff edition. BBC NOW performs
+  at the Royal Albert Hall Proms but no Cardiff Proms in the Park confirmed in 2026.
+  DROP.
+- **Great Welsh Beer and Cider Festival (GWBCF)**: CAMRA Cardiff history stopped at
+  2020 (COVID disruption); no 2026 edition confirmed from official sources. DROP.
+- **Literary Escape Festival Cardiff**: 26 Sep 2026 on Eventbrite; described as
+  "one-day grassroots book festival." First confirmed edition only; no prior-year
+  track record. DROP: first edition not recurring.
+- **Tudor Lane Open Day** was noted as future candidate in batch 22; now confirmed
+  with 2025 prior-year edition and included as EVT-062.
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. All Discipline, Scale_Governance, Language_Provision
+and Access values reuse established spellings.
