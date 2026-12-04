@@ -9899,3 +9899,88 @@ events in rotation (wrap watch resolved for this round).
   Spring 2026, 11–25 March 2026; Free' — confirms multiple annual seasons (Spring, Autumn, Winter).
   SITE-001 National Museum Cardiff confirmed as Primary Site.
 
+# Continuation batch 126 — sources (organisations, twenty-eighth round)
+
+Five new organisation entries (ORG-158..ORG-162). All URLs accessed
+2026-12-04.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-158 Samba Galêz**: https://www.sambagalez.info/
+  History (founded 1990 at City Centre Youth Project, Charles Street, as a
+  SWICA project; independent after 2001):
+  https://www.sambagalez.info/dbpage.php?pg=history
+  Practice venue (Willows High School, Tremorfa CF24 2YE):
+  https://www.sambagalez.info/dbpage.php?pg=contact
+  https://www.makingmusic.org.uk/group/samba-galez
+  https://membership.c3sc.org.uk/charity/samba-galez/
+  District: Tremorfa CF24 → `Roath` (established east-Cardiff mapping).
+  Language English: the website is English-only (the Welsh school name in
+  the address is not organiser Welsh provision).
+- **ORG-159 Cardiff Morris**: http://www.cardiffmorris.org/ (formed 1970;
+  Nantgarw revival 1974): http://www.cardiffmorris.org/RealCMM.htm
+  The site is dated '© 2010', so current activity comes from Folk Calendar
+  (weekly Tuesday practices, St Andrew's Methodist Church Hall):
+  https://folkcalendar.com/in/wales/
+  Also the Chippenham Folk Festival 2026 performer page
+  (stage.chippfolk.co.uk/int/ShowPerf?id=513; unreachable to curl, read
+  via the search index). St Andrew's Methodist Church Hall, Caerphilly
+  Road, Birchgrove CF14 4AE (hall address per ruffceilidhs.org/more/) →
+  `Tongwynlais (North Cardiff)`, following the ORG-143 CF14 4 precedent.
+  Not a duplicate of ORG-055 Cwmni Dawns Werin Caerdydd (Welsh folk dance
+  company, not morris).
+- **ORG-160 Friends of Forest Farm**: https://forestfarm.org.uk/about-us/
+  (formed March 1990; constitution; about 400 members; monthly volunteer
+  sessions and walks).
+  https://forestfarm.org.uk/visit/guided-walk/ (Glamorganshire Canal
+  heritage). Linked to SITE-166 (Forest Farm, Tongwynlais (North
+  Cardiff)). The friends-group precedent is ORG-145, 148 and 151.
+- **ORG-161 Cardiff Ukulele Dragons**:
+  https://www.cardiffukuleledragons.com/ (Mondays, Railway Hotel, Llandaff
+  North CF14 2FH).
+  Current gigs:
+  https://stayhappening.com/e/gig-at-fairwater-day-centre-E2IT057U1Q4
+  and https://stayhappening.com/e/gig-at-llanishen-rugby-club-E2IT057U1VU
+  (aggregator listings that name the club as host).
+- **ORG-162 Cardiff Caledonian Society Dancers**:
+  https://www.rscds-southwales.org.uk/cardiff-caledonian (organiser branch
+  page).
+  Affiliation: https://my.strathspey.org/groups/country/GB/ and the RSCDS
+  Branch & Group Finder (rscds.org, 520 to curl, read via the search
+  index).
+  Venue and schedule (Whitchurch Scout Hut, Penlline Road CF14 2AD,
+  Mondays Sep-Jun) come from the third-party RSCDS group page
+  http://rscdsnewhaven.org/cardiff-caledonian-society-dancers.html (200).
+  The branch page itself gives no venue. District follows the SITE-152 Earl
+  Haig Club (Penlline Road) precedent.
+
+## Dropped / not added (batch 126)
+
+- **Cardiff Ukulele Wolves**: no website, and directories give three
+  different venues (The Pendragon, Ffynnon Wen, Wolf's Castle). Its 7 Jun
+  2026 festival is a possible later EVT candidate.
+- **4 Seas 1 Family Lion Dance**: a commercial hire troupe covering 'South
+  Wales and the West'; no verifiable Cardiff base.
+- **Cardiff Gamelan**: a programme of ORG-006 Arts Active, not a separate
+  organisation.
+- **Naga Abang**: a Cardiff University ensemble (sub-unit of the
+  university).
+- **Hindu Cultural Association (Wales)** (tabla classes): already ORG-074.
+- **Cardiff Rivers Group** (charity 1191857): environmental clean-up, not
+  cultural.
+- **Cardiff Quakers Meeting House**: a faith meeting with room hire. The
+  arts events found there are by other hirers, so there is no Quaker arts
+  programme to record.
+- **ILA-Wales CIC**: Swansea-based.
+- **Cardiff Folk Club**: the directory says it is seeking a new venue
+  (inactive).
+- **Cardiff Ladies Morris**: per ruffceilidhs.org, the side is no longer
+  dancing.
+
+## Candidate FAC terms (needs alex)
+
+- **Samba / Carnival Percussion Band (bloco)**: ORG-158.
+- **Morris / Ritual Folk Dance Side**: ORG-159.
+- **Scottish Country Dance / Diaspora Folk Dance Group**: ORG-162.
+- **Friends Group**: ORG-160, repeating the batch 118 term.
+- **Community Instrument Club**: ORG-161.
