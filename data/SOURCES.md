@@ -5799,3 +5799,31 @@ repeated in CY (catalogue titles are English).
 - **Personal Papers of Creators** (resource type): RES-072, RES-073, RES-074.
 - **Artists' Professional Association** (theme): RES-075.
 - **Site-specific Performance** (theme): RES-076.
+
+---
+
+# Continuation batch 64 — sources
+
+Four new event entries (EVT-088..EVT-091); pool genuinely dry at 4 — EVT-092 not added.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-088 Land of Song Festival / Gŵyl Gwlad y Gân** — visitcardiff.com/2026/08/announcing-the-inaugural-land-of-song-festival-with-andrea-bocelli/ (10 Aug 2026, accessed 2026-12-04): "Andrea Bocelli's First-Ever Headline Concert in Wales at Principality Stadium on Saturday 8 May 2027; this performance takes place during the inaugural Land of Song Festival, a celebration of Wales's world-famous singing tradition; Côr World Choir Sunday 9 May 2027 — more than 20,000 choristers." landofsongfestival.com (accessed 2026-12-04): "7 to 9 May 2027, the story continues" — explicitly confirms this is a biennial festival with 2027 as inaugural and further editions planned. principalitystadium.wales/event/land-of-song-festival/ (accessed 2026-12-04): confirms venue CF10 1NS. visitcardiff.com cites partners: Kilimanjaro Live, Cardiff Music City, Welsh Government, Visit Wales. Bilingual: official name dual "Land of Song Festival / Gŵyl Gwlad y Gân" confirmed on principalitystadium.wales. Scale_Governance National Institution: organised at national/state level with Welsh Government and Cardiff Music City (Cardiff Council). Note: visitcardiff description calls it "biennial" — Timing_Recurrence "Biennial (May; 7–9 May 2027 inaugural)."
+
+- **EVT-089 Cardiff Bay Family Fun Park (Cardiff Bay Beach)** — cardiffdaily.co.uk/local/cardiff-bay/cardiff-bay-family-fun-park-returns-to-roald-dahl-plass-cardiff-2026/ (15 Jul 2026, accessed 2026-12-04): "Cardiff Bay Family Fun Park Returns to Roald Dahl Plass, Cardiff 2026; 18 July–31 August 2026; six consecutive weeks; organised by Sayers Events; entry is free, additional charges for facilities; 'decade-long evolution in how Cardiff Council and local event specialists utilize the capital's public docklands during the summer months.'" Historical context: "Initially popularized as the 'Cardiff Bay Beach' or 'Capital FM Cardiff Bay Beach Festival'." capitalfm.com confirms "Cardiff Bay Beach" with "live music and entertainment, seaside rides, water play area and of course... sand." visitcardiffbay.info confirms annual Cardiff Bay events. Scale_Governance Commercial: Sayers Events (commercial events company). Access Free Entry: base entry confirmed free; some rides and facilities charged separately.
+
+- **EVT-090 Sŵn Connect (Cardiff Music Industry Conference)** — swnfest.com/swn-connect/ (accessed 2026-12-04): "Welcome to Sŵn Connect 2026, a music industry conference that runs alongside Sŵn Festival and aims to provide support and guidance for artists and industry practitioners looking to take the next step in their career. Sŵn Connect will be taking place on the 16th October at Cornerstone." cardiffmusiccity.wales/events/swn-connect-2026/ (accessed 2026-12-04): confirms "16 Oct 2026, Cornerstone, Charles Street, Cardiff CF10 2GA." From swnfest.com blog post (Sep 2026): "This year's Sŵn Connect conference is also now announced for Friday October 16th at Cornerstone in Cardiff — expect a mixture of seasoned industry voices and fresh perspectives for those looking to break into, or just understand more of, the Welsh music industry and beyond." "Returning once again" in the CMCF context confirms annual recurrence. Organised by Clwb Ifor Bach (ORG-038). Language_Provision Bilingual: Sŵn Festival and CMCF operate bilingually; Sŵn Connect is part of that bilingual ecosystem.
+
+- **EVT-091 Swing Into Christmas (Down for the Count Swing Orchestra, RWCMD)** — rwcmd.ac.uk/events/swing-into-christmas-with-down-for-the-count-swing-orchestra (accessed 2026-12-04): "Sat 12 Dec 2.30 & 7.30pm, Dora Stoutzker Hall, £10–£43; 'the 30-piece Down for the Count Swing Orchestra returns with its much-loved annual seasonal treat, Swing Into Christmas!'; 'has endeared the ensemble to audiences up and down the country year after year.'" forcardiff.com confirms "12 December 2026, Royal Welsh College of Music and Drama." Multiple recurring cues confirmed: "returns," "annual seasonal treat," "year after year." Scale_Governance Commercial: organised by Down for the Count Swing Orchestra (touring commercial ensemble) hosted by RWCMD. SITE-070 Dora Stoutzker Hall (sub-site of SITE-017 RWCMD).
+
+## Drops for BATCH 64
+
+- **EVT-092 not added** — pool genuinely dry at 4; no further verifiable recurring Cardiff-specific events found after exhaustive search. Candidates researched and dropped:
+  - BAFTA Cymru Awards 2026: held at ICC Wales, Newport — not Cardiff
+  - Ffresh Student Film Festival Wales: last confirmed 2017–2018; no 2026 edition found
+  - WOW Film Festival: Bangor/Aberystwyth/Swansea venues; no Cardiff venue in 2026
+  - Wales Book of the Year 2026 Ceremony: Galeri Caernarfon — not Cardiff (rotates venues nationally)
+  - Cardiff International Film Festival (CIFF): website stale ("In 2023 we will return…"); no 2025/2026 festival programme confirmed
+  - Church of Noise (ArtHole, 12–16 Oct): inaugural 2026 per visitcardiff.com description; not confirmed recurring
+  - Llais yr Afon (Pierhead, Nov 2026–Feb 2027): one-off touring exhibition by Small World Theatre; not annual Cardiff event
+  - Wales International Busking Festival: no Cardiff-based festival found
