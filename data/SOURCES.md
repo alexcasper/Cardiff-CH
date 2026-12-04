@@ -6264,3 +6264,80 @@ Five new organisation entries (ORG-096..ORG-100).
   is the historic main street of Butetown/Tiger Bay). No confirmed website found; evidence
   from Companies House and government grants documents.
 
+# Continuation batch 71 — sources (archives/resources, fifteenth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-087…RES-091,
+sequential after RES-086). All URLs accessed 2026-12-04. cardiff.ac.uk pages
+return a 403 bot-check to curl but were read via web_extract (flagged).
+
+- **RES-087 Mansel Thomas Music Manuscripts (NLW)** — GB 0210 MANSLT; joined
+  the BBC in Cardiff 1936; principal conductor of the BBC Welsh Orchestra
+  1946; Head of Music, BBC Wales 1950-1965; English/Latin/Welsh (HTTP 200):
+  https://archives.library.wales/index.php/mansel-thomas-music-manuscripts-2
+  He was born in the Rhondda; the Cardiff link is his BBC Wales career.
+- **RES-088 Cardiff University Student Publications and Newspapers** — the
+  collection page lists titles 1885-current, including Gair Rhydd from 1972:
+  https://www.cardiff.ac.uk/special-collections/explore/archives/university-college-cardiff,-and-later-cardiff-university-student-publications-and-newspapers
+  Glamorgan Archives Minority Ethnic History guide (Gair Rhydd archive as a
+  source): https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf
+  Glamorgan Archives Queering Glamorgan guide (Broadsheet, Gair Rhydd):
+  https://glamarchives.gov.uk/wp-content/uploads/2018/08/Queering-Glamorgan-28Aug2018.pdf
+  "Bilingual" rests on Gair Rhydd's Welsh-medium sections, per the Cardiff
+  University PG prospectus 2024 (search snippet). Flagged. Resource_Type is
+  "Civic Social History & Oral History Collection", the nearest established
+  value.
+- **RES-089 Cardiff University Photo Collections (Crowd Cymru)** — NLW Crowd
+  Cymru project page (HTTP 200; label EN/CY; started 2024-12-18; 645
+  manifests / 771 canvases; site summary: NLHF-funded, run jointly by Gwent
+  Archives, Glamorgan Archives and Cardiff University SCA):
+  https://torf2.llyfrgell.cymru/s/crowd-cymru/projects/cardiff-university-photo-collections
+  Example item with CC BY 4.0 licence (Sherman Theatre 1973):
+  https://torf2.llyfrgell.cymru/s/crowd-cymru/projects/cardiff-university-photo-collections/collections/14049/manifests/14553
+  The licence text was seen in the search snippet for this item; the
+  extracted page body showed only its title. Flagged. Distinct from RES-004
+  People's Collection Wales and from RES-006, the Cardiff University SCA
+  repository-level row.
+- **RES-090 Tom Hopkinson Collection (Cardiff University)** — Tom Hopkinson
+  Centre for Media History page ("correspondence, diaries, public lectures,
+  photographs and publications comprising the Tom Hopkinson Collection in
+  the Cardiff University Special Collections and Archives"):
+  https://www.cardiff.ac.uk/research/explore/research-units/tom-hopkinson-centre-for-media-history
+  Picture Post editorship 1940-1950: https://en.wikipedia.org/wiki/Tom_Hopkinson
+  "Founding director of the Centre for Journalism Studies at Cardiff
+  University" comes from the search snippet of the same Cardiff page; the
+  extracted text omitted that sentence. Flagged. Same URL as RES-086 (one
+  page describes both collections). This is the collection deferred in
+  batch 69.
+- **RES-091 Roald Dahl Archive (Roald Dahl Museum and Story Centre)** —
+  museum archive page (HTTP 200; "over a hundred boxes"; booking to visit):
+  https://www.roalddahlmuseum.org/archive/
+  Born at Villa Marie, Fairwater Road, Llandaff, Cardiff:
+  https://en.wikipedia.org/wiki/Roald_Dahl
+  Cardiff loan exhibition at WMC, 2016:
+  https://www.bbc.com/news/uk-wales-south-east-wales-37058129
+  The custodian is outside Wales and the Cardiff link is birth (cf. RES-085
+  Novello precedent). Flagged.
+
+## Dropped / not added (batch 71)
+
+- **Cliff McLucas Archive (NLW GB 0210 CLFMCL)** — verified, but the Cardiff
+  link is only Brith Gof's 1994 relocation, and it overlaps RES-076. Dropped.
+- **Hijinx Theatre scripts (NLW ex 1882 and others)** — single-script files,
+  not a company fonds. Dropped.
+- **Chapter Art Centre papers (NLW)** — still pending the RES-024 split
+  question raised in batch 63.
+- **Dr Terence Rees Papers (NLW)** — dropped earlier in batch 51. Not
+  revisited.
+- **Swansea University Theatre Collection, Cardiff items (LAC/106/D)** —
+  single programmes. Dropped.
+- Candidate space: NLW and Cardiff University seams are now thin; the
+  remaining options are mostly Cardiff-born creators whose archives are held
+  outside Wales.
+
+## Candidate FAC terms (needs alex)
+
+- **Broadcasting (BBC Wales)** (theme): RES-087 (cf. RES-044, RES-052).
+- **Student Media / Student Life** (theme): RES-088.
+- **Crowdsourced / Participatory Digitisation** (access mode): RES-089.
+- **Journalism / Media History** (Discipline value; raised again): RES-090.
+- **Children's Literature** (theme): RES-091.
