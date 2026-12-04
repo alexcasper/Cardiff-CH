@@ -8408,3 +8408,58 @@ Welsh-language press archive. All URLs accessed 2026-12-04.
 - **Trade & Commerce Records** (sub-type; coal and shipping): RES-124.
 - **Sporting Personal Papers** (sub-type): RES-125.
 - **Community Newspaper (Papur Bro)** (resource type): RES-126.
+
+---
+
+# Continuation batch 104 — sources
+
+Five new site entries (SITE-152..SITE-156).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-152 Earl Haig Club (Whitchurch)** — earlhaigclub.com (accessed 2026-12-04): confirms
+  22-23 Penlline Road, Whitchurch, Cardiff CF14 2AA; active live music venue with weekly events
+  including Monday Night Jam Session (every Monday, free entry), Friday/Saturday night live music,
+  monthly Capital City Jazz Orchestra in Concert Room; multiple confirmed Oct-Dec 2026 events:
+  CCJO Nov 5, Rock N Roll Revival Nov 8, Blues Central Nov 6, Dansette Nov 14, various December
+  events. Described as "Whitchurch's longest-running and most welcoming live music night."
+  earlhaigclub.com/events/capital-city-jazz-orchestra-2026-11-05 (accessed 2026-12-04): confirms
+  CCJO monthly jazz at this venue.
+
+- **SITE-153 Pierhead Futures Gallery** — senedd.wales/visit/whats-on/ (accessed 2026-12-04):
+  "Pierhead Futures Gallery; Llais yr Afon, an exhibition by Small World Theatre, 14 November 2026
+  to 11 February 2027, Free." senedd.wales/visit/exhibitions/resonant-places/ (accessed 2026-12-04):
+  "Resonant Places – Revisiting Cardiff's Lost Music Venues, curated by Cardiff Music History, 12
+  September to 5 November 2026, Pierhead Futures Gallery." planomato.com/en/cardiff/p/llais-yr-afon-
+  pierhead-futures-gallery (accessed 2026-12-04): "Pierhead Futures Gallery, inside The Pierhead
+  Building in Cardiff Bay, Cardiff, CF99 1SN." NOTE: Building-level site SITE-040 (The Pierhead);
+  Futures Gallery is the gallery space within that Grade I listed building used for rotating public
+  exhibitions organised by the Senedd.
+
+- **SITE-154 Unstable Arts (Upper Kincraig Street)** — artcardiff.com/venues/ (accessed 2026-12-04):
+  "Unstable Arts; 1b Upper Kincraig Street, CF24 3HA; Artists Studios, Courses & Learning, Gallery."
+  eventslist.co.uk/cardiff/events/darn-cember-with-the-sewing-social-2026-12-14 (accessed 2026-12-04):
+  "Darn-Cember with the Sewing Social, Mon 14 Dec 2026 at Unstable Arts, 1 Upper Kincraig Street
+  Cardiff CF24 3HA; Sewing Social's fourth birthday." mail.eventslist.co.uk/cardiff/events/gig-life-
+  drawing-mari-mathias-2026-09-04 (accessed 2026-12-04): "Gig Life Drawing with Mari Mathias, Fri
+  4 Sept 2026 at Unstable Arts." artcardiff.com confirms exhibition 'Unearthed' at Unstable Arts
+  Oct 2026; 57 total events listed on eventslist.co.uk for this venue in 2026.
+
+- **SITE-155 Purple Pie Gallery (Hendel Road)** — purplepiegallery.com (accessed 2026-12-04):
+  "At Purple Pie Gallery our exhibitions change with the season; Unit 1, Hendel Road, Cardiff CF11
+  8DJ; Open every Saturday during exhibitions, 12pm to 5pm." purplepiegallery.com/purple-pie-news
+  (accessed 2026-12-04): "The Autumn Group Exhibition, Friday 2nd October to Saturday 28th November
+  2026; beginners acrylic painting workshops October 2026." artcardiff.com (accessed 2026-12-04):
+  confirms in 2026 current exhibitions listing. Multiple 2026 exhibition seasons confirmed (Spring,
+  Summer, Autumn). Gallery also has an offsite presence at Kindred Wine Bar in Cardiff.
+
+- **SITE-156 Conway Road Methodist Church** — happeningnext.com/event/a-frozen-christmas-
+  eid3a0ediq0vc (accessed 2026-12-04): "A Frozen Christmas, annual Christmas Concert by Sororitas
+  choir, Sat 05 Dec 2026 at 7pm, Conway Road Methodist Church, Conway Road, Cardiff."
+  snappytickets.co.uk/event-category/term/ (accessed 2026-12-04): "Rebecca's Thursday Choir,
+  Autumn Term 2026, 17 Sep – 10 Dec 2026, Conway Road Methodist Church Hall, Conway Rd, Pontcanna,
+  Cardiff CF11 9NT." conwayroadmethodist.com (accessed 2026-12-04): confirms address Conway Road,
+  Cardiff CF11 9NT; active church with regular cultural programme. artcardiff.com/venues/ (accessed
+  2026-12-04): lists Conway Road Methodist Church as a theatre/cultural venue in Cardiff arts
+  directory.
+
