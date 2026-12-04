@@ -9442,3 +9442,51 @@ that had no organisation row of their own. All URLs accessed 2026-12-04.
   ORG-145 Friends of Roath Park).
 - **Local History Society**: ORG-149, ORG-150 (cf. ORG-124, ORG-144).
 - **Civic Society**: ORG-152 (cf. ORG-119).
+
+---
+
+# Continuation batch 119 — sources
+
+Five new site entries (SITE-172..SITE-176): diverse Cardiff cultural sites across five districts
+(Llandaff, Tongwynlais, Roath ×2, Pontcanna).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-172 The Cathedral School, Llandaff** — cathedral-school.co.uk/ (accessed 2026-12-04):
+  'The Cathedral School; Independent School for Boys & Girls aged 3-18; Cardiff Road, Llandaff,
+  Cardiff, CF5 2YH; Welsh Independent School of the Year 2025 (Good Schools Guide).' School
+  website (accessed 2026-12-04): 'Boy Chorister and feel very lucky to be able to sing in such a
+  beautiful place as Llandaff Cathedral' — confirming active choral/performing arts programme.
+  Wales's only dedicated choir school; Grade II listed School Chapel on site. Building-level entry;
+  the school is both building and primary occupant.
+
+- **SITE-173 Acapela Studio** — acapela.co.uk/ (accessed 2026-12-04): 'Acapela Studio the unique
+  music venue and recording studios — voted Best Music Venue in Cardiff 2018 and 6th Best Music
+  Venue in Europe 2020 (readers of PROG music magazine); set in a converted Welsh chapel; Heol Y
+  Pentre, Pentyrch, Cardiff CF15 9QD; Company No. 06185754.' acapela.co.uk/events/ (accessed
+  2026-12-04): 'Steve Knightley & The Winter Yards Band — 3rd November 2026; Heol Y Pentre,
+  Pentyrch, Cardiff CF15 9QD' — confirms active 2026 venue. songkick.com/venues/3521774-acapela-
+  studio (accessed 2026-12-04): '14 upcoming concerts 2026-2027.'
+
+- **SITE-174 STAR Hub (Tremorfa)** — cardiffhubs.co.uk/hub/star-hub/ (accessed 2026-12-04):
+  'Muirton Road, Tremorfa, Cardiff CF24 2SJ; leisure and community services; runs community
+  activities for groups of all ages.' better.org.uk (accessed 2026-12-04): 'STAR Hub, Muirton Road,
+  Tremorfa, CF24 2SJ — Better leisure and community services.' Part of the Cardiff Hubs network of
+  community and leisure centres operated by Cardiff Council / Better; includes library and community
+  rooms.
+
+- **SITE-175 Art Market Cardiff** — artmarketcardiff.com/about (accessed 2026-12-04): 'Art Market
+  Cardiff is an independent gallery, print shop, and plant shop, perfectly placed between Pontcanna
+  and Canton in Cardiff's vibrant Laundry Quarter, just a stone's throw from Chapter Arts Centre.
+  Since opening in November 2023, we've created a space where creativity, community, and good design
+  come together; 58 Glynne St, Pontcanna, Cardiff CF11 9NS.'
+
+- **SITE-176 NoFit State Circus** — nofitstate.org/projects/square-mile-milltir-sgwar/ (accessed
+  2026-12-04): 'Four Elms Road, Cardiff CF24 1LE; Square Mile / Milltir Sgwâr programme 9 Apr–29
+  Oct 2026; co-creating a 14-month cultural programme including workshops, performances, exhibitions
+  and digital work.' nofitstate.org/community/about/ (accessed 2026-12-04): 'NoFit State — Square
+  Mile Partnership; Four Elms Road, Cardiff CF24 1LE.' nofitstate.org/projects/community-space/
+  (accessed 2026-12-04): 'Third Autumn/Winter that NFS has run a Community Space; Splott,
+  Adamsdown, Tremorfa.' Building-level entry: NoFit State Circus occupies Four Elms Road as HQ
+  and community venue.
+
