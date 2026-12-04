@@ -4038,3 +4038,84 @@ Five new organisation entries (ORG-058..ORG-062).
 
 No new taxonomy terms introduced. All Scale_Governance, Primary_Discipline, Language_Provision
 and District_Base values reuse established spellings.
+# Continuation batch 43 — sources (archives/resources, eighth/ninth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-047…RES-051,
+sequential after RES-046). All URLs accessed 2026-12-04. EN is repeated in
+CY because the catalogue titles are English-only.
+
+**Verification method note:** `glamorgan.epexio.com` record pages render
+their body with JavaScript. curl and firecrawl (no headless Chrome
+available) return the page title and the catalogue's own meta description,
+but not the full table. Titles and descriptions below are quoted from that
+metadata (HTTP 200). Further detail comes from Glamorgan Archives' own
+publications, cited per entry.
+
+- **RES-047 Mary Traynor of Cardiff Collection (D1093)** — catalogue title
+  "Mary Traynor of Cardiff, Collection"; description "Sketches and
+  paintings of buildings (mostly at risk or now demolished) in Cardiff and
+  the surrounding area": https://glamorgan.epexio.com/en/records/D1093
+  Glamorgan Archives, *A Research Guide to Sources for the Study of
+  Minority Ethnic History* (2024), section "Photographs / art work": "Cardiff-based
+  artist Mary Traynor … buildings in Cardiff at risk of demolition during
+  the 1980s and 1990s … Islamic Centre on Maria Street, Butetown
+  (D1093/2/39)": https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf
+- **RES-048 Port of Cardiff Crew Agreements and Official Logbooks (DCA)** —
+  catalogue title (HTTP 200): https://glamorgan.epexio.com/en/records/DCA
+  Glamorgan Archives newsletter, December 2024 (1863-1913; over 500 boxes;
+  volunteer transcription; census years 1871-1911 complete; 1876/1886 in
+  progress; uploaded to CLIP):
+  https://glamarchives.wordpress.com/2024/12/11/glamorgan-archives-newsletter-december-2024/
+  Glamorgan Archives Crew List Project page:
+  https://glamarchives.gov.uk/collection/indexes-and-transcriptions/crew/
+  CLIP crew names database (Glamorgan Archives, port of Cardiff, 1863,
+  1871, 1881, 1901, 1911; HTTP 200): https://www.crewlist.org.uk/people/crew
+  Access "Free Entry / Digital Open Access" reflects the free CLIP name
+  index plus searchroom originals (flagged).
+- **RES-049 Angelina Street/Welcome Mission, Cardiff Records (DX819)** —
+  catalogue title; description "Miscellaneous documents, 1907-1994;
+  photographs, 1920-1980; newscuttings, c1920s-1972":
+  https://glamorgan.epexio.com/en/records/DX819
+  Research guide (2024): founded 1906 by James Phillips of Cardiff, later
+  led by his daughters, in Cardiff Docks; DX819/11 is the guide's cover image.
+  https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf
+- **RES-050 VCS Cymru Records (D1618)** — catalogue title "VCS Cymru
+  Records"; description "Minutes, 1964-2010; Reports, 1966-2014;
+  Photographs, 1967-2012; Constitution, 1960s-1987; Newsletters, 1965-1994;
+  Papers relating to activities and projects, 1970-2017 …":
+  https://glamorgan.epexio.com/en/records/D1618
+  Research guide (2024): established 1964; social action charity; "heritage,
+  media and supported volunteering"; Cardiff southern arc.
+  VCS Chronicle uploads on People's Collection Wales, e.g.:
+  https://www.peoplescollection.wales/items/630056
+- **RES-051 Cardiff Camera Club Records (DCAMC)** — catalogue title
+  "Cardiff Camera Club, Records"; description "Records of the Cardiff
+  Camera Club, 1906-1990: minute books, 1906-1969; annual exhibition
+  catalogues, 1922-1970; cash book, 1938-1957; and correspondence relating
+  to 'Six Sister Cities of Stuttgart' …":
+  https://glamorgan.epexio.com/en/records/DCAMC
+  People's Collection Wales items citing "Glamorgan Archives, DCAMC/1/4"
+  (Creative Archive Licence; club founded 1896):
+  https://www.peoplescollection.wales/items/629866
+  Link to RES-046: the SWICA catalogue notes "Members of the Cardiff Camera
+  Club were invited to photograph the carnival parades".
+  Note: the club itself was dropped as an organisation in batch 39 (Rumney
+  district); this row covers its archive, which is held in Cardiff.
+
+## Dropped / not added (batch 43)
+
+- **Hindu Council of Wales Records (D1505)** — a single brochure (Gandhi
+  statue, Cardiff Bay, 2017). Too thin for a resource row.
+- **Huw Thomas of Cardiff Papers (D800)** — planning and civic studies;
+  cultural relevance secondary.
+- **Grangetown Community Concern Records (D1070)** — community development
+  records; overlaps RES-022 (Grangetown) in theme.
+- No verification drops.
+
+## Candidate FAC terms (needs alex)
+
+- **Maritime & Migration Heritage** (theme): RES-048, RES-049.
+- **Amateur Photography Society** archive type: RES-051.
+- Recurring point: several RES rows now cite `glamorgan.epexio.com`, while
+  older rows (RES-021, 025, 026, 028, 029) still use the dead
+  `canfod.glamarchives.gov.uk` (see batch 25 note).
