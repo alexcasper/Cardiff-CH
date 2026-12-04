@@ -9257,3 +9257,71 @@ underrepresented districts (Llandaff, Canton, Caerau & Ely, Tongwynlais/North Ca
   cardiff.moderngov.co.uk/documents/s74509/Appendix%20B.pdf (accessed 2026-12-04): 'The Village
   Hall, Merthyr Road, Tongwynlais, Cardiff, CF15 7LF' — listed as Cardiff Council polling station.
 
+# Continuation batch 116 — sources (archives/resources, twenty-fifth round)
+
+Five new resource entries (RES-137..RES-141), none at Glamorgan Archives.
+All URLs accessed 2026-12-04.
+
+## data/seeds/archives_resources.csv
+
+- **RES-137 Hansen Shipping Photographic Collection (Amgueddfa Cymru)**:
+  https://museum.wales/curatorial/industry/photographic-collections/
+  (4,560 images of ships at Cardiff Docks 1920-1975 by Lars Peter and Leslie
+  Hansen; viewing by appointment).
+  Catalogue PDF: https://museum.wales/media/14003/Hansen_Shipping_collection.pdf
+  Blog: https://museum.wales/blog/1515/The-Hansen-Collection-of-shipping-photographs/
+  Example object, citing Jenkins (1993):
+  https://museum.wales/collections/online/object/4394577f-3cf5-3881-81a7-c2f8894c73f9/HMS-ST-DAVID-negative/
+- **RES-138 Temple of Peace Archives and Library (Cymru Global, ORG-024)**:
+  https://cymru.global/our-work/peace-heritage/archives-and-collections/
+  WCIA archive pages (250+ boxes catalogued 2019, Excel catalogue, visits by
+  arrangement): https://www.wcia.org.uk/templearchives/ ,
+  https://www.wcia.org.uk/archives-and-collections/
+  NLW-held peace archives (106 boxes of WLNU/UNA records; Lord Davies papers):
+  https://www.wcia.org.uk/archives-nlw/ (404 to curl on 2026-12-04; read via
+  the search index; cymru.global is the successor site).
+  Collection-level entry for the holdings at the building (SITE-047).
+- **RES-139 Archdiocese of Cardiff-Menevia Diocesan Archives**:
+  https://rcadc.org/directory/administration/ (contents, post-1916 scope,
+  research access by appointment only; curl gets no response, read via
+  web_extract).
+  Catholic Archives Society diocesan list (Cardiff & Menevia archivist):
+  https://catholicarchivesociety.org/diocesan-archives/
+  Pre-1916 Newport / Menevia records at NLW per Glamorgan FHS guide:
+  https://glamfhs.org.uk/images/Cardiff_Research_Resources.pdf
+- **RES-140 Lisvane & Llanishen Reservoirs: Digital Memories Project**:
+  https://www.peoplescollection.wales/users/121301 (project statement; led by
+  Dŵr Cymru / Welsh Water and Friends of Cardiff Reservoirs).
+  Reservoir history: https://www.friendsofcardiffreservoirs.org/history/ ;
+  https://en.wikipedia.org/wiki/Cardiff_Corporation_Waterworks
+  This is the Welsh Water-linked record source found for the brief. A formal
+  Dŵr Cymru corporate archive with public access was not found.
+- **RES-141 Cadw Listed Buildings Open Dataset (DataMapWales, ORG-002)**:
+  https://datamap.gov.wales/layers/inspire-wg:Cadw_ListedBuildings (OGL v3;
+  18 attributes including EN/CY names, grade, community, unitary authority).
+  Cadw downloads page: https://cadw.gov.wales/advice-support/cof-cymru/downloads
+  (The datamap.gov.wales/download/660 link returned 404 to curl, so the row
+  cites the layer page, which serves the WFS download formats.)
+
+## Dropped / not added (batch 116)
+
+- **Cardiff Broadcasting Company / Red Dragon Radio archive**: the only
+  catalogue found is Gwent Archives D2711 (Gwent Area Broadcasting plc,
+  1981-1988). That collection covers the Newport station and its merger with
+  CBC, not a Cardiff station archive, so it was not added.
+- **Dŵr Cymru Welsh Water corporate archive**: no publicly accessible
+  catalogue found. Cardiff Corporation Waterworks minutes 1850-1879 are held
+  with Borough of Cardiff records at Glamorgan Archives (GB 0214 LBCAR, per
+  Wikipedia; cf. RES-032). RES-140 is the verifiable Welsh Water-led
+  resource instead.
+- **Amgueddfa Cymru ABP photograph collection (c. 2,000 negatives)**: left
+  out to avoid overlapping RES-026 (ABP records at Glamorgan Archives). It
+  could be a later candidate.
+- **Wales Broadcast Archive**: already covered by RES-052 (Clip Corner) and
+  RES-115 (ITV).
+
+## Candidate FAC terms (needs alex)
+
+- **Religious / Diocesan Archive**: RES-139 (cf. RES-035).
+- **Open Geospatial Heritage Dataset**: RES-141.
+- **Utility / Infrastructure Heritage Memories**: RES-140.
