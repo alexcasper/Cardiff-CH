@@ -7155,3 +7155,65 @@ Candidates researched but dropped this round:
 - **Red Flannel Films**: historic cooperative from 1981, not an active current production company;
   DROPPED
 
+---
+
+# Continuation batch 84 — sources
+
+Five new site/venue entries (SITE-127..SITE-131).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-127 Rhiwbina Hub (Cardiff)** — cardiffhubs.co.uk/hub/rhiwbina-hub/ (accessed 2026-12-04):
+  "Rhiwbina Hub provides library services offering a wide variety of books and computer access; Pen-y-
+  Dre, Rhiwbina, CF14 6EH; 029 2069 3276." Multiple 2026 events confirmed: Halloween Crafts (26 Oct
+  2026), Pumpkin Carving (28 Oct 2026), Halloween Craft Session (30 Oct 2026). dementiafriendlycardiff.
+  co.uk/locations/rhiwbina-hub/ (accessed 2026-12-04): "Pen-y-Dre, Rhiwbina, Cardiff CF14 6EH; Goldies
+  @ Rhiwbina Hub recurring from 02/07/2026." Language_Provision Bilingual: Cardiff Council hubs provide
+  Welsh-language materials. District Tongwynlais (North Cardiff): Rhiwbina CF14 6EH is in north Cardiff;
+  consistent with SITE-117 (Lisvane CF14) and SITE-127 (Rhiwbina CF14).
+
+- **SITE-128 Inkspot Venue (The Old Church, Newport Road)** — inkspot-venue.ueniweb.com (accessed
+  2026-12-04): "The Old Church, Newport Rd, Roath, Cardiff, CF24 1PU; large venue area for music,
+  performances, meetings, community events." gigxchange.app/gigs/venues/cardiff/inkspot (accessed
+  2026-12-04, updated 25 Nov 2026): "The Inkspot; Clifton Street CF24 1PU; Verified open (last checked
+  14 Jun 2026); capacity about 300 standing; books indie, rock and alternative acts." urbanary.co.uk/
+  venues/cardiff/inkspot-venue (accessed 2026-12-04, last checked 2026-08-10): "THE OLD CHURCH, NEWPORT
+  RD, CARDIFF, CF24 1PU; a converted church space used for live music, theatre and performance art;
+  independent, community-led events platform backing emerging bands and local creativity." en.wikipedia.
+  org/wiki/List_of_cultural_venues_in_Cardiff: "Inkspot Venue Cardiff — conference rooms, live music
+  events." Note: venue address listed as both "Newport Road" (inkspot, urbanary) and "Clifton Street"
+  (gigxchange) — these are adjacent streets in CF24 1PU (the Old Church occupies a corner plot).
+
+- **SITE-129 Llandaff North and Gabalfa Hub** — dementiafriendlycardiff.co.uk/locations/llandaff-
+  north-and-gabalfa-hub/ (accessed 2026-12-04): "College Road, Llandaff North, Cardiff CF14 2HU."
+  dewis.wales/ResourceDirectory/ViewResource.aspx?id=30299 (accessed 2026-12-04): "Cardiff County
+  Council Llandaff North Branch Library, College Road CF14 2HU; activities: Story Time, Crafts, Dance
+  Classes, Kangoo Fitness, Amser Stori Meithrin (Welsh language toddler story time), Lego Club,
+  Gardening Club." whitchurchhistory.cymru/news-and-events/ (accessed 2026-12-04): Llandaff North
+  Local History Group meets monthly at CF14 2HU — events confirmed: 29 Jan 2026, 26 Mar 2026, 23 Apr
+  2026, 28 May 2026, 25 Jun 2026. Language_Provision Bilingual: Amser Stori Meithrin (Welsh language
+  story time) confirmed from dewis.wales listing. District Llandaff: College Road, Llandaff North
+  CF14 2HU; Llandaff North is part of the broader Llandaff district.
+
+- **SITE-130 Palladino's Jazz & Blues Bar (Whitchurch)** — stayhappening.com/e/an-evening-of-festive-
+  jazz-eddie-gripper (accessed 2026-12-04): "Set in the atmospheric, hidden-gem surroundings of
+  Palladino's Jazz & Blues Bar (located just above the historic Pizzeria Villaggio), this performance
+  blends traditional festive warmth with world-class jazz instrumentation; 73 Merthyr Road, Whitchurch,
+  Cardiff CF14 1DD; from £22.38." Multiple confirmed 2026 events: Huw Warren Trio (26 Nov 2026, £16.96
+  tickets), An Evening of Festive Jazz: Eddie Gripper & Elijah Jeffery (12 Dec 2026), Remi Harris Hot
+  Club Trio (17 Dec 2026). pizzeriavillaggio.com (accessed 2026-12-04): "73 Merthyr Road, Whitchurch,
+  Cardiff CF14 1DD; home-cooked Italian food, great wine and live music; established 1986." Note:
+  Palladino's Jazz & Blues Bar occupies the first floor above Pizzeria Villaggio; both share the address.
+  District Tongwynlais (North Cardiff): Whitchurch CF14 1DD in north Cardiff.
+
+- **SITE-131 District Cardiff (Greyfriars Road)** — gigxchange.app/gigs/venues/cardiff/district-cardiff
+  (accessed 2026-12-04, updated 19 Nov 2026): "District Cardiff, 2 Greyfriars Rd Cardiff CF10 3AD;
+  Verified open (checked 2 Sep 2026); capacity about 1,400 standing." Multiple ticketed Dec 2026 events
+  confirmed: Shy FX (4 Dec 2026), San Pacho (11 Dec 2026), AMC presents Grassroots Energy (12 Dec 2026).
+  dropthebass.co/venues/district-cardiff (accessed 2026-12-04): event confirmed 16 Oct 2026. FLAG FOR
+  ALEX: technobeatscloud.com description states "the venue closed its doors permanently after its final
+  party, CYNT Halloween headlined by Notion on October 31, 2026, closing a defining chapter in the
+  nightlife history of Greyfriars Road" — this is CONTRADICTED by GigXchange Nov 2026 verified-open
+  status and multiple ticketed Dec 2026 events from independent ticketing platforms. Alex to confirm
+  current operational status before merging this entry to main.
+
