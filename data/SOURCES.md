@@ -8645,6 +8645,13 @@ Cardiff Council's Public Art Register and national databases.
   vanderkrogt.net/statues/object.php?webpage=ST&record=gbwa015 (accessed 2026-12-04): "Unveiled on
   6 June 2003; overlooks the old outer lock gates at Roath Basin." outdoorcardiff.com Public Art
   along the Taff Trail (accessed 2026-12-04): confirms Waterfront Park location.
+  RE-VERIFIED 2026-12-04: the row's provenance had also quoted "The granite mosaic commemorates
+  Captain Scott's expedition to the South Pole in 1910"; that sentence belongs to the register's
+  separate Compass Rose entry (Sebastien Boyesen 1997, Junction Lock, Britannia Quay). Removed and
+  noted. The 21E register URL now returns 403/404; the content is confirmed from the 2011 register
+  edition, p.10 (mirror: https://dorcaspennyfather.wordpress.com/wp-content/uploads/2014/02/19498-public-art-register-final-eng.pdf ).
+  The memorial's own plaque (vanderkrogt) reads "Designed and Sculpted by Jonathan Williams" and
+  "Terra Nova"; the register spells them "Jonathon" and "Terranova".
 
 - **SITE-160 Statue of Ivor Novello** — artuk.org/discover/artworks/ivor-novello-18931951-301989
   (accessed 2026-12-04): "Ivor Novello (1893-1951); Peter W. Nicholas; Roald Dahl Plass, Cardiff
@@ -8659,6 +8666,10 @@ Cardiff Council's Public Art Register and national databases.
   from the early 20th century." en.wikipedia.org/wiki/List_of_public_art_in_Cardiff (accessed
   2026-12-04): lists the memorial in the Cathays Park civic centre ensemble (City Hall, National
   Museum, Law Courts, Welsh National War Memorial SITE-053).
+  RE-VERIFIED 2026-12-04: the row's provenance misquoted the Wikipedia list date as "1904"; the
+  list gives 1905–1909 (corrected). Cadw listing 13745, Grade II*: "At S end of Avenue, between
+  City Hall and the Law Courts ... By Albert Toft, sculptor. Unveiled 20 November 1909, by General
+  Sir John French": https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13745
 
 # Continuation batch 107 — sources (archives/resources, twenty-third round)
 
@@ -8678,7 +8689,11 @@ archive. All URLs accessed 2026-12-04.
   management letters 1920-1947; Olympia, Queen Street, 1922):
   https://glamarchives.wordpress.com/2022/03/11/solomon-andrews-and-the-early-cinemas-of-glamorgan/
   Discipline "Film" covers the cinema records; distinct from RES-102
-  (Circle Cinemas, D1183).
+  (Circle Cinemas, D1183). RE-VERIFIED 2026-12-04: the family-papers
+  series is "ironmongers, general business and miscellaneous family papers,
+  1867-1960" (TNA scope note), not "1786-1970"; the stray cross-references
+  RES-053/SITE-053 (Insole Court Collection / Welsh National War Memorial,
+  unrelated) were removed from the row.
 - **RES-128 Cardiff Parks Digital Archive (CardiffParks)** — home page
   (site scope; Pettigrew history):
   https://www.cardiffparks.org.uk/
@@ -8689,6 +8704,15 @@ archive. All URLs accessed 2026-12-04.
   https://www.cardiffparks.org.uk/pettigrew/
   The row is a volunteer site; it overlaps the descriptions of the park
   sites (SITE-030, SITE-049, SITE-057, SITE-065, SITE-066).
+  RE-VERIFIED 2026-12-04: the site is English-only (Language_Provision
+  corrected from Bilingual to English; the unverified "Tŷ Gwydr" Welsh-title
+  claim was removed). The constructed Welsh name was replaced by the EN name
+  (none is verified). The custodian label "Cardiff Parks & Gardens History"
+  is not used by the site; the home page says it "is independent of Cardiff
+  City Council but has been compiled with assistance from past and present
+  members of Cardiff's Parks Department" and is archived by the UK Web
+  Archive (https://www.cardiffparks.org.uk/ ). Sources page (1938
+  Inventory; Report Book): https://www.cardiffparks.org.uk/sources/index.shtml
 - **RES-129 Pettigrew Family Archive** — family archive site (1850-1950;
   MODES cataloguing; ephemera index; 2006 Old Library exhibition):
   https://www.pettigrews.org.uk/pfh/pfh-index.htm
