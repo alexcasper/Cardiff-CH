@@ -10373,3 +10373,66 @@ was left unused rather than padded. All URLs accessed 2026-12-04.
 - **Friends-Group Heritage Trail**: RES-158.
 - **Society Online Catalogue (pre-deposit)**: RES-159.
 - **Conservatoire Special Collection**: RES-160.
+
+---
+
+# Continuation batch 133 — sources
+
+Five new event entries (EVT-167..EVT-171): charity memorial events, Antarctic heritage
+commemorations, cathedral recitals, and the civic Christmas lights tradition. Full-5 delivery
+maintaining events in rotation (wrap watch cleared this round).
+
+## data/seeds/events_festivals.csv
+
+- **EVT-167 Sparkle Walk (City Hospice)** — cityhospice.org.uk/news/cardiff-bay-to-sparkle-as-new-
+  route-for-charity-walk/ (accessed 2026-12-04): 'brand new route for its annual Sparkle Walk;
+  night-time walking event; previously taken place in Llandaff and Whitchurch, this year the route
+  moves to Cardiff Bay; starting and ending at Tiger Yard.' cityhospice.org.uk annual report
+  2024/25 (accessed 2026-12-04): 'over 300 supporters to our fifth Sparkle Walk.' Sparkle Walk 2026
+  page (accessed 2026-12-04): '18 Sep 2026, 6:00 pm–11:00 pm; Starting at Tiger Yard, scenic route
+  around Cardiff Bay, taking in Roath Dock, the Barrage and the International Sports Village; 5km /
+  10km; entry fee covers the event.' SITE-104 Tiger Yard confirmed as start venue.
+
+- **EVT-168 Forever Flowers (City Hospice)** — cityhospice.org.uk/forever-flowers-2026/ (accessed
+  2026-12-04): 'Our award-winning campaign returns for a sixth year; over a thousand beautiful metal
+  pink poppies will form a stunning display within the grounds of Cardiff Castle from Saturday 01
+  to Saturday 08 [August 2026]; Celebration of Life on Thursday 6 August; display extended to 16
+  August due to supplier delays; entry to the castle grounds free of charge.' croeso.cymru
+  (accessed 2026-12-04): 'returning to Cardiff Castle for its sixth year; 1st–8th August 2026;
+  Cardiff Castle, Castle Street, Cardiff CF10 3RB.' cardifflife.wales (accessed 2026-12-04):
+  'sixth consecutive year.' SITE-005 Cardiff Castle as Primary Site. Annual Report 2024/25
+  confirms 'Forever Flowers 2024 raised over £38,000' — multi-year established.
+
+- **EVT-169 Captain Scott Society Commemorative Events** — captainscottsociety.com/events/
+  (accessed 2026-12-04): 'SPRING LUNCH 2026, 17th APRIL 2026, Llanishen Golf Club; CAPTAIN SCOTT
+  BIRTHDAY LUNCH, JUNE 2026, 12.00 – Meet at Antarctic 100 Memorial, Cardiff Bay; AGM 2026,
+  THURSDAY 14 MAY 2026, Cardiff and County Club, Westgate St; ANNUAL DINNER 2026, FRIDAY 12th JUNE
+  2026, Cardiff and County Club; AUTUMN LUNCH 2026, 2 OCTOBER 2026.' captainscottsociety.com
+  Autumn Newsletter 2025 (accessed 2026-12-04): 'A small gathering of members and wives gathered at
+  the Scott 100 memorial to once again celebrate the birth of Captain Robert Falcon Scott on the
+  6th June 1868... The Captain Scott Society exists to commemorate the links Captain Scott had with
+  the city of Cardiff; the memorial stands alongside the lock at the southern end of Roath Basin
+  through which the Terra Nova sailed on 15th June 1910' — "once again" confirms recurring
+  commemoration. SITE-159 Antarctic 100 Memorial referenced in Venue_Notes.
+
+- **EVT-170 Llandaff Cathedral Summer Organ Recitals** — llandaffcathedral.org.uk/music/the-
+  cathedral-organ/ (accessed 2026-12-04): '2026 Summer Organ Recitals; Wednesdays @ 7:30pm –
+  Admission Free; 13 May – Aaron Shilson; 20 May – Matthew McVey; 3 June – Shanna Hart; 10 June –
+  Thomas Howell; 17 June – Stephen Moore.' llandaffcathedral.org.uk weekly notices 4 May 2025
+  (accessed 2026-12-04): 'Summer Concert Series, Wednesdays @ 7.30pm – Our annual series of summer
+  concerts.' organrecitals.uk/venue/llandaff-cathedral (accessed 2026-12-04): 'The Summer Concert
+  Series returns for 2026' — explicit annual series with 2026 dates. SITE-033 Llandaff Cathedral
+  as Primary Site.
+
+- **EVT-171 Cardiff Christmas Lights (Annual Illumination)** — visitcardiff.com/christmas/
+  cardiff-christmas-lights/ (accessed 2026-12-04): 'Cardiff's main city-centre Christmas lights
+  traditionally illuminate from mid-November; As is traditional for Cardiff, the first Thursday
+  following Remembrance Sunday will see our lights go on; this year falls on Thu 12 November;
+  City Centre streets, 12 Nov 2026 – 3 Jan 2027; the Christmas Market and Cardiff's Winter
+  Wonderland will open [the same day].' cardifflife.wales/guides/cardiff-christmas-lights/
+  (updated 28 Oct 2026, accessed 2026-12-04): 'Queen Street, The Hayes, St Mary Street and the
+  Victorian and Edwardian arcades are lit from Thursday 12 November until 3 January 2027; No
+  switch-on ceremony has been announced, so this is one to enjoy on a walk through town.'
+  Distinct from EVT-008 (Christmas Market & Winter Wonderland attractions): this entry covers the
+  annual city-wide civic illumination tradition itself.
+
