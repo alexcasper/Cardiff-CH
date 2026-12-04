@@ -5010,3 +5010,103 @@ sequential after EVT-072). All URLs accessed 2026-12-04.
 - **South Asian Arts / Diaspora Arts** (community facet): EVT-077 (cf.
   EVT-014, EVT-034).
 - **Dance** (discipline): EVT-077 (repeat of the batch 51 candidate).
+
+---
+
+# Continuation batch 54 — sources
+
+Four new organisation entries (ORG-072..ORG-075). Pool ran dry at 4; see shortfall note.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-072 UCAN Productions** — Charity 1201369 (Charity Commission, up to date, accounts
+  to 31 March 2025) confirmed: "UCAN Productions is a performance and creative arts charity
+  for blind and partially sighted children, young people, adults and their friends." "The
+  charity runs a wide variety of creative workshops, which are aimed at improving both physical
+  and vocal confidence and the overall wellbeing of its participants. Workshop themes include
+  drama, sound technology and music. UCAN runs Maggie's Club for vision impaired children and
+  young people with additional needs, delivers Arts Awards." Active 2026: ucanproductions.org
+  news section shows September 2026 (activities & updates), October 2026 (UCAN Collective
+  rehearsals for Annual Wales Eyecare Conference), and November 2026 (UCAN Thrive programme
+  — "What happens when younger and older people with sight loss get together to make up stories,
+  play drama games and share a laugh?"). Address confirmed: "UCAN Productions, PO Box 290,
+  CARDIFF, CF11 1NF." Registered address (from accounts): "65 Severn Grove, Pontcanna,
+  Cardiff, CF11 9EP." Both CF11 postcodes = Pontcanna district. FIRST ENTRY with
+  District_Base "Pontcanna" (no existing Pontcanna ORG in this dataset).
+  https://www.ucanproductions.org/ (accessed 2026-12-04)
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5190599/full-print
+  (accessed 2026-12-04)
+
+- **ORG-073 Living Pictures Productions** — Registered charity 1092716; company 3895591.
+  Website livingpictures.org.uk confirmed live: "©Living Pictures Productions Ltd 2003-2026."
+  Office: 30 St Fagan's Street, Cardiff, CF11 7LH. Description: "Sustainable Arts and
+  Inclusion for Young People and Theatre Makers." Activities from website: "Arts, Inclusion,
+  Environment"; director coaching (Elen Bowman); adult acting classes (Wright's Players with
+  Robbie Bowman); "Since 1999 we have supplied weekend and week-long process work with
+  leading industry directors and teachers who have a tried and tested rehearsal methodology."
+  Productions section confirms theatre production history. CF11 7LH = Canton area (St Fagan's
+  Street is in Canton, NOT the St Fagans village). District: Canton. Note: the street name
+  "St Fagan's Street" refers to a Canton street in Cardiff city — it is NOT related to the
+  St Fagans village/museum.
+  https://livingpictures.org.uk/ (accessed 2026-12-04)
+  https://livingpictures.org.uk/arts/ (accessed 2026-12-04)
+
+- **ORG-074 Hindu Cultural Association (Wales) / India Centre Cardiff** — Charity 1002569
+  (Charity Commission, up to date, 8 trustees as of October 2024, accounts FY Dec 2023) at
+  "The India Centre, Sanquhar Street, Cardiff CF24 2AA." Website indiacentre.co.uk confirmed
+  live: "India Centre HCA Wales is a charitable trust (1002569) run by Indian Community in
+  Wales for integration of the Indian and Welsh Communities." © 2026 India Centre Cardiff.
+  Direct link to EVT-034 (Diwali Mela at St Fagans): museum.wales/stfagans/whatson/13074/
+  "Amgueddfa Cymru are partnering with the Hindu Cultural Association Wales India Centre to
+  host a Diwali Mela at St Fagans National Museum of History." stayhappening.com confirms
+  "Hindu Cultural Association Wales : India Centre" as "Publisher / Host" for Diwali Mela
+  2026 (14 November 2026). Programme includes "Traditional Indian Dance, Music and Cultural
+  Performances, Painting & Rangoli Competitions." Charity operates in Cardiff, Caerphilly and
+  Vale of Glamorgan (Wales-wide outreach). Address Sanquhar Street, Splott Cardiff CF24 2AA =
+  Roath postcode area; Splott is typically grouped under Roath district in this dataset.
+  https://www.indiacentre.co.uk/ (accessed 2026-12-04)
+  https://museum.wales/stfagans/whatson/13074/ (accessed 2026-12-04)
+  https://stayhappening.com/e/diwali-mela-2026-E2IT02RC1B6 (accessed 2026-12-04)
+
+- **ORG-075 Llandaff Cathedral Choral Society** — Charity 507289 (Charity Commission,
+  "up to date"; note one filing shows "1 day late" but contact page shows "on time" — treat as
+  current). Administrative address: 32 Llanedeyrn Road, Penylan, Cardiff CF23 9DY. Primary
+  activity at Llandaff Cathedral (SITE-033), Llandaff, Cardiff. Annual report for year ended
+  31 July 2025 confirms: "The first event of the year was held in Llandaff Cathedral in
+  December 2024, a performance of Handel's Messiah. The concert was a sell out with a full
+  Cathedral enjoying this popular work. In March 2025, the Choir partnered with the Cardiff
+  Philharmonic Orchestra [ORG-045] in a performance of Mozart's Requiem." Established 1978
+  (charity registered 03 October 1978). Website llandaffcathedralchoralsociety.org confirmed.
+  Charitable object: "THE STUDY AND PRACTICE OF CHORAL MUSIC IN ORDER TO FOSTER THE PUBLIC
+  KNOWLEDGE AND APPRECIATION OF SUCH MUSIC BY MEANS OF PUBLIC PERFORMANCES." Income £28,237
+  (FY Jul 2024). District: Llandaff (primary performance venue Llandaff Cathedral SITE-033).
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/507289/full-print
+  (accessed 2026-12-04)
+  http://www.llandaffcathedralchoralsociety.org/ (accessed 2026-12-04)
+
+## Dropped
+
+- **Wales PEN Cymru**: based Llanystumdwy, Cricieth, Gwynedd LL52 0LW. NOT Cardiff. DROP.
+- **Welsh Folk Song Society (Cymdeithas Alawon Gwerin Cymru)**: based Aberystwyth SY23 2HX.
+  NOT Cardiff. DROP.
+- **Articulture**: "rural Mid Wales" base per website. NOT Cardiff. DROP.
+- **Disability Arts Cymru** (charity 1176578): based Yr Atom 18 King Street Carmarthen
+  SA31 1BH. NOT Cardiff. DROP.
+- **Tân Cerdd CIC** (company 13006491, Canton, Chapter Arts Centre): CS01 due by 13 January
+  2026 — now overdue by ~11 months as of December 2026. Status still shows Active but
+  significant compliance concern. DROP: CS01 overdue, compliance risk.
+- **St Teilo Arts** (charity 1087434, Cathays): company 04193599 dissolved 21 July 2026.
+  DROP: company dissolved.
+- **Cor World Choir Ltd** (company 17350075, CF14 4QY): incorporated only 20 July 2026 —
+  3 months old, no accounts or track record. DROP: too recently incorporated.
+- **Voluntary Arts** (charity SCO20345): Scottish charity at 121 Cathedral Road Pontcanna
+  Cardiff CF11 9PH. Scottish registration makes this inappropriate as a Cardiff/Welsh org
+  entry. DROP.
+- **Al-Ikhlas Culture and Education Centre** (charity 1172035, CF24 1NH): primarily an
+  Islamic religious education and prayer facility, not a cultural arts organisation. DROP.
+- **Cwmni Theatr Arad Goch** (charity 702506): based in Aberystwyth. NOT Cardiff. DROP.
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. All Scale_Governance, Primary_Discipline, Language_Provision
+and District_Base values reuse established spellings.
