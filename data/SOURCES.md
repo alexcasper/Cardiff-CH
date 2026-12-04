@@ -9559,3 +9559,64 @@ All URLs accessed 2026-12-04.
 - **Subscription Newspaper Database**: RES-143.
 - **Private Family / Estate Archive (outside Wales)**: RES-144.
 - **Supporters' / Fan Oral History**: RES-145.
+
+---
+
+# Continuation batch 121 — sources
+
+Five new organisation entries (ORG-153..ORG-157): diverse Cardiff cultural organisations spanning
+photography, philately, maritime heritage, guided heritage tourism, and local history.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-153 Cardiff Camera Club** — cardiffcameraclub.co.uk/ (accessed 2026-12-04): 'Cardiff
+  Camera Club — The Home of Photography in Wales' Capital City; founded in 1896 and is one of the
+  oldest [clubs] in Britain.' cardiffcameraclub.co.uk/2026-27-programme/ (accessed 2026-12-04):
+  active 2026/27 programme with competition events. mywpf.org/temp (accessed 2026-12-04): 'Cardiff
+  Camera Club; Rumney Partnership Hub, Llanstephan Road, Rumney, Cardiff CF3 3JA; Thursday 7:30pm;
+  21 members; Updated 11/05/2026.'
+
+- **ORG-154 Cardiff Philatelic Society** — thingspostal.org.uk/cardiffphilatelicsociety/index.html
+  (accessed 2026-12-04): 'Cardiff Philatelic Society (founded 1899); alternate Tuesday evenings
+  8:00pm; Christ Church, Lake Road North, Cardiff CF23 5QN; site last updated 10th October 2026.'
+  stamps.community/directory/cmtsywepj005x04l6lpzhugp0 (accessed 2026-12-04): alternate Tuesday
+  Sept-June. glamarchives.gov.uk/events/george-thomas-sibbering (accessed 2026-12-04): 2 Feb 2026
+  event at Glamorgan Archives where secretary Roger Gilbert presented on CIPS history.
+
+- **ORG-155 Cardiff Bay Yacht Club** — cbyc.co.uk/ (accessed 2026-12-04): 'Wales' leading
+  watersports club; Ferry Road, Cardiff CF11 0JL; Christmas Pantomime 2026; Annual Cod Comp Nov 22
+  2026; CBYC Annual Sailing Regatta 2026 (May); Memory Wall heritage project.' cbyc.co.uk/home/
+  about-us/ (accessed 2026-12-04): 'Founded 1932 as Penarth Motor Boat and Sailing Club; Ely
+  Harbour heritage visible in club grounds; live music, stand-up comedy, drag night events.'
+  find-and-update.company-information.service.gov.uk/company/03006578 (accessed 2026-12-04):
+  company 03006578 Active, CS01 January 6 2026. Note: company files dormant accounts but club
+  website shows active programme — club may operate under separate unincorporated membership entity.
+
+- **ORG-156 Invisible Cities (Cardiff Walking Tours)** — traveltrade.visitwales.com/operator/
+  invisible-cardiff-581731 (accessed 2026-12-04): 'Invisible Cardiff; trains people affected by
+  homelessness to become walking tour guides; themes: Poetry, Protest and Place; City of
+  Imagination; City of Layers; © Invisible Cardiff 2026.' invisible-cities.org/blog/ten-years-
+  of-walking-the-cities-nobody-else-shows-you/ (accessed 2026-12-04): 'Invisible Cities turns ten
+  in 2026; Cardiff tours 1.5 hrs Daily; launched Edinburgh 2016.' Note: parent org is
+  Edinburgh-based; Cardiff is a named city programme with its own trained guides.
+
+- **ORG-157 Whitchurch History Cymru** — whitchurchhistory.cymru/ (accessed 2026-12-04): 'Walking
+  Whitchurch Heritage project (HLF/Cadw funded 2022); roots lie in AWEN@thelibrary Whitchurch
+  Library support group.' whitchurchhistory.cymru/news-and-events/ (accessed 2026-12-04):
+  'Whitchurch Reminiscence Group 7 Jul 2026 at Whitchurch Hub CF14 7XA; Llandaff North History
+  Group 25 Jun 2026 at Llandaff North and Gabalfa Hub CF14 2HU; Llandaff North Local History
+  Group Apr, May, Jun 2026' — confirms active monthly programme 2026.
+
+## Drops with reasons
+- Wales Arts International: operates as the international arm of ACW (ORG-003), sharing ACW's
+  charity number 1034245; not a separately registered entity; would duplicate ORG-003.
+- CraftFolk (Craft*folK): based at 10 Station Road, Dinas Powys, CF64 4DE (Vale of Glamorgan,
+  outside Cardiff city boundary); DROPPED per Cardiff-only scope rule.
+- Artis Community/Cymuned Ltd: registered address Taff Street, Pontypridd, RCT CF37 4TS; primary
+  activity is Rhondda Cynon Taf; DROPPED per Cardiff-only scope rule.
+- Welsh Historic Gardens Trust: registered address Llanymynech, Powys SY22 6SQ; national
+  Wales-wide body; DROPPED per Cardiff-only scope rule.
+- Rhiwbina Camera Club: active at Rhiwbina Memorial Hall CF14 6HL; rejected in favour of covering
+  more disciplines — could be added in a future batch if 5 strong candidates unavailable.
+- RHS Flower Show Cardiff: discontinued after 2019; DROPPED (not currently active).
+
