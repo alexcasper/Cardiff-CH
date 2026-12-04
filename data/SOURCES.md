@@ -5966,3 +5966,60 @@ Five new organisation entries (ORG-086..ORG-090).
   issue Modern Welsh Living November 2026." arts.wales Arts Capital Investment Fund (16 Sep 2026):
   listed as Cardiff recipient. klatmag.com confirms "Three years in the making" (Nov 12, 2026).
   District_Base Roath: CF24 5EE East Moors Road = Roath/Splott area of Cardiff.
+# Continuation batch 67 — sources (archives/resources, fourteenth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-077…RES-081,
+sequential after RES-076). All are National Library of Wales fonds; the AtoM
+pages were read directly (HTTP 200). All URLs accessed 2026-12-04. Where the
+catalogue title is English-only, EN is repeated in CY.
+
+- **RES-077 Dannie Abse Papers** — GB 0210 DANBSE; 1940-2005; "born in 1923
+  in Cardiff, Glamorgan"; Welsh National School of Medicine:
+  https://archives.library.wales/index.php/dannie-abse-papers-2
+  Companion group (cited in Notes): https://archives.library.wales/index.php/dannie-abse-manuscripts
+- **RES-078 Bernice Rubens Papers** — GB 0210 RUBENS; 1923-2004; 18 boxes;
+  "Born in Cardiff in 1923"; 1970 Booker Prize:
+  https://archives.library.wales/index.php/bernice-rubens-papers
+  The catalogue gives no language of material, so "English" is inferred from
+  the scope (English-language novels). Flagged.
+- **RES-079 Gwyneth Lewis Papers** — GB 0210 GWYNETHLEW; [c.1965]-2011 plus
+  2024/2025 accruals; "born in Cardiff in 1959. She writes in both Welsh and
+  English"; WMC inscription 2004; first National Poet of Wales 2005:
+  https://archives.library.wales/index.php/gwyneth-lewis-papers-newydd
+- **RES-080 Gillian Clarke Papers** — GB 0210 GCLARKE; 1907-1999; 25 boxes;
+  "born in Cardiff in 1937"; graduated from University College, Cardiff in
+  1958; material in English and Welsh:
+  https://archives.library.wales/index.php/gillian-clarke-papers-2
+  The Cardiff link is birth and education only. Flagged as the weakest of
+  the batch.
+- **RES-081 The Welsh Academy Papers / Papurau'r Academi Gymreig** — GB 0210
+  ACADGYM; 1958-1998; 88 boxes plus additions; first official meeting at the
+  Park Hotel, Cardiff, 1960; archive donated from the Academi office at Mount
+  Stuart House, Cardiff (per Peter Finch, cf. RES-073); 2013 accrual from the
+  Glyn Jones Centre, Cardiff. The CY name follows the bilingual catalogue
+  title: https://archives.library.wales/index.php/papuraur-academi-gymreig-welsh-academy-papers
+  The row only says "cf. Literature Wales ORG-012". The Academi-to-Literature
+  Wales succession is not stated on the catalogue page, so it is not
+  asserted. Flagged for the coordinator.
+
+## Dropped / not added (batch 67)
+
+- **Welsh National Opera Records (GB 0210 WELANY)** — already RES-020.
+- **BBC Scripts Archive (GB 0210 BBC)** — already in the table
+  (sgriptiau-bbc-scripts URL present).
+- **Ivor Novello papers (NLW MS 23204D)** — a single 51-folio file about
+  Novello, mostly 1979-83 research letters. It is not a creator fonds and the
+  page does not state the Cardiff birth. Dropped (cf. the batch 63
+  single-item drop).
+- **Moving Being (Cardiff/Chapter-based company)** — no fonds at NLW, only
+  files within the Arts Council of Wales Records. Dropped.
+- **Cardiff Laboratory Theatre / Centre for Performance Research archive** —
+  held at Aberystwyth (CPR). No catalogue page found to verify. Dropped.
+- **Grace Williams** — still excluded (Barry; see batch 63).
+
+## Candidate FAC terms (needs alex)
+
+- **Personal Papers of Creators** (resource type; raised again from batch 63):
+  RES-077…RES-080.
+- **Writers' Society / Literary Association** (theme): RES-081.
+- **Jewish Cardiff** (community heritage theme): RES-077, RES-078.
