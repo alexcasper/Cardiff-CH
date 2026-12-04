@@ -6954,3 +6954,60 @@ Five new site/venue entries (SITE-122..SITE-126).
   to Whitchurch Hub's bilingual "Amser Stori" Welsh Story Time programming. District Roath: Penylan
   Road CF23 5HW; Penylan adjacent to Roath; nearest established District_Base.
 
+# Continuation batch 81 — sources (archives/resources, seventeenth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-097…RES-101,
+sequential after RES-096). All are Glamorgan Archives collections found via
+The National Archives annual accessions returns for Glamorgan Archives
+(repository 214) and confirmed on the Glamorgan Archives Canfod (Epexio)
+catalogue: record title plus catalogue description from the page metadata.
+The Epexio record body is rendered by JavaScript and was not readable as
+text, so dates and extent come from the TNA accession lines. All URLs
+accessed 2026-12-04.
+
+- **RES-097 Cardiff Writers' Circle Records (D1946)** — catalogue:
+  https://glamorgan.epexio.com/en/records/D1946
+  TNA accessions 2023: https://www.nationalarchives.gov.uk/accessions/2023/23returns/23ac214.htm
+- **RES-098 Cantorion Ardwyn Singers Papers of John Wilkins of Lisvane
+  (D1491)** — catalogue (bilingual title "John Wilkins o Lisfaen, Cantorion
+  Ardwyn, Papurau"): https://glamorgan.epexio.com/en/records/D1491
+  TNA accessions 2017 (gives "Cantorion Anwyn Singers, Cardiff… 1964-2014"):
+  https://www.nationalarchives.gov.uk/accessions/2017/17returns/17ac214.htm
+  The spelling differs between the two sources; the catalogue spelling is
+  used. Flagged.
+- **RES-099 Hodge Family of Cardiff Papers (D1751)** — catalogue:
+  https://glamorgan.epexio.com/en/records/D1751
+  TNA accessions 2020 (1922-1932): https://www.nationalarchives.gov.uk/accessions/2020/20returns/20ac214.htm
+- **RES-100 Robert Greetham of Cardiff, Photographer, Records (D1486)** —
+  catalogue: https://glamorgan.epexio.com/en/records/D1486
+  TNA accessions 2017 (b1957; 1981-2003): https://www.nationalarchives.gov.uk/accessions/2017/17returns/17ac214.htm
+- **RES-101 John May Photographs of Cardiff Buildings Collection (D1802)** —
+  catalogue: https://glamorgan.epexio.com/en/records/D1802
+  TNA accessions 2021 (1982-2005): https://www.nationalarchives.gov.uk/accessions/2021/21returns/21ac214.htm
+
+## Dropped / held over (batch 81)
+
+- **Chapter Arts Centre records (D1983)** — covered by RES-024; the
+  pending RES-024 decision still applies.
+- **Cardiff New Theatre accessions (DTHN, 2020 and 2022)** — accruals to
+  RES-038.
+- **Grangetown Local History Society (D1026)** — already RES-022.
+- **Records of the Roald Dahl Arts Project (D1594)** — feasibility studies
+  for an unrealised Cardiff Bay attraction, later the Brainwave Project
+  Trust. Verified (catalogue + TNA 2018) but held over as the weakest fit;
+  a reserve candidate.
+- **William Bryar of Cardiff, Records (D1444)** — photographs of pubs and
+  places of worship. Verified; a reserve candidate.
+- **Whitchurch Male Choir (D1403)** — "member's papers" only; too thin.
+- Clubs and societies with no cultural focus (philatelic, probus, business,
+  fly fishing, table tennis; D1602, D1978, D1920, D1631, D1683) — out of
+  scope.
+
+## Candidate FAC terms (needs alex)
+
+- **Literary Society / Writers' Group Records** (resource sub-type): RES-097.
+- **Choir / Amateur Music Society Records** (raised again from RES-045 and
+  RES-071): RES-098.
+- **Theatrical Lodgings / Touring Performer Heritage** (theme): RES-099.
+- **Photographic Survey of Demolished Buildings** (Architecture sub-theme):
+  RES-101.
