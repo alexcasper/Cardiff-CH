@@ -10107,3 +10107,70 @@ primary custodian. All URLs accessed 2026-12-04.
 - **Aerial Photography Archive**: RES-153.
 - **Naturalist / Biodiversity Records Archive**: RES-152.
 - **Gypsy, Roma & Traveller Heritage Collection**: RES-155.
+
+---
+
+# Continuation batch 129 — sources
+
+Five new organisation entries (ORG-163..ORG-167): diaspora and community heritage organisations
+(Jewish, Chinese, Irish, Polish communities plus a university Chinese cultural institute).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-163 Jewish History Association of Wales (JHASW)** — register-of-charities.charitycommission.
+  gov.uk charity 1178852 (accessed 2026-12-04): 'CIO registered 20 Jun 2018; reporting up to date;
+  preserve tangible and intangible cultural heritage of Jewish communities of south Wales; 6 Moira
+  Terrace Cardiff CF24 0EJ; working name: The Jewish History Association of South Wales.'
+  ukcharityfinder.com/c/1178852 (accessed 2026-12-04): 'Chair appointed 26 May 2026 — active.'
+  governanceregister.com/charity/1178852 (accessed 2026-12-04): 'objects: preserving tangible and
+  intangible cultural heritage... historical records, artefacts and oral history; making available
+  following recognised archive and museum cataloguing standards.'
+
+- **ORG-164 Cardiff Confucius Institute** — cardiff.ac.uk/confucius-institute (accessed
+  2026-12-04): 'School of Global Humanities, Cardiff University, John Percival Building, CF10 3EU;
+  Chinese language teaching; links with Xiamen University.' cardiff.ac.uk/news/view/3099974
+  (29 Sep 2026, accessed 2026-12-04): 'Mid-Autumn Festival weekend at Red Dragon Centre Cardiff Bay
+  and Insole Court Moon Festival; calligraphy, lantern making, paper cutting; Chinese music, dance.'
+  cardiff.ac.uk/news 16 Nov 2026 (accessed 2026-12-04): 'took its global-civic mission to Beijing.'
+
+- **ORG-165 Craobh Dafydd Iwan (Conradh na Gaeilge Cardiff Branch)** — cardiffdaily.co.uk/local/
+  st-patricks-day-lila-haines-celebrates-irish-revival-in-cardiff-2026/ (pub. 17 Mar 2026,
+  accessed 2026-12-04): 'In late 2025, a Cardiff branch of Conradh na Gaeilge was formed, named
+  Craobh Dafydd Iwan after the Welsh singer-songwriter, linking Irish and Welsh cultural
+  affinities; Lila Haines, Cathaoirleach of the Cardiff branch; Ciorcal Comhrá regular meetings at
+  Cathays Community Centre; Siúlóidí walks.' No live branch website found; empty Website + SOURCES
+  citation is the accepted pattern.
+
+- **ORG-166 Polish Saturday School in Cardiff (Janusz Korczak School)** —
+  register-of-charities.charitycommission.gov.uk charity 1173080 (accessed 2026-12-04): 'reporting
+  up to date (on time); complementary education for children of primary school age in South East
+  Wales; programme includes Polish language, geography, history, culture and traditions; premises
+  St David's Catholic College, Cardiff; Unit 10 Stadium Close Cardiff CF11 8TS; also known as
+  Polska Szkoła Sobotnia Cardiff.' No live website found; empty Website + SOURCES citation is the
+  accepted pattern.
+
+- **ORG-167 South Wales Chinese Association (SWCA) Chinese School** —
+  membership.c3sc.org.uk/charity/south-wales-chinese-association/ (accessed 2026-12-04): 'SWCA
+  Chinese School is a non-profit organisation established in 1974; purpose of spreading Chinese
+  traditional culture; high-quality Chinese teaching to overseas Chinese.'
+  find-and-update.company-information.service.gov.uk/company/13577641 (accessed 2026-12-04):
+  'SWCA CHINESE SCHOOL LTD, company 13577641; 25 Aberdore Road, Cardiff CF14 2SQ; Active.' ITV
+  Wales quote (via manchestermirror.co.uk, accessed 2026-12-04): 'Organiser Chen Wei of the
+  Cardiff Chinese School: Fusing Dewi Sant with CNY creates lasting bonds' — active 2026 (CNY
+  festival 22 Feb 2026). No live school website found; empty Website + SOURCES citation is the
+  accepted pattern.
+
+## Drops with reasons
+- Cardiff Chinese School as standalone name: identity conflates with SWCA Chinese School Ltd; no
+  separate registration found; covered under ORG-167 via SWCA Chinese School.
+- Chinese in Wales Association (CIWA): head office Swansea (SA1); DROPPED per Cardiff-only scope.
+- Cor Meibion De Cymru (charity 513349): Wales-wide South Wales Male Choir, registered address not
+  clearly Cardiff-based; DROPPED per Cardiff-only scope rule.
+- Côr Meibion Morlais: Pontypridd/Rhondda CF43 — DROPPED per Cardiff-only scope rule.
+- Líonra na mBan Éireannach Cymru (Irish Women's Network Wales): launched Feb 2026, very new,
+  insufficient verifiable track record; potential future candidate.
+- Ukrainian Hub Cymru Wales: already in table as ORG-096.
+- City of Cardiff (Melingriffith) Brass Band: already in table as ORG-131.
+- Hayaat Women Trust / Taageero Cymru / Horn Development / Soel Connect / Fio / Music Theatre Wales:
+  all already in table (ORG-106, ORG-126, ORG-100, ORG-099, ORG-071, ORG-034).
+
