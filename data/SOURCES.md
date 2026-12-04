@@ -7946,3 +7946,84 @@ Five new site entries (SITE-142..SITE-146).
   Dumballs Road CF10 5FE (drop-in sessions 30 Oct and 11 Nov 2026). nearhere.events confirms
   regular youth club activity Oct 2026.
 
+# Continuation batch 97 — sources (events, twenty-second round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-126…EVT-130,
+sequential after EVT-125). All URLs accessed 2026-12-04; organiser pages are
+cited first. No Welsh titles were verified, so the EN name is repeated in CY.
+
+- **EVT-126 Pam Open** (SITE-019 g39) — organiser/venue page, 2026
+  (annual; began 2009 within madeinroath; hosted by g39 for seven years):
+  https://g39.org/cgi-bin/website.cgi?place=exhibitions&id=5928
+  2025 edition: https://g39.org/cgi-bin/website.cgi?place=exhibitions&id=5863
+  g39 trustees' report, year to 31 Dec 2025 (Pam Open 10 Jul–9 Aug 2025;
+  80+ artists; 344 visitors): Charity Commission accounts for g39
+  (organisation 5125201), via the register entry at
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5125201
+  Its season moves between years (July/August 2025; October/November
+  2026), so Timing reads "Annual (variable; …)". Distinct from EVT-018
+  Made in Roath.
+- **EVT-127 Film London Jarman Award Screening (g39)** (SITE-019) — 2026
+  page: https://g39.org/cgi-bin/website.cgi?place=exhibitions&id=5922
+  2024 page: https://g39.org/cgi-bin/website.cgi?place=exhibitions&id=5827
+  2023 and 2020 editions are listed in g39's programme archive (ids 5775,
+  5594). The 25 Oct 2025 screening (free, all day) is per the g39 trustees'
+  report above.
+- **EVT-128 Canton Christmas Light Switch-On (St John's Church)**
+  (SITE-119) — Church in Wales news, 2 Dec 2026 ("Once again the annual
+  Christmas Light Switch-On"):
+  https://www.churchinwales.org.uk/en/news-and-events/carols-and-community-at-canton-lights-switch-on/
+  Diocese of Llandaff copy:
+  https://llandaff.churchinwales.org.uk/en/news-and-blog/carols-and-community-at-canton-lights-switch-on/
+  The exact 2026 date is not stated (the report is dated 2 Dec, at the
+  start of Advent), so Timing gives "Advent 2026" with no day. A prior-year
+  edition rests on the organiser's "once again… annual" wording only.
+  Flagged.
+- **EVT-129 Eid al-Fitr Open-Air Prayer (Cardiff)** (no fixed site; venues
+  in prose) — Website is left empty because no organiser page was found
+  (accepted pattern).
+  WalesOnline (20 Mar 2026 at Blackweir Fields; follows a similar 2025
+  gathering at Roath Recreation Ground):
+  https://www.walesonline.co.uk/news/wales-news/announcement-made-massive-open-air-33617678
+  The Cardiffian (Cardiff University journalism school; "THOUSANDS…
+  Blackweir Fields"):
+  https://journalism-school.cardiff.ac.uk/thecardiffian/2026/03/20/eid-2026-thousands-of-muslims-celebrate-in-blackweir-fields/
+  This is a religious observance and community gathering; it is included
+  on the precedent of EVT-034 (Diwali Mela) and EVT-056 (Plygain). Flagged
+  for scope.
+- **EVT-130 Llandaff Cathedral Lady Chapel Art Exhibitions** (SITE-033) —
+  2026 Christmas exhibition (30 Nov–7 Dec 2026, open call):
+  https://www.llandaffcathedral.org.uk/blog/2026/11/16/llandaff-christmas-art-exhibition-2026/
+  2026 summer exhibition (29 Aug–4 Sep 2026):
+  https://www.llandaffcathedral.org.uk/blog/2026/08/12/llandaff-art-group-exhibition-2026/
+  Dec 2025 exhibition (return of the exhibition after August 2025):
+  https://www.llandaffcathedral.org.uk/blog/2025/11/21/llandaff-art-exhibition-a-celebration-of-creativity/
+  The summer shows are by Llandaff Art Group. The 2026 Christmas show is a
+  cathedral open call. They are grouped as one recurring exhibition series.
+  Flagged.
+
+## Dropped / not added (batch 97)
+
+- **South Wales Vegan Festival** — first Cardiff edition 2026, and its
+  venue is contradictory (Penarth Leisure Centre per the organiser and the
+  Argus vs Tramshed per an aggregator); Penarth is outside Cardiff.
+  Dropped.
+- **Cardiff Harbour Festival** — no current-year primary source; only
+  travel aggregators. Dropped.
+- **Cardiff Bay Yacht Club Annual Regatta** — a sailing club fixture; out
+  of cultural scope. Not added.
+- **Cardiff Tattoo (and Toy) Convention** — the last listed edition was
+  2022. Dropped.
+- **Santa at the Castle** (Cardiff Castle) — a seasonal grotto attraction;
+  not added (cf. EVT-008).
+- **City-centre Christmas lights** — no switch-on event in 2026.
+- **Diwrnod Shwmae Su'mae** — Wales-wide campaign day, not a Cardiff
+  event.
+- **Blackweir summer concerts** — already EVT-063.
+
+## Candidate FAC terms (needs alex)
+
+- **Open / Non-selective Exhibition** (event type): EVT-126, EVT-130.
+- **Artists' Moving Image** (Film sub-genre): EVT-127.
+- **Religious Festival / Faith Community Gathering** (theme): EVT-128,
+  EVT-129 (cf. EVT-034, EVT-056).
