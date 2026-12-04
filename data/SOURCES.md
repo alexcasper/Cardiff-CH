@@ -10174,3 +10174,75 @@ Five new organisation entries (ORG-163..ORG-167): diaspora and community heritag
 - Hayaat Women Trust / Taageero Cymru / Horn Development / Soel Connect / Fio / Music Theatre Wales:
   all already in table (ORG-106, ORG-126, ORG-100, ORG-099, ORG-071, ORG-034).
 
+# Continuation batch 130 — sources (events, twenty-ninth round)
+
+Three new event entries (EVT-162..EVT-164). The brief allowed up to five:
+several strong candidates turned out to be existing rows or unverifiable,
+so EVT-165/166 were left unused rather than padded. All URLs accessed
+2026-12-04.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-162 Good Food Cardiff Autumn Festival**: organiser
+  https://foodcardiff.com/the-good-food-cardiff-autumn-festival-returns/
+  (seventh year, 12 Sep-31 Oct 2026, grants to schools and community
+  groups; Food Cardiff = city food partnership).
+  Programme PDF (Apple Day, Global Gardens birthday, community meals):
+  https://foodcardiff.com/wp-content/uploads/2026/08/AUTUMN_FOOD_FESTIVAL_PROGRAMME_2026_ENG_PROOF.pdf
+  https://nation.cymru/news/food-festival-returns-with-six-weeks-of-events-across-cardiff/
+  https://www.wales247.co.uk/good-food-cardiff-autumn-festival-returns-with-free-events-across-the-city
+  Distinct from EVT-022 (Cardiff Food & Drink Festival, Roald Dahl Plass),
+  EVT-024 (St Fagans Food Festival) and EVT-112 (Feast On, Coopers Field).
+- **EVT-163 Orchard Cardiff Apple Day**: organiser
+  https://orchardcardiff.co.uk/ (times out to curl from this host; read
+  via web_extract: 'not-for-profit community group ... harvest events
+  from August until November ... annual juicing workshop and other harvest
+  celebration events').
+  2026 edition (Sat 26 Sep, 11am-3pm, Global Gardens CF14 3NE, activities):
+  programme PDF above and
+  https://foodcardiff.com/celebrating-good-food-and-community-the-good-food-cardiff-autumn-festival-returns-this-month/
+  Free entry: listed among the festival's free public activities
+  (wales247.co.uk above).
+- **EVT-164 Llanrumney Hall Summer Fete**: organiser
+  https://www.llanrumneyhall.org/annual-calendar and
+  https://www.llanrumneyhall.org/post/summer-fete-2026-information-guide
+  (sixth year, Sat 18 Jul 2026, 11am-4pm, free entry with donation point,
+  programme of stalls and activities; 403 to curl, read via web_extract).
+
+## Dropped / not added (batch 130)
+
+- **Llandaf Festival (Llandaff Cathedral Festival)**: already EVT-030
+  ('Multi-venue programme across Llandaff Cathedral and community spaces;
+  originally started 1958; regenerated 2022'). Caught by the duplicate
+  check while writing this batch. Its organiser site
+  https://www.llandaff-festival.com/ gives 2026 dates (30 Jun-5 Jul) that
+  could enrich EVT-030 in a later re-verification.
+- **Christmas at Bute Park**: already EVT-009 (Annual Nov–Dec; 19 Nov–31
+  Dec 2026). 2026 sources if ever re-verified:
+  https://christmasatbutepark.com/ and
+  https://whatsonwales.com/christmas-at-bute-park/ (fifth year in 2025).
+- **Whitchurch Food & Drink Festival** (17-18 Jul 2026): still only the
+  low-quality aggregator cardiffdaily.co.uk; no organiser page found.
+- **Vaisakhi nagar kirtan in Cardiff**: no Cardiff-specific evidence of an
+  annual procession found (Sikh Gurdwara Cardiff CF24 1RD lists only
+  weekly programmes).
+- **Cardiff Hanukkah menorah lighting**: only candle-time calculators and
+  'no events listed' directory pages; no civic event found.
+- **Cardiff city-centre Christmas lights switch-on**: lights go on
+  12 Nov 2026, but Cardiff Life confirms 'no formal switch-on event' this
+  year, and Visit Cardiff frames it as an opening date, not an event
+  (https://www.visitcardiff.com/christmas/cardiff-christmas-lights/).
+- **Sparks in the Park**: not run since 2019; Cardiff Round Table
+  cancelled it indefinitely in 2022 (cardifflife.wales).
+- **Cardiff Victorian Christmas Market** (Queen Street, new for 2026) and
+  **Global Gardens 10th Birthday Celebration**: first editions.
+- **Cardiff Children's Literature Festival**: already EVT-013.
+- **Grow Cardiff Harvest Festival** (19 Oct 2026) and **Wonderfest**
+  (Railway Gardens): single sources only (C3SC news post / organiser page);
+  Wonderfest is also adjacent to EVT-094 Wonderfest Cardiff - needs
+  disambiguation before adding.
+
+## Candidate FAC terms (needs alex)
+
+- **Community Food / Harvest Festival**: EVT-162, EVT-163.
+- **Summer Fete (Community Trust)**: EVT-164.
