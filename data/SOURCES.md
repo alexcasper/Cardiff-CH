@@ -8281,3 +8281,57 @@ accessed 2026-12-04; Last_Verified 2026-12-04.
 - **Botanic Glasshouse** (sub-site type): SITE-150.
 - **Community Hub / Branch Library** (venue type): SITE-151 (cf. SITE-054,
   SITE-126, SITE-127).
+
+---
+
+# Continuation batch 102 — sources
+
+Five new organisation entries (ORG-129..ORG-133).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-129 Arcade Cardiff CIO (ArcadeCampfa)** — opencharities.uk/ew/1217166 (charity 1217166;
+  accessed 2026-12-04): "Arcade Cardiff CIO; ArcadeCampfa; Registered March 10, 2026; Newly
+  registered – first annual return not yet due; Braeval Street Studios, Rear 11-13 Braeval Street,
+  Caerdydd CF24 4SJ; Objects: To Advance And Promote Contemporary Visual Arts For The Benefit Of
+  The Public, Organising Community Events, Talks, Performance And Exhibitions In South Wales."
+  arcade-campfa.org/About (accessed 2026-12-04): "ArcadeCampfa is an artist-run charitable
+  organisation based in Cardiff. For 14 years we were based in Queens Arcade Shopping Centre but
+  are currently working primarily online and with partner venues in Cardiff. ArcadeCampfa receive
+  generous support from Arts Council Wales. Principal Office: Braeval Street Studios, Rear 11-13
+  Braeval Street, Caerdydd, CF24 4SJ. Registered Charity No: 1217166."
+
+- **ORG-130 The Learned Society of Wales** — register-of-charities.charitycommission.gov.uk/en/
+  charity-search/-/charity-details/5085804/full-print (charity 1168622; accessed 2026-12-04):
+  "Charity reporting is up to date (on time); The Learned Society of Wales is the national academy
+  for arts and sciences; Fellowship brings together experts from across all academic fields;
+  University of Wales Registry, King Edward VII Avenue, Cardiff CF10 3NS." learnedsociety.wales/
+  lsw-at-the-eisteddfod-2026/ (accessed 2026-12-04): confirms programme at National Eisteddfod
+  2026 (Aug 2026) including public lectures on Welsh arts, literature and science; incorporated by
+  Royal Charter.
+
+- **ORG-131 City of Cardiff (Melingriffith) Brass Band** — register-of-charities.charitycommission.
+  gov.uk/en/charity-search/-/charity-details/3973285/contact-information (charity 1083583; accessed
+  2026-12-04): "Charity reporting is up to date (on time); 18 East Rise CARDIFF CF14 0RJ."
+  register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities/-/charity-
+  details/3973285 (accessed 2026-12-04): "Brass Band Society which provides brass band training and
+  education for all ages and abilities; Members participate in concerts, contests and community
+  events; five bands: M1 and M2 senior, M3 youth, M4 beginners, and Community Band."
+
+- **ORG-132 City Voices Cardiff** — register-of-charities.charitycommission.gov.uk/en/charity-
+  search/-/charity-details/5244090/full-print (charity 1209487; accessed 2026-12-04): "Charity
+  reporting is up to date (on time); Annual return 31 December 2025 received 20 August 2026 (on
+  time); Accounts 17 September 2026 (on time); 12 Grangewood Close, Pontprennau, Cardiff CF23 8PP;
+  registered 07 August 2024." cityvoicescardiff.com (accessed 2026-12-04): "SING CHRISTMAS,
+  Saturday 12th and Sunday 13th December 2026 at 3pm, BBC Hoddinott Hall, Wales Millennium Centre,
+  Cardiff; Join 120 voices from City Voices Cardiff for a joyful celebration of Christmas."
+
+- **ORG-133 City of Cardiff Symphony Orchestra** — register-of-charities.charitycommission.gov.uk/
+  en/charity-search/-/charity-details/4016560/contact-information (charity 1110000; accessed
+  2026-12-04): "Charity reporting is up to date (on time); 107 Cyncoed Road Cardiff CF23 6AD;
+  www.ccso.org.uk." whotogiveto.co.uk/charity/1110000-city-of-cardiff-symphony-orchestra (accessed
+  2026-12-04): "Amateur musicians in the Cardiff area have been playing symphonic music together
+  since 1981; Perform at least five concerts a year, often with professional soloists; played over
+  150 concerts in and around Cardiff; Year ending 31 August 2025, up to date; next concert
+  Wednesday 11 November 2026."
+
