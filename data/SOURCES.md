@@ -3934,3 +3934,107 @@ sequential after SITE-081). All URLs accessed 2026-12-03.
   SITE-058 The Vulcan).
 - **Commemorative / Memorial** (site type): SITE-085 (cf. SITE-053).
 - **Lecture / Auditorium** (sub-site type): SITE-083.
+
+---
+
+# Continuation batch 42 — sources
+
+Five new organisation entries (ORG-058..ORG-062).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-058 BayArt (Butetown Artists)** — company 03327894 at Companies House confirmed Active
+  as of CS01 filed 5 March 2026 (statement date 5 March 2026, next due 19 March 2027). Company
+  type: Private Limited by Guarantee without share capital (SIC 90040 – Operation of arts
+  facilities). Registered office: 54 B-C Bute Street, Cardiff Bay, Cardiff CF10 5AF.
+  Website bayart.org.uk confirmed live: "BayArt is an artist-led gallery and studio complex
+  located in Cardiff Bay, Wales. BayArt Gallery opened publicly in 2002." History: AADW
+  acquired 54b/c Bute Street 1980; Butetown Artists formed when AADW ceased operations;
+  ownership transferred by Cardiff City Council and AADW trustees "on the condition that
+  it remain a public arts facility"; Butetown Artist Studios opened 1999. BayArt is NOT a
+  registered charity (operates as CLG with 'Limited' exemption; no charity number). District:
+  Cardiff Bay (CF10 5AF postcode confirmed).
+  https://find-and-update.company-information.service.gov.uk/company/03327894 (accessed 2026-12-04)
+  https://www.bayart.org.uk/about (accessed 2026-12-04)
+
+- **ORG-059 Sinfonia Cymru** — charity 1058196, company 03240356. Charity Commission listing:
+  "Charity reporting is up to date (on time)." Registered address: 103 Bute Street, Cardiff
+  CF10 5AD. Website sinfonia.cymru confirmed live with 2026 season: "Songs We Carry" (Oct
+  2026–Mar 2027), "Christmas Concert: Classics & Carols" (Dec 2026). Previously named "Cardiff
+  Bay Chamber Orchestra." Description: "Wales' orchestra of young talent, a collective of
+  dynamic professional musicians all aged 30 and under, from Wales and around the world."
+  "Annual free 'Cymuned' tour, which visits museums, pubs, miners' institutes and village halls
+  across Wales." Performed at BBC Proms 2026 ("Listen again: Sinfonia Cymru at the BBC Proms").
+  Language_Provision Bilingual confirmed: RWCMD recruitment pack Feb 2026 states "marketing
+  materials are bilingual" and "Written and spoken Welsh would be very useful" for SAW
+  marketing role; also "carrying out some Welsh-English translation." Note: the recruitment
+  pack was for Sinfonia Cymru at 103 Bute Street CF10 5AD (same address). Bilingual
+  confirmed ✅.
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/1058196
+  (accessed 2026-12-04)
+  https://sinfonia.cymru/ (accessed 2026-12-04)
+  https://sinfonia.cymru/wp-content/uploads/2026/02/Marketing-Assistant-Recruitment-Pack-Feb-2026.pdf
+  (accessed 2026-12-04)
+
+- **ORG-060 Cardiff Animation Festival** — CIC company 11211617 confirmed Active, CS01 filed
+  25 March 2026 (statement date 18 February 2026). Registered at Chapter, Market Road, Cardiff
+  CF5 1QE. arts.wales confirms: "Cardiff Animation Festival 2026 | Returning for its ninth
+  edition, the festival will once again take over Chapter Arts Centre this April (23–26),
+  bringing a vibrant mix of special screenings, guest speakers and events designed to inspire
+  both industry professionals and animation lovers alike." Ninth edition (2026) = festival
+  established ~2018 (consistent with CIC incorporation 19 February 2018). Prior office
+  address change shows: "103 Bute Street, Cardiff CF10 5AD" (Apr 2022) then moved to Chapter.
+  Website: cardiffanimation.com. District: Canton (registered at Chapter, Market Road Canton).
+  Language_Provision English: no Welsh-language provision confirmed from cardiffanimation.com or
+  the arts.wales article. Note: arts.wales article cites "Registered Charity Number 1034245"
+  — this appears to be an error or reference to a parent body (not 11211617). The CIC is the
+  confirmed operational entity.
+  https://find-and-update.company-information.service.gov.uk/company/11211617 (accessed 2026-12-04)
+  https://arts.wales/news-jobs-opportunities/cardiff-animation-festival-2026 (accessed 2026-12-04)
+  https://www.cardiffanimation.com/ (accessed 2026-12-04)
+
+- **ORG-061 Cardiff Baroque** — charity 1213636 self-declared at cardiffbaroque.org.
+  Description: "chamber orchestra specialising in Baroque and early Classical period music."
+  2026 concert activity confirmed directly from website:
+  "7.30pm Saturday 2nd May 2026 at St Edward's Church, Roath. Tickets £12/10 at the door."
+  "2.00pm Sunday 10th May at St John's Church, Canton. Tickets £12/10 at the door."
+  Cardiff-based ✅; two confirmed 2026 concerts at Roath and Canton venues. No Welsh language
+  provision confirmed from website. District: Roath (primary concert venue St Edward's Church,
+  Roath). Note: charity 1213636 is self-declared; Charity Commission registration not
+  independently confirmed from this search session — alex to verify via charity-commission
+  search if needed.
+  https://cardiffbaroque.org/ (accessed 2026-12-04)
+
+- **ORG-062 Screen Alliance Wales** — company 10787283 confirmed Active per Companies House
+  overview page (accessed 2026-12-04): "Company status: Active." Registered office: Wolf
+  Studios Wales, Building 1, Glass Avenue, Cardiff, Wales CF24 5EN. SIC: 90020 – Support
+  activities to performing arts. Website screenalliancewales.com confirmed live: "SAW is the
+  gateway between the industry and its workforce. It grows and promotes the talent, crew and
+  services of the film and TV industry in Wales. Screen Alliance Wales is a not-for-profit
+  organisation." Last confirmed filings: CS01 30 May 2025 (made 23 May 2025); Full accounts
+  to 31 December 2024 filed 30 April 2025. NOTE: Next CS01 due 23 May 2026 (by 6 June 2026)
+  — not yet shown as filed in search results as of this session. Company overview shows
+  Active status (Companies House overview is live). Alex to verify 2026 CS01 filing status
+  before merge. District: Roath (CF24 5EN = Roath postcode area; Wolf Studios Wales / former
+  BBC Roath Lock Studios site at Glass Avenue). Language_Provision English: no bilingual
+  provision confirmed from screenalliancewales.com.
+  https://find-and-update.company-information.service.gov.uk/company/10787283 (accessed 2026-12-04)
+  https://www.screenalliancewales.com/about-us/ (accessed 2026-12-04)
+
+## Dropped
+
+- **Earthfall Dance** (company 02919355): Dissolved via voluntary strike-off, Final Gazette
+  19 December 2023. Former address: Chapter Market Road Canton Cardiff. DROP: dissolved.
+- **Volcano Theatre Company** (charity 1161081): Address 27-29 High Street, Swansea SA1 1LG.
+  NOT Cardiff. DROP: Swansea-based.
+- **Community Music Wales** (charity 1009867): Address Suite 1 5B Caerphilly Business Park,
+  Caerphilly CF83 3GS. NOT Cardiff. DROP: Caerphilly-based.
+- **National Youth Arts Wales** (charity 1170643): Already ORG-035. DROP: duplicate.
+- **Chapter Arts Centre** (charity 500813): Already ORG-022. DROP: duplicate.
+- **Artes Mundi** (charity 1097377): Already ORG-037. DROP: duplicate.
+- **Screen Alliance Wales** ORG-062: included with caveat about 2026 CS01 — see note above.
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. All Scale_Governance, Primary_Discipline, Language_Provision
+and District_Base values reuse established spellings.
