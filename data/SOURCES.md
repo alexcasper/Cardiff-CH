@@ -7583,3 +7583,68 @@ Five new archive/resource entries (RES-107..RES-111).
   events." Note: distinct from RES-053 (Insole Court Collection, pre-digitisation physical holdings);
   this entry captures the cataloguing and digitisation phase funded by TNA 2025-26.
 
+# Continuation batch 91 — sources (organisations, nineteenth round)
+
+Four new organisations in `data/seeds/organisations_agents.csv`
+(ORG-115…ORG-118, sequential after ORG-114). FOUR rows, not five: a fifth
+verifiable Cardiff-based cultural organisation not already in ORG-001…114
+was not found this round (see drops). All URLs accessed 2026-12-04; full
+provenance is in each row's Source_Provenance.
+
+- **ORG-115 Gentle/Radical** (Riverside) — Companies House 10434281:
+  https://find-and-update.company-information.service.gov.uk/company/10434281
+  Turner Prize 2021 shortlist (Tate press release):
+  https://www.tate.org.uk/press/press-releases/turner-prize-shortlist-announced-0
+  Co-working space profile: https://creativecardiff.org.uk/gentle-radical
+  Organiser site, with a 2026 statement on stepping back from funded
+  operation: https://gentleradical.org/
+  The organisation is still registered (Active, confirmation statement Oct
+  2026) but says it has "hospiced" much of its programme. Its
+  Key_Roles_Relationships largely describe historical activity. Flagged.
+- **ORG-116 The Successors of the Mandingue** (Penylan) — Companies House
+  12017769: https://find-and-update.company-information.service.gov.uk/company/12017769
+  Organiser site: https://successors.co.uk/
+  Dathliad Cymru-Affrica 2023 at WMC: https://successors.co.uk/event/dathliad-cymru-affrica-cardiff/
+- **ORG-117 Mercury Theatre Wales** (Heath, CF14) — Charity Commission
+  1185530: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5144294/full-print
+  OpenCharity Wales (Community Foundation in Wales grant):
+  https://opencharity.wales/charity/1185530
+  The registered website (mercurytheatrewales.co.uk) is a bare placeholder,
+  so Website is left empty. Latest-year income was only £3,278. Flagged as
+  the weakest of the batch.
+- **ORG-118 Gagglebabble** (Llandaff North) — Companies House 09957330:
+  https://find-and-update.company-information.service.gov.uk/company/09957330
+  Organiser site: https://www.gagglebabble.co.uk/about
+  Creative Cardiff profile ("Cardiff-based theatre company"):
+  https://www.creativecardiff.org.uk/cy/node/2831
+  Arts Council of Wales AGATHA grant, Dec 2025 (DCMS National Lottery grants
+  API, ward Llandaff North):
+  https://nationallottery.dcms.gov.uk/api/v1/grants/?ordering=good_cause_area__name&page=649
+
+District_Base note: Riverside, Penylan, Heath and Llandaff North are not
+established District values. The nearest established values (Canton, Roath,
+Cathays, Llandaff) are used and flagged; see the candidate terms below.
+
+## Dropped / not added (batch 91)
+
+- **Dirty Protest Theatre** — Companies House registered office is now in
+  Wrexham (The Foundry, LL13 8LW). No longer Cardiff-based. Dropped.
+- **Leeway Productions** — registered in Tonyrefail (RCT). Not Cardiff.
+- **Operasonic** — Newport.
+- **Disability Arts Cymru** — Wales-wide CIO; a Cardiff base was not
+  verified this round. Dropped.
+- **Welsh Jazz Society** — the company was dissolved in 2013.
+- **Cardiff Bach Choir, Cardiff Festival Choir** — their websites did not
+  resolve and no Cardiff register entry was found. Dropped.
+- **Oasis Cardiff** — already referenced in existing rows; its site
+  returned 500.
+
+## Candidate FAC terms (needs alex)
+
+- **District values: Riverside, Penylan, Heath, Llandaff North** (used for
+  ORG-115…118 via their nearest established neighbours).
+- **Socially Engaged / Community-Embedded Art Practice** (Org type theme):
+  ORG-115.
+- **Gig-Theatre** (Performing Arts sub-genre): ORG-118.
+- **West African / Griot Music Heritage** (Intangible Heritage sub-theme):
+  ORG-116.
