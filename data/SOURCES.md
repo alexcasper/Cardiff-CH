@@ -10293,3 +10293,83 @@ heritage, tramway heritage, and a statutory-listed water feature.
   Grade I; Grade II Listed Italianate marble fountain (LB 82224) at centre of the parterre.'
   Sub-site of SITE-087 (St Fagans Castle and Gardens).
 
+# Continuation batch 132 — sources (archives/resources, twenty-ninth round)
+
+Four new resource entries (RES-157..RES-160); the brief allowed up to five,
+but the remaining brief themes (Coflein/RCAHMW gaps, harbour-authority
+series, further friends groups, school centenary digitisations) either
+duplicated existing rows or had no verifiable collection, so the last slot
+was left unused rather than padded. All URLs accessed 2026-12-04.
+
+## data/seeds/archives_resources.csv
+
+- **RES-157 Aderyn (LERC Wales)**: https://aderyn.lercwales.org.uk/
+  (free public registration; 'all data is for non-commercial use').
+  https://aderyn.lercwales.org.uk/about_us
+  SEWBReC address: https://www.sewbrec.org.uk/local_groups (13 St
+  Andrew's Crescent, Cardiff CF10 3DB).
+  10 million records milestone:
+  https://www.sewbrec.org.uk/upload/library/Gwent_Glamorgan_Recorders'_Newsletter_Issue_17_Autumn_2017.pdf
+  Gillham data via this network: RES-152 project report.
+  Access `Digital / Open Access` with the free-registration caveat in the
+  Notes.
+- **RES-158 Friends of Hailey Park Centenary Heritage Trail**:
+  https://www.friendsofhaileypark.org.uk/ (centenary May 2026).
+  https://www.friendsofhaileypark.org.uk/heritage-trail-english.html
+  (Glamorganshire Canal, Llandaff Brick and Stone Co, Afon Taf Viaduct,
+  Melingriffith Water Pump).
+  https://www.friendsofhaileypark.org.uk/llwybr-treftadaeth-cymru.html
+  (Welsh version; Bilingual).
+  Formation and centenary context:
+  https://membership.c3sc.org.uk/charity/friends-of-hailey-park-2/ and
+  https://cardiffjournalism.co.uk/thecardiffian/2025/02/04/1920s-picnics-street-parties-and-wildlife-walks-the-peoples-plans-to-celebrate-100-years-of-hailey-park/
+- **RES-159 Grangetown Local History Society Digital Archive / War
+  Memorial**:
+  https://www.grangetownhistory.co.uk/grangehistory1.htm (catalogue
+  online and Excel download; first 1,000 images digitised; handover to
+  Glamorgan Archives noted).
+  http://www.grangetownhistory.co.uk/GrangetownArchive.xlsx (200).
+  https://www.grangetownwar.co.uk/ ('Grangetown War Memorial Project';
+  http only).
+  Overlap note: RES-022 records the deposited physical collection at
+  Glamorgan Archives (D1026); this row records the society's own online
+  archive and war-memorial resource.
+- **RES-160 RWCMD Special Collections and Archives**:
+  https://www.rwcmd.ac.uk/library/our-collections/special-collections-and-archives
+  https://www.rwcmd.ac.uk/library/our-collections/the-foyle-opera-rara-collection
+  Foyle acquisition (£500,000 grant) and Colwinston/NMCT funding: RWCMD
+  accounts on the Charity Commission register.
+  Overlap note: Alun Hoddinott manuscripts are also at NLW (RES-072); the
+  College separately holds Hoddinott material, flagged rather than edited.
+
+## Dropped / not added (batch 132)
+
+- **RCAHMW/Coflein gaps**: RES-009 already covers Coflein/NMRW, and the
+  NMRW DataMapWale GIS extracts are SRC-003; the COAP/colour oblique
+  aerial collections are within Coflein and the Aerofilms set is RES-153.
+  No distinct open collection remained.
+- **Cardiff Harbour Authority remaining series**: DCBDC (RES-025), ABP
+  (RES-026), crew agreements (RES-048) and pilotage (RES-132) are already
+  rows; the Harbour Authority itself (est. 2000) has no deposited archive
+  found.
+- **Welsh Beaver Project / Wildlife Trust records**: Wales-wide campaign
+  records hosted by the Wildlife Trusts; nothing Cardiff-specific; the
+  wildlife-data angle is covered by RES-157.
+- **Friends of Victoria Park / Thompson's Park**: no Cardiff friends
+  group with an own archive found for either park (the 'FoVP' society in
+  search results is Glasgow's Victoria Park). Cardiff Parks' history
+  pages are already RES-128.
+- **School centenary digitisations**: no Cardiff school centenary
+  digitisation project found; the Glamorgan school registers digitisation
+  programme (Find My Past) is effectively RES-118/RES-119 material.
+- **Fred Petersen Docklands photographs (DXGC29)**: Glamorgan Archives,
+  which the brief asked to look beyond.
+- **RWCMD institutional archive** was included, but note the 'library
+  accepts no donations' policy does not apply to the Archives service.
+
+## Candidate FAC terms (needs alex)
+
+- **Biodiversity Records Database**: RES-157.
+- **Friends-Group Heritage Trail**: RES-158.
+- **Society Online Catalogue (pre-deposit)**: RES-159.
+- **Conservatoire Special Collection**: RES-160.
