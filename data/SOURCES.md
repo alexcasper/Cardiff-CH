@@ -7521,3 +7521,65 @@ repeated in Name_CY. Llys Llywelyn is already a Welsh name.
   sub-type): SITE-134…136 (cf. SITE-109…111).
 - **Archaeological Reconstruction** (site sub-type, distinct from an
   original or moved building): SITE-132, SITE-133.
+
+---
+
+# Continuation batch 90 — sources
+
+Five new archive/resource entries (RES-107..RES-111).
+
+## data/seeds/archives_resources.csv
+
+- **RES-107 Meic Stephens Papers (NLW)** — archives.library.wales/index.php/meic-stephens-papers-2
+  (accessed 2026-12-04): "Meic Stephens Papers; Fonds; 1970-1987; 0.038 cubic metres (1 box + 2
+  boxes purchased March 2007); correspondence 1970-1977 accumulated while editing Artists in Wales
+  vols 1-3; purchased from Meic Stephens in 1989 and March 2007." archives.library.wales/index.php/
+  meic-stephens-manuscripts (accessed 2026-12-04): "Meic Stephens Manuscripts; Fonds; 1961-1989; 2
+  vols; letters to Meic Stephens concerning contemporary writing in Wales; NLW MSS 23111-23112E;
+  purchased from Mr Meic Stephens, Cardiff, 1992." library.wales/catalogues-searching/about-our-
+  collections/archives/archives-of-welsh-writers-in-english/ (accessed 2026-12-04): confirms Meic
+  Stephens listed among major NLW Welsh writers in English collections.
+
+- **RES-108 Amgueddfa Cymru Images** — images.museumwales.ac.uk/ (accessed 2026-12-04): "Amgueddfa
+  Cymru Images; 229,944 [images available]; Amgueddfa Cymru Images is owned and managed by Amgueddfa
+  Cymru — Museum Wales." images.museumwales.ac.uk/about (accessed 2026-12-04): "Amgueddfa Cymru Images
+  is a picture library showcasing some of the best of Wales' national collection without restrictions
+  of copyright; Amgueddfa Cymru – Museum Wales' open access policy will make our public domain
+  collections available to everyone for enjoyment, research and inspiration; all images available to
+  download immediately at medium-resolution – for FREE!" whatsonwales.com/wales-national-collection-2/
+  (18 Jan 2026): "Amgueddfa Cymru has released over 2000 images into the public domain making them
+  freely available on a new platform, Amgueddfa Cymru Images."
+
+- **RES-109 Julian Williams Papers (NLW)** — archives.library.wales/index.php/julian-williams-papers
+  (accessed 2026-12-04): "Julian Williams Papers; John Julian Williams (1935-2022) of Cardiff, was a
+  set designer in the Design Department of BBC Wales; papers including scripts of plays broadcast during
+  the 1960s, including works by Saunders Lewis and Gwenlyn Parry; photographs, scripts and plans;
+  family papers including letters from composer Grace Williams." library.wales/visit/things-to-do/
+  exhibitions/seasonal-exhibitions/whats-new (accessed 2026-12-04): "Julian Williams Papers [July-
+  September 2026 acquisition]: A native of Aberystwyth, John Julian Williams (1935-2022) worked as a
+  set designer at BBC Wales, Cardiff; photographs, scripts and plans reflects his varied career."
+  wikidata.org/wiki/Q135256041 (accessed 2026-12-04): "Julian Williams; set designer in the Design
+  Department of BBC Wales (1935-2022); NLW Authority ID: williams-julian-1935-2022."
+
+- **RES-110 John Tripp Papers (NLW)** — archives.library.wales/index.php/john-tripp-papers-2
+  (accessed 2026-12-04): "John Tripp Papers; Fonds; [1950s]-1986; 0.189 cubic metres (21 boxes) +
+  7 boxes purchased January 2007; John Tripp (1927-1986) from Bargoed, Glamorgan, journalist and
+  poet; returned to Wales 1969; literary editor of Planet 1973-1980; purchased from Ms Jean Henderson,
+  Pentyrch, Cardiff 1988 and January 2007." archives.library.wales/index.php/john-tripp-papers-3
+  (accessed 2026-12-04): additional papers, [1967]-[1975], NLW MS 24013i-iiD, donated by Fay Cornes
+  (née Williams), Dalkeith, August 2010. library.wales/catalogues-searching/about-our-collections/
+  archives/archives-of-welsh-writers-in-english/ (accessed 2026-12-04): confirms John Tripp listed
+  among major NLW Welsh writers in English collections.
+
+- **RES-111 Insole Court Archive Revealed** — nationalarchives.gov.uk/professional-guidance-and-
+  services/grants-and-funding-for-archives/our-grant-programmes/archives-revealed/grant-schemes/
+  cataloguing-grants/funded-grants/2025-2026/ (accessed 2026-12-04): "Insole Court Trust / Ymddiriedolaeth
+  Cwrt Insole – £45,797; Project: Insole Court Archive Revealed; Insole Court is a Grade II listed
+  mansion house and gardens in the historic conservation area of Llandaff, Cardiff; Built in 1856,
+  once a private home for the colliery-owning Insole family; now serves as a heritage venue, green
+  space and community hub, managed by Insole Court Trust; extensive collection of information and
+  objects relating to the heritage of the family, the estate and its associated uses; 18-month project
+  to catalogue and digitise the archive, making it accessible on site and online, including via dedicated
+  events." Note: distinct from RES-053 (Insole Court Collection, pre-digitisation physical holdings);
+  this entry captures the cataloguing and digitisation phase funded by TNA 2025-26.
+
