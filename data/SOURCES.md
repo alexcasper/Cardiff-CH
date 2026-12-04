@@ -4301,3 +4301,107 @@ sequential after SITE-086). All URLs accessed 2026-12-04.
   SITE-085). Repeat of the batch 41 candidate.
 - **Public Art / Sculpture** (site type): SITE-088, SITE-091.
 - **District value**: Cyncoed (Cadw community for SITE-090).
+
+---
+
+# Continuation batch 46 — sources
+
+Five new archive/resource entries (RES-052..RES-056).
+
+## data/seeds/archives_resources.csv
+
+- **RES-052 Wales Broadcast Archive — Clip Corner at Wales Millennium Centre** —
+  library.wales/wales-broadcast-archive confirmed live (accessed 2026-12-04): "The Wales
+  Broadcast Archive is the first national broadcast archive in the UK. With support from
+  the National Lottery Heritage Fund and the Welsh Government, and in partnership with
+  major broadcasters in Wales and the Wales Millennium Centre, the National Library of
+  Wales has brought together the archives of BBC Wales, ITV Wales and S4C to give access
+  more than a century of television and radio." "around 550,000 broadcasts including:
+  programmes from the early days of BBC broadcasting in Wales during the 1920s, the first
+  commercial broadcast by TWW, the establishment of Harlech Television, the age of HTV
+  Wales and ITV Cymru Wales, and the launch of S4C." Cardiff-specific access: NLW strategy
+  press release (21 May 2025, library.wales): "plans for a new 'Clip Corner' at the Wales
+  Millennium Centre... The new space — known as a 'Clip Corner' — will officially open in
+  June [2025], providing free access to digitised film, video, and audio from the Wales
+  Broadcast Archive and the Library's Screen and Sound Archive." Clip Corner at WMC SITE-003
+  Cardiff Bay confirmed open from June 2025. "over 12,000 clips have been made available to
+  view from your home or school through the Clip Cymru website" at clip.library.wales.
+  Distinct from RES-017 (NLW Screen and Sound Archive): RES-017 covers the broader physical
+  NLW screen/sound archive at Aberystwyth; this entry specifically covers the Wales Broadcast
+  Archive (BBC Wales + HTV + S4C broadcast-specific sub-collection) WITH its Cardiff Bay
+  physical access point.
+  https://www.library.wales/wales-broadcast-archive (accessed 2026-12-04)
+  https://www.library.wales/about-nlw/press-and-news/press-releases/2025-press-releases/the-national-library-of-wales-unveils-new-strategy-for-2025-2030-kickstarted-with-plans-for-a-new-wales-broadcast-archive-space-in-the-heart-of-cardiff-bay
+  (accessed 2026-12-04)
+  https://clip.library.wales/ (accessed 2026-12-04)
+
+- **RES-053 Insole Court Collection (Insole Court Trust)** — insolecourt.org/collection/
+  confirmed live (accessed 2026-12-04): "Insole Court holds a focused collection of objects
+  and documents related to the history of Insole Court and the lives that have been
+  intertwined with it. Our collections are managed by a small team of volunteer researchers
+  whose role is to catalogue and preserve the collections, to improve and refine our
+  archiving systems, and to facilitate access to the holdings, many of which are housed in
+  our dedicated archive room. Our collection includes: maps, plans, photographs and films,
+  digital files, sound recordings, minutes, letters, newsletters, newspaper cuttings,
+  postcards." Address confirmed: Insole Court, Fairwater Road, Llandaff, Cardiff CF5 2LN
+  (insolecourt.org/our-history/). Custodian: Insole Court Trust (ORG-015 in this dataset).
+  Access: in-house archive room at Insole Court; contact via insolecourt.org.
+  https://insolecourt.org/collection/ (accessed 2026-12-04)
+  https://insolecourt.org/our-history/ (accessed 2026-12-04)
+
+- **RES-054 Arts Council of Wales Records (NLW Archives)** — archives.library.wales
+  confirmed live (accessed 2026-12-04): "Arts Council of Wales Records" at NLW Archives
+  and Manuscripts. "The Welsh Arts Council (WAC) was established by Royal Charter in 1946.
+  In 1994, the Council merged with the three Welsh regional arts associations to create the
+  Arts Council of Wales (ACW)." Records include: Drama Department 1961-1994 (theatrical
+  companies, theatres, arts centres, revenue clients, drama committee, theatre in education,
+  community theatre, festivals, playwrights, arts marketing); Dance Department 1968-1988
+  (dance committees, dance projects, companies and groups, festivals); Visual Arts Department
+  1946-1987 (exhibition files, commissions, regional arts associations, Oriel gallery
+  exhibitions); Film Department 1960-1963; Finance and Administration 1961-1993 (minutes,
+  policy papers, financial returns). Accrual 1863-2002: Chief Executive Division, Access
+  Development Division, Artform Development Division. Deposited by ACW 1997-2000, 2005,
+  2006, 2011, 2012. Distinct from RES-005 (ACW 360Giving Grants Open Funding Dataset):
+  RES-005 is a data source; this is the institutional records archive. Language_Provision
+  Bilingual: ACW operates bilingually (Welsh and English); records include Welsh-language
+  material from Drama, Literature, Welsh arts organisations.
+  https://archives.library.wales/index.php/arts-council-of-wales-records-2 (accessed 2026-12-04)
+
+- **RES-055 Cardiff Manuscripts Collection / Cardiff MSS (Cardiff Central Library)** —
+  archives.library.wales/index.php/cardiff-mss-on-microfilm confirmed (accessed 2026-12-04):
+  "From 1896, when the collection of Welsh manuscripts from the library of Sir Thomas
+  Phillipps, Middle Hill, including the Book of Aneirin ('Llyfr Aneirin'), was bought by
+  Cardiff Library, the Cardiff collection was regarded as that of a potential Welsh national
+  library." "The Cardiff MSS include one of the oldest and most important of Welsh
+  manuscripts, namely the 13th century Book of Aneirin ('Llyfr Aneirin') containing
+  eulogies for soldiers of the Gododdin tribe who died in a battle at Catterick, Yorkshire,
+  around the year 600." "Between 1980 and 1984, most of the Cardiff manuscripts were sent
+  to the National Library in batches for microfilming." Originals at Cardiff Central Library,
+  The Hayes, Cardiff CF10 1FL. Microfilm copies at NLW for consultation. Research copies:
+  localstudieslibrary@cardiff.gov.uk. Custodian: Cardiff Central Library (under Cardiff
+  Council ORG-017). Language_Provision Welsh-first (Cymraeg); Bilingual: medieval Welsh
+  manuscripts in Welsh; scholarly apparatus and finding aids in English.
+  https://archives.library.wales/index.php/cardiff-mss-on-microfilm (accessed 2026-12-04)
+
+- **RES-056 Cardiff Bay Opera House Trust Archive (NLW)** — archives.library.wales
+  (archivestest.library.wales/index.php/cardiff-bay-opera-house-trust-archive-2 staging;
+  confirmed in archives.library.wales/index.php/cardiff-wales search, accessed 2026-12-04):
+  "Records of the Cardiff Bay Opera House Trust (and its predecessor Opera House Steering
+  Committee), mainly committee and publicity material, 1991-1997; papers relating to the
+  architects competition, 1994-1996; proposed Opera House building design and surveyors'
+  correspondence, 1994-1995; administrative correspondence, 1994-1996; funding applications,
+  1995-1996; financial papers, 1993-1995; and public relations (press cuttings), 1994-1996."
+  Administrative history: "The Cardiff Bay Opera House Trust (CBOHT) aimed to create a
+  venue for the performing arts in Wales... est. 1993 as a CLG with charitable status...
+  Zaha Hadid's design won the [architectural] competition... The Millennium Commission
+  however refused the funding for the opera house in 1995. In 1997, when it became clear
+  that the project did not have the support of the leader of Cardiff City Council, the Trust
+  was dissolved." 1.03 cubic metres (36 boxes); model of winning design retained by
+  Zaha Hadid for exhibition purposes since 1997. Custodian: National Library of Wales.
+  https://archives.library.wales/index.php/cardiff-bay-opera-house-trust-archive-2
+  (accessed 2026-12-04)
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. Discipline "Architecture" (RES-056 for the opera house
+architectural competition papers) reuses the established taxonomy value.
