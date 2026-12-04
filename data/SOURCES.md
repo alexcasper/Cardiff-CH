@@ -6887,3 +6887,70 @@ cited first. No Welsh titles were verified, so the EN name is repeated in CY.
 - **Craft / Making** (raised again from batch 65): EVT-104.
 - **Folklore / Ghost Heritage Tours** (theme): EVT-105.
 - **Indie / Alternative Pop** (genre): EVT-106.
+
+---
+
+# Continuation batch 80 — sources
+
+Five new site/venue entries (SITE-122..SITE-126).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-122 BBC Roath Lock Studios (Cardiff Bay)** — en.wikipedia.org/wiki/Roath_Lock (accessed
+  2026-12-04): "BBC Roath Lock Studios, Porth Teigr Way, Cardiff Bay, CF10 4GA, Cardiff, Wales;
+  Opened September 2011; Owner BBC Cymru Wales; 9 studios." britishfilmcommission.org.uk/studios/
+  roath-lock-studios/ (accessed 2026-12-04): "Porth Teigr Way, Cardiff Bay, CF10 4GA, Cardiff, UK;
+  purpose built studio production facility comprised of 9 studios and additional production support
+  facilities." planindex.co.uk/planning-applications/cardiff/26-01606-ful (accessed 2026-12-04):
+  Cardiff granted planning permission 2 Sep 2026 for "External alterations to existing studio
+  buildings including a new entrance canopy, rooftop set" at BBC Roath Lock Studios Heol Porth Teigr
+  Butetown Cardiff CF10 4GA — confirms active use and investment 2026. Productions include Doctor
+  Who, Casualty, Sherlock (BBC). Note: primarily a closed production facility; limited public access
+  through occasional industry events and educational visits. Distinct from SITE-075 (BBC Cymru Wales
+  at Central Square) and neighbouring SITE-104 (Tiger Yard/Porth Teigr). Language_Provision Bilingual:
+  BBC Cymru Wales operates bilingually across all production. Scale_Governance National Institution:
+  BBC is a publicly chartered national broadcaster.
+
+- **SITE-123 Kings Road Yard (Pontcanna)** — eventslist.co.uk/cardiff/events/yardbird-ft-tckylie-
+  2026-12-04-cardiff (accessed 2026-12-04): "Kings Road Yard, Kings Road, Pontcanna, Cardiff CF11 9DF;
+  Yardbird! ft. TC.KYLIE, 4 December 2026 — making her Cardiff debut at the intimate Dance Hall at
+  Kings Road Yard." stayhappening.com (accessed 2026-12-04): "Kings Yard Comedy Sessions — November
+  27th, 20:00–22:00, Kings Road Yard, 175 Kings Road, Cardiff CF11 9DF." techneip.com/discover/venues/
+  b0dae264-0239-487d-ad60-0ced85ea2317 (accessed 2026-12-04): "Kings Road Yard (Cardiff); 4 upcoming
+  events Oct–Dec 2026: Yardbird! ft. Finn Carter (Oct 16), Yardbird! ft. Jas Kayser (Nov 6),
+  Yardbird! ft. lvdf (Nov 20), Yardbird! ft. TC.KYLIE (Dec 4)." allinwales.com/guides/what-makes-
+  pontcanna-cardiffs-most-desirable-neighbourhood-in-2026 (accessed 2026-12-04): "Kings Road Yard
+  has evolved from a Victorian coach house into a vibrant hub... event spaces hosting outdoor concerts,
+  festivals, and community gatherings."
+
+- **SITE-124 KIN+ILK Pontcanna** — kinandilk.com/events/book-club-december (accessed 2026-12-04):
+  "KIN Community Book Club, Wednesday 2 December 2026, 18:00–19:00, KIN+ILK Pontcanna, 31 Cathedral
+  Road, Cardiff, Wales, CF11 9HB." kinandilk.com (accessed 2026-12-04): "31 Cathedral Road, Cardiff
+  CF11 9HB; monthly book club on the first Wednesday of each month; KIN Community Writing Club
+  (KIN+INK) also monthly." kinandilk.com (Nov 4 2026 event): confirms recurring Oct/Nov/Dec 2026 book
+  clubs. eventslist.co.uk: KIN+ILK Pontcanna confirmed at 31 Cathedral Road Cardiff CF11 9HB.
+  Note: KIN+ILK is a lifestyle brand with coffee, workspace and regular community cultural programming;
+  this entry covers the Pontcanna branch as principal cultural venue.
+
+- **SITE-125 Uncommon Ground Coffee Roastery (Royal Arcade)** — eventslist.co.uk/cardiff/events/
+  cardiff-silent-book-club-december-meetup-uncommon-ground-2026-12-06 (accessed 2026-12-04):
+  "Cardiff Silent Book Club - December meetup (Uncommon Ground), 6 December 2026, 12:45, Uncommon
+  Ground Coffee Roastery, 10-12 Royal Arcade, Cardiff CF10 1AE." eventslist.co.uk: 203 events listed
+  at Uncommon Ground Coffee Roastery (accessed 2026-12-04), including monthly Cardiff Silent Book Club
+  (confirmed Oct and Dec 2026) and recurring craft/creative workshops. eventslist.co.uk/cardiff/events/
+  christmas-card-making-workshop-2026-12-06: confirms separate Cathedral Road branch at CF11 9HA.
+  Parent_Site_ID SITE-036: the Royal Arcade (10-12 Royal Arcade CF10 1AE) is part of the Morgan Quarter
+  arcades (SITE-036). Note: Uncommon Ground has two Cardiff branches; this entry is for the City Centre
+  Royal Arcade branch as principal cultural programming venue.
+
+- **SITE-126 Penylan Library and Community Centre** — better.org.uk/leisure-centre/cardiff/penylan
+  (accessed 2026-12-04): "Penylan Library and Community Centre, Penylan Road Penylan Cardiff CF23 5HW;
+  library + community centre; opening hours confirmed for week commencing 30 Nov 2026 (open Mon–Sun)."
+  cardiffhubs.co.uk/events/ (accessed 2026-12-04): "Story Time @ Penylan Library and Community Centre
+  — Friday Morning, Weekly at 10:30am–11:00am — A story and song session suitable for babies and
+  toddlers." cardiffdaily.co.uk/area-guide/cardiff-libraries-compared-best-hubs-services-and-locations/
+  (last updated 20 Aug 2026): "Cardiff Hubs network includes Penylan Library and Community Centre."
+  Language_Provision Bilingual: Cardiff Council hubs provide Welsh-language materials; comparable
+  to Whitchurch Hub's bilingual "Amser Stori" Welsh Story Time programming. District Roath: Penylan
+  Road CF23 5HW; Penylan adjacent to Roath; nearest established District_Base.
+
