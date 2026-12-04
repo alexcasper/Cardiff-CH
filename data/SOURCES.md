@@ -9693,3 +9693,70 @@ padded. All URLs accessed 2026-12-04.
 - **Hobby / Enthusiast Exhibition (model railways)**: EVT-154.
 - **Collectors' Fair (records)**: EVT-155.
 - **Heritage Miniature Railway Open Day**: EVT-156.
+
+---
+
+# Continuation batch 123 — sources
+
+Five new archive/resource entries (RES-147..RES-151): Cardiff branch library local history
+collections, the Firing Line regimental museum archive, a digitised naturalist photograph
+collection, and the Llandaff Cathedral archives.
+
+## data/seeds/archives_resources.csv
+
+- **RES-147 Radyr Library Local History Collection** — en.wikipedia.org/wiki/Libraries_in_Cardiff
+  (accessed 2026-12-04): 'The library [Radyr] has a reference collection of books, maps and papers
+  relating to the local area, most of which were donated by the Radyr and Morganstown Local History
+  Society. A complete set of the local newsletter, the Radyr Chain, has been bound into volumes and
+  can be viewed at the library.' cardiff.gov.uk/libraries (accessed 2026-12-04): confirms Radyr
+  Library branch operational.
+
+- **RES-148 Rumney Library Local History Archive** — en.wikipedia.org/wiki/Libraries_in_Cardiff
+  (accessed 2026-12-04): 'Along with a selection from the Archive of Rumney and District History
+  Society, there is a photographic history of Rumney from the late 19th century to 2000, which
+  members of the public can access.' (Rumney Library section). cardiff.gov.uk/libraries (accessed
+  2026-12-04): Rumney Library branch operational.
+
+- **RES-149 Firing Line Museum Collections and Archives** — cardiffcastlemuseum.org.uk/ (accessed
+  2026-12-04): 'Firing Line Museum is an accredited museum that celebrates the Welsh soldier over a
+  period of 300 years.' opencharities.uk/ew/1129084 (accessed 2026-12-04): 'Firing Line Ltd; Cardiff
+  Castle Museum Of The Welsh Soldier; last filed Jan 28, 2026 (up to date); Cardiff Castle Grounds
+  Cardiff CF10 3RB.' cardiff.ac.uk/__data/assets/pdf_file/0019/127351/Firing-Line-Curator-Partner-
+  Profile.pdf (accessed 2026-12-04): 'Collections and Archives relating to the story of the Welsh
+  Soldier; antecedent regiments: Queen's Bays, King's Dragoon Guards, 41st and 69th Regiments of
+  Foot, Welch/Welsh Regiment, Royal Regiment of Wales.'
+
+- **RES-150 Harry Morrey Salmon Photographic Collection** —
+  roathlocalhistorysociety.org/wp-content/uploads/2026/05/roath-local-history-society-newsletter-
+  may-2026.pdf (accessed 2026-12-04): 'Images taken in the early 20th century by Harry Morrey
+  Salmon, Welsh naturalist and the father of British bird photography, are now available online via
+  the National Museum's Collections online system; 818 images online of the target 1000, but that
+  is more than enough to enjoy. If you click on an image you will be able to zoom in and also be
+  able to see the negative format for those images that are negatives.' museum.wales/collections/
+  online/ (accessed 2026-12-04): confirms Amgueddfa Cymru Collections Online platform accessible;
+  search 'Harry Morrey Salmon' to view the collection. Note: collection originated with Cardiff
+  Naturalists' Society (ORG-039).
+
+- **RES-151 Llandaff Cathedral Archives** — cadw.gov.wales/open-doors-llandaff-cathedral (accessed
+  2026-12-04): 'On Saturday 12 September [2026], there will be a chance to explore the cathedral
+  archives, join a guided tour, as well as a rare chance to take a tour of the Jasper Tower;
+  Llandaff Cathedral, Cathedral Close, Llandaff, Cardiff, CF5 2LA.' europeanheritagedays.com/Event/
+  Open-Doors-Llandaff-Cathedral (accessed 2026-12-04): same event confirmed as 12 September 2026.
+  llandaffcathedral.org.uk/ (accessed 2026-12-04): cathedral active 2026. Note: distinct from
+  Friends of Llandaff Cathedral Records (RES-069) and Diocese of Llandaff records at Glamorgan
+  Archives; this is the Cathedral's own institutional archive.
+
+## Drops with reasons
+- S4C archive: Wales Broadcast Archive (RES-052) already covers S4C, BBC Wales and ITV Wales
+  physical archives at NLW; S4C Clic is a streaming service rather than a research archive.
+- Cardiff Central Library Cardiff Capital Collection: Local Studies Collection (RES-007) already
+  covers the Central Library's historical collections broadly.
+- Cardiff Bay Development Corporation Photo Collection: already in RES-025.
+- Crowd Cymru digital volunteer transcription project: already in RES-089.
+- U3A local history group: Cardiff U3A's local history group is a learning group, not an archive
+  collection or digital resource.
+- Welsh National Opera Records: already in RES-020.
+- Museum of Cardiff collection: already in RES-008.
+- Cardiff Council Art Collection: already in RES-096.
+- Artis Community / Artis Community digitisation: Pontypridd-based, outside Cardiff scope.
+
