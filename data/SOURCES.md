@@ -7093,3 +7093,65 @@ organiser listing); the others repeat the EN name.
   absent from the event Discipline vocabulary: EVT-109.
 - **Artist Development / Emerging Artist Showcase** (event type): EVT-110.
 - **Village / Suburban Community Festival** (event type): EVT-107, EVT-111.
+---
+
+# Continuation batch 82 — sources
+
+Two new organisation entries (ORG-111..ORG-112). Pool dry at 2 — see drops below.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-111 Lone Worlds CIC** — find-and-update.company-information.service.gov.uk/company/14410359
+  (accessed 2026-12-04): company 14410359 LONE WORLDS CBC; 10 Newport Street Cardiff CF11 7DA; SIC
+  90010 (performing arts) + 90020 (support to performing arts); Active; accounts for year ending 31
+  Oct 2025 filed 20 Jun 2026 (current, well within due date); 6 new directors appointed 23 Aug 2026,
+  confirming active 2026 governance. loneworlds.com (accessed 2026-12-04): "Lone Worlds is a Cardiff
+  based LGBTQIA+ led non-profit community organisation; existed since 2020; incorporated as CIC in
+  2022; community programme Spring 2026: Garddio (Connecting Wellbeing and Nature for LGBTQIA+
+  Community) and CWÎR: Creative Community." Creative Cardiff 2025 Annual Report (creativecardiff.org.uk,
+  accessed 2026-12-04): "In March [2025], we launched 3 x pilot events for GORWEL, led by LGBTQIA+
+  organisation Lone Worlds, aiming to spotlight trans+ creatives through skill-sharing, workshops,
+  and talks." Language_Provision Bilingual: loneworlds.com includes Welsh language option (CYMRAEG)
+  and programme names are Welsh words (CWÎR, GORWEL, Garddio). District_Base Canton: 10 Newport
+  Street Cardiff CF11 7DA is in the Canton area.
+
+- **ORG-112 Up Side Down Circus CIC** — upsidedowncircus.co.uk (accessed 2026-12-04): "Based in
+  Cardiff, Wales, we are a community circus aiming to create an inspiring, supportive environment to
+  enable members to train, create, develop and thrive in the circus field and to break down social,
+  physical and mental barriers; we offer regular classes in a wide variety of ground and aerial
+  disciplines." Regular weekly classes in flying trapeze (petit volant), aerial hoop, silks, Chinese
+  pole, static trapeze, mixed aerial, ground skills, circus fitness and aerial yoga (class pages
+  accessed 2026-12-04). find-and-update.company-information.service.gov.uk/company/10690693 (accessed
+  2026-12-04): company 10690693 UP SIDE DOWN CIRCUS CIC; Unit 2 Martin Road Tremorfa Industrial Estate
+  Cardiff CF24 5SD; SIC 90010 (performing arts); Active; next accounts made up to 31 Mar 2026 due
+  31 Dec 2026 (not yet due). Distinct from ORG-069 (NoFit State Circus) — Up Side Down is a smaller
+  community circus in Tremorfa. District_Base Roath: Tremorfa Industrial Estate CF24 5SD; nearest
+  established District_Base is Roath.
+
+## Drops (batch 82)
+
+Candidates researched but dropped this round:
+- **WeareFio / Fio**: already ORG-071 in table
+- **Made in Roath / Pam Common Art Collective**: already ORG-040 in table
+- **Cardiff Queer Orchestra CIC**: already ORG-067 in table
+- **NoFit State Circus**: already ORG-069 in table
+- **Aurora Trinity Collective**: Cardiff-based women's creative charity with multiple funders
+  confirmed (C3SC, Artes Mundi, Welsh Govt Grassroots grants 2023-24 and 2024-25, ACW grant Jan
+  2026). No confirmed independent charity/company registration number found — charity 1146560 and
+  company 07779153 confirmed as Literature Wales, not Aurora Trinity. Pool entry requires confirmed
+  registration; DROP until registration confirmed.
+- **Creative Circle Cardiff CIC**: accounts 12 months overdue (due Dec 2025), CS01 8 months
+  overdue (due Apr 2026); DROPPED
+- **BE.Xcellence CIC**: accounts 191 days overdue; two separate compulsory strike-off processes in
+  2025-26; DROPPED
+- **Community Cooperation Wales CIC**: Gazette D4 compulsory strike-off Jan 2026; DROPPED
+- **Artis Community / Cymuned Ltd**: based in Pontypridd CF37, not Cardiff-based; DROPPED
+- **People Speak Up**: based in Llanelli SA15 3YE; DROPPED
+- **Disability Arts Cymru**: based in Carmarthen SA31 1BH; DROPPED
+- **Local Motion Dance Company (Motion Control Dance)**: based in Barry/Vale of Glamorgan CF63;
+  DROPPED
+- **JustOne Theatre Arts CIC**: accounts 4+ months overdue; DROPPED
+- **Dawns i Bawb**: based in Caernarfon LL55; DROPPED
+- **Red Flannel Films**: historic cooperative from 1981, not an active current production company;
+  DROPPED
+
