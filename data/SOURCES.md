@@ -9142,3 +9142,67 @@ park conservation, lifelong learning, and male choral tradition in Cardiff.
   charities/-/charity-details/508562/contact-information (accessed 2026-12-04): 'Address: 144
   TY GLAS ROAD LLANISHEN CARDIFF CF14 5EH.'
 
+# Continuation batch 114 — sources (events, twenty-sixth round)
+
+Five new event entries (EVT-144..EVT-148). All URLs accessed 2026-12-04.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-144 Poetic Wales (Cardiff Music City Festival)** — organiser event
+  pages: 2026 edition Fri 16 Oct 2026, Norwegian Church Arts Centre (SITE-009),
+  doors 6.30pm-10pm, Tia-Renee / Thomas Kenechi / Rithvik Andugula, presented
+  with Poetic Unity and Platfform:
+  https://cardiffmusiccity.wales/events/poetic-wales-26/
+  2025 edition (Tue 14 Oct 2025; Selorm, Jasmine Rose, Magero, Enzie):
+  https://cardiffmusiccity.wales/events/poetic-wales/
+  A strand inside Cardiff Music City Festival (EVT-006), recorded separately
+  as a recurring named event, like Sŵn Connect (EVT-090).
+- **EVT-145 Cardiff Music City Night Market** — organiser page (15-17 Oct
+  2026, 5-10pm, free, Cardiff Market / SITE-041, Radio Sudd programming):
+  https://cardiffmusiccity.wales/events/cardiff-music-city-night-market/
+  Festival round-up ("also returned"):
+  https://cardiffmusiccity.wales/2026/10/19/festival-2026-ends-on-a-high/
+  Visit Cardiff: https://www.visitcardiff.com/2026/09/cardiff-music-city-festival-returns/
+- **EVT-146 Animangapop Cardiff (Summer & Winter)** — organiser page (next
+  Cardiff Summer edition 26 Jun 2027, Futures Inn, Hemingway Rd, CF10 4AU):
+  https://animangapop.co.uk/cardiff-summer/
+  Venue listing (2026 editions 4-5 Jul and 28-29 Nov 2026):
+  https://www.futureinns.co.uk/cardiff/whats-on-and-local-events/animangapop-cardiff
+  Primary_Site_ID is empty because the hotel is not a SITE row; the venue is
+  described in Venue_Notes.
+- **EVT-147 Cardiff Anime & Gaming Con** — organiser site (20-21 Mar 2027,
+  Cardiff University Students' Union / SITE-032; ticket prices):
+  https://winter.cardiffanimecon.com/ and https://winter.cardiffanimecon.com/tickets
+  Animeleague events list: https://www.animeleague.com/our-events/
+  2026 edition 28-29 Mar 2026 (Eventbrite, organiser Animeleague):
+  https://www.eventbrite.co.uk/e/cardiff-anime-gaming-con-2026-tickets-1908450549969
+  Earlier editions (Aug 2015-2017; 3-4 May 2025) come from the animecons.com
+  convention schedule (403 to curl; read via the search index).
+  Not a duplicate of EVT-025 Film & Comic Con Cardiff (a different organiser,
+  Showmasters, at a different venue) or EVT-038 Kotatsu.
+- **EVT-148 Oktoberfest Cardiff (Tiger Yard)** — organiser page ("Prost!
+  Oktoberfest Returns for 2026!", Saturdays 3, 10, 17 and 24 Oct 2026, two
+  sessions a day): https://tiger-yard.com/oktoberfest-2026/
+  (Tiger Yard pages return 403 to plain curl; read via web_extract.)
+  2025 edition (4, 11 and 18 Oct 2025):
+  https://tiger-yard.com/event-calendar-event/cardiff-oktoberfest/
+  Venue SITE-104 Tiger Yard (Porth Teigr).
+
+## Dropped / not added (batch 114)
+
+- **Cardiff Book Festival, Cardiff Dance Festival** — not in the dataset, but
+  current-year organiser details were not verified this round. Left as
+  candidates for a later round.
+- **Titan Wales Comic Con** — the organiser site did not confirm a current
+  Cardiff edition and date.
+- **Great Welsh Beer & Cider Festival / other beer festivals** — no organiser
+  page confirming a 2026 Cardiff edition was found.
+- **Cardiff Music City "Sound Tracks" walks, other festival sub-strands** — no
+  organiser page with dated recurring editions was found.
+
+## Candidate FAC terms (needs alex)
+
+- **Fan Convention (Anime / Gaming / Pop Culture)**: EVT-146, EVT-147 (cf.
+  EVT-025).
+- **Spoken Word / Poetry Night**: EVT-144.
+- **Night Market / After-hours Market Event**: EVT-145.
