@@ -9775,3 +9775,76 @@ They are recorded here for ontology review — do not add FAC rows to the CSV wi
   pattern as RES-067 Intangible Heritage addition — propose 'Science-as-Culture' as a Discipline
   FAC value for future collections covering scientific practice as cultural production (natural
   history, astronomy, engineering heritage, etc.).
+# Continuation batch 124 — sources (sites, twenty-seventh round)
+
+Five new site entries (SITE-177..SITE-181). All URLs accessed 2026-12-04.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-177 Lisvane & Llanishen Reservoirs (Visitor Centre)**:
+  https://lisvane-llanishen.com/ (Dŵr Cymru Welsh Water; times out to
+  curl from this host, read via web_extract).
+  History: https://lisvane-llanishen.com/history-of-the-reservoirs/
+  (Lisvane 1865; Llanishen 1884-86, listed). Welsh name and bilingual site:
+  https://lisvane-llanishen.com/cy/
+  Free entry, paid parking/activities:
+  https://traveltrade.visitwales.com/news/lisvane-and-llanishen-reservoirs
+  District: Lisvane CF14 0BB → `Tongwynlais (North Cardiff)` (established
+  CF14 0 mapping, as SITE-117/143).
+  Scale_Governance `Commercial`: Dŵr Cymru is a not-for-profit utility
+  company (Glas Cymru), not a council or national cultural body; none of
+  the four values fits exactly. Flagged for alex.
+  Related rows: RES-140 (reservoir memories archive), ORG-151 (Friends of
+  Cardiff Reservoirs).
+- **SITE-178 Bute Park Visitor Centre** (Parent SITE-030 Bute Park):
+  https://bute-park.com/attraction/visitor-centre/ (opened Nov 2011,
+  HLF-funded; education and outreach, park archive and displays).
+  https://www.cardiffparks.org.uk/bute/info/walledgarden.shtml
+  Welsh name: https://parc-bute.com/ ('Canolfan Ymwelwyr Parc Bute').
+- **SITE-179 Flat Holm Lighthouse** (Parent SITE-037 Flat Holm Island):
+  Cadw 14095 Grade II,
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=14095
+  https://www.trinityhouse.co.uk/lighthouses-and-lightvessels/flatholm-lighthouse
+  https://en.wikipedia.org/wiki/Flat_Holm_Lighthouse
+  Scale `National Institution` = Trinity House (general lighthouse
+  authority). Access copies the parent's `Ticketed (Boat Access)`; no
+  interior public access is claimed. Language `Bilingual` follows the
+  SITE-117 precedent (Cadw bilingual designation record); the Cadw Welsh
+  record gives no Welsh name, so the EN name is repeated.
+- **SITE-180 Cardiff Bay Wetlands Reserve**:
+  https://www.cardiffharbour.com/wildlife-and-conservation/ (about 8 ha,
+  managed by Cardiff Harbour Authority, boardwalk).
+  Welsh name:
+  https://www.cardiffharbour.com/cy/attraction/gwarchodfa-gwlyptiroedd-bae-caerdydd/
+  Public art (Visual Arts discipline):
+  https://www.parksandgardens.org/places/hamadryad-park-and-cardiff-bay-wetlands-nature-reserve
+  https://en.wikipedia.org/wiki/Cardiff_Bay_Wetlands_Reserve
+- **SITE-181 Cardiff Makerspace (Ely Brewery Workshops)**:
+  https://cardiffhackspace.co.uk/ (renamed from Cardiff Hackspace; Unit 6
+  Ely Brewery Workshops CF5 4AR; visits by arrangement via Discord)
+  https://cardiffhackspace.co.uk/hackspace-policy/
+  https://wiki.hackerspaces.org/Hackspace_Cardiff
+  Building-level vs tenant-level note: this is the tenant-level space
+  (Unit 6) of the org already recorded as ORG-139 Hackspace Cardiff. Ely
+  Brewery Workshops as a building has no SITE row. NOTE for coordinator:
+  ORG-139's name predates the rename to 'Cardiff Makerspace'; I did not
+  edit it.
+
+## Dropped / not added (batch 124)
+
+- **Flat Holm foghorn station** (Grade II, 1906): now self-catering
+  accommodation, not a cultural venue in its own right; covered by
+  SITE-037 and SITE-179.
+- **Cardiff Bay Barrage (Morglawdd Bae Caerdydd)**: infrastructure
+  footpath, not a venue. Kept as a later candidate only.
+- **Music rehearsal rooms with community programmes**: no candidate found
+  with a verifiable public or community programme in this round.
+
+## Candidate FAC terms (needs alex)
+
+- **Nature Reserve / Visitor Centre**: SITE-177, SITE-178, SITE-180.
+- **Lighthouse / Maritime Heritage Structure**: SITE-179.
+- **Makerspace / Hackspace**: SITE-181.
+- **Utility-operated (not-for-profit) Visitor Attraction**: a possible
+  Scale_Governance gap for SITE-177.
+- District value **Lisvane** (mapped to `Tongwynlais (North Cardiff)`).
