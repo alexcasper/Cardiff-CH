@@ -8552,3 +8552,60 @@ accessed 2026-12-04.
   Arts): EVT-137.
 - **Religious Festival / Faith Procession** (theme): EVT-138.
 - **Youth Ensemble Performance** (theme): EVT-139.
+
+---
+
+# Continuation batch 106 — sources
+
+Five new organisation entries (ORG-134..ORG-138).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-134 Children's Festival of Welsh History** — opencharities.uk/ew/1212827 (charity 1212827;
+  accessed 2026-12-04): "Registered April 4, 2025; charitable company 09486158; 50 Denton Road
+  Canton Caerdydd CF5 1PE; Organise a series of events to promote Welsh History - both live and
+  digital events throughout September and October each year; Objects: For The Public Benefit To
+  Advance The Education Of Children And Young People Throughout Wales In The History And The
+  Cultural Heritage Of Wales By The Provision Of An Arts Festival And Other Associated Events;
+  Arts/culture/heritage/science." register-of-charities.charitycommission.gov.uk/en/charity-
+  search/-/charity-details/5227366/full-print (accessed 2026-12-04): confirms registration and
+  activities.
+
+- **ORG-135 Cathays and Central Youth and Community Project** — register-of-charities.
+  charitycommission.gov.uk/en/about-the-register-of-charities/-/charity-details/4034466/full-print
+  (charity 1122532; accessed 2026-12-04): "Activities include youth clubs, holiday projects,
+  inclusive provision for young people with additional needs, music projects supporting young
+  people and their development, and various classes; Facilities include a community cafe, music
+  practice rooms and a recording studio; charitable objects include: To foster and promote the
+  maintenance, improvement and development of artistic expression and the knowledge, understanding
+  and appreciation of the arts in all its forms among the inhabitants of South Wales; 36-38 Cathays
+  Terrace Cathays Cardiff CF24 4HX; registered 30 January 2008."
+
+- **ORG-136 Dolen Cymru – Wales Lesotho Link** — register-of-charities.charitycommission.gov.uk/
+  en/charity-search/-/charity-details/5018427/full-print (charity 1143448; accessed 2026-12-04):
+  "Charity reporting is up to date (on time); Annual return 31 March 2025 received 30 January 2026
+  (on time); charitable objects: TO ADVANCE THE EDUCATION OF THE PEOPLE OF WALES ABOUT LESOTHO AND
+  OF LESOTHO ABOUT WALES ABOUT THEIR RESPECTIVE PEOPLE LANGUAGES INSTITUTIONS HISTORY TRADITIONS
+  AND THEIR INTELLECTUAL ARTISTIC AND ECONOMIC LIFE; DOLEN CYMRU Temple of Peace King Edward VII
+  Avenue CARDIFF CF10 3AP; Arts/culture/heritage/science classification."
+
+- **ORG-137 Lisvane Memorial Hall (charity)** — register-of-charities.charitycommission.gov.uk/en/
+  charity-search/-/charity-details/524175/contact-information (charity 524175; accessed 2026-12-04):
+  "Charity reporting is up to date (on time); 59 Mill Road Lisvane CARDIFF CF14 0XJ." register-of-
+  charities.charitycommission.gov.uk/en/charity-search/-/charity-details/524175 (accessed
+  2026-12-04): "Administration of the Lisvane Memorial Hall complex for the purposes of physical
+  and mental training, recreation and social, moral and intellectual development through the medium
+  of reading and recreation rooms, library, lectures, classes, recreations and entertainments;
+  Arts/culture/heritage/science classification; Provides Buildings/facilities/open Space." NOTE:
+  building-level venue is SITE-143; this entry is the operating charitable trust.
+
+- **ORG-138 Rhiwbina Memorial Hall and Community Association** — register-of-charities.
+  charitycommission.gov.uk/en/charity-search/-/charity-details/5059011/charity-overview (charity
+  1161074; accessed 2026-12-04): "Charity reporting is up to date (on time); community hall based
+  in Rhiwbina in north Cardiff; let space out to local groups and individuals, such as after school
+  groups and exercise, art and language classes; four foundation groups that provide for flower
+  arranging, drama, badminton and playing bridge; estimated 50,000 people a year; Arts/culture/
+  heritage/science classification; income £48,903 (year ending 01 April 2025); 8 trustees, 8
+  volunteers." NOTE: building-level venue is SITE-144; this entry is the operating charitable
+  association.
+
