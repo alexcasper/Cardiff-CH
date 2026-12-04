@@ -6678,3 +6678,70 @@ Five new site/venue entries (SITE-117..SITE-121).
   Rubicon Dance (ORG-029) is the occupying tenant/organisation; the premises at Nora Street is
   their established dance studio and community performance base in Adamsdown. Access Free Entry:
   open days and community classes are free; some ticketed performances.
+# Continuation batch 77 — sources (events, sixteenth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-097…EVT-101,
+sequential after EVT-096). All URLs accessed 2026-12-04; organiser pages are
+cited first. No Welsh titles were verified, so the EN name is repeated in CY.
+
+- **EVT-097 New Theatre Cardiff Pantomime** (SITE-012) — producer page
+  (Imagine Theatre; 5 Dec 2026–3 Jan 2027):
+  https://www.imaginetheatre.co.uk/pantomimes/2026-beauty-and-the-beast-cardiff
+  Imagine 2026/27 season listing: https://www.imaginetheatre.co.uk/pantomime2026
+  WalesOnline ("returning for his third panto at Cardiff's New Theatre",
+  evidence of recurrence):
+  https://www.walesonline.co.uk/whats-on/whats-on-news/christmas-cardiff-2026-events-dates-34824735
+  Access performances (relaxed, BSL, captioned) per cardifflife.wales:
+  https://cardifflife.wales/guides/cardiff-panto/
+  Language is "English"; BSL provision is in Venue_Notes only, since the
+  value combination "English; BSL-Interpreted" is not established.
+- **EVT-098 Depot in the Castle** (SITE-005) — organiser event page:
+  https://depotcardiff.com/event/depot-in-the-castle-2026/
+  Cardiff Castle announcement ("Cardiff's home-grown family-friendly
+  festival… will return"): https://www.cardiffcastle.com/2026/02/depot-in-the-castle-2026-sugababes/
+  Visit Cardiff ("the annual Depot in the Castle celebration"):
+  https://www.visitcardiff.com/2026/06/cardiff-castle-prepares-for-biggest-summer-of-live-musicever
+- **EVT-099 Trans Pride Cardiff** (no site; prose) — organiser Linktree
+  ("Trans Pride Cardiff 2026!"; policies; Bute Park map; Cathays Community
+  Centre access): https://linktr.ee/transpridecardiff
+  Museum of Transology Trans Pride Collective page (est. 2018, first event
+  2019, only Trans Pride in Wales; "Next event: 26 Sep 2026"):
+  https://museumoftransology.com/trans-pride-collective/trans-pride-cardiff/?page=1
+  The 26 Sep 2026 date comes from the search snippet of the Museum of
+  Transology pages; the extracted body did not show it, and one aggregator
+  (gayprideshop.co.uk) gives 23 Aug 2026. The organiser Linktree has no
+  date. The date is flagged as uncertain. "Free Entry" is inferred (public
+  protest march). Flagged.
+- **EVT-100 Cardiff Philharmonic Orchestra: A Night at the Movies**
+  (SITE-012) — organiser page (2026-2027 season; New Theatre 16 Jan 2027;
+  Blackwood 27–28 Nov; "following two sell-out Movie shows in November
+  2025"): https://www.cardiffphilharmonic.com/future-concerts
+  Dec 2022 St David's Hall edition (Ents24 past listings):
+  https://www.ents24.com/uk/tour-dates/cardiff-philharmonic-orchestra
+  The orchestra is already ORG-045; this row is the recurring concert.
+- **EVT-101 SugarPages Cardiff Book Fair** (no site; Future Inn Cardiff Bay)
+  — organiser Eventbrite listing (spring fair 2 May 2026):
+  https://www.eventbrite.co.uk/e/sugarpages-indie-author-book-fair-cardiff-tickets-1981674378411
+  Christmas @ Cardiff edition, 21 Nov 2026 ("returning to Cardiff"):
+  https://happeningnext.com/event/sugarpages-christmas-cardiff-eid1ef0l82hq2ra
+  This is a commercial author-fair organiser with no standalone website, so
+  the Eventbrite page is the organiser page. The Christmas edition is cited
+  via an aggregator. Flagged as the weakest of the batch.
+
+## Dropped / not added (batch 77)
+
+- **Gŵyl Gwlad y Gân (Principality Stadium, May 2027)** — already EVT-088
+  Land of Song Festival.
+- **Cardiff's Winter Wonderland** — already EVT-008.
+- **Adventure Cinema at Cardiff Castle** and **Matilda at WMC** — a touring
+  commercial series and a single production. Not added.
+- **St Patrick's Day Cardiff** — pub promotions only; no organiser or
+  parade. Dropped.
+- **Cardiff International Choral Festival** — last evidence is 2019. Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Pantomime / Seasonal Family Theatre** (genre): EVT-097 (cf. EVT-092).
+- **Trans / LGBTQ+ Protest-Pride** (theme; raised again as LGBTQ+): EVT-099.
+- **Film Music Concert** (genre): EVT-100.
+- **Independent Author / Book Fair** (event type): EVT-101.
