@@ -4223,3 +4223,81 @@ Four new event entries (EVT-064..EVT-067). Pool ran dry at 4; see shortfall note
 No new taxonomy terms introduced. Discipline "Literature" for journalism awards (EVT-067)
 reuses the established taxonomy value; this application to journalism/media awards (rather
 than purely literary events) is noted for alex's review.
+# Continuation batch 45 — sources (sites, tenth round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-087…SITE-091,
+sequential after SITE-086). All URLs accessed 2026-12-04.
+
+- **SITE-087 St Fagans Castle and Gardens / Castell Sain Ffagan a'r Gerddi**
+  (Parent_Site_ID SITE-002) — Cadw listed building 13888, Grade I (house
+  c.1580-86; given to the National Museum of Wales 1946; house opened
+  1 July 1948):
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13888&lang=en
+  Cadw registered park/garden PGW(Gm)31(CDF), Grade I (cited via Wikipedia).
+  Amgueddfa Cymru pages, EN and CY ("Mae Castell Sain Ffagan yn adeilad
+  rhestredig Gradd 1"):
+  https://museum.wales/stfagans/castle-and-gardens/ ,
+  https://amgueddfa.cymru/sainffagan/castell-a-gerddi/
+  Wikipedia: https://en.wikipedia.org/wiki/St_Fagans_Castle
+  Sub-site note: SITE-002 is the open-air museum; the castle and gardens are
+  one building and landscape within it (precedent SITE-082 St Teilo's).
+  CY name built from "Castell Sain Ffagan" plus the CY page title "Castell
+  a Gerddi" (flagged).
+- **SITE-088 Animal Wall / Wal yr Anifeiliaid** (Parent_Site_ID SITE-030) —
+  Cadw listed building 21696, Grade I, "Animal Wall, and Gates near Clock
+  Tower":
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21696
+  Bute Park attraction pages, EN and CY:
+  https://bute-park.com/attraction/the-animal-wall/ ,
+  https://bute-park.com/cy/attraction/wal-yr-anifeiliaid/
+  Wikipedia: https://en.wikipedia.org/wiki/Animal_Wall
+  Parent note: the wall fronts Bute Park and is listed by bute-park.com as
+  a park attraction. Cadw gives it group value with SITE-005 Cardiff
+  Castle, so the parent choice is a judgement call (flagged).
+- **SITE-089 Blackfriars Friary, Bute Park / Brodordy y Brodyr Duon**
+  (Parent_Site_ID SITE-030) — Cadw scheduled monument GM173, Dominican
+  Friary:
+  https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=224
+  Cadw listed building 13663, Grade II, "Remains of Black Friars, Bute Park"
+  (begun 1242):
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13663
+  Bute Park attraction pages, EN and CY:
+  https://bute-park.com/attraction/blackfriars-friary/ ,
+  https://bute-park.com/cy/attraction/brodordy-y-brodyr-duon/
+- **SITE-090 Scott Memorial (Roath Park Lake lighthouse)** (Parent_Site_ID
+  SITE-049) — Cadw listed building 25942, Grade II (erected 1915 by F C
+  Bowring; Captain Scott sailed from Cardiff 15 June 1910):
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=25942
+  cardiffparks.org.uk history page (presented to the City 14 Oct 1918;
+  model of the Terra Nova):
+  https://www.cardiffparks.org.uk/roathpark/info/scottmemorial.shtml
+  District: Cadw gives community Cyncoed, but the row uses Roath to match
+  parent SITE-049 (Cyncoed is not an established value). The Cadw Welsh
+  report keeps the English name, so EN is repeated in CY.
+- **SITE-091 Merchant Seafarers' War Memorial** — IWM War Memorials Register
+  13504 (Waterfront Park, outside the Pierhead, CF10 4PZ; Brian Fell;
+  mosaic by Louise Shenstone and Adrian Butler; unveiled 23 May 1997):
+  https://memorials.iwm.org.uk/memorial/13504
+  War Memorials Online 110294 (commissioned 1994 by CBDC, Merchant Navy
+  Memorial Committee and Cardiff County Council):
+  https://www.warmemorialsonline.org.uk/memorial/110294
+  Coflein NPRN 421838: https://coflein.gov.uk/en/site/421838/ (returned a
+  Cloudflare 403 to curl; content seen via search snippet only).
+  No parent: Waterfront Park is not an existing site row. Not
+  heritage-designated; it is public art and a memorial. No verified Welsh
+  name, so EN is repeated in CY.
+  Building-level rows: SITE-090 and SITE-091 are standalone structures with
+  no tenants.
+
+## Dropped / not added (batch 45)
+
+- No verification drops. Candidates considered but not taken this round:
+  Cardiff Castle Clock Tower (part of SITE-005 fabric, not a separate
+  venue); West Lodge, Bute Park (no public cultural use found).
+
+## Candidate FAC terms (needs alex)
+
+- **Commemorative / Memorial** (site type): SITE-090, SITE-091 (cf. SITE-053,
+  SITE-085). Repeat of the batch 41 candidate.
+- **Public Art / Sculpture** (site type): SITE-088, SITE-091.
+- **District value**: Cyncoed (Cadw community for SITE-090).
