@@ -4761,3 +4761,71 @@ Four new organisation entries (ORG-068..ORG-071). Pool ran dry at 4; see shortfa
 
 No new taxonomy terms introduced. All Scale_Governance, Primary_Discipline, Language_Provision
 and District_Base values reuse established spellings.
+# Continuation batch 51 — sources (archives/resources, eleventh round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-057…RES-061,
+sequential after RES-056). All URLs accessed 2026-12-04.
+
+**Verification method:** NLW AtoM fonds pages were read directly (HTTP 200).
+Glamorgan Archives epexio pages are JavaScript-rendered, so only the official
+page title and meta description can be fetched (HTTP 200). Extra detail comes
+from the Glamorgan Archives Joint Committee quarterly reports published on
+Cardiff Council's moderngov site.
+
+- **RES-057 Earthfall Dance Company Archives (NLW)** — reference GB 0210
+  EARTHD; 1985-2015; founded 1989; "Based in Canton, Cardiff"; 0.233 cubic
+  metres; donated April 2016:
+  https://archives.library.wales/index.php/earthfall-papers
+- **RES-058 Made in Wales Stage Company Records (NLW)** — reference GB 0210
+  MADWAL; 1982-2000; founded 1981; 36 boxes; Write On! festivals; donated
+  via Jeff Teare, Director, Chapter Arts Centre, Cardiff, 1999-2000:
+  https://archives.library.wales/index.php/made-in-wales-stage-company-records
+  Cardiff base: "Made in Wales, the Cardiff-based company dedicated to new
+  writing" (https://www.doollee.com/PlaywrightsS/smith-othniel.php),
+  supported by Sherman Theatre productions listed on theatre-wales.co.uk
+  (http://www.theatre-wales.co.uk/plays/company_playlist.asp?ID=53). These
+  are secondary sources; the NLW page itself does not state a base (flagged).
+- **RES-059 Theatr Iolo Theatre Company Records (D1815)** — epexio title
+  "Cofnodion Cwmni Theatr Iolo / Theatr Iolo Theatre Company Records":
+  https://glamorgan.epexio.com/en/records/D1815
+  Contents and dates (1990-2015; accession 2021/58), from the Glamorgan
+  Archivist's quarterly report, Aug-Oct 2021:
+  https://cardiff.moderngov.co.uk/documents/s54064/GAJC_FinalReport_Nov21_completed.pdf
+  Custodian of the records of ORG-033.
+- **RES-060 Collection of Theatre and Events Programmes (D1861)** — epexio
+  title "Casgliad Rhaglenni Theatr a Digwyddiadau / Collection of Theatre
+  and Events Programmes": https://glamorgan.epexio.com/en/records/D1861
+  Contents and dates (1960-1967; accession 2022/37), from the Glamorgan
+  Archives Joint Committee report:
+  https://cardiff.moderngov.co.uk/documents/s61032/Eitem%208.pdf?LLL=1
+- **RES-061 Cardiff Arts Open Day Records (D1833)** — epexio title "Cardiff
+  Arts Open Day Records"; description notes publicity for the Open Days and
+  the Guinness World Record shortest opera:
+  https://glamorgan.epexio.com/en/records/D1833
+  Accession 2021/87 (staged in The Hayes, Cardiff): Aug-Oct 2021 report
+  (URL as for RES-059). The records' date range is not given in either
+  source (flagged).
+
+## Dropped / not added (batch 51)
+
+- **St David's Hall / Neuadd Dewi Sant Records (D2012)** — accession is
+  recorded in the 2024 annual report (March 2025 committee pack), but
+  https://glamorgan.epexio.com/en/records/D2012 returns 404, so it is not
+  yet in the public catalogue. Dropped until it is catalogued.
+- **Cardiff Caledonian Society Records (D677)** — verified (epexio title),
+  but it is a social/national society with only marginal cultural focus.
+  Not taken this round.
+- **Clifford Evans Papers / Dr Terence Rees Papers (NLW)** — personal
+  papers that touch Cardiff only partly (St David's Theatre Trust; Cardiff
+  Bay Opera House cuttings). Not Cardiff-centred enough.
+- Note: the candidate space is narrowing. Most Cardiff-centred holdings
+  left are small Glamorgan Archives accessions whose epexio pages show only
+  a title.
+- No verification drops beyond D2012.
+
+## Candidate FAC terms (needs alex)
+
+- **Dance** (discipline): RES-057 (dance currently folds into Performing
+  Arts).
+- **New Writing / Playwriting** (theme): RES-058.
+- **Theatre for Young Audiences** (theme): RES-059.
