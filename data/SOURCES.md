@@ -6479,3 +6479,71 @@ cited first.
 - **Faith / Seasonal Calendar Custom** (raised again): EVT-093, EVT-096.
 - **Youth Wellbeing / Health & Arts** (theme): EVT-094.
 - **Splott** (District value): EVT-094.
+
+---
+
+# Continuation batch 74 — sources
+
+Five new organisation entries (ORG-101..ORG-105).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-101 ACE (Action in Caerau & Ely)** — register-of-charities.charitycommission.gov.uk/en/
+  charity-search/-/charity-details/5030637/full-print (accessed 2026-12-04): charity 1150422;
+  "Charity reporting is up to date (on time)"; address 460 Cowbridge Road West Cardiff CF5 5BZ;
+  charitable objects include "advancement of education in and appreciation of the arts, heritage
+  culture and creative activities." find-and-update.company-information.service.gov.uk/company/
+  07623914: company 07623914 incorporated 5 May 2011; Active. aceplace.org/ourplace/ (accessed
+  2026-12-04): community arts activities include Breaking the Mould multimedia arts sessions
+  (printing, weaving, drawing, ceramics); CAER Heritage arts activities; ACE Arts workshops;
+  Dusty Shed woodworking. Note: ORG-007 (CAER Heritage Project) is specifically the heritage
+  archaeology strand within ACE; ACE is the broader parent community arts organisation at
+  SITE-115 Dusty Forge.
+
+- **ORG-102 Gritty Films** — find-and-update.company-information.service.gov.uk/company/07765517
+  (accessed 2026-12-04): company 07765517 GRITTY FILMS; Titan House Cardiff Bay Business Centre
+  Lewis Road Ocean Park Cardiff CF24 5BS; incorporated 7 Sep 2011; private company limited by
+  guarantee (not-for-profit); SIC 59112; CS01 filed 16 Sep 2026 (statement date 7 Sep 2026 —
+  fully current). Welsh Government Grassroots Culture Grant (gov.wales/sites/default/files/
+  publications/2026-09/atisn27362doc1_0.pdf, accessed 2026-12-04): two rounds — 2023–24:
+  £20,931 "Workshops introducing young people from ethnic minority backgrounds to animation and
+  filmmaking, Cardiff"; 2024–25: £9,384 "Digital Sand Animation to broaden the range of
+  workshops with young people, Cardiff." koraso.com notes connection to Llanover Hall Community
+  Arts (ORG-070). No confirmed public website found. District_Base Roath: Titan House at Ocean
+  Park CF24 5BS = Splott/Ocean Park area of Cardiff; nearest established District_Base is Roath.
+
+- **ORG-103 Bengal Dragons CIC (Bengal Dragons Foundation)** — find-and-update.company-
+  information.service.gov.uk/company/16235368 (accessed 2026-12-04): company 16235368 BENGAL
+  DRAGONS C.I.C.; 15 Neptune Court Vanguard Way Cardiff CF24 5PJ; incorporated 6 Feb 2025;
+  CIC; Active (menna.ai checked 23 Nov 2026, scoriff.co.uk checked 4 Nov 2026). bengaldragons
+  foundation.org (accessed 2026-12-04): "non-profit organisation dedicated to empowering and
+  uplifting communities across Wales and the globe; Registered as a Community Interest Company;
+  Company No: 16235368." Welsh Government Grassroots Culture Grant 2024–25 (gov.wales, accessed
+  2026-12-04): "Bengal Dragons Foundation, Celebrating Bangladeshi Heritage: Art and Cuisine in
+  Wales through the creation of a recipe book, £6,500, Welsh Bangladeshi community, Cardiff."
+  Note: First accounts were due 6 Nov 2026 (possibly late as of Dec 2026); company remains
+  Active per 23 Nov 2026 menna.ai check.
+
+- **ORG-104 Sub-Sahara Advisory Panel (SSAP)** — register-of-charities.charitycommission.gov.uk/
+  en/charity-search/-/charity-details/5049702/contact-information (accessed 2026-12-04): charity
+  1159990 SUB-SAHARA ADVISORY PANEL; "Charity reporting is up to date (on time)"; address
+  24 Windsor Place Cardiff CF10 3BY; phone 02920821057; ssap.org.uk. Charity accounts 2021
+  (CE002653 / charity 1159990): "SSAP was formed in 2009 to harness the knowledge, experience
+  and skills of panel members and diaspora individuals from Africa"; involved with National Museum
+  of Wales Youth & Heritage Project; previous address Temple of Peace Cathays Park Cardiff CF10
+  3AP. Welsh Government Grassroots Culture Grant 2024–25 (gov.wales, accessed 2026-12-04):
+  "Sub-Sahara Advisory Panel, Kumbukumbu ('memories' in Kiswahili) aims to capture the culture
+  and heritage of Welsh Black people by collating and archiving their stories, £4,082, Welsh
+  communities and individuals of African descent, Cardiff."
+
+- **ORG-105 WOW Wales One World Choir CIC** — find-and-update.company-information.service.gov.uk/
+  company/12718642 (accessed 2026-12-04): company 12718642 WOW 'WALES ONE WORLD' CHOIR
+  COMMUNITY INTEREST COMPANY; 121 Carlisle Street Splott Cardiff CF24 2PB; formerly OASIS ONE
+  WORLD CHOIR COMMUNITY INTEREST COMPANY (until 9 January 2026); incorporated 2020; Active
+  (menna.ai checked 23 Nov 2026). Welsh Government Grassroots Culture Grant 2023–24 (gov.wales,
+  accessed 2026-12-04): "Oasis One World Choir [now WOW Wales One World Choir], Pot of Good
+  Vibes project aims to break down linguistic and cultural barriers and enable people who arrive
+  here from other parts of the world to share and add to the culture, community, and unity of
+  Wales, £14,580, Asylum seekers and refugees, Cardiff." District_Base Roath: 121 Carlisle
+  Street CF24 2PB is in Splott; nearest established District_Base is Roath.
+
