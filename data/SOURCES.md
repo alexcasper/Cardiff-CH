@@ -8212,3 +8212,72 @@ Five new event entries (EVT-131..EVT-135).
   at 2.30pm." Two confirmed Cardiff editions in 2026; part of the global WNBR annual network; long-
   running Cardiff event (over 10 years at this Cardiff location).
 
+# Continuation batch 101 — sources (sites, twenty-first round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-147…SITE-151,
+sequential after SITE-146): three pubs/bars with live-music or performance
+heritage, a park conservatory (sub-site) and a council library hub. All URLs
+accessed 2026-12-04; Last_Verified 2026-12-04.
+
+- **SITE-147 The Flute and Tankard (Jazz at the Flute)** — promoter site
+  (weekly Tue/Wed jazz; 30+ years; 4 Windsor Place CF10 3BX):
+  https://jazzattheflute.co.uk/
+  CAMRA entry (upstairs function room hosts jazz):
+  https://camra.org.uk/pubs/flute-tankard-cardiff-133219
+  Building-level vs tenant-level: the row is the building (an independent
+  pub). Jazz at the Flute is the resident promoter, not a separate site.
+- **SITE-148 Royal Oak (Broadway, Adamsdown)** — Wikipedia (Grade II;
+  Driscoll boxing links; 1980s rock/punk scene):
+  https://en.wikipedia.org/wiki/Royal_Oak,_Cardiff
+  CAMRA Real Heritage Pub entry (200 Broadway CF24 1QJ; two-star interior):
+  https://camra.org.uk/pubs/royal-oak-cardiff-132911
+  Website is left empty because no live official site was found.
+- **SITE-149 Porter's (Barrack Lane)** — official site (open since 2012;
+  community-led; three storeys):
+  https://www.porterscardiff.org/
+  Events (free original live music): https://www.porterscardiff.org/events-1
+  News (began at Harlech Court 2012): https://www.porterscardiff.org/news
+  Theatre (new 60-seat basement fringe theatre in "our Barrack Lane
+  building"): https://www.porterscardiff.org/theatre
+  The street number (9 Barrack Lane, CF10 2GS) comes from an aggregator
+  only: https://atlasverdict.com/after-dark/cardiff
+  Building-level entry; the basement theatre is not split out as a
+  sub-site.
+- **SITE-150 Roath Park Conservatory** (Parent SITE-049) — Cardiff Council
+  Outdoor Cardiff page (opened c.1975; 1905 Cactus House / 1907
+  Chrysanthemum House; 1980s concerts and story-telling):
+  https://www.outdoorcardiff.com/parks/roath-park/the-conservatory/
+  Welsh page (title "Tŷ Gwydr"):
+  https://www.outdoorcardiff.com/cy/parciau/parc-y-rhath/ty-gwydr/
+  Free-entry evidence is from aggregators only (cityguides360, 8 Nov 2026;
+  kidsfunplaces, 12 Nov 2026). An older trip.com post cites £2.50.
+  Flagged.
+  Name_CY "Tŷ Gwydr Parc y Rhath" combines the council's Welsh page title
+  with the established Welsh name of SITE-049.
+- **SITE-151 Grangetown Hub (Library)** — Cardiff Hubs page (library
+  service; Havelock Place CF11 6PA):
+  https://cardiffhubs.co.uk/hub/grangetown-hub/
+  This page returns 200 to curl but 403 to the extract tool. The text was
+  taken from the search index.
+  Hub events (weekly Reminiscence Cafe and Story and Rhymes):
+  https://cardiffhubs.co.uk/events/
+  Building-level entry (council hub).
+
+## Dropped / not added (batch 101)
+
+- **Cardiff Bay Barrage** — infrastructure and promenade rather than a
+  cultural venue, and its postcode (CF64 Penarth Portway) puts the western
+  end at the Vale of Glamorgan boundary. Not added.
+- **Gwdihŵ / Dempseys / The Riverfront jazz** — earlier jazz venues that
+  are closed or superseded (Jazz at the Flute history). Not added.
+- **Llanishen, Llanrumney and Radyr Hubs** — only routine weekly
+  activities found. Grangetown was chosen as the best-documented
+  library-hub gap. The others are held as reserves.
+
+## Candidate FAC terms (needs alex)
+
+- **Heritage Pub / Live-Music Pub** (venue type): SITE-147, SITE-148,
+  SITE-149 (cf. SITE-052, SITE-074, SITE-116).
+- **Botanic Glasshouse** (sub-site type): SITE-150.
+- **Community Hub / Branch Library** (venue type): SITE-151 (cf. SITE-054,
+  SITE-126, SITE-127).
