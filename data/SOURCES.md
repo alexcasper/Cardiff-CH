@@ -7702,3 +7702,64 @@ Five new event entries (EVT-121..EVT-125).
   "Thursday 16th April - Sunday 27th September 2026; Queen Street, Cardiff CF10 2GR" confirming multiple
   2026 editions.
 
+# Continuation batch 93 — sources (sites, nineteenth round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-137…SITE-141,
+sequential after SITE-136). Per the brief, this round avoids another
+same-parent cluster: four rows have no parent and only SITE-139 is a
+sub-site (of SITE-036). All verified against English Wikipedia articles
+(raw wikitext read 2026-12-04); Last_Verified 2026-12-04.
+
+**Building-level vs tenant-level note:**
+- SITE-137 Cathays Park, SITE-140 Womanby Street and SITE-141 Mount Stuart
+  Square are area-level heritage and cultural places. They physically
+  contain existing rows (SITE-001, SITE-042, SITE-047, SITE-053, SITE-066;
+  SITE-008 and SITE-025; SITE-046). Those rows were not touched or
+  re-parented. The relationships are recorded in Source_Provenance only.
+- SITE-138 Castle Arcade is a building-level row with no parent: it is in
+  the Castle Quarter, not the Morgan Quarter group SITE-036.
+- SITE-139 Royal Arcade is a building-level sub-site of SITE-036. Its
+  tenant Uncommon Ground (10-12 Royal Arcade) is already SITE-125
+  (tenant-level, parented to SITE-036).
+
+Per entry:
+- **SITE-137 Cathays Park** — https://en.wikipedia.org/wiki/Cathays_Park
+  The Welsh name "Parc Cathays" is from the article lead. The Cadw
+  registered park PGW(Gm)26(CDF) (registered 1 Feb 2022) comes from the
+  infobox; the Cadw record itself was not fetched. Flagged.
+- **SITE-138 Castle Arcade** — https://en.wikipedia.org/wiki/Castle_Arcade
+  SITE-036's generic name ("Cardiff Victorian & Edwardian Arcades")
+  could be read as covering Castle Arcade, but its website and provenance
+  are Morgan Quarter (Royal, Morgan and Wyndham arcades). Flagged for the
+  coordinator to confirm it is not a duplicate.
+- **SITE-139 Royal Arcade** — https://en.wikipedia.org/wiki/Royal_Arcade,_Cardiff
+  Literature is added to Discipline for the 1861 subscription free library
+  and the Cardiff School of Art rooms above the arcade.
+- **SITE-140 Womanby Street** — https://en.wikipedia.org/wiki/Womanby_Street
+  The Moon closed after announcing liquidation in Nov 2024. Live venues on
+  the street now are SITE-008 and SITE-025.
+- **SITE-141 Mount Stuart Square** — https://en.wikipedia.org/wiki/Mount_Stuart_Square
+  Conservation Area designated July 1980, per the article's citation of
+  Cardiff Council's conservation pages.
+
+## Dropped / not added (batch 93)
+
+- **Llanrumney Hall** (Grade II*; community hub run by Llanrumney Hall
+  Community Trust since 2015, per Wikipedia) — the organiser sites return
+  403 (bot check), so current operation was not verified, and Llanrumney
+  is not an established District value. Held; re-try with browser
+  verification.
+- **Glamorgan Building** (Grade I, Cardiff University) — verified, but it
+  is an academic building rather than a cultural venue. Reserve.
+- **Morgan Arcade** — another sub-site of SITE-036 (same-parent cluster
+  with SITE-139); its tenant Spillers Records is SITE-043. Reserve.
+- **Wyndham, High Street and Duke Street arcades; Cardiff University Main
+  Building** — no Wikipedia article found (404 or redirect). Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Cultural Quarter / Heritage Area** (site sub-type for area-level rows
+  that contain other sites): SITE-137, SITE-140, SITE-141.
+- **Historic Shopping Arcade** (architecture sub-type): SITE-138, SITE-139
+  (cf. SITE-036).
+- **District value: Llanrumney** (for the held Llanrumney Hall).
