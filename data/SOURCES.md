@@ -10025,3 +10025,85 @@ Victorian Apartments, and three St Fagans historic buildings (mill, farmhouses).
   1734 at Dyffryn Claerwen (Llansanffraid Cwmteuddwr), near Rhayader, Powys; moved to St Fagans
   1959; furnished as 1750; Grade 2 listed.' Sub-site of SITE-002.
 
+# Continuation batch 128 — sources (archives/resources, twenty-eighth round)
+
+Five new resource entries (RES-152..RES-156), none at Glamorgan Archives as
+primary custodian. All URLs accessed 2026-12-04.
+
+## data/seeds/archives_resources.csv
+
+- **RES-152 Mary Gillham Archive Project**:
+  https://www.marygillhamarchiveproject.com/the-project/ (SEWBReC, HLF,
+  2016-2018).
+  https://www.marygillhamarchiveproject.com/bio/ (115,000 records, 27,000
+  slides; originals at Glamorgan Archives; Cardiff University lecturer
+  from 1962; CNS president 1974-75).
+  https://www.marygillhamarchiveproject.com/data/
+  https://www.peoplescollection.wales/users/17069 (3,716 items).
+  Friends of Forest Farm link: https://forestfarm.org.uk/visit/guided-walk/
+- **RES-153 Britain from Above – Aerofilms (Cardiff images)**:
+  https://britainfromabove.org.uk/en/about
+  'cardiff' search, 322 results:
+  https://britainfromabove.org.uk/en/search?keywords=cardiff
+  RCAHMW launch note (Cardiff Arms Park 1932, Cardiff Docks):
+  https://rcahmw.gov.uk/britain-from-above-rare-and-fragile-aerial-photos-from-aerofilms-collection-conserved/
+  Language `English`: the /cy path serves English content.
+  Overlap note: Welsh Aerofilms images are also on Coflein (RES-009), but
+  Britain from Above is a separate tri-national platform with its own
+  community tagging.
+- **RES-154 ORCA – Online Research @ Cardiff**: https://orca.cardiff.ac.uk/
+  (403 to curl behind a 'Verification' wall; read via web_extract).
+  https://orca.cardiff.ac.uk/information.html
+  https://orca.cardiff.ac.uk/deposit-thesis.html (mandatory thesis
+  deposit, EthOS, embargo).
+  Since-2011 thesis regime: ORCA blog PDF
+  https://orca.cardiff.ac.uk/id/eprint/117032/1/Open%20access%20to%20Cardiff%20University%20research%20theses%20blog%20post%2020180423.pdf
+  (read via the search index).
+  Resource_Type `Library & Curatorial Archive` is the nearest established
+  value for an institutional repository. Discipline `Multi-disciplinary`.
+  `Bilingual` = the ORCA interface's Welsh language switch (cy flag in the
+  page header).
+- **RES-155 Tales from the Trailer / Family Lines, Family Trails**:
+  Book PDF (live):
+  https://www.gypsy-traveller.org/wp-content/uploads/2025/07/Family-Lines-Family-Trails_low_res-v2.pdf
+  (RCAC formed in Cardiff 2009 by Isaac Blake).
+  HLF project page (awarded 19/12/2013, Riverside, Cardiff; to be housed
+  at St Fagans):
+  https://www.heritagefund.org.uk/projects/family-lines-family-trails
+  Travellers' Times 2013 (20 stories, Rover Way and Shirenewton sites; St
+  Fagans to provide an archival home):
+  https://www.travellerstimes.org.uk/news/2013/08/tales-trailer
+  Launch 12 July 2013 at The Cardiff Story: RCAC Progress Report 2013
+  (romaniarts.co.uk/progress-report-2013/, read via the search index).
+  NOTE: romaniarts.co.uk and talesfromthetrailer.romaniarts.co.uk did not
+  resolve to a public address on 2026-12-04 (curl 000; extractor reports a
+  private/internal address). The row therefore uses the live PDF as its
+  URL. Flag for the coordinator: the current status of the St Fagans
+  deposit is not confirmed by a museum catalogue record.
+- **RES-156 Flat Holm Island Archive**:
+  https://www.peoplescollection.wales/users/120476 (52 items; 700+ to
+  come).
+  https://www.cardiffharbour.com/flat-holm-island/island-history/
+  (Cardiff Harbour Authority; NLHF 'A Walk Through Time'; closing autumn
+  2026).
+  `Bilingual` follows the RES-140 precedent for PCW-hosted collections.
+
+## Dropped / not added (batch 128)
+
+- **Reports and Transactions of the Cardiff Naturalists' Society** (Welsh
+  Journals Online / Internet Archive): RES-028 already records the society's
+  annual Transactions (bound 1867-1970 at Glamorgan Archives), and Welsh
+  Journals Online is SRC-039. Too close to a duplicate.
+- **Cardiff Yacht Club / Cardiff Bay Yacht Club records**: no club archive
+  with access terms. The only references are a Glamorgan Archives blog
+  (drawing D1093/2/52) and a 'Memory Wall' page on the club's own site.
+- **Tiger Bay and the World / hcearchive**: already RES-012.
+- **Crowd Cymru Cardiff Dockland photographs**: covered by RES-089 and the
+  Glamorgan Archives rows.
+
+## Candidate FAC terms (needs alex)
+
+- **Institutional Research Repository**: RES-154.
+- **Aerial Photography Archive**: RES-153.
+- **Naturalist / Biodiversity Records Archive**: RES-152.
+- **Gypsy, Roma & Traveller Heritage Collection**: RES-155.
