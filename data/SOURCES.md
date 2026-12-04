@@ -3554,3 +3554,116 @@ Welsh name exists, EN is repeated in CY.
   EVT-055 is mapped to Performing Arts; Heritage & Archaeology, because
   events do not use Intangible Heritage.
 - **Spoken Word** (Discipline): EVT-059 is mapped to Literature; Music.
+
+---
+
+# Continuation batch 38 — sources
+
+Three new data source entries (SRC-043..SRC-045). Pool ran dry at 3; see shortfall note.
+
+## data/seeds/data_sources.csv
+
+- **SRC-043 National Lottery All-Grants REST API (Cardiff cultural funding)** —
+  nationallottery.dcms.gov.uk/api/v1/grants/ confirmed live (HTTP 200 accessed
+  2026-12-03). Cardiff Arts grants query: /api/v1/grants/?local_authority=Cardiff&
+  good_cause_area=Arts returns: "count: 233 grants, total_amount_awarded: £9,394,556."
+  First grant sample: "360G-ACW-TC888 | Little Concerts 2026/27 season | Little Live
+  Projects | £2,000 | Ward: Plasnewydd | 2026-08-11." Second confirmed from web search:
+  "360G-ACW-2026008048 | Restoration and Safeguarding of the Butetown Mona Lisa | Unify
+  Creative Studio | £36,000 | Ward: Grangetown | 2026-07-10." Response also includes
+  "360G-ACW-2026009686 | Resonant Architectures | Grant to Individual | £9,700 | Ward:
+  Riverside | 2026-07-29." Distinct from SRC-009 (ACW 360Giving CSV) and SRC-021
+  (NLHF Open Grants CSV): this REST API covers ALL National Lottery good-cause distributors
+  (not just ACW/NLHF), with richer fields (ward-level geography, UK constituency,
+  region, good_cause_area), and paginated JSON output. Total database: 702,407 grants
+  across all distributors and regions; Cardiff Arts filter confirmed at 233 grants.
+  Licence: "Open Government Licence (OGL)" (national lottery grants are public records).
+  Priority High: live REST API with direct Cardiff Arts grant data confirmed.
+  https://nationallottery.dcms.gov.uk/api/v1/grants/?local_authority=Cardiff&good_cause_area=Arts
+  Accessed: 2026-12-03
+
+- **SRC-044 OpenAlex Academic Works API (Cardiff cultural and historical research)** —
+  api.openalex.org/works confirmed live (HTTP 200 accessed 2026-12-03). Cardiff-specific
+  cultural probe: /works?filter=authorships.institutions.ror:https://ror.org/03kk7td41,
+  topics.id:T14355 returns count: 527. Topic T14355 = "Historical Studies of British
+  Isles" (OpenAlex topic taxonomy). First 3 confirmed works: "Englishness: The Political
+  Force Transforming Britain" (doi:10.1093/oso/9780198), "The Origins of the English
+  Gentry" (doi:10.1017/cbo97805115), "Children, Place and Identity" (doi:10.4324/97802036968).
+  OpenAlex is a free, open scholarly knowledge graph (data.openalex.org) covering 240+
+  million academic works; CC0 licence. Cardiff University ROR ID confirmed:
+  https://ror.org/03kk7td41. For the Cardiff Cultural Ontology pipeline, recommended
+  filters: topics including T14355 (British Isles history), T12714 (Welsh Language),
+  T10408 (Cultural Heritage), T10409 (Museums Studies); combine with Cardiff Uni ROR.
+  No API key required; use ?mailto=<email> for polite pool (rate limit 10 req/s).
+  https://api.openalex.org/works?filter=authorships.institutions.ror:https://ror.org/03kk7td41,topics.id:T14355
+  Accessed: 2026-12-03
+
+- **SRC-045 Crossref REST API (Welsh cultural and heritage publications)** —
+  api.crossref.org/works confirmed live (HTTP 200 accessed 2026-12-03). Cardiff/Welsh
+  cultural probe: /works?query=Cardiff+Wales+cultural+museum&filter=from-pub-date:2015
+  returns total: 595,445; sample record 3 is "Amgueddfa Cymru – National Museum Wales
+  and the journey" (journal: Connecting Museums) — directly confirming Cardiff cultural
+  content. Second earlier probe (/works?query=Welsh+cultural+heritage&filter=
+  from-pub-date:2020,type:journal-article) returns total: 252,520; first relevant hit:
+  "11 Intangible Cultural Heritage in Wales" (doi:10.1515/9781846158629-014). Crossref
+  provides DOIs, citation data, and journal metadata for academic publications globally;
+  Welsh cultural studies are well-represented. Distinct from SRC-039 (Welsh Journals
+  Online) which focuses on historical Welsh journal digitisation; this covers current
+  peer-reviewed publications with DOIs. Licence CC0 (Crossref metadata is public
+  domain/CC0). No API key required; use ?mailto= for polite pool.
+  https://api.crossref.org/works?query=Cardiff+Wales+cultural+museum&filter=from-pub-date:2015
+  Accessed: 2026-12-03
+
+## Dropped / not added — SRC-046, SRC-047 (pool ran dry)
+
+The following were investigated and failed the live machine-readable verification requirement:
+
+- **Getty Vocabulary Program SPARQL (AAT/TGN)**: HTTP 499 (rate limited) or timeout
+  from this network environment. The Getty SPARQL endpoint exists but is inaccessible
+  from automated probes in this session.
+- **Amgueddfa Cymru IIIF collection endpoint**: HTTP 404 — no IIIF collection API
+  at the tested paths. SRC-028 covers Amgueddfa Cymru images; no additional IIIF API
+  confirmed.
+- **ONS Geography API**: various 404s — the correct endpoint format wasn't confirmed.
+- **Eventbrite API**: HTTP 404 requiring API key — not a public endpoint. SRC-008
+  covers ticketing/aggregator APIs conceptually.
+- **Library Hub Discover (Jisc) API**: HTTP 403 Forbidden.
+- **WorldCat SRU**: HTTP 520 Cloudflare error.
+- **GeoDataCymru (hub.gisdata.cymru.wales)**: DNS name resolution failed — domain
+  does not appear to exist as probed.
+- **BL EThOS (Electronic Theses) API/SRU**: HTTP 404 — no machine-readable SRU endpoint
+  at the tested paths.
+- **DART-Europe e-theses**: HTTP 200 but returns HTML (not machine-readable API).
+- **People's Collection Wales REST API**: HTTP 404 — no REST API path confirmed at
+  peoplescollection.wales/api/. SRC-011 covers People's Collection Wales via web.
+- **UK Data Service (UKDS) API**: HTTP 404 — no API endpoint at beta.ukdataservice.ac.uk.
+- **Nomis NM_189_1 (Arts SIC codes)**: HTTP 200 but returns HTML not JSON for
+  Cardiff arts industry queries. Industry code format for SIC Section R not
+  compatible with the NM_189_1 dataset endpoint as probed.
+- **Cadw Parks/Gardens API (cadwpublic-api.azurewebsites.net/reports/parkgarden)**:
+  Returned HTML (not JSON) in this session. This endpoint confirmed JSON in earlier
+  batch probes (batch 10/15 research); may have changed format or require different
+  Accept headers. Cadw parks data covered by SRC-020 (DataMapWales WFS layer).
+- **360Giving GrantNav REST API**: HTTP 404 — wrong endpoint path; GrantNav search
+  API appears to have different URL structure than probed.
+- **BFI Statistical Yearbook download**: HTTP 404 — specific file URL not found.
+- **DCMS Creative Industries Statistics Excel**: HTTP 404 — static files at gov.uk
+  change URL per release; no persistent endpoint confirmed.
+- **OpenAlex with broad concepts (Art, History)**: Returns irrelevant biomedical
+  papers. Topic T14355 (Historical Studies of British Isles) is the correct filter
+  for Cardiff cultural studies work, used in SRC-044.
+- **Coflein OAI-PMH (RCAHMW)**: HTTP 403 Forbidden — not publicly accessible.
+- **CorCenCC (Welsh Language Technology corpus)**: HTTP 404.
+- **Zooniverse API (Cardiff University citizen science)**: Not probed specifically.
+- **IATI (International Aid Transparency Initiative)**: Not Cardiff-cultural-specific.
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. All Pipeline_Layer, Bilingual_Support, Licence,
+Priority and Status values reuse established spellings.
+
+Note on SRC-043 Bilingual_Support "Mostly English": the National Lottery grants API
+includes bilingual funding org names (e.g. "Arts Council of Wales | Cyngor Celfyddydau
+Cymru") and some Welsh-language project titles (confirmed in search results), but
+grant data fields are primarily in English. "Mostly English" is consistent with the
+existing established value.
