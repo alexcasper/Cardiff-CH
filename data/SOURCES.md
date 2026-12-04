@@ -6613,3 +6613,68 @@ sequential after RES-091). All URLs accessed 2026-12-04. EN is repeated in CY
   RES-095.
 - **Public Art Collection (civic)** (theme): RES-096.
 - **Uncatalogued Recent Accession** (access status): RES-092.
+
+---
+
+# Continuation batch 76 — sources
+
+Five new site/venue entries (SITE-117..SITE-121).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-117 Parc Cefn Onn (Lisvane)** — cadwpublic-api.azurewebsites.net/reports/parkgarden/
+  FullReport?lang=en&id=211 (accessed 2026-12-04): "Registered Historic Park & Garden
+  PGW(Gm)20(CDF); Name: Parc Cefn Onn; Grade II; Date of Designation 01/02/2022; Designated;
+  Unitary Authority Cardiff; Community Lisvane." cardiffdaily.co.uk/area-guide/cefn-onn-park-
+  cardiff-history-walks-and-visitor-guide/ (last updated 26 Oct 2026): "Parc Cefn Onn is a
+  historic woodland park in Lisvane, north Cardiff; Cherry Orchard Road Lisvane Cardiff CF14 0UE;
+  Cadw designated the site on 1 February 2022, recognising its designed woodland landscape,
+  ornamental planting and historical associations." keepwalestidy.cymru/wp-content/uploads/2026/
+  07/Green-Flag-Awarded-Sites-Wales-2026-27.pdf (14 Jul 2026): "Parc Cefn Onn, Cardiff Council
+  Parks, Full Award." Language_Provision Bilingual: Cadw bilingual designation; Welsh name
+  "Parc Cefn Onn" is the official name. District Tongwynlais (North Cardiff): Lisvane CF14 is
+  in north Cardiff suburb; nearest established District_Base value.
+
+- **SITE-118 Llandaff Parish Hall** — llandaff-festival.com (accessed 2026-12-04): "Llandaff
+  Parish Hall, Chapel Street, Llandaff, Cardiff, CF5 2EA" listed as a festival venue for the
+  Llandaf Festival 2026 (30 June–5 July 2026). cardiff.moderngov.co.uk/documents/s74509/
+  Appendix%20B.pdf (accessed 2026-12-04): "Llandaff Parish Hall, High Street Car Park/Chapel
+  Street, Llandaff, Cardiff, CF5 2EA" as a registered polling/community venue. openalfa.co.uk:
+  confirms "Llandaff Parish Hall, Chapel Street." Building-level note: separate from SITE-033
+  (Llandaff Cathedral at Cathedral Close CF5 2LA); the Parish Hall is at Chapel Street CF5 2EA,
+  a distinct address. Scale_Governance Independent/Grassroots: Diocese of Llandaff (Church in
+  Wales). Language_Provision Bilingual: Llandaf Festival and Diocese of Llandaff operate
+  bilingually; some events in Welsh.
+
+- **SITE-119 St John's Church Canton (St John's Canton Music)** — stjohnscantonmusic.co.uk
+  (accessed 2026-12-04): "St John's Crescent, Canton, Cardiff CF5 1NX." Songkick (songkick.com/
+  venues/4623404-st-johns-church-canton, accessed 2026-12-04): "3 upcoming concerts in 2026-2027
+  at St John's Church Canton CF5 1NX." enjoy.ly (accessed 2026-12-04): "Al Lewis & Friends
+  Christmas Show, Saturday 12 December 2026 at St John's Church Canton — Al Lewis and his band
+  returning for the 13th annual Christmas Show" — confirming 13+ consecutive years of concert
+  use. happeningnext.com (accessed 2026-12-04): "Hannah Grace & Friends Winter Show, St Johns
+  Canton, 4 Dec 2026." Scale_Governance Independent/Grassroots: Church in Wales (Diocese of
+  Llandaff). Language_Provision English: stjohnscantonmusic.co.uk is entirely in English;
+  no confirmed Welsh provision for music events.
+
+- **SITE-120 Railway Gardens (Splott)** — inksplott.co.uk/tag/community-en/ (accessed 2026-12-04):
+  "Railway Gardens is a green community venue at the top of Adeline Street, in Splott, next to
+  the railway line." Multiple 2026 cultural events confirmed: inksplott.co.uk/tag/dance-en/
+  (10 Sep 2026): "Railway Gardens Autumn Ceilidh Fundraiser — Autumn fundraiser organised by
+  the Railway Gardens Circle volunteer group"; inksplott.co.uk: "Friendly Friday is a free
+  monthly shared lunch at Railway Gardens in Splott, open to all"; community suppers Jul 2026;
+  Splott Community Volunteers Community Singalong Oct 2026. No confirmed dedicated website for
+  Railway Gardens; inksplott.co.uk used as source. District Roath: Adeline Street Splott is
+  in the Splott/Adamsdown area; nearest established District_Base is Roath.
+
+- **SITE-121 Rubicon Dance (Nora Street Studio)** — cavc.ac.uk/en/courses/performing/rubicon-
+  dance (accessed 2026-12-04): "Open Afternoons 2026 (Rubicon Dance, Nora Street, Adamsdown,
+  CF24 1ND); Auditions 2026 (Rubicon Dance, Nora Street, Adamsdown, CF24 1ND)" — confirms
+  2026 activities at this address. find-and-update.company-information.service.gov.uk/company/
+  01195345 (accessed 2026-12-04): officer correspondence addresses "Rubicon Dance, Nora Street,
+  Adamsdown, Cardiff CF24 1ND" and "Rubicon Dance, Nora Street, Adamsdown, Cardiff CF2 1ND"
+  (old postcode) — confirms address. inksplott.co.uk: "Rubicon Dance has been at the forefront
+  of Community Dance in Wales for the past 47 years, Adamsdown-based." Building-level note:
+  Rubicon Dance (ORG-029) is the occupying tenant/organisation; the premises at Nora Street is
+  their established dance studio and community performance base in Adamsdown. Access Free Entry:
+  open days and community classes are free; some ticketed performances.
