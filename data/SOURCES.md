@@ -6341,3 +6341,62 @@ return a 403 bot-check to curl but were read via web_extract (flagged).
 - **Crowdsourced / Participatory Digitisation** (access mode): RES-089.
 - **Journalism / Media History** (Discipline value; raised again): RES-090.
 - **Children's Literature** (theme): RES-091.
+
+---
+
+# Continuation batch 72 — sources
+
+Five new site/venue entries (SITE-112..SITE-116).
+Note: bead description stated SITE-102..106 (stale IDs already filled by batch 60); correct range is SITE-112..116.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-112 Jacobs Basement** — technoairlines.com/club/jacobs-basement-cardiff (checked
+  Oct 2026): "Jacobs Basement is a small club in the basement of the Jacobs antiques market
+  building at West Canal Wharf in central Cardiff; West Canal Wharf, Cardiff CF10 5DB."
+  encoretrail.com/venues/jacobs-basement-cardiff/ (accessed 2026-12-04): "2 upcoming events;
+  Junoon Project with Samuel Deep, Friday 4 December 2026; West Canal Wharf Cardiff CF10 5DB."
+  swnfest.com/faq/ (accessed 2026-12-04): "The Venues taking part in Sŵn Festival 2026 are
+  Clwb Ifor Bach, Fuel, Tiny Rebel, Little O'Neill's Jacobs Basement, The Canopi, Tramshed
+  and St John's Church (City Centre)." — confirms active Sŵn 2026 venue. No confirmed official
+  website for the club; evidence from ticketing and venue listing sites. Access Ticketed:
+  entry requires tickets for club events.
+
+- **SITE-113 Tiny Rebel Cardiff (Westgate Street)** — tinyrebel.co.uk/bars/cardiff (accessed
+  2026-12-04): "25 Westgate Street, Cardiff CF10 1DD; phone 07377 414204." Songkick
+  (songkick.com/venues/3665404-tiny-rebel, accessed 2026-12-04): "25 Westgate St, CF10 1DD,
+  Cardiff, UK; 2 upcoming concerts in 2026-2027." swnfest.com/faq/ (accessed 2026-12-04):
+  listed as one of seven Sŵn Festival 2026 venues. Access Free Entry: bar/taproom is free
+  to enter; some special events are ticketed separately.
+
+- **SITE-114 Meanwhile House (Curran Embankment Creative Studios)** — meanwhilecreative.co.uk/
+  coworking-office-space/cardiff/meanwhile-house-cardiff/ (accessed 2026-12-04): "Established
+  August 2016; Curran Embankment, Cardiff, CF10 5DY; two-storey creative business hub offering
+  a mix of artist studios, office spaces, and maker cabins; home to photographers, ceramicists,
+  graphic designers and illustrators, writers, chocolatiers, musicians, therapists." ORG-092
+  (Wild Rhythm CIC) confirmed at Studio F39, Meanwhile House (Companies House). ORG-084
+  (OTID Entertainment Ltd) previously confirmed at same address (before moving to Adam Street).
+  Scale_Governance Commercial: run by Meanwhile Creative Ltd (private property company).
+  District Cardiff Bay: CF10 5DY Curran Embankment = Cardiff Bay/Butetown waterfront area.
+
+- **SITE-115 The Dusty Forge (Action in Caerau & Ely)** — aceplace.org/ourplace/ (accessed
+  2026-12-04): "ACE moved into our home at Dusty Forge in 2016; An iconic Ely landmark which
+  had been facing an uncertain future; community living room; Dusty Shed wood workshop; Breaking
+  the Mould – Weekly multimedia arts sessions (printing, weaving, drawing, ceramics, felting,
+  willow-weaving); CAER Heritage arts activities and installations; hire a Venue or Room (Main
+  Hall, Training Room, Workshop); 460 Cowbridge Road West Cardiff CF5 5BZ; phone 02920003132."
+  ACE charity 1150422 company 7623914 confirmed at tnlcommunityfund.org.uk (National Lottery
+  story, 16 Mar 2026). Welsh Government St David's Day 2026 Pilot Support Fund (gov.wales):
+  "ACE – Action in Caerau & Ely" received £5,000 for parade and community party. Building-level
+  note: Dusty Forge is a separate building from SITE-035 (CAER Heritage Centre & Caerau
+  Hillfort); the hilltop archaeological site is at a distinct location from 460 Cowbridge Road
+  West. ORG-007 (CAER Heritage Project) is linked to both locations (heritage programme).
+
+- **SITE-116 The Philharmonic (St Mary Street)** — thephilharmoniccardiff.co.uk (accessed
+  2026-12-04): "76-77 St. Mary Street, Cardiff, CF10 1FA; phone 02922 672 216; The Home of
+  Bottomless Brunch, Live Music + Late Night Parties; live music every weekend." eventslist.co.uk/
+  cardiff/venues/the-philharmonic-cardiff (accessed 2026-12-04): 17 upcoming events Dec 2026,
+  music 71%, "Cardiff's most iconic venue set over three stunning floors." Cardiff Cocktail
+  Week 2026 participant (cocktailweek.com, accessed 2026-12-04): "Took part in Cardiff Cocktail
+  Week 2026; 76-77 Saint Mary Street Cardiff CF10 1FA." Access Free Entry: bar is generally
+  free entry; most events shown as free or low cover (£4).
