@@ -8742,3 +8742,82 @@ archive. All URLs accessed 2026-12-04.
 - **Parks & Horticultural Heritage** (theme): RES-128, RES-129, RES-130.
 - **Garden Village / Planned Community Records**: RES-130.
 - **Sporting Club Archive** (Resource_Type gap): RES-131 (cf. RES-040).
+
+---
+
+# Continuation batch 109 — sources
+
+Four new organisation entries (ORG-139..ORG-142); pool genuinely dry at 4 — over 50 candidates
+tried; remaining failures were duplicate IDs, non-Cardiff registered addresses, overdue
+compliance filings, or removed charities.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-139 Hackspace Cardiff** — find-and-update.company-information.service.gov.uk/company/
+  07727467 (company 07727467; accessed 2026-12-04): "Active; Incorporated 3 August 2011;
+  Unit 6 Ely Brewery Units, Station Terrace, Cardiff, CF5 4AR; SIC 94990 Activities of other
+  membership organisations." koraso.com/company/07727467/hackspace-cardiff (accessed 2026-12-04):
+  "Conf. stmt filed 20 September 2026 for 2 August 2026; accounts for 31 August 2025 filed 22
+  July 2026; both complete." cardiffhackspace.co.uk (accessed 2026-12-04): active 2026 website
+  confirming ongoing membership and workshop facilities.
+
+- **ORG-140 La Société Franco-Britannique de Cardiff** — register-of-charities.
+  charitycommission.gov.uk/en/charity-search/-/charity-details/1056433/charity-overview (charity
+  1056433; accessed 2026-12-04): "Charity reporting is up to date (on time); Activities: programme
+  of lectures in French (normally about 6 per year); cultural and social evenings (normally about
+  7 per year); organised visits in France and the United Kingdom; income through 31 May 2025:
+  £2.96k." opencharities.uk/ew/1056433 (accessed 2026-12-04): "address: 3 Roxburgh Garden Court
+  Plymouth Road Penarth CF64 3DX (trustee admin address); activities in Cardiff city centre."
+  francais-a-cardiff.org.uk (accessed 2026-12-04): active website confirming society founded 1906.
+  NOTE: registered address is a trustee's home in Penarth CF64 (Vale of Glamorgan); District_Base
+  set to City Centre as all activities take place in Cardiff city centre venues; explicitly named
+  'de Cardiff'; included on the same basis as similar societies with admin addresses at trustees'
+  homes.
+
+- **ORG-141 Italian Cultural Centre Wales** — register-of-charities.charitycommission.gov.uk/en/
+  about-the-register-of-charities/-/charity-details/5111917/full-print (charity 1176343; accessed
+  2026-12-04): "Charity reporting is up to date (on time); 5 consecutive annual returns and
+  accounts all on time; CIO registration 18 December 2017; Charitable objects: ADVANCEMENT OF
+  EDUCATION IN THE ITALIAN LANGUAGE AND LITERATURE AND THE ADVANCEMENT OF ITALIAN ART AND CULTURE
+  THROUGH CROSS-CULTURAL EXPERIENCES AND OPPORTUNITIES WHICH ARE ENLIGHTENING AND OF VALUE TO THE
+  PUBLIC; 10 PENLYNN ROAD CARDIFF CF5 1NW; 8 trustees; income £200 (year ending 31 May 2024)."
+  iccw.wales/en/ (accessed 2026-12-04): active website.
+
+- **ORG-142 Wales Japan Club** — register-of-charities.charitycommission.gov.uk/en/charity-
+  search/-/charity-details/3977950/full-print (charity 1095976; accessed 2026-12-04): "Charity
+  reporting is up to date (on time); 5 consecutive annual returns all on time (most recent 31
+  March 2025 filed 28 January 2026); Standard registration 14 February 2003; Charitable objects:
+  TO ADVANCE EDUCATION IN PARTICULAR AMONG THE PUPILS OF THE JAPANESE SCHOOL IN WALES, TO ADVANCE
+  PUBLIC EDUCATION IN THE JAPANESE LANGUAGE, THE PROMOTION OF THE STUDY OF THE CULTURE OF JAPAN
+  AND THE UK AND THE PROMOTION OF GOOD RELATIONS BETWEEN PEOPLE OF JAPAN AND THE UK; also known
+  as Wales Nihon Jin Kai." register-of-charities.charitycommission.gov.uk/en/charity-search/-/
+  charity-details/3977950/contact-information (accessed 2026-12-04): "Address: Unit 2 Riverbridge
+  Business Centre Rhymney River Bridge Road Cardiff CF23 9FP." walesjapan.com (accessed
+  2026-12-04): active website confirming operations and Japanese School in Wales.
+
+## Dropped candidates (batch 109)
+- Alliance Française de Cardiff — REMOVED from the charity register
+- Kotatsu Japanese Animation Festival (charity 1187288) — CF83 Caerphilly (outside Cardiff)
+- Cardiff Mela Limited (company 11806017) — Newport NP10 registered address; accounts
+  due Sep 2026 not filed per filing history
+- Community Music Wales (charity 1009867) — CF83 Caerphilly registered address
+- Literature Wales (charity 1146560) — Cricieth LL52 registered address
+- Volcano Theatre Company Ltd (charity 1161081) — Swansea SA1
+- Cardiff Astronomical Society (charity 1169953) — Pontyclun CF72
+- Artis Community/Cymuned Ltd (charity 1150201) — Pontypridd CF37
+- The Aloud Charity (08116295) — Pontypridd CF37
+- Creu Cymru (charity 1135304) — Aberystwyth SY23 / Newport NP10
+- Invisible Cities UK C.I.C. (12423565) — Manchester M13
+- Common/Wealth Theatre (charity 1185967) — Bradford BD1
+- Fogo's Free Tours — no registered entity found
+- Shift Cardiff CIC (15442509) — accounts overdue (due 31 Oct 2026, not filed)
+- Newcelf C.I.C. (12311648) — accounts year ending Nov 2024 filed ~1 year late; no public
+  programme verifiable
+- Welsh African Visual and Expressive Arts (W.A.V.E) CIC (16920735) — incorporated Dec 2025;
+  too new, no programme verification possible
+- Many others: already in ORG table (Rubicon Dance ORG-029, Menter Caerdydd ORG-004, Hijinx
+  Theatre ORG-005, Theatr Iolo ORG-033, NDCWales ORG-011, Made in Roath ORG-040, Llanover Hall
+  ORG-070, BayArt ORG-058, Clwb Ifor Bach ORG-038, Ffilm Cymru Wales ORG-021, Makers Guild in
+  Wales ORG-049, Sinfonia Cymru ORG-059, Cardiff Queer Orchestra ORG-067, Iris Prize ORG-023,
+  Arts Active Trust ORG-006, Sherman Cymru ORG-019, Tiger Bay ORG-025, Urdd ORG-031)
+
