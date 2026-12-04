@@ -5538,3 +5538,69 @@ Five new organisations in `data/seeds/organisations_agents.csv`
 - **Printmaking / Print Studio** (org type facet): ORG-077, ORG-078.
 - **South Asian / Diaspora Arts** (community facet): ORG-079 (cf. ORG-074).
 - **District values**: Heath (ORG-079), Penylan (ORG-080).
+
+---
+
+# Continuation batch 60 — sources
+
+Five new site/venue entries (SITE-102..SITE-106).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-102 Whitchurch Library Gardens** — vintageforvictory.co.uk/vintage-festival-wales/
+  confirmed (accessed 2026-12-04): "Library Gardens in Whitchurch Village, a leafy suburb of
+  Cardiff" — the 2026 V4V festival archive page confirms the venue and 9–12 Jul 2026 event.
+  areyoudancing.com (accessed 2026-12-04): address "Park Road, Whitchurch, Cardiff South
+  Glamorgan CF14 7XA." Visit Wales listing (visitwales.com, accessed 2026-12-04) also confirms
+  "Whitchurch Library Gardens, Park Rd, Whitchurch, Cardiff, Cardiff, CF14 7AX." Public park/
+  gardens in Whitchurch Village, northern Cardiff suburb; hosts EVT-047 Vintage For Victory
+  annually. Civic / Municipal: managed as public park by Cardiff City Council.
+  District mapped to "Tongwynlais (North Cardiff)" as the nearest established value for the
+  northern Cardiff area; Whitchurch is a distinct community within CF14 postcode (NW Cardiff suburb).
+
+- **SITE-103 Llandaff Institute** — CAMRA (camra.org.uk/pubs/llandaff-institute-cardiff-133209,
+  last surveyed 11-05-2026): "10 High Street, Llandaff, Cardiff, CF5 2DZ; Traditional members'
+  club in the old part of Llandaff, near the Cathedral." Ray of Light Wales
+  (rayoflightwales.org.uk/2026/09/, accessed 2026-12-04): confirms weekly Wednesday evening
+  choir rehearsals at Llandaff Institute as of Sep 2026. happeningnext.com (accessed 2026-12-04):
+  confirms "Llandaff Institute Christmas Market 2026, Sat 14 Nov 2026, LLANDAFF INSTITUTE,
+  10 High Street, Llandaff, Cardiff." Building-level note: Llandaff Institute is a traditional
+  members' club building (tenant-level occupancy in a historic 10 High Street premises near
+  Llandaff Cathedral SITE-033). No official website found; Access listed as "Free Entry"
+  reflecting public cultural events (Christmas Market, choir performances open to public).
+
+- **SITE-104 Tiger Yard (Porth Teigr)** — tiger-yard.com confirmed (accessed 2026-12-04):
+  "Porth Teigr Way, Cardiff, CF10 4GA; Located at the site of the former Doctor Who museum
+  in Cardiff Bay." tiger-yard.com/event-calendar-event/ confirms active 2026 events: Bingo
+  Lingo Summer Sessions (21 Aug 2026), Summer 90s Dance Outdoor Festival (8 Aug 2026, via
+  ticket247.co.uk/Venue/13325), Country Club Outdoor Country Music Festival (29 Aug 2026),
+  Oktoberfest Cardiff (Oct 2026), Halloween Mini Ravers. nearhere.events confirms "community
+  events, live music and festivals" at Tiger Yard. Access "Ticketed": cultural events at
+  this venue require tickets; outdoor food court accessible freely but programming is event-based.
+
+- **SITE-105 Melingriffith Water Pump** — Cadw Scheduled Monument GM312 confirmed from
+  cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3374 (accessed 2026-12-04):
+  "Reference Number GM312; Name: Melingriffith Water Pump; Unitary Authority: Cardiff;
+  Community: Whitchurch; Designated; of national importance for its potential to enhance our
+  knowledge of 19th century industrial processes." Coflein NPRN 34441
+  (coflein.gov.uk/en/site/34441/, accessed 2026-12-04): "Constructed in 1807 to pump waste
+  water from the tailrace of the Melingriffith Tinplate Works feeder to the Glamorganshire
+  Canal; driven by an undershot waterwheel, 14ft 6in diameter; renovated by IWA and OHIAS
+  in 1980s, now in the care of Cardiff City Council." Language_Provision Bilingual: Cadw
+  Scheduled Monument designations are issued bilingually (Welsh and English). Access Free
+  Entry: monument on public Glamorgan Canal towpath in Whitchurch CF14, freely accessible.
+  treealive.com/heritage/wls/GM312 confirms designation and location.
+
+- **SITE-106 Paradise Garden (City Road)** — paradise-garden.co.uk confirmed (accessed
+  2026-12-04): "a relaxed cafe and bar for music lovers... in the heart of city rd, paradise
+  garden is a space to meet up for coffee and cocktails, with cardiff's only audiophile
+  soundsystem plus live music and djs every week. address: 213 city road, cardiff, cf24 3jd."
+  paradise-garden.co.uk/events/november2026 (accessed 2026-12-04) lists 40+ individual events
+  in November 2026 alone including: Plug Jam electronic open mic, Tash LC presents The Black
+  Fantastic Listening Tour, Glissbliss by Carolina Cury + Honddu (live experimental pop /
+  contemporary classical / electronica), Diskmate DJ nights, Junoon Project DJ sessions, Scott
+  Lavene (live folk / gutter pop), Bamzu live jazz, charity fundraiser. St David's Day
+  Sessions (cardiffmusiccity.wales, Mar 2026) also referenced Paradise Garden as an event venue.
+  District Roath: CF24 3JD = Roath/Cathays area of Cardiff; City Road is the principal
+  thoroughfare of Roath.
+
