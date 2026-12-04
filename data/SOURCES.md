@@ -5604,3 +5604,69 @@ Five new site/venue entries (SITE-102..SITE-106).
   District Roath: CF24 3JD = Roath/Cathays area of Cardiff; City Road is the principal
   thoroughfare of Roath.
 
+# Continuation batch 61 — sources (events, fourteenth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-083…EVT-087,
+sequential after EVT-082). All URLs accessed 2026-12-04.
+
+- **EVT-083 Lantern Parade: Lights of the World / Goleuadau'r Byd**
+  (SITE-003) — organiser page (29 November 2026, 5pm; free; presented by WMC
+  with Butetown Arts and Culture Association; Oval Basin → Norwegian Church
+  → Glanfa stage; "Our workshops in previous years have been very popular"):
+  https://www.wmc.org.uk/events/lantern-parade-lights-of-the-world
+  Recurrence rests on the organiser's "previous years" wording. No dated
+  prior-edition page was found (flagged). The Welsh title "Goleuadau'r Byd"
+  appears in the organiser text. BACA is likely ORG-042 (Butetown Arts and
+  Culture CIC), but this is not confirmed, so the row says "cf." rather
+  than asserting it.
+- **EVT-084 WNO Opera Gala (RWCMD)** (SITE-070) — 2026 page ("Mark the
+  annual coming together of the David Seligman Opera School and the
+  Orchestra of Welsh National Opera"; Wed 2 & Thu 3 Dec; Dora Stoutzker
+  Hall): https://www.rwcmd.ac.uk/events/wno-opera-gala-2026
+  2025 edition page (same "annual" wording; past event):
+  https://www.rwcmd.ac.uk/events/wno-opera-gala-2025
+- **EVT-085 Atmospheres (RWCMD Festival of New Music)** (SITE-017) — RWCMD
+  news 30/03/2026 ("Atmospheres (8 – 10 May) … RWCMD's festival of new music
+  returns"; Soundwalk in Bute Park; Plasticity installation):
+  https://www.rwcmd.ac.uk/news/summer-at-rwcmd
+  2025 edition evidence: composer works list ("Featured in RWCMD Atmospheres
+  Festival 2025"): https://sites.google.com/view/jaimartone/about-works
+  The individual 2026 RWCMD event pages now return 404 (event past).
+- **EVT-086 Eradication Festival** (SITE-025) — promoter page on its
+  ticketing platform ("Wales' premier and longest running heavy metal
+  event"; 2026 at Fuel Rock Club 27–29 Nov):
+  https://ticket247.co.uk/Page/Eradication-Festival
+  Fatsoma listing (headliners; £16.50–£27.50):
+  https://www.fatsoma.com/p/eradication-festival666
+  The Fuel Rock Club homepage (search snippet) announced "Eradication
+  Festival returns to Fuel Rock Club"; the live page has since rolled on to
+  December listings (flagged). No standalone festival site was found.
+- **EVT-087 Cardiff University School of Music Concert Series** (SITE-099) —
+  Cardiff University events page (Chamber Choir & Collegium, Tue 8 Dec 2026,
+  19:00, open to the public; "Events in this series: School of Music concert
+  series", listing concerts Oct 2026–May 2027; Concert Hall, 31 Corbett
+  Road): https://events.cardiff.ac.uk/view/cor-siambr-collegium-prifysgol-caerdydd-cardiff-university-chamber-choir-collegium/
+  This returned a 403 bot-check to curl but was read via web_extract. Venue
+  context: SITE-099 (Cadw 87961; foyer and box office added for popular
+  public concerts). Bilingual is based on the bilingual concert titles
+  (flagged).
+
+## Dropped / not added (batch 61)
+
+- **Laffwyl (Menter Caerdydd Welsh-language comedy nights at Chapter)** —
+  bi-monthly since at least 2023, but every organiser event page now
+  returns "Event Not Found" after a site migration. No current-year
+  primary page. Dropped.
+- **Meeting of Styles Cymru** (3–5 Jul 2026) and **Eisteddfod Grangetown**
+  (first edition June 2026) — debut editions only. Dropped until they recur.
+- **Dewi yn y 'Diff (Menter Caerdydd St David's Day programme)** — funded
+  by the 2026 pilot fund; one edition. Dropped.
+- **Living Dead Festival (Tramshed)** — commercial, debut 2026. Dropped.
+- **Hexmas Market (Fuel)** — alternative market; overlaps the market type.
+  Not taken.
+
+## Candidate FAC terms (needs alex)
+
+- **Extreme Metal / Underground Music** (genre facet): EVT-086.
+- **New Music / Contemporary Composition** (theme): EVT-085.
+- **Procession / Parade** (event type): EVT-083 (cf. EVT-023, EVT-029).
