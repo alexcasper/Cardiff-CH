@@ -5670,3 +5670,78 @@ sequential after EVT-082). All URLs accessed 2026-12-04.
 - **Extreme Metal / Underground Music** (genre facet): EVT-086.
 - **New Music / Contemporary Composition** (theme): EVT-085.
 - **Procession / Parade** (event type): EVT-083 (cf. EVT-023, EVT-029).
+
+---
+
+# Continuation batch 62 — sources
+
+Five new organisation entries (ORG-081..ORG-085).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-081 The Other Room (TOR Theatre)** — Charity Commission register:
+  register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5047899/contact-information
+  (accessed 2026-12-04): charity 1157886 "THE OTHER ROOM"; address 4th Floor 14 Museum Place
+  Cardiff CF10 3BH; phone 07772277129; otherroomtheatre.com; "Charity reporting is up to date."
+  TAR for period 1 Jan–31 Dec 2024 (filed 30-10-2025, accounts-resource A17785431): charity name
+  "The Other Room (also TOR Theatre)"; registered number 1157886; "From our home in the heart of
+  Cardiff we make ambitious world-class theatre with international reach"; YAF (Young Artist Fund)
+  April 2026 event in discussion. Scale_Governance Independent/Grassroots; District_Base City
+  Centre (CF10 3BH = Museum Place, City Centre Cardiff).
+
+- **ORG-082 Cardiff International Film Festival (CIFF)** — Companies House:
+  find-and-update.company-information.service.gov.uk/company/10509845 (accessed 2026-12-04):
+  company 10509845 CARDIFF INTERNATIONAL FILM FESTIVAL LTD; registered office 4 Museum Place
+  Cardiff CF10 3BG; Active; incorporated 5 Dec 2016 (from tinytax.co.uk). CS01 confirmation
+  statement filed 13 Jul 2026 (statement date 18 May 2026) — Active and filing up to date.
+  Total exemption full accounts up to 30 Nov 2025 filed 24 Aug 2026 (fully current 2026 filing).
+  theciff.co.uk confirmed: "Cardiff International Film Festival is an international event which
+  is supported by the Welsh Assembly and Cardiff Council." dokweb.net Institute of Documentary
+  Film database: "We discover, support and promote new talents of documentary film."
+  Language_Provision English: theciff.co.uk is English-only. Scale_Governance Independent /
+  Grassroots (private company, externally funded). District_Base City Centre (CF10 3BG).
+
+- **ORG-083 Contemporary Art Society for Wales (CASW / CCGC)** — charityfinder.co.uk:
+  charityfinder.co.uk/the-contemporary-art-society-for-wales-cymdeithas-gelfyddyd-gyfoes-cymru-247947
+  (accessed 2026-12-04): charity 247947; address 2 HARRISMITH ROAD CARDIFF CF23 5DG;
+  "To foster and promote engagement with, and appreciation of, the visual arts among the
+  people of Wales"; income £49k (2025), £30k (2024); register data refreshed 30 Jul 2026.
+  Governance Register: governanceregister.com/charity/247947 (updated 4 Oct 2026): 17 trustees;
+  income £49k (2025); "Official record Charity Commission, updated 4th October 2026." OpenCharities:
+  opencharities.uk/ew/247947.md: trustee Pamela Frances Muir appointed 14 Apr 2026 (most recent
+  appointment). Contemporary Art Society network: contemporaryartsociety.org/organisations/
+  contemporary-art-society-wales-cymdeithas-celfyddyd-gyfoes-cymru: "Since 1938 gifted more than
+  900 works of art to museums and galleries across Wales; established 1937; Location: Cardiff,
+  Wales." casw.org.uk confirmed website (accessed 2026-12-04). Scale_Governance National
+  Institution: Wales-wide collecting body serving national and regional public galleries including
+  Amgueddfa Cymru. Language_Provision Bilingual: casw.org.uk bilingual; Welsh name confirmed
+  "Cymdeithas Celfyddyd Gyfoes Cymru" on contemporaryartsociety.org.
+
+- **ORG-084 OTID Entertainment Ltd (Afrowales)** — Companies House:
+  find-and-update.company-information.service.gov.uk/company/16064935 (accessed 2026-12-04):
+  company 16064935 OTID ENTERTAINMENT LTD; registered office Startup Stiwdio U.S.W., 86-88
+  Adam Street Cardiff CF24 2FN; Active. Official website otidentertainment.com (accessed
+  2026-12-04): "OTID Entertainment Ltd, company number 16064935, registered in England and
+  Wales; Registered office: Startup Stiwdio, 86 to 88 Adam Street, Cardiff CF24 2FN; Community
+  work through Afrowales." — confirms Cardiff address. arts.wales/news-jobs-opportunities/
+  otid-entertainment-and-afrowales-win-cardiff-life-arts-and-culture-award (15 Jun 2026):
+  "OTID Entertainment and Afrowales win Cardiff Life Arts and Culture Award. OTID Entertainment,
+  through its cultural platform Afrowales, has won the Arts and Culture Award at the Cardiff
+  Life Awards 2026 … delivering live experiences, digital campaigns, cultural programmes,
+  artist platforms and community focused projects." Afrowales CIC: ukcompanies.service-lab.site/
+  company/17252675-afrowales-cic: company 17252675 AFROWALES CIC; incorporated 1 Jun 2026;
+  86-88 Adam Street Cardiff CF24 2FN; Active. District_Base Roath: CF24 2FN is in Roath/
+  Splott eastern Cardiff area.
+
+- **ORG-085 Now in a Minute Ltd (Now in a Minute Theatre)** — official website:
+  nowinaminute.org.uk (accessed 2026-12-04): "Now in a Minute Theatre offers immersive and
+  multi sensory theatre that is accessible and relevant for children and young people with
+  complex sensory needs." firmbase.co/resources/industry-lists/not-for-profit-companies-in-the-uk-cardiff
+  (Jun 2026): "7 Neville Street, Riverside, Cardiff, CF11 6LP; company 10442177 NOW IN A
+  MINUTE LTD; incorporated 2016; Cardiff, County of Cardiff." Note: a separate "Now in a
+  Minute Theatre Community Interest Company" (company 12445526) exists but is registered in
+  Edenbridge TN8 5BA (Kent, England); this is a distinct entity — the Cardiff-based entity
+  is NOW IN A MINUTE LTD (10442177). District_Base Canton: CF11 6LP (Neville Street,
+  Riverside) is in the Riverside area adjacent to Canton; Riverside is not an established
+  District_Base value so mapped to nearest: Canton.
+
