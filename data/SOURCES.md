@@ -5471,3 +5471,70 @@ Archive of Wales — capturing oral traditions, feminist cultural practices) and
 (Côr Cochion — Welsh-language choir tradition) but was replaced with "Heritage & Archaeology"
 to stay within the confirmed taxonomy. If "Intangible Heritage" is confirmed as a valid
 archives Discipline value, these entries should be updated.
+# Continuation batch 59 — sources (organisations, thirteenth round)
+
+Five new organisations in `data/seeds/organisations_agents.csv`
+(ORG-076…ORG-080, sequential after ORG-075). All URLs accessed 2026-12-04.
+
+- **ORG-076 Firing Line Ltd** — Charity Commission 1129084 (registered 8 Apr
+  2009; working names "Firing Line" and "Cardiff Castle Museum of the Welsh
+  Soldier"; company 06774535; accounts to Mar 2025 received on time; address
+  Firing Line Museum, Cardiff CF10 3RB):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5002177/full-print
+  The bilingual museum name ("Amgueddfa Gwarchodlu Dragwn y Frenhines a'r
+  Gatrawd Frenhinol Gymreig") is taken from the trustees' report covers
+  (2017, 2021) filed with the Charity Commission. Museum site:
+  https://www.cardiffcastlemuseum.org.uk/
+  Operator of SITE-097 (tenant inside SITE-005).
+- **ORG-077 The Printhaus** — Companies House 09323848 (Active; SIC 90040;
+  registered office Chapter Arts Centre CF5 1QE):
+  https://find-and-update.company-information.service.gov.uk/company/09323848
+  About page: https://www.theprinthaus.org/about-us
+  Chapter creative community page:
+  https://www.chapter.cymru/creative-community/printhaus
+  Organiser of EVT-069.
+- **ORG-078 Cardiff Print Workshop** — official About page (founded 1979
+  with AADW on Tyndall Street; Howardian Centre 1991; Chapter Market House
+  from Dec 2011): https://cardiffprintworkshop.co.uk/about-cpw/
+  Home page (open-access co-operative at Chapter; 2026 classes):
+  https://cardiffprintworkshop.co.uk/
+  No charity or company registration was found. Source_Provenance rests on
+  the organisation's own site (flagged).
+- **ORG-079 Samarpan (Samarpan Nrithyalaya)** — official site ("based in
+  Cardiff"; founded 2017 by Dr Leena Menon and Dr Santosh Nair; Heath
+  Citizens Hall classes): https://www.samarpan.co.uk/ ,
+  https://www.samarpan.co.uk/classes
+  Companies House 11397612 (Samarpan Nrithyalaya Limited; Active; director
+  Dr Santosh Nair; the registered office moved to Newport, so the
+  Cardiff base rests on the site and press; flagged):
+  https://find-and-update.company-information.service.gov.uk/company/11397612
+  Herald.Wales ("Cardiff-based Indian Arts organisation"):
+  https://herald.wales/south-wales/cardiff-south-wales/samarpan-announce-2026-programme-of-indian-arts-culture-in-wales/
+  District: Heath is not established. City Centre follows the ORG-006
+  precedent (same King George V Drive East; flagged). Organiser of EVT-077.
+- **ORG-080 Jazz at Penylan Festival CIC** — Companies House 16998473 (inc.
+  29 Jan 2026; Active):
+  https://find-and-update.company-information.service.gov.uk/company/16998473
+  ACW grant 360G-ACW-TC825 (DCMS National Lottery grants API):
+  https://nationallottery.dcms.gov.uk/api/v1/grants/?ordering=good_cause_area__name&page=405
+  St Edward's newsletter: http://www.roath.org.uk/StEdward/Newsletter/pdf/nltrinity3.pdf
+  District: Penylan → Roath (precedent ORG-067; flagged). A young
+  organisation with one edition so far.
+
+## Dropped / not added (batch 59)
+
+- **Earthfall Dance** — Companies House 02919355 dissolved 19 Dec 2023. Dropped.
+- **Cardiff Ardwyn Singers** (charity 1127429) — active, but its registered
+  address and 2026 concert are in Penarth (Vale of Glamorgan). Its Cardiff
+  base was not verified. Dropped.
+- **The Chamber Stiwdio / Canna Festival** — 2026 debut only and no
+  registration found. Not added.
+- **Cardiff Caledonian Society** — not added (marginal cultural focus,
+  as with D677 in batches 51 and 55).
+
+## Candidate FAC terms (needs alex)
+
+- **Military / Regimental Heritage** (discipline): ORG-076 (repeat).
+- **Printmaking / Print Studio** (org type facet): ORG-077, ORG-078.
+- **South Asian / Diaspora Arts** (community facet): ORG-079 (cf. ORG-074).
+- **District values**: Heath (ORG-079), Penylan (ORG-080).
