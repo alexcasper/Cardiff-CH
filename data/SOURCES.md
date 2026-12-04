@@ -7011,3 +7011,85 @@ accessed 2026-12-04.
 - **Theatrical Lodgings / Touring Performer Heritage** (theme): RES-099.
 - **Photographic Survey of Demolished Buildings** (Architecture sub-theme):
   RES-101.
+
+# Continuation batch 83 — sources (events, eighteenth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-107…EVT-111,
+sequential after EVT-106). All URLs accessed 2026-12-04; organiser pages are
+cited first. Welsh titles: only EVT-111 has a verified Welsh title (from the
+organiser listing); the others repeat the EN name.
+
+- **EVT-107 Radyr & Morganstown Festival** (no site; Radyr venues in prose) —
+  organiser homepage ("Radyr & Morganstown Festival 2026 which will be the
+  39th time that this annual Festival will run in the first two weeks of
+  May"): https://www.rmfestival.org.uk/
+  2026 event page (Science with a Pint, Friday 15 May 2026, Old Church
+  Rooms, £5): https://www.rmfestival.org.uk/event/science-with-a-pint-2026/
+  Some weekday/date pairs on the homepage (e.g. "Thursday 6 May") do not
+  match 2026 and look carried over from an earlier year; only the 39th-
+  edition statement and the dated 2026 event page are relied on. Access is
+  "Ticketed (Some Free)" because the box office is open but some past
+  events were free. Flagged.
+- **EVT-108 Pint of Science Cardiff** (no site) — organiser Cardiff
+  location page ("Cardiff — We will return 10-12 May 2027"):
+  https://pintofscience.co.uk/events/cardiff
+  Organiser about page (grassroots non-profit; events organised by staff
+  and students of 55+ UK universities and institutions):
+  https://pintofscience.co.uk/about/
+  No Cardiff venue list is published for 2027 yet, so the row records the
+  city programme without a site. Discipline is "Heritage & Archaeology"
+  because there is no science facet (cf. EVT-079, EVT-102).
+- **EVT-109 Qawwali World Cardiff Concert (RWCMD)** (SITE-070) — venue
+  event pages, 2027 (30 Jan 2027, Dora Stoutzker Hall):
+  https://www.rwcmd.ac.uk/events/legacy-of-qawwali-2027-feat-chand-ali-khan
+  2026 (7 Feb 2026, past event): https://www.rwcmd.ac.uk/events/roots-of-qawwali-uk-tour-2026
+  Promoter tour page (Qawwali World; returns 403 to curl and was read via
+  web_extract): https://www.qawwaliworld.com/uk-tour-2027
+  Recurrence rests on two consecutive Cardiff tour dates (2026, 2027); an
+  earlier Cardiff date was not confirmed. Flagged as the weakest of the
+  batch. "Intangible Heritage" was not used because it is not in the event
+  Discipline vocabulary.
+- **EVT-110 Ffocws** (SITE-011) — organiser news, Ffocws 2027 (annual,
+  launched 2022; preview 11 Mar 2027):
+  https://www.ffotogallery.org/news/py4w0c1jt9od0mlo89t4v6p3v49lw2
+  2026 exhibition (5 Mar–9 May 2026; "fourth edition"):
+  https://www.ffotogallery.org/whats-on-listings/ffocws-2026
+  2025 cohort announcement:
+  https://www.ffotogallery.org/news/announcing-the-2025-ffocws-artists
+  The 2027 date range (12 Mar–8 May 2027) is from the Ffotogallery
+  What's On listing: https://www.ffotogallery.org/whats-on-listings
+  Distinct from EVT-026 Ffoto Cymru and EVT-070 Photo Book Fair.
+- **EVT-111 Community Summer Supper / Swper yr Haf i'r Gymuned**
+  (SITE-120) — organiser ticket page (Green Squirrel, 4 Jul 2025):
+  https://www.tickettailor.com/events/greensquirrel/1688474
+  2026 edition (10 Jul 2026; "now a much-anticipated annual tradition";
+  Green Squirrel stewards the Gardens since 2022):
+  https://tasteat55.co.uk/2026/06/25/community-summer-supper-returns-to-railway-gardens-food-community-and-a-celebration-of-local-talent/
+  The 2026 date comes from a food-news site reproducing the organiser
+  release. Flagged.
+
+## Dropped / not added (batch 83)
+
+- **Great Welsh Beer & Cider Festival (CAMRA)** — gwbcf.org.uk did not
+  resolve (curl 000) and the CAMRA listing shows no 2026 dates. No
+  current-year primary source. Dropped.
+- **Great Welsh Drinks Festival (DEPOT, July 2026)** — evidence is a CAMRA
+  branch note and one aggregator; it appears to be a first edition. Not
+  added.
+- **Whitchurch Food & Drink Festival** — cardiffdaily.co.uk aggregator only;
+  no organiser page found. Dropped.
+- **RWCMD brass programming (Side-by-Side with Onyx Brass, Festive Brass)**
+  — individual concerts; not presented as a recurring festival. Not added.
+- **World Comedy Clash Cardiff / Summer 90s Dance (Tiger Yard)** —
+  touring and commercial nights; Skiddle listings only. Not added.
+- **Dewi yn y 'Diff (Menter Caerdydd)** — part of EVT-029 St David's Day
+  celebrations, pilot-funded in 2026. Not added.
+
+## Candidate FAC terms (needs alex)
+
+- **Science Engagement / Public Science** (raised again; Discipline gap):
+  EVT-108, and the Science with a Pint strand in EVT-107.
+- **South Asian / Sufi Devotional Music** (genre); Intangible Heritage is
+  absent from the event Discipline vocabulary: EVT-109.
+- **Artist Development / Emerging Artist Showcase** (event type): EVT-110.
+- **Village / Suburban Community Festival** (event type): EVT-107, EVT-111.
