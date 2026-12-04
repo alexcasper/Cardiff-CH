@@ -4471,3 +4471,108 @@ Five new organisations in `data/seeds/organisations_agents.csv`
   Male Choir; deferred).
 - **Youth Music** (discipline or audience facet): ORG-063, ORG-064.
 - **LGBTQ+ / Queer Arts** (community facet): ORG-067 (cf. ORG-023, ORG-048).
+
+---
+
+# Continuation batch 48 — sources
+
+Four new data source entries (SRC-046..SRC-049). Pool ran dry at 4; see shortfall note.
+
+## data/seeds/data_sources.csv
+
+- **SRC-046 DataMapWales — Conservation Area Boundaries (Welsh Government)** —
+  datamap.gov.wales/layers/geonode:conservation_areas_wales confirmed live (accessed
+  2026-12-04): "Boundaries of Conservation Areas in Wales, to conform with s.70(5) of the
+  Planning (Listed Buildings and Conservation Areas) Act 1990." Publication date: 30 Sep 2026.
+  Licence: Open Government Licence. WFS endpoint confirmed from metadata page
+  (datamap.gov.wales/layers/geonode:conservation_areas_wales/metadata_detail): WFS at
+  /capabilities/layer/7122/?ows_service=wfs; direct GeoJSON URL:
+  https://datamap.gov.wales/geoserver/ows?service=WFS&version=1.0.0&request=GetFeature
+  &typename=geonode%3Aconservation_areas_wales&outputFormat=json&srs=EPSG%3A27700.
+  Cardiff has 100+ conservation areas across its districts. Distinct from SRC-002 (Cardiff
+  Council Conservation Areas from Cardiff LDP): SRC-002 is Cardiff's own LDP dataset; this
+  is the national Wales-wide conservation areas dataset from Welsh Government. High priority:
+  key spatial heritage layer for Cardiff cultural site georeferencing.
+  https://datamap.gov.wales/layers/geonode:conservation_areas_wales (accessed 2026-12-04)
+  https://datamap.gov.wales/layers/geonode:conservation_areas_wales/metadata_detail
+  (accessed 2026-12-04)
+
+- **SRC-047 ONS Open Geography Portal — Local Authority Boundaries (Cardiff LAD)** —
+  geoportal.statistics.gov.uk confirmed live: "Open Geography Portal 2.0 is now live"
+  (22 Oct 2026). "The Open Geography portal from the Office for National Statistics (ONS)
+  provides free and open access to the definitive source of geographic products, web
+  applications, story maps, services and APIs. All content is available under the Open
+  Government Licence v3.0." Cardiff Local Authority District code: W06000015 (City of
+  Cardiff). "Local Authority Districts (May 2026) Boundaries UK BGC" — REST URL of Feature
+  Access Service: https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/
+  Local_Authority_Districts_May_2026_Boundaries_UK_BGC/FeatureServer. Also "Local Authority
+  Districts (December 2026)" feature updated 11/12/2026 on portal. GeoJSON direct download
+  available. Useful for spatially clipping Cardiff cultural sites to the Cardiff LAD boundary.
+  https://geoportal.statistics.gov.uk/ (accessed 2026-12-04)
+  https://geoportal.statistics.gov.uk/datasets (accessed 2026-12-04)
+
+- **SRC-048 OpenCouncil Wales API (Cardiff Council meetings, decisions and planning)** —
+  opencouncil.wales confirmed live (accessed 2026-12-04): "Everything OpenCouncil collects
+  is free to download: meetings, decisions, councillors, planning applications and
+  consultations from all 22 councils." Cardiff explicitly listed with Meetings, Councillors,
+  Committees. API documentation confirmed: "A read-only web API that returns JSON. No key
+  or sign-up needed." Cardiff endpoints: /api/v1/councils/cardiff/meetings,
+  /api/v1/decisions?council=cardiff, /api/v1/planning?authority=cardiff.
+  Licence confirmed from live /api/v1/councils response (accessed 2026-12-04): "council
+  records: Open Government Licence v3.0; summaries by OpenCouncil: free to reuse with
+  attribution; planning applications (collected by UK PlanIt): All rights reserved."
+  IMPORTANT: Planning application data is "All rights reserved" from UK PlanIt — verify
+  reuse terms before including planning data in the ontology pipeline. Council meeting
+  records and decisions are OGL. Useful for Cardiff cultural heritage planning applications
+  (Listed Building Consents, Conservation Area applications) and arts funding decisions.
+  https://opencouncil.wales/data (accessed 2026-12-04)
+  https://opencouncil.wales/api/v1/councils (accessed 2026-12-04; licence confirmed in JSON)
+
+- **SRC-049 DataMapWales — Senedd Constituency Boundaries 2026 (DBCC)** —
+  datamap.gov.wales/layers/geonode:senedd_final_2026 confirmed live (accessed 2026-12-04):
+  "Following the Senedd (Members and Elections) Act 2024 (the Act) the Democracy and
+  Boundary Commission Cymru (DBCC) put forward recommendations from the 2026 review.
+  16 Senedd constituencies are formed by combining 2 contiguous UK Parliamentary
+  constituencies. Each constituency will be represented by 6 members bringing the total
+  number of Senedd members to 96. These decisions will take effect automatically at the
+  2026 Senedd election." © Democracy and Boundary Commission Cymru, [2025], licensed
+  under OGL. Publication date: 06 May 2025. WFS and GeoJSON confirmed from metadata
+  (layer 7527). Cardiff constituencies in the 2026 boundaries include Cardiff East,
+  Cardiff West, Cardiff North and Cardiff South sub-areas. Useful for linking Cardiff
+  cultural organisations and events to their Senedd constituency for governance/policy
+  analysis and linking with SRC-035 (Senedd Record of Proceedings XML).
+  https://datamap.gov.wales/layers/geonode:senedd_final_2026 (accessed 2026-12-04)
+  https://datamap.gov.wales/layers/geonode:senedd_final_2026/metadata_detail (accessed 2026-12-04)
+
+## Dropped / not added — SRC-050 (pool ran dry)
+
+- **StatsWales new Open Data Service (api.stats.gov.wales)**: The new StatsWales open data
+  service (launched Dec 2025 per gov.wales quarterly update) uses the same base URL
+  api.stats.gov.wales/v2/ as SRC-017. The API documentation at api.stats.gov.wales/docs/
+  confirms "StatsWales public API 2.0.0 OAS 3.1" — this is the new service, but SRC-017
+  already notes "OAS 3.1 documented" for the same URL. DROP: same URL as SRC-017, already
+  covered. Note: SRC-017 may need updating to reflect the new service's additional features
+  (Topics navigation, Pivot tables, enhanced Query system).
+- **NLW Data Foundry**: Contract awarded Dec 2025 to Digirati Limited (sell2wales DEC574276);
+  delivery by 30 June 2026 (re-tendered after Oct 2025 contract OCT556662 cancelled);
+  described as "national hub for cultural-heritage data" with IIIF, APIs, and open data
+  interfaces; bilingual (Welsh/English); hosting by Digirati 2026-2029. Platform may now
+  be live (delivery deadline passed) but no confirmed public URL found in search results
+  (not at data.library.wales or similar tested paths). DROP: live URL not confirmed.
+  Flag for alex: search for NLW Data Foundry launch announcement from NLW.
+- **clip.library.wales Wales Broadcast Archive portal**: The online portal for the Wales
+  Broadcast Archive provides streaming/viewing of 12,000+ clips. This is a web portal,
+  not a machine-readable data API. No OAI-PMH or SPARQL endpoint confirmed. DROP: portal
+  not data API; broadcast archive access covered as archival resource in RES-052.
+- **SNARC SPARQL endpoint (snarc-llgc.wikibase.cloud/query)**: SNARC's SPARQL query
+  service is a sub-endpoint of SRC-005 (SNARC — Semantic Name Authority Repository Cymru).
+  DROP: would be duplicate of SRC-005.
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. All Pipeline_Layer, Bilingual_Support, Licence, Priority
+and Status values reuse established spellings.
+
+Note on SRC-048 Bilingual_Support "Mostly English": Cardiff Council meetings are primarily
+in English; some Welsh-language submissions noted. For fully Welsh-language council data,
+see Gwynedd or Ceredigion councils on the same OpenCouncil API.
