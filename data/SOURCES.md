@@ -7464,3 +7464,60 @@ Five new event entries (EVT-116..EVT-120).
   (accessed 2026-12-04): "Refugee Week is a partnership project coordinated by Counterpoints Arts."
   Welsh Refugee Council address confirmed: 120 Broadway, Roath, Cardiff CF24 1NJ (from wrc.wales).
 
+# Continuation batch 89 — sources (sites, eighteenth round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-132…SITE-136,
+sequential after SITE-131). All are re-erected or reconstructed historic
+buildings inside St Fagans National Museum of History, so each has
+Parent_Site_ID SITE-002, following SITE-087 and SITE-109…111. All URLs
+accessed 2026-12-04; Last_Verified 2026-12-04.
+
+**Building-level vs tenant-level note:** each row is a building-level
+sub-site (a physical structure within the open-air museum), not a tenant or
+organisation. The operator is Amgueddfa Cymru, already captured at parent
+level (SITE-002). No organisation rows are implied.
+
+Common sources:
+- Amgueddfa Cymru historic buildings index (IDs 1-46): https://museum.wales/collections/historic-buildings/
+- Wikipedia, St Fagans National Museum of History (buildings table and
+  text): https://en.wikipedia.org/wiki/St_Fagans_National_Museum_of_History
+
+Per entry:
+- **SITE-132 Llys Llywelyn (Medieval Court)** — https://museum.wales/collections/historic-buildings/19/Llys-Llywelyn--Medieval-Court/
+  This is a reconstruction (based on Llys Rhosyr, Anglesey), not a moved
+  building. The October 2018 opening is from the Wikipedia text, which
+  cites The Guardian. Deferred in batch 65; added now.
+- **SITE-133 Bryn Eryr Iron Age Roundhouses** — https://museum.wales/collections/historic-buildings/3/Bryn-Eryr-Iron-Age-Roundhouses/
+  A reconstruction; Wikipedia dates it 2015.
+- **SITE-134 Rhyd-y-car Terrace** — https://museum.wales/collections/historic-buildings/29/Rhyd-y-car-Terrace/
+  The museum page says moved 1982/83; Wikipedia says re-erected 1986. Both
+  are recorded. Flagged.
+- **SITE-135 Kennixton Farmhouse** — https://museum.wales/collections/historic-buildings/15/Kennixton-Farmhouse-and-buildings/
+  Grade II per the Wikipedia table.
+- **SITE-136 Gwalia Stores** — https://museum.wales/collections/historic-buildings/11/Gwalia-Stores/
+  The museum page says moved 1988; Wikipedia says 1991. Both are recorded.
+  Flagged.
+
+Welsh names: the amgueddfa.cymru Welsh pages for these IDs carry catalogue
+titles ("Kennixton", "Gwalia Stores", "Rhyd-y-Car cottages") or the generic
+"Adeiladau Hanesyddol" rather than Welsh building names, so the EN name is
+repeated in Name_CY. Llys Llywelyn is already a Welsh name.
+
+## Dropped / not added (batch 89)
+
+- **Other St Fagans buildings** (Maestir School, Tudor Merchant's House and
+  the remaining items in the 1-46 index) — verified on the same index and
+  held as a reserve pool. Five per batch avoids flooding the table with
+  sub-sites.
+- **Roath Park Conservatory** — mentioned only inside the SITE-049
+  provenance; no standalone council page was found this round. Not added.
+- **Live-music candidates (The Moon, Womanby Street; Flute & Tankard)** —
+  not verified against an official, council or Wikipedia source this round.
+  Not added.
+
+## Candidate FAC terms (needs alex)
+
+- **Open-air Museum Building / Re-erected Historic Building** (site
+  sub-type): SITE-134…136 (cf. SITE-109…111).
+- **Archaeological Reconstruction** (site sub-type, distinct from an
+  original or moved building): SITE-132, SITE-133.
