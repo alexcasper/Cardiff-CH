@@ -8821,3 +8821,91 @@ compliance filings, or removed charities.
   Wales ORG-049, Sinfonia Cymru ORG-059, Cardiff Queer Orchestra ORG-067, Iris Prize ORG-023,
   Arts Active Trust ORG-006, Sherman Cymru ORG-019, Tiger Bay ORG-025, Urdd ORG-031)
 
+# Continuation batch 110 — sources (events, twenty-fifth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-140…EVT-143).
+EVT-140 fills the slot batch 105 left unused, so the IDs run EVT-139 →
+EVT-140 with no gap. All URLs accessed 2026-12-04.
+
+- **EVT-140 Graveyard Voices (Cathays Cemetery)** — Cathays monthly
+  update July 2026 (A48 Theatre with Cardiff Bereavement Services and
+  Living Lines; Tue 7 Jul 7pm, Thu 9 Jul 7pm, Sun 12 Jul 2pm; TicketSource
+  link):
+  https://www.yourcathays.org.uk/wp-content/uploads/2026/07/111-July-2026-Cathays-Monthly-Update.pdf
+  (403 to curl; read via search index). TicketSource event (403 to curl):
+  https://www.ticketsource.com/a48-theatre-company/graveyard-voices-2026/e-zklkzv
+  Wales 24/7, 3 Jun 2026, "Actors to bring Cardiff's past back to life at
+  Cathays Cemetery" ("one of Cardiff's most popular and unique summer
+  events is set to return"):
+  https://www.wales247.co.uk/actors-to-bring-cardiffs-past-back-to-life-at-cathays-cemetery
+  Friends of Cathays Cemetery newsletters, nos. 32 (Sep 2017, Trails and
+  Tales), 48 (Sep 2021, Heritage Trails and Tails "Graveyard Voices") and
+  64 (Sep 2025, 8/9/10/13 July 2025 performances):
+  https://cathayscemetery.coffeecup.com/pdfs/FCC_Newsletter_32.pdf ,
+  https://cathayscemetery.coffeecup.com/pdfs/FCC_Newsletter_48.pdf ,
+  https://cathayscemetery.coffeecup.com/pdfs/FCC_Newsletter_64.pdf
+  Cardiff Council statement, 26 Sep 2024 ("has become a regular event"):
+  https://cardiff.moderngov.co.uk/mgConvert2PDF.aspx?ID=80881
+  Website left empty because there is no standalone organiser page; the
+  TicketSource page returns 403. A ticket price was not verified, so the
+  description omits it. Primary site SITE-048 (Cathays Cemetery).
+- **EVT-141 Insole Court Village Show** — Insole Court-supplied listing
+  (Sun 5 Jul 2026; £2 per category; proceeds to the Insole Court Trust):
+  https://www.enjoy.ly/uk/activity/86901690/insole-court-village-show-insole-court-cardiff
+  (aggregator, but the content is supplied by the venue: "© Insole Court
+  2026"). The organiser site https://insolecourt.org/ sits behind
+  Cloudflare (403 to curl); the event pages were not readable directly.
+  "Grow, Sow & Show — Save the Date: 6th July 2025" (Insole Court
+  social post, 17 Jan 2025): https://teapawt.net/insolecourt
+  Only two editions are known (2025 as Grow, Sow & Show, 2026 under the
+  new name), so "Annual" is the organiser's framing, not a long run. FLAG:
+  the Access value combines free grounds (SITE-034 "Free Entry (House
+  Ticketed)") with the £2 per category entry; free admission to the show
+  itself is not stated explicitly.
+- **EVT-142 Heritage in Action Lunchtime Organ Concerts** — organiser
+  page (2026 programme of 11 concerts alternating St John's / Eglwys Dewi
+  Sant, 1.15pm, admission free with a retiring collection, closing with
+  Thomas Trotter on 13 Nov 2026):
+  https://www.stjohnscardiff.wales/page/
+  Primary site SITE-050 (St John the Baptist); Eglwys Dewi Sant is
+  SITE-098 (named in Venue_Notes). Distinct from EVT-075/EVT-076.
+- **EVT-143 ruffCeilidhs** — organiser site (venues; 7.30-11pm; "The
+  50th season of ruffCeilidhs"; 2026-27 dates):
+  https://ruffceilidhs.org/
+  Folk dance listing (webfeet/mister.red) has a 16 Sep 2026 Dodging
+  Pheasants date and "1st Sat", which conflict with the organiser's
+  19 Sep; I followed the organiser:
+  http://mister.red/dance/cardiff.htm
+  No site ID: St Mary's Hall, Talbot Street is not in sites_venues.
+
+## Dropped / not added (batch 110)
+
+- **Eisteddfod Gadeiriol Caerdydd (Cardiff Chair Eisteddfod)** — a
+  recurring event is verified: first held Fri 17 Jan 2020 at Plasmawr
+  (Y Dinesydd Feb 2020, p.15); 6 Feb 2026 at Ysgol Glantaf (Y Dinesydd
+  Nov 2025, p.12: http://dinesydd.cymru/Dinesyddpdf/2025m11Dinesydd502.pdf );
+  2027 edition Sat 23 Jan 2027 at Glantaf
+  ( https://eisteddfodcaerdydd.cymru/news/4/1/Eisteddfod-Caerdydd-2027.html ).
+  DROPPED because admission (the Access value) could not be verified: the
+  organiser pages are silent, and the "Mynediad yn rhad ac am ddim" in
+  Dinesydd Feb 2020 belongs to a different listing on p.26. Strong
+  candidate once the admission terms are confirmed.
+- **Cardiff Male Choir annual concert** — https://cardiffmalechoir.uk/ is
+  live, but its events page lists no recurring public concert; nothing
+  current-year verified. Dropped.
+- **Eisteddfod Ryng-golegol 2026 (Cardiff host)** — an inter-college
+  event that rotates host city, so it is not a recurring Cardiff event.
+  Dropped.
+- **Grangetown Eisteddfod** — first held 7 Jun 2026; one edition only.
+  Dropped (re-check 2027).
+- **Insole Court Open Doors (20 Sep 2026)** — covered by Cadw Open Doors
+  rather than a distinct Cardiff event. Dropped.
+- **Cardiff Fashion Week / film festivals / Chapter festivals** — searched;
+  nothing new verified that is not already in EVT-001…139. Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Site-specific Heritage Performance / Theatre Walk**: EVT-140.
+- **Horticultural / Village Show**: EVT-141.
+- **Lunchtime Recital Series**: EVT-142 (cf. EVT-075).
+- **Social / Participatory Folk Dance**: EVT-143.
