@@ -5180,3 +5180,110 @@ Joint Committee reports and People's Collection Wales, cited per entry.
 - **Commercial / Studio Photography** (resource type): RES-062, RES-063.
 - **Activism & Protest Ephemera** (theme): RES-065, RES-066.
 - **Community Arts Movement** (theme): RES-064.
+
+---
+
+# Continuation batch 56 — sources
+
+Five new event entries (EVT-078..EVT-082).
+
+## data/seeds/events_festivals.csv
+
+- **EVT-078 Gŵyl Parc Fest (NoFit State Community Festival)** — nofitstate.org/support-us/big-top/
+  confirmed (©2026): "Gŵyl Parc Fest is the company's free celebration of arts, culture, and
+  community, which takes place annually in Adamsdown in Cardiff. In 2025, over 4500 local
+  people attended." 2024 prior-year confirmed: nofitstate.org volunteer recruitment page (Jun 2024):
+  "Gŵyl Parc Fest – Bamboo at Anderson Fields... The event is on the 31st of August 2024."
+  Goodbye 2024 article: "In February [2024], we presented our first community event of the
+  year, Golau Parc Light [separate event]... [summer] Golau Parc Fest: We integrated bamboo
+  into our creative work, culminating in a summer festival." Annual track record: 2024 (Aug 31,
+  Anderson Fields) confirmed from multiple organiser sources; 2025 (4,500 attendees) confirmed.
+  Free Entry confirmed. Discipline "Performing Arts; Visual Arts": "music, circus performances,
+  arts & crafts, bamboo artworks & installations, and performances from local artists." Location:
+  Anderson Fields, Adamsdown, East Cardiff CF24. Organiser: ORG-069 NoFit State Circus.
+  https://www.nofitstate.org/support-us/big-top/ (accessed 2026-12-04)
+  https://www.nofitstate.org/news/we-are-looking-for-volunteers/ (accessed 2026-12-04)
+
+- **EVT-079 ESRC Festival of Social Science Cardiff** — cardiff.ac.uk/festival-of-social-sciences
+  confirmed: "The ESRC Festival of Social Science will take place in Cardiff from 17 October to
+  7 November 2026." "The ESRC Festival of Social Science is an annual programme of events taking
+  place at universities across the UK." Annual track record: ukri.org confirms "2024 festival
+  report" and "2025 festival report" both exist; image caption "Festival of Social Science
+  Cardiff University reuse and repair workshop, November 2021" establishes Cardiff participation
+  since at least 2021. festivalofsocialscience.com (2026 festival) lists "Partner / Location:
+  Cardiff University." 2026 events include "Be a Social Scientist" (27 Oct, sbarc|spark CF24)
+  and "Creativity Under Pressure: AI and the Future of Creative Work." All events free and
+  open to public. Scale_Governance National Institution: Cardiff University + ESRC (Economic
+  and Social Research Council, part of UKRI). Language_Provision Bilingual: Cardiff University
+  bilingual commitment; some events in Welsh context.
+  https://www.cardiff.ac.uk/festival-of-social-sciences (accessed 2026-12-04)
+  https://festivalofsocialscience.com/ (accessed 2026-12-04)
+  https://www.ukri.org/what-we-do/public-engagement/public-engagement-esrc/festival-of-social-science/
+  (accessed 2026-12-04)
+
+- **EVT-080 Golau Parc Light (Festival of Fire & Light)** — nofitstate.org/community/golau-parc-light/
+  confirmed: "Golau Parc Light: A Festival of Fire & Light. This free community event, for the
+  people of Splott, Adamsdown and Tremorfa in East Cardiff, will take place in Helen/Brewery
+  Park at 17:00–19:30 on Friday 16th and Saturday 17th February 2024." Annual track record:
+  NoFit State AGM Minutes 2025 (February 2025, 24th Annual General Meeting): "250-300 people
+  attended Golau Parc Light, the festival of fire and light held at Brewery Park. For the second
+  year, the company worked with Citrus Arts on a fire sculpture." — SECOND YEAR confirmed in
+  2024/25, meaning 2023 was the first year. Goodbye 2024 article: "In February [2024], we
+  presented our first community event of the year, Golau Parc Light, at Brewery Park. Over
+  the 2-day festival, we welcomed 1,600 people!" Annual track record: at least 2023 (1st),
+  2024 (2nd, 1,600 people). Distinct from EVT-078 (Gŵyl Parc Fest = summer); Golau Parc Light
+  is the annual winter/spring event. Location: Brewery Park / Anderson Fields, Adamsdown,
+  East Cardiff. Organiser: ORG-069 NoFit State Circus.
+  https://www.nofitstate.org/community/golau-parc-light/ (accessed 2026-12-04)
+  https://www.nofitstate.org/application/files/1517/6909/9312/NFSC_AGM_Minutes_2025.pdf
+  (accessed 2026-12-04; "second year" confirms 2023 inaugural)
+
+- **EVT-081 South Wales Makers Market at St Fagans** — museum.wales confirmed annual track record:
+  - Oct-Nov 2024: "South Wales Makers Market at St Fagans, 26 October–1 November 2024"
+    (museum.wales/stfagans/whatson/12374) ✅
+  - Oct-Nov 2025: "South Wales Makers Market at St Fagans, 25 October–1 November 2025"
+    (museum.wales/stfagans/whatson/12748) ✅
+  - Dec 2025: "Christmas Makers Market, 13–14 December 2025" (museum.wales/stfagans/whatson/12757) ✅
+  - Dec 2026: Three Christmas Makers Market weekends (5-6, 12-13, 19-20 Dec 2026)
+    (museum.wales/stfagans/whatson/13080-13082) ✅
+  "South Wales Makers' Market showcases some exceptional local Welsh crafting talent. Stalls
+  feature crafts such as pottery, handmade body products, jewellery and textiles." Cost: Free.
+  Primary_Site_ID SITE-002: St Fagans National Museum of History, CF5 6XB. Language_Provision
+  Bilingual: Amgueddfa Cymru museum context (all events at St Fagans are bilingual); South Wales
+  Makers' Market operates across Wales at various venues.
+  https://museum.wales/stfagans/whatson/ (accessed 2026-12-04)
+  https://museum.wales/stfagans/whatson/12374/ (Oct-Nov 2024, accessed 2026-12-04)
+  https://museum.wales/stfagans/whatson/12748/ (Oct-Nov 2025, accessed 2026-12-04)
+
+- **EVT-082 Llanover Hall Open (Annual) Exhibition** — llanoverhall.com confirmed annual track
+  record:
+  - 2024: "Open Annual Exhibition — ARTS FOR ALL EXHIBITION — Monday September 23rd to Friday
+    25th October 2024" (llanoverhall.com/post/open-annual-exhibition, posted 22 Mar 2024) ✅
+  - 2026: "Llanover Hall Open Exhibition 2026 — 5/6/2026 to 3/7/2026, Opening event Thursday
+    11 June 6.30-8.30pm" (llanoverhall.com/post/llanover-hall-open-exhibition) ✅
+  WHATS ON page (Nov 2026) confirms "Llanover Hall Open Exhibition 2026 celebration: Exhibition
+  continues to 3rd July." Annual open exhibition open to all artists; "Arts for All" philosophy;
+  £10 hanging fee for exhibitors, free public admission. Primary_Site_ID SITE-029: Llanover Hall
+  Arts Centre, Romilly Road, Canton, Cardiff CF5 1FH. Organiser: ORG-070 Llanover Hall Community
+  Arts. Timing varies (2024 = Sep-Oct; 2026 = Jun-Jul) but annual character is established.
+  https://www.llanoverhall.com/post/llanover-hall-open-exhibition (accessed 2026-12-04)
+  https://www.llanoverhall.com/post/open-annual-exhibition (2024 edition, accessed 2026-12-04)
+
+## Dropped
+
+- **Velothon Wales**: folded after 2018 edition. No current event. DROP.
+- **St David's Day Sessions (Cardiff Music City)**: "That's why we wanted to create the
+  St David's Day Sessions" (Cardiff Council press release, Feb 2026) confirms 2026 was the
+  inaugural edition. DROP: first edition not recurring.
+- **Literary Escape Festival Cardiff**: 26 Sep 2026 at Cathays Community Centre. First
+  confirmed edition only; no prior-year track record. DROP.
+- **Wonder Cinema Cardiff Outdoor Cinema Festival**: 2026 "CARDIFF FOOD & FILM FESTIVAL 2026"
+  at St Peters Rugby Club CF23 5AS. No confirmed prior Cardiff edition. DROP.
+- **ESRC Festival** (national umbrella): included as a Cardiff-specific entry (EVT-079) since
+  Cardiff University is a confirmed annual "festival partner" with Cardiff-specific programming.
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. Discipline "Heritage & Archaeology; Literature" (EVT-079 for
+social science research festival) reuses established values; application to social sciences is
+noted for review.
