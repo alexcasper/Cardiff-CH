@@ -8463,3 +8463,92 @@ Five new site entries (SITE-152..SITE-156).
   2026-12-04): lists Conway Road Methodist Church as a theatre/cultural venue in Cardiff arts
   directory.
 
+# Continuation batch 105 — sources (events, twenty-fourth round)
+
+Four new events in `data/seeds/events_festivals.csv` (EVT-136…EVT-139,
+sequential after EVT-135). The batch is short of the five allowed because
+verifiable recurring candidates ran dry; see the drops below. All URLs
+accessed 2026-12-04.
+
+- **EVT-136 Cardiff Science Festival** — Website is left empty (accepted
+  pattern). The official domain https://www.cardiffsciencefestival.co.uk/
+  is live (200) but shows only past editions (2022/2025) and a long hotel
+  spam list, so it is not cited as the Website.
+  2026 edition evidence:
+  - Cardiff University SHARE with Schools, "Cardiff Science Festival –
+    16/02/2026": https://sites.cardiff.ac.uk/share-with-schools/cardiff-science-festival-16-02-2026/
+  - CSA Catapult, 26 Feb 2026 (600+ students; sixth year attending):
+    https://csa.catapult.org.uk/news-insights/tech-interns-inspire-over-600-students-at-cardiff-science-festival/
+  - Wales Cancer Research Centre, 19 Feb 2026:
+    https://walescancerresearchcentre.org/wcrc-inspires-future-scientists-at-community-events-in-grangetown-and-cardiff/
+  The venue list and the Welsh name "Gŵyl Wyddoniaeth Caerdydd" come from
+  the festival's events page (https://www.cardiffsciencefestival.co.uk/en/events),
+  read via search index only.
+  Discipline "Heritage & Archaeology" is the science stand-in used for
+  EVT-102 and EVT-118.
+- **EVT-137 Pigeon Laughs Short Comedy Film Festival** (SITE-004) —
+  organiser Linktree ("Annual Short Comedy Film Festival in Cardiff! March
+  28th-29th 2026"; 2027 submissions): https://linktr.ee/pigeonlaughsfestival
+  Arts Council of Wales listing, 2025 edition (27–29 Mar):
+  https://arts.wales/news-jobs-opportunities/pigeon-laughs-short-comedy-film-festival-2025
+  Bubbleblabber, 18 Mar 2026 ("returns to Chapter Arts Centre"; 403 to
+  curl, read via extract):
+  https://www.bubbleblabber.com/2026/03/golden-cobras-and-local-laughs-pigeon-laughs-comedy-festival-returns-to-chapter-for-2026
+  FilmFreeway (3rd edition 2025; 403 to curl, read via search index):
+  https://filmfreeway.com/PigeonLaughsShortComedyFilmFestival
+  The Chapter venue for 2026 rests on secondary press. Flagged.
+- **EVT-138 Cardiff Ratha Yatra** (SITE-030 Bute Park) — organiser
+  festivals page (Tŷ Krishna Cymru): https://www.tykrishna.cymru/festivals
+  Bute Park events page (Sat 8 Aug 2026; route and times):
+  https://bute-park.com/major_event/cardiff-ratha-yatra-festival-of-the-chariots/
+  Tŷ Krishna Cymru's Welsh Yogi Podcast ep. 124 "Live @ Cardiff Ratha-Yatra
+  2026" (22nd year):
+  https://www.buzzsprout.com/1360891/episodes/19631233-124-live-cardiff-ratha-yatra-2026
+  2025 (21st year, 9 Aug 2025) is from an AllEvents listing only.
+  Religious festival with public cultural programme; included on the
+  precedent of EVT-034 and EVT-129.
+- **EVT-139 Christmas Notes at the Museum** (SITE-001) — 2026 programme
+  page (Capital Youth Music "returns for the popular Notes At The Museum
+  series", 20 Dec 2026):
+  https://museum.wales/cardiff/whatson/13075/Festive-Music-Performances/
+  2024 edition (22 Dec 2024, 2pm):
+  https://museum.wales/cardiff/whatson/12476/Christmas-Notes-at-the-Museum-/
+  No 2025 page was found, so recurrence rests on 2024 and 2026 plus the
+  "returns" wording. Distinct from EVT-103 (BBC NOW), EVT-075 (organ
+  recitals) and EVT-074 (St Fagans carols). The row is scoped to the
+  Capital Youth Music concert. The museum's wider 2026 Festive Music
+  Performances programme (8 concerts) is not claimed as recurring.
+
+## Dropped / not added (batch 105)
+
+- **Cardiff Dance Festival** (dance.wales) — the most recent festival
+  listed is CDF19. The 2026 activity is a Senegal digital collaboration,
+  not a Cardiff edition. Stale; dropped.
+- **Pass The Bounce Lindy Hop festival** (20–22 Nov 2026) — first edition
+  ("Wales' first ever"); not yet recurring. Dropped.
+- **Cardiff Radical Book Fair** (17 Oct 2026, Temple of Peace) —
+  described as the first event of its kind in about 10 years. Single
+  edition; dropped.
+- **Meeting of Styles Cymru** (3–5 Jul 2026) and **Grangetown
+  Eisteddfod** (7 Jun 2026) — first editions. Dropped.
+- **Grangetown Festival** (since 1978) — only a 2025 aggregator listing
+  and an undated "details tbc" community page; no 2026 primary source.
+  Dropped.
+- **Roxe Jam** — per Wikipedia it last took place in 2012; the wall is
+  now used by other jams. Dropped.
+- **Seren Cardiff Poetry Festival** — on a break since 2023; no current
+  edition. Dropped.
+- **Cardiff City of Ale (CAMRA)** — relaunch planned for 2027 only.
+  Dropped.
+- **Holi events** — commercial party nights or a student residence event.
+  Not added.
+- **Literary Escape Festival** — touring brand; first Cardiff stop in
+  2026. Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Science Engagement** (theme; repeat of batch 79 candidate): EVT-136.
+- **Comedy** (discipline gap; comedy currently sits under Film/Performing
+  Arts): EVT-137.
+- **Religious Festival / Faith Procession** (theme): EVT-138.
+- **Youth Ensemble Performance** (theme): EVT-139.
