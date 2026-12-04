@@ -8996,3 +8996,89 @@ organisation and immigrant community archives at Glamorgan Archives.
   their content for non-Norwegians like myself.' canfod.glamarchives.gov.uk/collections (accessed
   2026-12-04): 'Cardiff Norwegian Society, Records, 19th century-20th century, D181.'
 
+# Continuation batch 112 — sources (sites, twenty-fourth round)
+
+Five new site entries (SITE-162..SITE-166): one Grade I church and four
+Cadw-registered historic parks / green heritage spaces. All URLs accessed
+2026-12-04.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-162 St Margaret's Church, Roath (Bute Mausoleum)** — Cadw listed
+  building 13819 (Grade I, designated 19/05/1975; John Prichard, completed
+  1870; Bute mausoleum 1881-86, "the only such mausoleum in Wales"):
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13819
+  Cadw Open Doors 2026 listing (free guided tours of church and mausoleum,
+  19-20 Sep 2026; Waterloo Road, CF23 5AD; tower by J. Coates Carter 1927,
+  reredos by Ninian Comper 1925):
+  https://cadw.gov.wales/open-doors-st-margarets-church-roath
+  (403 to curl; read via search index)
+  Parish site (406 to curl, live via web_extract) (services every Sunday and Wednesday; bilingual welcome):
+  https://www.roath.org.uk/StMargaret/index.php
+  Church in Wales record: https://www.churchinwales.org.uk/en/structure/church/4173/
+  No verified Welsh name (Cadw's Welsh report keeps "Church of St Margaret"),
+  so Name_CY repeats the EN name. Scale Independent / Grassroots follows the
+  existing church rows (SITE-095, SITE-101). Building-level entry; the
+  sister church St Edward's is SITE-101.
+- **SITE-163 Pontcanna Fields and Llandaff Fields** — Cadw registered
+  historic park PGW(Gm)59(CDF), Grade II*, designated 01/02/2022 (lime
+  avenue; 1970-71 chalet gardens; Llandaff Fields added 1898):
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=246
+  Welsh name "Caeau Pontcanna a Chaeau Llandaf":
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=cy&id=246
+  Cardiff Council pages: https://www.outdoorcardiff.com/parks/llandaff-fields/ ,
+  https://www.outdoorcardiff.com/parks/pontcanna-fields/
+  Registered as one asset, so one row. Distinct from Sophia Gardens
+  (SITE-060) and Bute Park (SITE-030). Discipline Sport-as-Culture reflects
+  the recreation-ground origin (1898 cricket and hockey pitches; croquet club
+  today).
+- **SITE-164 Grange Gardens (Grangetown)** — Cadw registered historic park
+  PGW(Gm)72(CDF), Grade II (1891-95; Cardiff's first park bandstand; H.C.
+  Fehr war memorial, Cadw 19088; Grange Pavilion built 2020):
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=368
+  Welsh name "Gerddi'r Grange":
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=cy&id=368
+  Council page: https://www.outdoorcardiff.com/parks/grange-gardens/
+  NOTE: SITE-059 Grange Pavilion (tenant-level community venue) sits inside
+  this park; SITE-164 is the park/landscape-level entry. SITE-059 is an
+  existing row and was not edited to add a Parent_Site_ID; flag for the
+  coordinator if the link should be recorded.
+- **SITE-165 Waterloo Gardens, Roath Mill Gardens and Roath Brook Gardens** —
+  Cadw registered historic park PGW(Gm)29(CDF), Grade II (Edwardian parks by
+  W.W. Pettigrew on Lord Tredegar's land; opened 1910, 1912, 1920):
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=3
+  Welsh name "Gerddi Waterloo, Gerddi Melin y Rhath a Gerddi Nant y Rhath":
+  https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=cy&id=3
+  Council page: https://www.outdoorcardiff.com/parks/waterloo-gardens/
+  CardiffParks history: https://www.cardiffparks.org.uk/otheropenspaces/waterloo/info/index.shtml
+  Registered as one asset, so one row. Adjoins St Margaret's (SITE-162) and
+  Roath Park (SITE-049).
+- **SITE-166 Forest Farm Country Park and Glamorganshire Canal LNR** —
+  Cardiff Council page (only surviving sections of the 1790 Glamorganshire
+  Canal; Longwood SSSI; Melingriffith Waterpump; Ranger Service base):
+  https://www.outdoorcardiff.com/parks/forest-farm-and-melingriffith/
+  Welsh page "Fferm Fforest a Melin Gruffydd":
+  https://www.outdoorcardiff.com/cy/parciau/fferm-fforest-a-melin-gruffydd/
+  Friends of Forest Farm (reserve formed 1967; Country Park designated 1992;
+  over 150 acres): https://forestfarm.org.uk/about-us/
+  The Name_CY uses the verified Welsh place-name "Fferm Fforest" with the EN
+  descriptor (no official Welsh name for the LNR is verified). NOTE: SITE-105
+  Melingriffith Water Pump (scheduled monument) lies within this park; it is
+  an existing row and was not edited.
+
+## Dropped / not added (batch 112)
+
+- **Heath Park** — a council Green Flag park with a model railway, but it
+  is not Cadw-registered and its heritage/cultural content is thin. Not
+  added.
+- **Pontcanna Fields and Sophia Gardens as separate rows** — Sophia Gardens
+  is SITE-060; Pontcanna is covered by SITE-163 (one Cadw asset).
+- **Roath Mill Gardens / Roath Brook Gardens as separate rows** — covered by
+  SITE-165 (one Cadw asset).
+
+## Candidate FAC terms (needs alex)
+
+- **Registered Historic Park & Garden (Cadw)**: SITE-163, SITE-164, SITE-165
+  (cf. SITE-049, SITE-117).
+- **Country Park / Local Nature Reserve**: SITE-166.
+- **Family Mausoleum**: SITE-162.
