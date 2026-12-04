@@ -7888,3 +7888,61 @@ All URLs accessed 2026-12-04.
 - **Broadcast Archive** (Resource_Type distinct from general Sound, Film &
   Photo Archive): RES-115 (cf. RES-052).
 - **Open Language Corpus / Research Dataset** (Resource_Type gap): RES-116.
+
+---
+
+# Continuation batch 96 — sources
+
+Five new site entries (SITE-142..SITE-146).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-142 Grangetown Studios** — eventslist.co.uk/cardiff/events/book-binding-french-link-stitch-
+  sketchbook-1-12-2026-12-01 (accessed 2026-12-04): "On 1 December 2026, Grangetown Studios will
+  host a workshop... 18 Taff Embankment, Cardiff, CF11 7BE; Grangetown, Cardiff." eventslist.co.uk/
+  cardiff/events/mindful-print-collage-workshop-2026-10-20 (accessed 2026-12-04): "Mindful Print &
+  Collage Workshop, 20 October 2026 at Grangetown Studios, 18 Taff Embankment, Cardiff CF11 7BE."
+  evenitto.com/gb/en/theater/events/james-dunn-and-phil-cooper-grangetown-studios-94369a9d (accessed
+  2026-12-04): "James Dunn and Phil Cooper @ Grangetown Studios, Sun 29 Nov 2026; 18 Taff Embankment,
+  Cardiff CF11 7BE; Edinburgh preview comedy shows." Multiple bookbinding, print/collage workshops
+  and comedy performances confirmed Oct-Dec 2026.
+
+- **SITE-143 Lisvane Memorial Hall** — datathistle.com/place/65062-lisvane-memorial-hall-cardiff/
+  (accessed 2026-12-04): "Lisvane Memorial Hall, Heol y Delyn, Lisvane, Cardiff, Wales, CF14 0SQ;
+  4 events at this location; Blithe Spirit by Noel Coward — Lisvane Players, Thursday 26th to
+  Saturday 28th November 2026." opencharity.wales/charity/524175 (accessed 2026-12-04): "Lisvane
+  Memorial Hall; charity 524175; income £64,547; year ending February 2026; Cardiff." Regular
+  community theatre productions confirmed 2026 at this venue.
+
+- **SITE-144 Rhiwbina Memorial Hall** — enjoy.ly/uk/activity/14407549/curtains-rhiwbina-memorial-
+  hall-cardiff (accessed 2026-12-04): "CURTAINS, Rhiwbina Memorial Hall, Wednesday 8 July 2026
+  7:30pm; Lon Ucha, CF14 6HL Cardiff." enjoy.ly/uk/activity/20422402/strangers-on-a-train-rhiwbina-
+  memorial-hall-cardiff (accessed 2026-12-04): "Strangers on a Train, Rhiwbina Memorial Hall,
+  Wednesday 14 October 2026 7:30pm; Lon Ucha, CF14 6HL Cardiff." happeningnext.com/event/beina-beats-
+  eid3a0dbna467 (accessed 2026-12-04): "Beina Beats, Fri 20 Mar 2026, Rhiwbina Memorial Hall; two-
+  stage music festival over two nights; linked up with @rhiwbina_memorial_hall; Calon Rhiwbeina, 5
+  Lon Fach, Cardiff CF14 6DY." Multiple confirmed theatre and music events 2026.
+
+- **SITE-145 Shah Jalal Mosque & Islamic Cultural Centre** — prayer-times.co.uk/cardiff/shah-jalal-
+  mosque-cardiff (accessed 2026-12-04): "Shah Jalal Mosque, Crwys Bridge, Crwys Road, Cardiff CF24
+  4NJ; Grade II listed former Welsh Calvinistic Methodist chapel on Crwys Road, Cathays, Cardiff,
+  used as a mosque and Islamic cultural centre since the 1980s; founded 1985; capacity 525."
+  planning-records.uk/cardiff/2026/ (accessed 2026-12-04): "26/00643/FUL, Shah Jalal Islamic
+  Cultural Centre, Crwys Road, Roath Cardiff CF24 — Construction of a freestanding lift to the
+  side of the listed building to provide access; Granted 30 Mar 2026." mosquedirectory.co.uk/mosques/
+  wales/glamorgan/cardiff/cathays/Shah-Jalal-Mosque-and-Islamic-Cultural-Centre-Cathays-Cardiff-
+  Glamorgan/1309 (accessed 2026-12-04): "Crwys Bridge, Crwys Road, Cathays, Cardiff CF24 4NJ;
+  capacity 525; services include Arabic Classes, Islamic Studies, Library, Youth Activities,
+  Women's Groups." NOTE: Grade II listed building (former Welsh Calvinistic Methodist chapel);
+  building-level heritage listed separately from mosque tenant organisation.
+
+- **SITE-146 Butetown Pavilion** — eventslist.co.uk/cardiff/events/rocks-2019-free-film-screening-
+  black-history-month-celebration-2026-10-29 (accessed 2026-12-04): "ROCKS (2019) | FREE Film
+  Screening & Black History Month Celebration, Thu 29 Oct 2026; Butetown Pavilion, Dumballs Road,
+  Cardiff CF10 5FE; followed by an evening of music, live performances, food; part of Rip It Up:
+  Young, Black & Bold, a programme exploring Black youth futures, film and culture through Black
+  British cinema; 79 upcoming events listed on EventsList." cardiff.gov.uk Workplace Parking Levy
+  consultation listing (accessed 2026-12-04): confirms Butetown Pavilion as active community hub at
+  Dumballs Road CF10 5FE (drop-in sessions 30 Oct and 11 Nov 2026). nearhere.events confirms
+  regular youth club activity Oct 2026.
+
