@@ -9760,3 +9760,18 @@ collection, and the Llandaff Cathedral archives.
 - Cardiff Council Art Collection: already in RES-096.
 - Artis Community / Artis Community digitisation: Pontypridd-based, outside Cardiff scope.
 
+
+---
+
+## Candidate FAC terms (needs alex)
+
+The following Discipline values were used in batch rows but are NOT yet in taxonomy_facets.csv.
+They are recorded here for ontology review — do not add FAC rows to the CSV without alex's approval.
+
+- **Science-as-Culture (Discipline)** — originally applied to RES-150 (Harry Morrey Salmon
+  Photographic Collection) but changed to 'Heritage & Archaeology; Visual Arts' for vocab
+  compliance. The collection documents natural history / scientific fieldwork as cultural practice
+  (photography as scientific method, early 20th century naturalist culture). Precedent: same
+  pattern as RES-067 Intangible Heritage addition — propose 'Science-as-Culture' as a Discipline
+  FAC value for future collections covering scientific practice as cultural production (natural
+  history, astronomy, engineering heritage, etc.).
