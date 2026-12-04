@@ -3851,3 +3851,86 @@ Four new event entries (EVT-060..EVT-063). Pool ran dry at 4; see shortfall note
 
 No new taxonomy terms introduced. All Discipline, Scale_Governance, Language_Provision
 and Access values reuse established spellings.
+# Continuation batch 41 — sources (sites, ninth round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-082…SITE-086,
+sequential after SITE-081). All URLs accessed 2026-12-03.
+
+- **SITE-082 St Teilo's Church, St Fagans / Eglwys Sant Teilo, Sain Ffagan**
+  (Parent_Site_ID SITE-002) — Amgueddfa Cymru Collections Online (original
+  location Llandeilo Tal-y-bont; late 12th century; moved to St Fagans
+  1984-5; opened 2007; refurbished as c.1530):
+  https://museum.wales/collections/historic-buildings/32/St-Teilos-Church/
+  Welsh page "Eglwys Sant Teilo":
+  https://amgueddfa.cymru/casgliadau/adeiladau-hanesyddol/32/Eglwys-Sant-Teilo/
+  Wikipedia: https://en.wikipedia.org/wiki/St_Teilo's_Church,_Llandeilo_Tal-y-bont
+  Venue of EVT-056 (Plygain):
+  https://museum.wales/stfagans/whatson/12135/Plygain-Service/
+  Sub-site note: SITE-002 is the museum site; SITE-082 is one re-erected
+  building within it (precedent SITE-058 The Vulcan).
+- **SITE-083 Reardon Smith Lecture Theatre / Darlithfa Reardon Smith**
+  (Parent_Site_ID SITE-001) — Amgueddfa Cymru venue hire (named after Sir
+  William Reardon Smith; up to 300 seats; lectures, performances,
+  ceremonies; original staging):
+  https://museum.wales/hire/reardon-smith-lecture-theatre/
+  Welsh page title "Darlithfa Reardon Smith":
+  https://amgueddfa.cymru/llogi/darlithfa-reardon-smith/
+  Venue of EVT-041 (Movies at the Museum; "Reardon Smith Lecture Theatre,
+  rear of National Museum Cardiff").
+  Sub-site note: building level = SITE-001 National Museum Cardiff; this row
+  is the auditorium within it (not a separate tenant).
+- **SITE-084 Cardiff Masonic Hall / Teml y Seiri Rhyddion** — Cadw listing
+  13720 (Grade II, designated 19/05/1975; former United Methodist Free
+  Church 1863-4 by Hartland and Son; bought by Freemasons 1893; converted
+  1895; Edgar Rutter Temple 1920s):
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13720
+  Welsh report name "Teml y Seiri Rhyddion":
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=cy&id=13720
+  Official history page (opened to Freemasonry 26 Sep 1895):
+  https://www.cardiffmasonichall.co.uk/history/
+  South Wales Mason (blue plaque; open days; private hire; TV/film location):
+  https://www.southwalesmason.com/blue-plaque-commemorate-history-freemasonry-within-cardiff/
+  Venue of the Cardiff Mini Film Festival 2027 (EVT-057):
+  https://www.cardiffminifilmfestival.co.uk/2027-festival/
+  Discipline "Film" reflects screenings and filming use (flagged).
+  Building-level row: no existing tenant row shares this building.
+- **SITE-085 Llandaff War Memorial** — Cadw listing 13703 (Grade II; 1924;
+  Goscombe John bronzes; plinths by J P Grant; north end of The Cathedral
+  Green; group value):
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13703
+  Coflein NPRN 32781: https://coflein.gov.uk/en/site/32781/
+  The Cadw Welsh report keeps the English name, so EN is repeated in CY.
+  Precedent: SITE-053 Welsh National War Memorial.
+- **SITE-086 ATRiuM (University of South Wales Cardiff Campus)** —
+  Wikipedia, University of South Wales: ATRiuM at 86-88 Adam Street,
+  Adamsdown; opened 2007; extended for £14.7m and reopened September 2016;
+  180-seat theatre space, cinema, TV studio.
+  https://en.wikipedia.org/wiki/University_of_South_Wales
+  LezDiff 2026 held "AT ATRIUM, UNIVERSITY OF SOUTH WALES, ADAM STREET
+  CARDIFF CF24 2JU": https://lezdiff.org/lezdiff-2026-programme/
+  southwales.ac.uk returned 403 to curl, so the university's own page was
+  not used.
+  District: Adamsdown is not an established District value. City Centre is
+  used (Wikipedia: "Adamsdown area of Cardiff city centre"; flagged).
+  Scale "Independent / Grassroots" follows the precedent for
+  university-linked rows (SITE-032; flagged). No Welsh building name was
+  verified, so EN is repeated.
+  Building-level row: no existing tenant row shares this building.
+
+## Dropped / not added (batch 41)
+
+- **Urban Crofters Church (Crofts Street, Roath)** — community/faith venue
+  for EVT-058/EVT-059. Only third-party listings were found and there is no
+  heritage designation. Not added.
+- **Llandaf Memorial Hall** (rehearsal base of ORG-055) — no official or
+  council page found confirming public cultural programming. Dropped.
+- **St Fagans Castle and gardens** — a sub-site of SITE-002 (Cadw-listed),
+  but deferred to avoid over-weighting SITE-002 this round.
+- No verification drops.
+
+## Candidate FAC terms (needs alex)
+
+- **District value**: Adamsdown (SITE-086; also the original site of
+  SITE-058 The Vulcan).
+- **Commemorative / Memorial** (site type): SITE-085 (cf. SITE-053).
+- **Lecture / Auditorium** (sub-site type): SITE-083.
