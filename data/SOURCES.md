@@ -9382,3 +9382,63 @@ festive music performances.
   Music Performances; National Museum Cardiff; 28 November, 5–6, 12–13, 17 & 19–20 December
   2026; All; Free' — confirms museum-wide seasonal festive music programme.
 
+# Continuation batch 118 — sources (organisations, twenty-sixth round)
+
+Five new organisation entries (ORG-148..ORG-152). These are the volunteer
+heritage and civic groups behind resources or sites already in the dataset
+that had no organisation row of their own. All URLs accessed 2026-12-04.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-148 Friends of Cathays Cemetery** (charity 1138931):
+  https://cathayscemetery.coffeecup.com/ ;
+  register data: https://opencharity.wales/charity/1138931
+  The website on the register (friendsofcathayscemetery.co.uk) loads but
+  serves an empty page, so the live coffeecup site is cited. Custodian of
+  RES-120; site SITE-048.
+- **ORG-149 Roath Local History Society** (founded 1978):
+  https://roathlocalhistorysociety.org/programme/ (2026-27 lecture
+  programme at St Edward's Church, SITE-101);
+  https://roathlocalhistorysociety.org/wp-content/uploads/2026/10/roath-local-history-society-newsletter-september-2026.pdf
+  Partner listing: https://www.cardiffcivicsociety.org/partners
+  Custodian behind RES-023.
+- **ORG-150 Grangetown Local History Society** (founded 1995):
+  http://grangetownhistory.co.uk/grangehistory1.htm (monthly meetings at
+  Glamorgan Archives, autumn 2026 talks at Grange Pavilion SITE-059, audio
+  history project, archive at Glamorgan Archives = RES-022).
+- **ORG-151 Friends of Cardiff Reservoirs** (CIO, charity 1214431,
+  registered 6 Aug 2025): https://www.friendsofcardiffreservoirs.org/ ;
+  https://opencharity.wales/charity/1214431
+  Co-lead of RES-140. District uses the established north-Cardiff value
+  'Tongwynlais (North Cardiff)' for Llanishen, as ORG-147 does.
+- **ORG-152 Llandaff Society / Cymdeithas Llandaf** (founded 1977):
+  https://llandaffsociety.co.uk/ (live; the site description confirms the
+  1977 founding and aims; web_extract timed out, so the HTML meta was read
+  with curl).
+  https://www.cardiffcivicsociety.org/partners ;
+  Senedd evidence, 2014 (Civic Trust for Wales affiliation, 250+ members):
+  https://busnes.senedd.cymru/documents/s33726/PB%2028%20Cymdeithas%20Llandaf%20Saesneg%20yn%20Unig.pdf
+  Newsletter 128: https://docslib.org/doc/1164185/llandaff-society-cymdeithas-llandaf-war-memorial
+  https://livingmags.co.uk/llandaff-boy/
+  The older website llandaffcity.co.uk returns 404.
+
+## Dropped / not added (batch 118)
+
+- **Rhiwbina Society, Roath Mill Gardens Conservation Society, Llandaf
+  Fields People's Hub** (also Cardiff Civic Society partners): not verified
+  beyond the one-line partner listing this round. Candidates for a later
+  round.
+- **Scouts/guides arts programmes, allotment show societies, vintage fair
+  organisers, open-garden schemes** (as suggested in the brief): no
+  Cardiff-specific organisation with a verifiable cultural programme was
+  confirmed this round.
+- **Llandaff North Community Association** (charity 511082): general
+  community-welfare purposes, with no cultural or heritage programme
+  verified.
+
+## Candidate FAC terms (needs alex)
+
+- **Friends Group (site-specific heritage charity)**: ORG-148, ORG-151 (cf.
+  ORG-145 Friends of Roath Park).
+- **Local History Society**: ORG-149, ORG-150 (cf. ORG-124, ORG-144).
+- **Civic Society**: ORG-152 (cf. ORG-119).
