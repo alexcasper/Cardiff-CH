@@ -6745,3 +6745,69 @@ cited first. No Welsh titles were verified, so the EN name is repeated in CY.
 - **Trans / LGBTQ+ Protest-Pride** (theme; raised again as LGBTQ+): EVT-099.
 - **Film Music Concert** (genre): EVT-100.
 - **Independent Author / Book Fair** (event type): EVT-101.
+
+---
+
+# Continuation batch 78 — sources
+
+Five new organisation entries (ORG-106..ORG-110).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-106 Hayaat Women Trust** — register-of-charities.charitycommission.gov.uk/en/charity-
+  search/-/charity-details/5043000/contact-information (accessed 2026-12-04): charity 1155727
+  HAYAAT WOMEN TRUST; "Charity reporting is up to date (on time)"; Butetown Community Centre
+  Loudoun Square Butetown Cardiff CF10 5JA. hayaatwomentrust.org (accessed 2026-12-04): "2nd
+  Floor Butetown Community Centre, Loundon Square, Cardiff CF10 5JA; Charity Reg No: 1155727;
+  women-led charity, formed in Cardiff, to support and empower the less advantaged people in our
+  communities in Wales and Sub-Saharan African countries." Welsh Government Grassroots Culture
+  Grant 2023–24 (gov.wales, accessed 2026-12-04): "Hayaat Women's Trust, deliver a culturally
+  sensitive traditional Somali creative session, £10,000, Young Somali Welsh women 11–14,
+  Cardiff." Note: same building as The Mentor Ring (ORG-108) — both at Butetown Community Centre,
+  Loudoun Square; different floors/units.
+
+- **ORG-107 Displaced People in Action (DPIA)** — register-of-charities.charitycommission.gov.uk/
+  en/charity-search/-/charity-details/4028041/full-print (accessed 2026-12-04): charity 1117456
+  DISPLACED PEOPLE IN ACTION LTD; charitable objects include "PROVISION OF FACILITIES FOR
+  RECREATION AND OTHER LEISURE TIME OCCUPATIONS IN THE INTERESTS OF SOCIAL WELFARE" and implicitly
+  Arts/culture/heritage/science; annual return for year ending 31 Dec 2025 filed 23 Sep 2026 (on
+  time); TAR filed 28 Sep 2026. register-of-charities: "Charity reporting is up to date (on time)";
+  HASTINGS HOUSE FITZALAN PLACE CARDIFF CF24 0BL. dpia.org.uk (accessed 2026-12-04): "Displaced
+  People in Action supports asylum seekers & refugees to rebuild their lives in Wales; 3rd Floor,
+  Hastings House, Fitzalan Place, Cardiff CF24 0BL; Charity Commission Reg: 1117456; founded 2001."
+  Cardiff Third Sector Council (C3SC) accounts (charity 1068623) confirmed DPIA as a funded partner.
+  District_Base Roath: Fitzalan Place CF24 0BL = Roath/Cathays area of Cardiff.
+
+- **ORG-108 The Mentor Ring** — register-of-charities.charitycommission.gov.uk/en/charity-search/-/
+  charity-details/5026837/contact-information (accessed 2026-12-04): charity 1149605 THE MENTOR
+  RING; "Charity reporting is up to date (on time)"; BUTETOWN COMMUNITY CENTRE 2ND FLOOR LOUDOUN
+  SQUARE CAERDYDD CF10 5JA. find-and-update.company-information.service.gov.uk/company/07472750
+  (accessed 2026-12-04): company 07472750 THE MENTOR RING LIMITED; Active; accounts due 31 Dec 2026
+  (not yet due). Welsh Government Grassroots Culture Grant 2024–25 (gov.wales, accessed 2026-12-04):
+  "The Mentor Ring, Culture Matters aims to undertake cultural activities, £3,954, South Asia, mixed
+  race, Afro-Caribbean and other ethnic groups, Cardiff." No confirmed public website found.
+  Note: same building as Hayaat Women Trust (ORG-106); both at Butetown Community Centre Loudoun Square.
+
+- **ORG-109 Kurdish All Wales Association (KAWA)** — kawa.wales (accessed 2026-12-04): "From our
+  base in Cardiff, we bring Kurdish, Welsh and other communities together through practical support,
+  cultural exchange, and initiatives that strengthen local life." kawa.wales/event-details/
+  kawa-kurdish-school-graduation (accessed 2026-12-04): event "KAWA Kurdish school Graduation,
+  27 Jun 2026, St Peter's R.C. Primary School, Southey St Cardiff CF24 3SP" — confirms 2026 activity.
+  find-and-update.company-information.service.gov.uk/company/14686201 (accessed 2026-12-04): company
+  14686201 KURDISH ALL WALES ASSOCIATION LTD; 120-122 Broadway Cardiff CF24 1NJ; SIC 85520 (cultural
+  education); incorporated 24 Feb 2023. Welsh Government Grassroots Culture Grant 2023–24 (gov.wales,
+  accessed 2026-12-04): "Kurdish Wales, deliver 25 Kurdish language classes and 25 music and dance
+  drop-in classes, £5,000, Kurdish families across South Wales, Cardiff." Note: accounts up to
+  28 Feb 2026 were due 30 Nov 2026 (4 days overdue at research date); company remains Active with
+  no Gazette notices found.
+
+- **ORG-110 Black Gold Productions Ltd** — find-and-update.company-information.service.gov.uk/
+  company/12992666 (accessed 2026-12-04): company 12992666 BLACK GOLD PRODUCTIONS LIMITED; Flat 5
+  Bethlehem Court Eyre Street Cardiff CF24 2JT; SIC 18130 (pre-press/pre-media services) + 73120
+  (media representation); incorporated 3 Nov 2020; Active (confirmed Lursoft 01.08.2026). Welsh
+  Government Grassroots Culture Grant 2023–24 (gov.wales/sites/default/files/publications/2026-09/
+  atisn27362doc1_0.pdf, accessed 2026-12-04): "Black Gold Productions, immersive and engaging
+  historical Virtual Reality experience, £10,090, Students, educators, history enthusiasts and
+  marginalised communities, Cardiff." No confirmed public website found. District_Base Roath:
+  Bethlehem Court Eyre Street CF24 2JT = Roath area of Cardiff.
+
