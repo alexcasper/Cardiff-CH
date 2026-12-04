@@ -5745,3 +5745,57 @@ Five new organisation entries (ORG-081..ORG-085).
   Riverside) is in the Riverside area adjacent to Canton; Riverside is not an established
   District_Base value so mapped to nearest: Canton.
 
+# Continuation batch 63 — sources (archives/resources, thirteenth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-072…RES-076,
+sequential after RES-071). All are National Library of Wales fonds; the AtoM
+pages were read directly (HTTP 200). All URLs accessed 2026-12-04. EN is
+repeated in CY (catalogue titles are English).
+
+- **RES-072 The Alun Hoddinott Archive** — GB 0210 ALHODD; 1933-2013; 189
+  boxes; Professor of Music at Cardiff 1967-1987; co-founded the Cardiff
+  Festival of Twentieth Century Music in 1967:
+  https://archives.library.wales/index.php/alun-hoddinott-archive-2
+- **RES-073 Peter Finch Papers** — GB 0210 PETERFINCH; c1967-2010; "born in
+  Cardiff in 1947"; Real Cardiff trilogy research; Cardiff poetry readings;
+  Second Aeon: https://archives.library.wales/index.php/peter-finch-papers
+- **RES-074 Peter Reynolds Papers** — GB0210 PTREYN; 1965-2016; "a Cardiff
+  born composer, writer, critic and teacher"; performances at Chapter, St
+  David's Hall and WMC: https://archives.library.wales/index.php/peter-reynolds-papers
+- **RES-075 Association of Artists and Designers in Wales Records** — GB
+  0210 AADW; 1974-1998; 79 boxes; "formed in Cardiff on 6 June 1974";
+  includes a Cardiff branch series 1976-1995:
+  https://archives.library.wales/index.php/association-of-artists-and-designers-in-wales-records
+  AADW link to Cardiff Print Workshop (1979, Tyndall Street):
+  https://cardiffprintworkshop.co.uk/about-cpw/
+- **RES-076 Brith Gof Archive** — GB 0210 BRIGOF; [1974]-[2007]; 1.723
+  cubic metres; founders left Cardiff Laboratory Theatre in 1981; "In
+  [?1987] they relocated to Cardiff but returned to West Wales in 1994";
+  English and Welsh: https://archives.library.wales/index.php/brith-gof-archive-2
+  The Cardiff connection is a period (c1987-1994), not the whole life of
+  the company. It is flagged as the weakest Cardiff link.
+
+## Dropped / not added (batch 63)
+
+- **Chapter Art Centre papers (NLW ex 2526, Christine Kinsey donation)** —
+  verified (https://archives.library.wales/index.php/chapter-art-centre-papers),
+  but it likely overlaps RES-024 Chapter Arts Centre Archive (custodian
+  "Glamorgan Archives / National Library of Wales"). Not added to avoid a
+  duplicate. Coordinator to decide whether RES-024 should be split.
+- **The Tŷ Cerdd Archive (NLW; formerly the Welsh Music Information Centre,
+  Cardiff)** — overlaps RES-015 Tŷ Cerdd Welsh Music Collection. Not added.
+- **Grace Williams Music Manuscripts (NLW)** — the composer is from Barry,
+  so the Cardiff link is indirect. Not added.
+- **Glamorgan Archives D1790 New Theatre Cardiff Programme** — a single item
+  that overlaps RES-038 (DTHN). **D1970 Cathedral Road Presbyterian Church**,
+  **D1920 Cardiff Business Club** and **D1990 Cardiff Exchange Club** — not
+  cultural.
+- Candidate space: NLW personal and company fonds with a Cardiff link
+  remain a source, but Glamorgan Archives' Cardiff cultural holdings are
+  largely exhausted.
+
+## Candidate FAC terms (needs alex)
+
+- **Personal Papers of Creators** (resource type): RES-072, RES-073, RES-074.
+- **Artists' Professional Association** (theme): RES-075.
+- **Site-specific Performance** (theme): RES-076.
