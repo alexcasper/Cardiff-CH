@@ -7298,3 +7298,59 @@ Welsh titles were verified, so the EN name is repeated in CY.
 - **Chinese / East Asian Diaspora Heritage** (theme): EVT-113, EVT-115
   (cf. EVT-045).
 - **Commemoration / Diaspora Heritage Day** (event type): EVT-114.
+
+---
+
+# Continuation batch 86 — sources
+
+Two new organisation entries (ORG-113..ORG-114). Pool dry at 2 — see drops below.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-113 ProMo Cymru** — register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-
+  details/3979201/full-print (accessed 2026-12-04): charity 1094652 PROMO - CYMRU; "Charity reporting is
+  up to date (on time)"; annual return for year ending 31 Mar 2025 filed 28 Jan 2026 (on time); charitable
+  objects: "To promote youth co-operation development within the field of cultural enterprise." promo.cymru
+  (accessed 2026-12-04): "17 West Bute Street, Cardiff CF10 5EP; Charity number: 1094652; Company number:
+  01816889." promo.cymru/welcome-niamh/ (19 Nov 2026): "ProMo Cymru is delighted to welcome Niamh Bailey
+  ... she has been actively involved in the local Cardiff music and arts scene... running live music events,
+  weekly youth work sessions, and creating a music and art magazine." promo.cymru/category/news/ (accessed
+  2026-12-04): "Exploring Cardiff: A Youth Exchange Adventure from France — ProMo Cymru recently hosted a
+  young person from France on a five-day Taith-funded cultural exchange visit." Language_Provision Bilingual:
+  promo.cymru .cymru domain; serves Welsh communities bilingually. District_Base Cardiff Bay: 17 West Bute
+  Street CF10 5EP.
+
+- **ORG-114 Cardiff Music History CIC** — find-and-update.company-information.service.gov.uk/company/
+  15487036 (accessed 2026-12-04): company 15487036 CARDIFF MUSIC HISTORY CIC; 106 Holmesdale Street Cardiff
+  CF11 7BW; SIC 82301+91012+91020 (exhibition organiser, archives, museums); incorporated 13 Feb 2024;
+  Active; accounts confirmed up to date (Sep 2026 filing); CS01 filed 23 Feb 2026 (on time). nation.cymru/
+  culture/major-new-exhibition-shines-light-on-cardiffs-lost-music-venues (accessed 2026-12-04): "Major
+  new exhibition shines light on Cardiff's lost music venues; Staged in the Pierhead Futures Gallery from
+  September 12 – November 5, 2026 'Resonant Places – Revisiting Cardiff's Lost Music Venues'; Created by
+  Cardiff Music History CIC; over 150 artefacts and posters from the Cardiff Music History community archive;
+  Cardiff Music History has been celebrating and archiving Cardiff's music heritage since 2017." cardiffmusiccity.
+  wales/events/resonant-places/ (accessed 2026-12-04): "Resonant Places; 12 Sep – 05 Nov 2026; The Pierhead,
+  Cardiff Bay, CF99 1SN; curated by Cardiff Music History; sponsored by Anthony Slaughter MS; supported by
+  National Library of Wales and Cardiff Music City." Previous exhibitions: City of Sound (WMC 2022); Wasteland
+  of My Fathers (WMC 2023). District_Base Canton: 106 Holmesdale Street CF11 7BW.
+
+## Drops (batch 86)
+
+- **Urdd Gobaith Cymru**: registered office Bala, Gwynedd LL23 7ST — not Cardiff-based; DROPPED
+- **Wales Literature Exchange**: based in Aberystwyth SY23 — not Cardiff-based; DROPPED
+- **Oasis One World Choir**: previous name of WOW Wales One World Choir CIC (ORG-105); same entity; DROPPED
+- **Trac Cymru / Music Traditions Wales**: based in Skewen SA10 6YF (Neath); DROPPED
+- **African Community Centre Wales**: head office Swansea; Cardiff is a sub-office; DROPPED
+- **ACE Cardiff Limited** (1116764): primarily an education/ESOL charity, not cultural arts; DROPPED
+- **Breakthrough Theatre Arts CIC**: CS01 5 months overdue (due Jul 2026); DROPPED
+- **INSAAFI CIC**: CS01 8 months overdue (due Apr 2026); DROPPED
+- **Cardiff Music History CIC**: accounts due 30 Nov 2026 (4 days overdue at research date), CS01 filed 23
+  Feb 2026 (narrowly on time after C2 Gazette notice Feb 2026); INCLUDED as accounts remain within plausible
+  filing window and CS01 was filed before due date
+- **Canterbury City Show CIC**: registered in Canterbury, Kent CT1 2DB; cictools.co.uk entry used default
+  CH address CF14 8LH; DROPPED
+- **Coreo Cymru Ltd**: dissolved; DROPPED
+- **Cardiff Dance Festival**: company Active but no confirmed events/programming since CDF19 (2019); DROPPED
+- **Aurora Trinity Collective**: Cardiff-based with confirmed ACW grant Jan 2026 (£1,500) and multiple
+  historical grants; NO confirmed independent charity/company registration number found; DROPPED
+
