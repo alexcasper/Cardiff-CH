@@ -9325,3 +9325,60 @@ All URLs accessed 2026-12-04.
 - **Religious / Diocesan Archive**: RES-139 (cf. RES-035).
 - **Open Geospatial Heritage Dataset**: RES-141.
 - **Utility / Infrastructure Heritage Memories**: RES-140.
+
+---
+
+# Continuation batch 117 — sources
+
+Five new event entries (EVT-149..EVT-153): diverse recurring Cardiff events including a vegan
+market, annual musical theatre concert, craft makers market, living history programme, and
+festive music performances.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-149 Cardiff Vegan Christmas Market** — veganfests.com/festivals/cardiff-vegan-christmas-
+  market-2026 (accessed 2026-12-04): 'Cardiff Vegan Christmas Market; Sunday, November 29, 2026;
+  10am–4pm; The Angel Hotel, Cardiff, Wales; A vegan and cruelty-free Christmas market with 50+
+  stalls, run by the Vegan Christmas Market Co.; Recurring — annual; Free entry.'
+
+- **EVT-150 A Night at the Musicals** — wmc.org.uk/en/whats-on/2026/a-night-at-the-musicals
+  (accessed 2026-12-04): 'With Welsh of the West End and The Novello Orchestra; Donald Gordon
+  Theatre; 21 June 2026; Following two years of sold-out shows, this special concert returns to
+  the Wales Millennium Centre in 2026 ... this spectacular concert that has become an annual
+  fixture in the Wales Millennium Centre calendar is not to be missed.' wmc.org.uk/events/
+  a-night-at-the-musicals (accessed 2026-12-04): 'A Night at the Musicals 11 July 2027, Donald
+  Gordon Theatre; Following three years of sell-out shows, this special concert returns to the
+  Wales Millennium Centre in 2027' — confirms annual series 2024/2025/2026/2027. planomato.com/
+  en/cardiff/most-popular (accessed 2026-12-04): 'Annual concert of musical theatre classics by
+  The Novello Orchestra and Welsh of the West End at the Donald Gordon Theatre.'
+
+- **EVT-151 Cardiff Pottery Workshops Foundation Makers Markets** — cardiffpotteryworkshops.com/
+  makers-market-2026 (accessed 2026-12-04): 'Come and join us for our Merry Makers Market 2026
+  for what promises to be a fun filled festive weekend; as well as over 40 makers stands... we'll
+  also be hosting our ever popular Paint a Bauble workshops and Throwing Tasters throughout the
+  weekend; Cardiff Pottery Workshops Foundation, Unit 12 Llandough Trading Estate, Cardiff,
+  CF11 8RR.' Also: 'Thank You for Making Our Summer Makers Market 2026 Such a Success!'
+  eventbrite.co.uk/e/merry-makers-market-tickets-2004965755547 (accessed 2026-12-04): 'Merry
+  Makers Market; Saturday December 12 – Sunday December 13, 2026; Cardiff Pottery Workshops
+  Foundation, Unit 12 Llandough Trading Estate, Cardiff CF11 8RR; By Cardiff Pottery Workshops
+  Foundation.'
+
+- **EVT-152 Step into History at St Fagans** — museum.wales/stfagans/whatson/12951/Step-into-
+  history-at-St-Fagans-/ (accessed 2026-12-04): 'Step back in time at St Fagans this summer as
+  you drop in to your favourite buildings to check if there's anyone home; There'll be some
+  special guests in the historic buildings around Gwalia Green; See unique objects from the
+  Amgueddfa Cymru collection including vehicles and carts; 1–31 August 2026, 11am–4pm; Free.'
+  museum.wales/whatson/?date_range=2026-08-13 (accessed 2026-12-04): 'Step into history at St
+  Fagans, St Fagans National Museum of History, 1–31 August 2026, 11am–4pm, All, Free' —
+  confirms the annual living history programme running throughout August 2026.
+
+- **EVT-153 Festive Music at St Fagans** — museum.wales/stfagans/whatson/13092/Festive-Music-at-
+  St-Fagans/ (accessed 2026-12-04): 'Get yourself in the Christmas spirit by listening to some
+  festive favourites; performances from: 28 November 11am and 12.30pm — Tongwynlais Temperance
+  Band; 19 December 11am, 12.30pm and 2.30pm — Cardiff and Vale Youth Brass Band; 20 December
+  11am and 12:30pm — CF1; 28 November–20 December 2026; All; Free; CF5 6XB.' museum.wales/
+  whatson/ (accessed 2026-12-04): 'Event: Festive Music at St Fagans; St Fagans National Museum
+  of History; 28 November–20 December 2026; Suitability: All; Cost: Free' and 'Event: Festive
+  Music Performances; National Museum Cardiff; 28 November, 5–6, 12–13, 17 & 19–20 December
+  2026; All; Free' — confirms museum-wide seasonal festive music programme.
+
