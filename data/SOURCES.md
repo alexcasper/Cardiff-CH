@@ -8660,3 +8660,85 @@ Cardiff Council's Public Art Register and national databases.
   2026-12-04): lists the memorial in the Cathays Park civic centre ensemble (City Hall, National
   Museum, Law Courts, Welsh National War Memorial SITE-053).
 
+# Continuation batch 107 — sources (archives/resources, twenty-third round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-127…RES-131,
+sequential after RES-126). Per the brief, this round covers cinema
+ephemera, parks history, allotment/community records and an athletics
+archive. All URLs accessed 2026-12-04.
+
+- **RES-127 Solomon Andrews and Son Records (DAB)** — Epexio (title
+  confirmed): https://glamorgan.epexio.com/en/records/DAB
+  TNA collection-level description (GB 0214 DAB; 1786-1998; 4.2 cubic
+  metres; bus/tram and cinema businesses):
+  https://discovery.nationalarchives.gov.uk/download/GB%200214%20DAB_cld
+  Glamorgan Archives blog, "Solomon Andrews and the Early Cinemas of
+  Glamorgan", 11 Mar 2022 (Central, The Hayes, 1911; Castle, Swansea 1913;
+  Central, Porth 1916 with cash books, film notebooks 1919-1945 and
+  management letters 1920-1947; Olympia, Queen Street, 1922):
+  https://glamarchives.wordpress.com/2022/03/11/solomon-andrews-and-the-early-cinemas-of-glamorgan/
+  Discipline "Film" covers the cinema records; distinct from RES-102
+  (Circle Cinemas, D1183).
+- **RES-128 Cardiff Parks Digital Archive (CardiffParks)** — home page
+  (site scope; Pettigrew history):
+  https://www.cardiffparks.org.uk/
+  Roath Park history (sources incl. the Superintendent's Report Book):
+  https://www.cardiffparks.org.uk/roathpark/info/index.shtml
+  Pettigrew page (Report Book PDF "currently in the care of the Cardiff
+  Council's Parks Service"):
+  https://www.cardiffparks.org.uk/pettigrew/
+  The row is a volunteer site; it overlaps the descriptions of the park
+  sites (SITE-030, SITE-049, SITE-057, SITE-065, SITE-066).
+- **RES-129 Pettigrew Family Archive** — family archive site (1850-1950;
+  MODES cataloguing; ephemera index; 2006 Old Library exhibition):
+  https://www.pettigrews.org.uk/pfh/pfh-index.htm
+  Ephemera index: https://www.pettigrews.org.uk/pfh/ephemera/ephemera-index.htm
+  Wikipedia (career dates; its "held in the Cardiff City archives" refers
+  to the younger Pettigrew's unpublished history, not this family archive):
+  https://en.wikipedia.org/wiki/Andrew_Pettigrew_(landscape_gardener)
+  The photograph pages are marked "not yet available" on the site. The
+  archive's current physical location is not stated; flag if it is later
+  deposited.
+- **RES-130 Rhiwbina Garden Village Limited Records (DGSR)** — Epexio
+  (title confirmed): https://glamorgan.epexio.com/en/records/DGSR
+  Collection description (GB 0214 DGSR; 1907-1978; 0.72 cubic metres;
+  1918 photograph of allotment gardens; formed 1912 as the Cardiff
+  Worker's Co-operative Garden Village Society):
+  https://docslib.org/doc/861456/gb-0214-dgsr-title-rhiwbina-garden-village-limited-records-date-s-1907-1978-level-of-description-fonds-level-2-extent-0-72-cubic-metres
+  A mirror of the same description; the TNA download endpoint returned
+  500 (the equivalent DAB endpoint worked).
+- **RES-131 National Athletics Archive Files on Cardiff Clubs** — XATH
+  hierarchy (file 35, Cardiff Amateur Athletic Club 1968-1970; file 120b,
+  Roath Cardiff Harriers c.1953):
+  https://calmview.bham.ac.uk/TreeBrowse.aspx?src=CalmView.Catalog&field=RefNo&key=XATH/Z/5/12
+  and .../XATH/Z/5/118
+  Cardiff Athletics club history (1882 founding at the Royal Oak; 1968
+  merger of Roath Harriers and Birchgrove Harriers; Maindy Stadium 1951):
+  https://cardiffathletics.org/cardiff-amateur-athletic-club/
+  Welsh Athletics "The Glory Years of Cardiff AAC":
+  https://www.welshathletics.org/cy/blog/post/the-glory-years-of-cardiff-aac
+  The two files are small and the archive is at Birmingham. Flagged as the
+  weakest row. Note the coincidence that Roath Harriers was founded at the
+  Royal Oak on Newport Road (SITE-148).
+
+## Dropped / not added (batch 107)
+
+- **S A Brain & Co Ltd brewery records (1889-1988)** — the GENUKI
+  business-records list points enquiries to the Business Archives Council
+  in London without a confirmed current repository; no Glamorgan Archives
+  reference was found. Dropped.
+- **George Sykes' 1935 allotment plan** — cited in a 2009 council
+  scrutiny report as "(Glamorgan Record Office)" but no catalogue
+  reference was found. Dropped.
+- **Cardiff Allotment Holders Association (est. 2015)** — a campaigning
+  body; no archive collection verified. Dropped.
+- **Pettigrew Report Book / unpublished history** — covered inside
+  RES-128/RES-129; their physical locations (Parks Service / Cardiff City
+  archives) are secondary. Not added separately.
+
+## Candidate FAC terms (needs alex)
+
+- **Cinema Business Records** (sub-type): RES-127 (cf. RES-102).
+- **Parks & Horticultural Heritage** (theme): RES-128, RES-129, RES-130.
+- **Garden Village / Planned Community Records**: RES-130.
+- **Sporting Club Archive** (Resource_Type gap): RES-131 (cf. RES-040).
