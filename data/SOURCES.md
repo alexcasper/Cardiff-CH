@@ -6103,3 +6103,84 @@ Five new organisation entries (ORG-091..ORG-095).
   name "Llwybr Papur" and bilingual charity registration confirm bilingual identity.
   District_Base Canton: 19 Carmarthen Street CF5 1QG = Canton area of Cardiff.
 
+# Continuation batch 69 — sources (archives/resources, fourteenth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-082…RES-086,
+sequential after RES-081). All URLs accessed 2026-12-04. The cardiff.ac.uk
+and archiveshub.jisc.ac.uk pages return a 403 bot-check to curl but were read
+via web_extract (flagged). EN is repeated in CY (English-only catalogue
+titles).
+
+- **RES-082 W. Goscombe John Manuscripts (NLW)** — GB 0210 MSGOSCOMBE; "born
+  in Cardiff on 21 February 1860"; Cardiff Art School 1871-1881; 2 volumes;
+  English and French (HTTP 200):
+  https://archives.library.wales/index.php/w-goscombe-john-manuscripts
+  The link to Llandaff War Memorial (SITE-085, Goscombe John 1924) follows
+  the batch 41 Cadw 13703 citation.
+- **RES-083 Edward Thomas Archive (Cardiff University)** — collection page
+  (scope list; R. George Thomas, Professor of English at Cardiff; "the
+  largest single collection of material relating to Edward Thomas and his
+  family"): https://www.cardiff.ac.uk/special-collections/explore/archives/edward-thomas-archive
+  Reference GB 1239 424 per the Archives Hub image credit:
+  https://blog.archiveshub.jisc.ac.uk/2022/10/04/digital-content-on-archives-hub/
+  This page returns 403 to curl; the reference was seen only in the search
+  result snippet (flagged).
+  TNA accessions to Cardiff University 2014 (Thomas papers 1853-2010, ref
+  424; Wynne ref 434; Cudlipp ref 432):
+  https://www.nationalarchives.gov.uk/accessions/2014/14returns/14ac1239.htm
+  The Cardiff link is the repository and the Cardiff scholar who built it.
+  Thomas himself was London-born (precedent: RES-031 Morfydd Owen at the
+  same repository). Flagged.
+- **RES-084 David Wynne Papers (Cardiff University)** — Archives Hub
+  repository listing ("Papers of David Wynne (1900-1983), Welsh music teacher
+  and composer"):
+  https://archiveshub.jisc.ac.uk/search/locations/7ece46db-5242-3590-988f-f23ea40100df
+  Scope and dates from the TNA 2014 accessions page (above). Teaching at
+  Cardiff College of Music and Drama 1961-1971 and Cardiff University
+  1970-1979: https://en.wikipedia.org/wiki/David_Wynne_(composer)
+  DWB entry linking the Cardiff University archive:
+  https://biography.wales/article/s10-WYNN-DAV-1900.html
+  The former dedicated cardiff.ac.uk page (…/david-wynne-archive) returns
+  404, so the repository listing is cited instead. Flagged.
+- **RES-085 Ivor Novello Stage and Film Collection (V&A)** — Archives Hub
+  record GB 71 THM/36 ("Born in Cardiff in 1893 to Clara Novello Davies"):
+  https://archiveshub.jisc.ac.uk/search/archives/27ff37d0-da7c-3713-9a5a-23fe392ccee8
+  This is the first custodian outside Wales in the table, and the Cardiff
+  link is birth only. Flagged for the coordinator; a Cardiff-born figure of
+  this stature seemed in scope. The NLW Novello file (NLW MS 23204D, dropped
+  in batch 67) is a different, minor item.
+- **RES-086 Hugh Cudlipp Papers (Cardiff University)** — Tom Hopkinson Centre
+  for Media History page ("Cudlipp Collection: Letters and documents
+  concerning Hugh Cudlipp's early journalistic career in Cardiff…"):
+  https://www.cardiff.ac.uk/research/explore/research-units/tom-hopkinson-centre-for-media-history
+  Born in Cardiff; Howard Gardens High School; archive at Cardiff University
+  Special Collections: https://en.wikipedia.org/wiki/Hugh_Cudlipp
+  Discipline is set to "Literature" because there is no journalism/media
+  facet. Flagged (see FAC note).
+
+## Dropped / not added (batch 69)
+
+- **RWCMD Institutional Archive (Archives Hub GB 3489 001, c.150 boxes)** —
+  overlaps RES-011 RWCMD Archives and Library.
+- **Tom Hopkinson Collection (Cardiff University)** — verified via the Centre
+  page, but Hopkinson's Cardiff link is the Centre he founded, and a second
+  journalism row in one batch was not wanted. Deferred to a later round.
+- **Cardiff University "Theatre reviews and programmes, 1944-78"** — only a
+  title in the repository listing; creator and scope not verifiable. Dropped.
+- **Ray Davies Papers** and **John Barnard Jenkins Papers (NLW)** — the
+  creators were born in Cardiff, but the content is political, not cultural.
+  Dropped.
+- **J. M. Lewis Papers (NLW ex 1797)** — a single file. Dropped.
+- **Sherman Theatre, Cardiff Polyphonic, St David's Hall, Cardiff Little
+  Theatre** — no NLW fonds found by catalogue search.
+- Candidate space: the Cardiff University Special Collections personal
+  archives (via Archives Hub) are the main remaining seam; NLW
+  "born in Cardiff" creators are now largely exhausted.
+
+## Candidate FAC terms (needs alex)
+
+- **Journalism / Media History** (Discipline facet): RES-086 (and the
+  deferred Tom Hopkinson Collection).
+- **Sculpture / Public Monument Makers** (theme): RES-082.
+- **Diaspora Holdings (Cardiff-related material held outside Wales)**
+  (custodian scope): RES-085.
