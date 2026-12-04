@@ -7354,3 +7354,61 @@ Two new organisation entries (ORG-113..ORG-114). Pool dry at 2 — see drops bel
 - **Aurora Trinity Collective**: Cardiff-based with confirmed ACW grant Jan 2026 (£1,500) and multiple
   historical grants; NO confirmed independent charity/company registration number found; DROPPED
 
+# Continuation batch 87 — sources (archives/resources, eighteenth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-102…RES-106,
+sequential after RES-101). All are Glamorgan Archives collections, found via
+The National Archives annual accessions returns for Glamorgan Archives
+(repository 214) and confirmed on the Glamorgan Archives Canfod (Epexio)
+catalogue: record title plus catalogue description from the page metadata.
+As in batch 81, the Epexio record body is rendered by JavaScript, so dates
+come from the TNA accession lines. All URLs accessed 2026-12-04.
+
+- **RES-102 Circle Cinemas Records (D1183)** — catalogue (names the Monico,
+  Rhiwbina): https://glamorgan.epexio.com/en/records/D1183
+  TNA accessions 2014 (1920-2001): https://www.nationalarchives.gov.uk/accessions/2014/14returns/14ac214.htm
+  The company was based in Bridgend; the Cardiff link is the Monico,
+  Rhiwbina, and the TNA line "cinemas in Cardiff, Barry and elsewhere".
+  Flagged.
+- **RES-103 Cardiff and Vale Peace Festival Records (D1036)** — catalogue:
+  https://glamorgan.epexio.com/en/records/D1036
+  TNA accessions 2014 (1984-2012; "with artwork and poetry submitted for
+  school competitions"): https://www.nationalarchives.gov.uk/accessions/2014/14returns/14ac214.htm
+- **RES-104 John O'Sullivan of Cardiff, Photographer, Records (D1061)** —
+  catalogue: https://glamorgan.epexio.com/en/records/D1061
+  TNA accessions 2014 (1935-2008; reporter; c1894-1999):
+  https://www.nationalarchives.gov.uk/accessions/2014/14returns/14ac214.htm
+  The TNA date range c1894 predates O'Sullivan's birth and presumably
+  covers collected material; it is quoted as given. Flagged.
+- **RES-105 Records of the Roald Dahl Arts Project (D1594)** — catalogue:
+  https://glamorgan.epexio.com/en/records/D1594
+  TNA accessions 2018 (1996-2003; "unrealised visitor attraction project
+  for Cardiff Bay"): https://www.nationalarchives.gov.uk/accessions/2018/18returns/18ac214.htm
+  Held over from batch 81 as a reserve.
+- **RES-106 William Bryar of Cardiff, Records (D1444)** — catalogue:
+  https://glamorgan.epexio.com/en/records/D1444
+  TNA accessions 2017 (c1960-1999): https://www.nationalarchives.gov.uk/accessions/2017/17returns/17ac214.htm
+  Held over from batch 81 as a reserve.
+
+## Dropped / held over (batch 87)
+
+- **Christopher Lowell Papers (D876)** — transparencies of Cardiff, the
+  valleys and the canal. Verified; reserve (more Glamorgan-wide than
+  Cardiff).
+- **Cardiff Municipal Musical/Operatic Society (D905)** — already RES-045.
+- **Millennium Stadium (D952)** and **Percy Thomas Partnership (D975)** —
+  already RES-094 and RES-093.
+- **E Turner & Sons, builders (D1079)** — a construction firm; not
+  cultural.
+- **Church, school, club and Lord Mayor collections** (D799, D933, D949,
+  D1177, D515 and others) — out of scope.
+- The 2024 and 2025 TNA returns pages for Glamorgan Archives returned 404.
+  With the 2011-2023 lists now largely mined, this source is close to
+  exhausted.
+
+## Candidate FAC terms (needs alex)
+
+- **Cinema Exhibition / Picture-house Records** (resource sub-type):
+  RES-102.
+- **Peace / Civic Arts Competition Records** (theme): RES-103.
+- **Unrealised Cultural Projects** (theme): RES-105.
