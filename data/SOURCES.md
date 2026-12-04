@@ -6184,3 +6184,83 @@ titles).
 - **Sculpture / Public Monument Makers** (theme): RES-082.
 - **Diaspora Holdings (Cardiff-related material held outside Wales)**
   (custodian scope): RES-085.
+
+---
+
+# Continuation batch 70 — sources
+
+Five new organisation entries (ORG-096..ORG-100).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-096 Ukrainian Hub Cymru Wales** — opencharities.uk/ew/1219099 (accessed 2026-12-04):
+  charity 1219099; registered 3 Aug 2026; address Lower Ground Floor 24 St Andrews Crescent
+  Cardiff CF10 3DD; objects include "THE ADVANCEMENT OF UKRAINIAN ARTS, CULTURE AND HERITAGE
+  BY HOSTING CULTURAL, EDUCATIONAL AND INTERCULTURAL ACTIVITIES FOR THE PUBLIC BENEFIT."
+  ukrainians.wales/welcome-to-ukrainian-hub-cymru-wales/ (accessed 2026-12-04): "Hub of
+  Ukrainian culture located right in the heart of Cardiff, close to the famous Castle; more
+  than 20 activities take place at the Ukrainian Hub every week... sewing classes, music
+  lessons, chess club, rhythmic gymnastics, dance classes; gradually transforming into a
+  cultural centre with Ukrainian library." opencharity.wales/charity/1219099: "What began in
+  2022 as a grassroots response to the arrival of Ukrainian refugees in Cardiff has grown into
+  a registered Welsh charity (1219099) supporting Ukrainians." LinkedIn confirms: "cultural
+  events" among weekly activities. No confirmed website for the Hub itself; ukrainians.wales
+  article used as evidence.
+
+- **ORG-097 Deaf Gwdihŵ CIC** — find-and-update.company-information.service.gov.uk/company/
+  16018002 (accessed 2026-12-04): company 16018002 DEAF GWDIHŴ CIC; registered office
+  59 Clarence Embankment Cardiff CF10 5GR; SIC 90010 (performing arts) + 90020 (support
+  activities) + 90030 (artistic creation) + 90040 (operation of arts facilities); incorporated
+  15 Oct 2024; CIC; Active. britdb.com (snapshot 1 Aug 2026): Active; director Jonathan Cotsen
+  (Jonny Cotsen). kronaxis.co.uk (17 Oct 2026): Active. actiondeafnesscymru.org.uk/cy/event-
+  details/deaf-gathering (accessed 2026-12-04): "Deaf Gathering Cymru is a deaf-led festival
+  in Cardiff brought to you by Deaf Gwdihŵ (Jonny Cotsen and Heather Williams) and Chapter.
+  Open to everyone, the three-day celebration from 21–23 November offers a dynamic programme
+  of culture and conversation with deaf perspectives at the centre. Canton Chapter Arts Centre,
+  Cardiff CF5 1JB, UK." Language_Provision Bilingual: Welsh name Gwdihŵ (Welsh for owl)
+  confirms Welsh cultural identity; serves Welsh Deaf community. District_Base Grangetown:
+  59 Clarence Embankment CF10 5GR = Grangetown area beside River Taff.
+
+- **ORG-098 Ministry of Life Education (MOL Education)** — register-of-charities.charity
+  commission.gov.uk/en/charity-search/-/charity-details/5275626/full-print (accessed 2026-
+  12-04): charity 1217269 MINISTRY OF LIFE EDUCATION; registered CIO 18 Mar 2026; address
+  76 CHURCH ROAD RUMNEY CARDIFF CF3 3BB; "Ministry Of Life Education provides alternative
+  education provision to young people between the ages of 16-25 in the form of music and
+  media in South Wales." Objects: provides advice and programmes in music and media to young
+  people excluded from mainstream education. find-and-update.company-information.service.gov.uk/
+  company/10060074 (accessed 2026-12-04): company 10060074 MINISTRY OF LIFE EDUCATION CIC;
+  same address CF3 3BB; SIC 85320 (Technical and vocational education); Active. Welsh
+  Government St David's Day 2026 Pilot Support Fund (llyw.cymru, Apr 2026): "Ministry Of
+  Life Education CIC Cardiff" listed. moleducation.co.uk confirmed website (accessed 2026-
+  12-04). District_Base Roath: Rumney CF3 3BB is in eastern Cardiff suburb; nearest
+  established District_Base is Roath.
+
+- **ORG-099 Soel Connect** — register-of-charities.charitycommission.gov.uk/en/charity-
+  search/-/charity-details/5086934 (accessed 2026-12-04): charity 1171628 SOEL CONNECT;
+  "Charity reporting is up to date (on time)"; address Theatre Y Crwys 77 Richmond Road
+  Cardiff CF24 3AR; email contactus@soelconnect.org.uk. opencharities.uk/ew/1171628:
+  registered 15 Feb 2017 (CIO); also known as "The Now Crew"; income £67,463 (Sep 2025),
+  £96,366 (Sep 2024); "runs a gospel music group / choir which seeks to bring hope to our
+  communities through music and arts." Welsh Government Grassroots Culture Grant (gov.wales/
+  sites/default/files/publications/2026-09/atisn27362doc1_0.pdf, accessed 2026-12-04):
+  £11,500 (2023–24) "bridging Black-led choir's rich musical heritage and the traditional
+  Welsh language hymns and songs"; £14,663 (2024–25) "Swn Llwythol Creative Boost —
+  music creative workshops and events." District_Base Roath: 77 Richmond Road CF24 3AR =
+  Roath/Cathays area of Cardiff (Theatre Y Crwys is on Richmond Road, Roath).
+
+- **ORG-100 Horn Development Association CIC** — find-and-update.company-information.service.
+  gov.uk/company/07012176 (accessed 2026-12-04): company 07012176 HORN DEVELOPMENT
+  ASSOCIATION COMMUNITY INTEREST COMPANY; 127 Bute Street Cardiff CF10 5LE; SIC 94990
+  (Activities of other membership organizations); CIC; incorporated 8 Sep 2009 (15+ years).
+  menna.ai (checked 23 Nov 2026): "HORN DEVELOPMENT ASSOCIATION COMMUNITY INTEREST COMPANY
+  is a Cardiff-based business, registered in England and Wales in 2009 and currently active;
+  accounts for year to 31 March 2026 published 7 months ago." Welsh Government Grassroots
+  Culture Grant (gov.wales/sites/default/files/publications/2026-09/atisn27362doc1_0.pdf,
+  accessed 2026-12-04): "Horn Development Association Cardiff" received £18,380 (2023–24)
+  "to provide Wales with a greater appreciation of Black, Asian and Minority Ethnic
+  communities' contribution to the culture of Wales." Welsh Government St David's Day 2026
+  Pilot Support Fund (llyw.cymru, Apr 2026): "Horn Development Association Cardiff" listed.
+  District_Base Cardiff Bay: 127 Bute Street CF10 5LE = Butetown/Cardiff Bay (Bute Street
+  is the historic main street of Butetown/Tiger Bay). No confirmed website found; evidence
+  from Companies House and government grants documents.
+
