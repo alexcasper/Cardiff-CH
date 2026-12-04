@@ -5889,3 +5889,80 @@ so this row is the venue only.
 - **Re-erected Historic Building** (site type): SITE-109, SITE-110 (cf.
   SITE-058, SITE-082).
 - **Craft / Making** (discipline): SITE-111.
+
+---
+
+# Continuation batch 66 — sources
+
+Five new organisation entries (ORG-086..ORG-090).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-086 BAFTA Cymru** — bafta.org/locations/wales/ (accessed 2026-12-04): "From our home
+  in Cardiff, we create spaces for the extraordinary creative minds within Welsh film, games
+  and TV to connect and grow." CYLEX Cardiff (cylex-uk.co.uk, entry last updated 07-06-2026):
+  address confirmed 11 Market Rd Cardiff CF5 1QE; phone 029 20223898. Wikipedia/wiki.tyfsadik.org
+  (accessed 2026-12-04): "BAFTA Cymru (or BAFTA in Wales) is the Welsh branch of the British
+  Academy of Film and Television Arts (BAFTA), founded in 1987; Headquarters: Chapter Arts
+  Centre, Market Road, Canton, Cardiff CF5 1QE." bafta.org/media-centre/press-releases: "BAFTA
+  is a registered charity (no. 216726)"; new Cardiff chair Lee Walters appointed 2026 per press
+  release. Scale_Governance National Institution: BAFTA Cymru operates at national/Wales level
+  as a branch of BAFTA UK (charity 216726); no separate Welsh charity registration — listed as
+  branch under parent. Language_Provision Bilingual: bafta.org/locations/wales/ and BAFTA
+  Cymru events are presented bilingually (Welsh and English). District_Base Canton: Chapter
+  Arts Centre SITE-004 at Market Road, Canton CF5 1QE.
+
+- **ORG-087 Cardiff Museum Development Trust (Cardiff Story Museum)** — register-of-charities.
+  charitycommission.gov.uk/en/charity-search/-/charity-details/4045173/full-print (accessed
+  2026-12-04): charity 1135241 "THE CARDIFF MUSEUM DEVELOPMENT TRUST"; address Cardiff Story
+  Museum The Old Library The Hayes Cardiff CF10 1AH; "Charity reporting is up to date (on
+  time)"; company registration 05431902. Objects: "THE ADVANCEMENT OF EDUCATION OF THE PUBLIC
+  IN THE LOCAL HISTORY AND CULTURE OF CARDIFF, IN PARTICULAR, BUT NOT EXCLUSIVELY, BY THE
+  ESTABLISHMENT AND MAINTENANCE OF A MUSEUM IN CARDIFF." Activities include Dinky Dragons
+  sessions, schools programme, diverse communities work, dementia-friendly activities across
+  the city. cardiffstory.com confirmed website (accessed 2026-12-04). linkcentre.com: last
+  activity 15 Feb 2026; income £5,826 (small charitable trust). Language_Provision Bilingual:
+  cardiffstory.com bilingual (Cardiff Story Museum / Stori Caerdydd). SITE-068 The Old Library
+  confirmed as the museum's location.
+
+- **ORG-088 Voluntary Arts Wales** — ytas.org.uk (Voluntary Arts Briefing 141, Dec 2015,
+  www.voluntaryarts.org reference current): "Voluntary Arts, 121 Cathedral Road, Pontcanna,
+  Cardiff CF11 9PH; T: 029 20 395 395; voluntaryarts.org." communitydirectoryderbyshire.org.uk
+  (© 2026): address CF11 9PH confirmed; charity SCO20345; company 139147 (Scotland);
+  "Voluntary Arts aims to promote participation in the arts and crafts across the UK and
+  Republic of Ireland." alchetron.com (updated 25 Apr 2026): "Office location Cardiff, Derry,
+  Edinburgh, Welshpool; Each nation has its own website: Voluntary Arts England, Voluntary
+  Arts Ireland, Voluntary Arts Scotland and Voluntary Arts Wales." Bristol Post directory:
+  "PO Box 200, Cardiff South Glamorgan CF5 1YH." Scale_Governance National Institution:
+  Voluntary Arts operates as the UK/Ireland national development agency for voluntary arts;
+  ACW-funded for Wales activities. Note: registered in Scotland (SCO20345/139147) but Wales
+  arm based at Cardiff CF11 9PH address. Language_Provision Bilingual: Wales arm produces
+  bilingual resources for Welsh voluntary arts groups.
+
+- **ORG-089 CULTVR Ltd (CULTVR Immersive Reality Lab)** — find-and-update.company-information
+  .service.gov.uk/company/14585529 (accessed 2026-12-04): company 14585529 CULTVR LTD;
+  registered office 327 Penarth Road Cardiff CF11 8TT; private company limited by guarantee
+  without share capital (not-for-profit); SIC 90010 performing arts; CS01 last statement date
+  10 Jan 2026; "As a not-for-profit organisation we support artistic and career development,
+  breaking down barriers of access and engagement with immersive technologies" (DataGardener).
+  cultvr.cymru (accessed 2026-12-04): "Immersive Reality Lab — digital arts, live performance,
+  XR and fulldome cinema; 327 Penarth Road, Cardiff Wales UK CF11 8TT; FDUK 2026 – Immersive
+  Festival" listed on events page. arts.wales/news-jobs-opportunities/first-58-arts-
+  organisations-wales-receive-funding-arts-capital-investment (16 Sep 2026): "CULTVR in
+  Cardiff" listed among 58 Cardiff/Wales arts organisations receiving Arts Capital Investment
+  Fund. SITE-016 CULTVR Lab Grangetown is the same address. District_Base Grangetown:
+  CF11 8TT Penarth Road = Grangetown area of Cardiff.
+
+- **ORG-090 KLAT MAG CIC** — find-and-update.company-information.service.gov.uk/company/
+  16048995 (accessed 2026-12-04): company 16048995 KLAT MAG CIC; registered office Unit 1
+  Timber Yard Industrial Estate East Moors Road Cardiff CF24 5EE (moved Aug 2026 from Bute
+  Street Portland House CF10 5AB); incorporated 29 Oct 2024; total exemption accounts up to
+  31 Oct 2025 filed 31 Jul 2026. menna.ai (checked 23 Nov 2026): "KLAT MAG CIC is a Cardiff-
+  based business, registered in England and Wales in 2024 and currently active." klatmag.com/
+  category/klatmag_cic/ (accessed 2026-12-04): "Building on KLAT's work since 2023, KLAT MAG
+  CIC was established in 2024 to deliver community-focused programmes that create opportunities,
+  visibility and meaningful connections for emerging creatives across Wales and beyond; Arts
+  Council of Wales-funded KLAT DJ Mentorship Programme; KLAT Magazine launches first print
+  issue Modern Welsh Living November 2026." arts.wales Arts Capital Investment Fund (16 Sep 2026):
+  listed as Cardiff recipient. klatmag.com confirms "Three years in the making" (Nov 12, 2026).
+  District_Base Roath: CF24 5EE East Moors Road = Roath/Splott area of Cardiff.
