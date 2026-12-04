@@ -10378,13 +10378,13 @@ was left unused rather than padded. All URLs accessed 2026-12-04.
 
 # Continuation batch 133 — sources
 
-Five new event entries (EVT-167..EVT-171): charity memorial events, Antarctic heritage
+Five new event entries (EVT-165..EVT-169): charity memorial events, Antarctic heritage
 commemorations, cathedral recitals, and the civic Christmas lights tradition. Full-5 delivery
 maintaining events in rotation (wrap watch cleared this round).
 
 ## data/seeds/events_festivals.csv
 
-- **EVT-167 Sparkle Walk (City Hospice)** — cityhospice.org.uk/news/cardiff-bay-to-sparkle-as-new-
+- **EVT-165 Sparkle Walk (City Hospice)** — cityhospice.org.uk/news/cardiff-bay-to-sparkle-as-new-
   route-for-charity-walk/ (accessed 2026-12-04): 'brand new route for its annual Sparkle Walk;
   night-time walking event; previously taken place in Llandaff and Whitchurch, this year the route
   moves to Cardiff Bay; starting and ending at Tiger Yard.' cityhospice.org.uk annual report
@@ -10393,7 +10393,7 @@ maintaining events in rotation (wrap watch cleared this round).
   around Cardiff Bay, taking in Roath Dock, the Barrage and the International Sports Village; 5km /
   10km; entry fee covers the event.' SITE-104 Tiger Yard confirmed as start venue.
 
-- **EVT-168 Forever Flowers (City Hospice)** — cityhospice.org.uk/forever-flowers-2026/ (accessed
+- **EVT-166 Forever Flowers (City Hospice)** — cityhospice.org.uk/forever-flowers-2026/ (accessed
   2026-12-04): 'Our award-winning campaign returns for a sixth year; over a thousand beautiful metal
   pink poppies will form a stunning display within the grounds of Cardiff Castle from Saturday 01
   to Saturday 08 [August 2026]; Celebration of Life on Thursday 6 August; display extended to 16
@@ -10403,7 +10403,7 @@ maintaining events in rotation (wrap watch cleared this round).
   'sixth consecutive year.' SITE-005 Cardiff Castle as Primary Site. Annual Report 2024/25
   confirms 'Forever Flowers 2024 raised over £38,000' — multi-year established.
 
-- **EVT-169 Captain Scott Society Commemorative Events** — captainscottsociety.com/events/
+- **EVT-167 Captain Scott Society Commemorative Events** — captainscottsociety.com/events/
   (accessed 2026-12-04): 'SPRING LUNCH 2026, 17th APRIL 2026, Llanishen Golf Club; CAPTAIN SCOTT
   BIRTHDAY LUNCH, JUNE 2026, 12.00 – Meet at Antarctic 100 Memorial, Cardiff Bay; AGM 2026,
   THURSDAY 14 MAY 2026, Cardiff and County Club, Westgate St; ANNUAL DINNER 2026, FRIDAY 12th JUNE
@@ -10415,7 +10415,7 @@ maintaining events in rotation (wrap watch cleared this round).
   through which the Terra Nova sailed on 15th June 1910' — "once again" confirms recurring
   commemoration. SITE-159 Antarctic 100 Memorial referenced in Venue_Notes.
 
-- **EVT-170 Llandaff Cathedral Summer Organ Recitals** — llandaffcathedral.org.uk/music/the-
+- **EVT-168 Llandaff Cathedral Summer Organ Recitals** — llandaffcathedral.org.uk/music/the-
   cathedral-organ/ (accessed 2026-12-04): '2026 Summer Organ Recitals; Wednesdays @ 7:30pm –
   Admission Free; 13 May – Aaron Shilson; 20 May – Matthew McVey; 3 June – Shanna Hart; 10 June –
   Thomas Howell; 17 June – Stephen Moore.' llandaffcathedral.org.uk weekly notices 4 May 2025
@@ -10424,7 +10424,7 @@ maintaining events in rotation (wrap watch cleared this round).
   Series returns for 2026' — explicit annual series with 2026 dates. SITE-033 Llandaff Cathedral
   as Primary Site.
 
-- **EVT-171 Cardiff Christmas Lights (Annual Illumination)** — visitcardiff.com/christmas/
+- **EVT-169 Cardiff Christmas Lights (Annual Illumination)** — visitcardiff.com/christmas/
   cardiff-christmas-lights/ (accessed 2026-12-04): 'Cardiff's main city-centre Christmas lights
   traditionally illuminate from mid-November; As is traditional for Cardiff, the first Thursday
   following Remembrance Sunday will see our lights go on; this year falls on Thu 12 November;
