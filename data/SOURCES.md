@@ -8335,3 +8335,76 @@ Five new organisation entries (ORG-129..ORG-133).
   150 concerts in and around Cardiff; Year ending 31 August 2025, up to date; next concert
   Wednesday 11 November 2026."
 
+# Continuation batch 103 — sources (archives/resources, twenty-second round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-122…RES-126,
+sequential after RES-121). Per the brief, this round covers hospital and
+asylum records, trade and industry records, a sporting archive and a
+Welsh-language press archive. All URLs accessed 2026-12-04.
+
+- **RES-122 Whitchurch Hospital Records (DHWH)** — Epexio catalogue (title
+  confirmed): https://glamorgan.epexio.com/en/records/DHWH
+  TNA Hospital Records Database (former names; record types and dates;
+  D/D HWHE): https://www.nationalarchives.gov.uk/hospital-records/hospitals/604/
+  Accession list (1984–2017 deposits), Infected Blood Inquiry exhibit
+  WITN3705013:
+  https://www.infectedbloodinquiry.org.uk/sites/default/files/3501%20-%203800%203/3501%20-%203800%203/WITN3705013%20-%20A%20comprehensive%20list%20of%20all%20archived%20documents%20from%20Glamorgan%20Archives.pdf
+  Closure of the site in early 2017:
+  https://www.countyasylums.co.uk/whitchurch-hospital-whitchurch/
+  The TNA record was last updated in 1999. Dates are as given there.
+- **RES-123 Cardiff Royal Infirmary Records (DHC)** — Epexio:
+  https://glamorgan.epexio.com/en/records/DHC
+  TNA Hospital Records Database: https://www.nationalarchives.gov.uk/hospital-records/hospitals/600/
+  Glamorgan Archives blog (DHC/44, DHC/48-50; 1837 and 1883 buildings):
+  https://glamarchives.wordpress.com/tag/cardiff-royal-infirmary/
+  The "1822-1998" date range and the accessions come from the same
+  Infected Blood Inquiry exhibit as RES-122.
+- **RES-124 Cardiff Incorporated Chamber of Commerce Records (DCOMC)** —
+  Epexio: https://glamorgan.epexio.com/en/records/DCOMC
+  TNA Discovery collection-level description (GB 0214 DCOMC; c.1860-1970):
+  https://discovery.nationalarchives.gov.uk/download/GB%200214%20DCOMC_cld
+  Interim list: https://discovery.nationalarchives.gov.uk/download/GB%200214%20DCOMC
+  Glamorgan Archives maritime records guide:
+  https://glamarchives.gov.uk/wp-content/uploads/2015/10/MaritimeRevised.pdf
+  Distinct from RES-026 (ABP) and RES-048 (crew agreements).
+- **RES-125 Bleddyn Williams Papers (D777)** — Epexio (title "Bleddyn
+  Williams of Cardiff, Rugby Player, Papers"):
+  https://glamorgan.epexio.com/en/records/D777
+  Cardiff Rugby Online Museum, Bleddyn Williams Collection (over 100
+  objects; career statistics):
+  https://cardiffrugbymuseum.org/collection/bleddyn-williams-collection
+  Object record with reference D777-7-1:
+  https://cardiffrugbymuseum.org/object/cardiff-rfc-players-instructions-book-194647
+  Glamorgan Archives location page:
+  https://cardiffrugbymuseum.org/location/glamorgan-archives
+  This is the archival original behind part of RES-040 and is distinct from
+  it. The career statistics are as stated by the museum.
+- **RES-126 Y Dinesydd Back Issues** — issues page ("Ôl-rifynnau";
+  PDFs no. 1 Apr 1973 to no. 504 Feb 2026; first PDF returned 200
+  application/pdf): http://dinesydd.cymru/rhifynnau/
+  Home page (first papur bro, April 1973): http://dinesydd.cymru/
+  Welsh Wikipedia (founded by Meredydd Evans; volunteer committee):
+  https://cy.wikipedia.org/wiki/Y_Dinesydd
+  NLW papurau bro list:
+  https://www.llyfrgell.cymru/catalogau-chwilio/am-ein-casgliadau/deunydd-printiedig/papurau-bro
+  Language_Provision is "Welsh-first (Cymraeg)" (taxonomy FAC-021, also
+  used by sites). It is used alone here for the first time in the archives
+  table, because the content is Welsh-only. Flagged.
+
+## Dropped / not added (batch 103)
+
+- **Glamorgan County Asylum case-notes index** — the asylum was at
+  Bridgend, not Cardiff, and the index is staff-search only. Not added.
+- **Cardiff City FC museum/heritage collection** — still at planning stage
+  (re-checked; see batch 99). Dropped.
+- **Cardiff High Street Arcade Co. records (DCAC)** — held as a reserve
+  (trade/property; overlaps SITE-138/139 arcades).
+- **Cardiff RFC minute books at Glamorgan Archives** — reference not
+  verified; noted inside RES-125 only.
+
+## Candidate FAC terms (needs alex)
+
+- **Medical / Hospital Records** (resource sub-type): RES-122, RES-123.
+- **Trade & Commerce Records** (sub-type; coal and shipping): RES-124.
+- **Sporting Personal Papers** (sub-type): RES-125.
+- **Community Newspaper (Papur Bro)** (resource type): RES-126.
