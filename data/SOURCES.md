@@ -4654,3 +4654,110 @@ sequential after EVT-067). All URLs accessed 2026-12-04.
   Club).
 - **Craft / Makers Market** (event type): EVT-069.
 - **Photobook / Artists' Publishing** (event type): EVT-070.
+
+---
+
+# Continuation batch 50 — sources
+
+Four new organisation entries (ORG-068..ORG-071). Pool ran dry at 4; see shortfall note.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-068 Royal Welsh College of Music & Drama (RWCMD)** — Charity 1139282 (Charity
+  Commission, up to date, accounts to 31 July 2025) confirmed: "The Royal Welsh College
+  of Music and Drama is the National Conservatoire of Wales and a leading UK provider of
+  specialist practical and performance-based training in music and drama." Income: £20.76m
+  FY 2024-25. Company 06013744 at Castle Grounds, Cathays Park, Cardiff CF10 3ER
+  (rwcmd.ac.uk/who-we-are/corporate-information: "Registered in England and Wales 6013744.
+  Registered Charity 1139282"). Trustees updated September 2026 (new appointments: Heini
+  Erin Catrina Hughes, Aimee Helen Wendy Badger; Professor Osama Shafique Minhaz Khan
+  appointed May 2026 — confirming active governance). Part of University of South Wales
+  Group. Bilingual confirmed: arts.wales submission byline reads "Royal Welsh College of
+  Music & Drama / Coleg Brenhinol Cerdd a Drama Cymru" (confirmed bilingual name). Operates
+  SITE-073 (Richard Burton Theatre, 180 seats) and runs EVT-037 (NEW Writing Festival,
+  annual June, confirmed £500k philanthropic funding 2026). Discipline "Performing Arts;
+  Music": drama, music, dance, design for performance training.
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5011210/full-print
+  (accessed 2026-12-04)
+  https://www.rwcmd.ac.uk/who-we-are/corporate-information (accessed 2026-12-04)
+
+- **ORG-069 NoFit State Circus** — Charity 1102850, company 3180348 confirmed from
+  nofitstate.org (©2026 NoFit State; "NoFit State Circus, Four Elms Road, Cardiff CF24 1LE;
+  Charity No. 1102850; Company No. 3180348"). Founded 1986. Description: "NoFit State is
+  the UK's leading large-scale contemporary circus company, producing professional touring
+  productions and a wide variety of community, training and education projects for people
+  of all ages." 2026 activity confirmed:
+  BAMBOO (touring show): "In 2025, the company's outdoor show BAMBOO was performed 66 times
+  to over 30,000 audiences in 5 different countries, including performances at Glastonbury
+  Festival and Sziget Festival in Budapest."
+  Gŵyl Parc Fest: "Gŵyl Parc Fest is the company's free celebration of arts, culture, and
+  community, which takes place annually in Adamsdown in Cardiff."
+  Community programme: "community development ethos and close partnership work in East
+  Cardiff sees the delivery of a large-scale, co-created circus and creative arts programme
+  which includes outdoor events" in Splott, Adamsdown and Tremorfa.
+  Community Coordinator JD (October 2026) confirms the programme is active and hiring in
+  2026. Address CF24 1LE = Roath postcode area.
+  https://www.nofitstate.org/ (accessed 2026-12-04)
+  https://www.nofitstate.org/support-us/big-top/ (accessed 2026-12-04)
+  https://www.nofitstate.org/application/files/1817/9155/4813/Community_Coordinator_JD_CCO0926__ENG.pdf
+  (accessed 2026-12-04)
+
+- **ORG-070 Llanover Hall Community Arts** — Company 02833721 (Companies House Active,
+  SIC 85520 Cultural education, accounts next made up to 31 March 2026) at Llanover Hall,
+  Romilly Road, Canton, Cardiff CF5 1FH. Website llanoverhall.com confirmed live 2026:
+  "Llanover Hall is an Art Centre in the heart of Canton Cardiff just opposite Thompson's
+  Park. Since the 1940's Llanover has been a place for learning. We run a variety of hands
+  on Arts activities." 2026 activity confirmed: "Llanover Hall Open Exhibition 2026
+  (5/6/2026 to 3/7/2026, Opening event Thursday 11 June 6.30-8.30pm)"; "2026 Children's
+  summer arts learning festival workshops Wednesday 5th-Friday 14th July"; "Big Drama Week
+  Monday 27-Friday 31 July"; Cedar Roots live music event October 2026; "TOMORROW NIGHT
+  - cedar roots Friday 16 October Bar: 7pm Music: 7.30pm £14/£12"; National Theatre Live
+  screenings ("most affordable place to view National Theatre Live productions in Cardiff").
+  Also shows Frozen Jr. by Curious Parade (19-20 Dec 2026). No confirmed charity number
+  (operates as CLG without charity registration, similar to BayArt ORG-058).
+  https://www.llanoverhall.com/ (accessed 2026-12-04)
+  https://www.llanoverhall.com/latest-news (accessed 2026-12-04)
+  https://find-and-update.company-information.service.gov.uk/company/02833721 (accessed 2026-12-04)
+
+- **ORG-071 Fio** — Charity 1166193 (CIO, Charity Commission, incorporated 23 March 2016)
+  confirmed: "Fio (Charity No. 1166193)" with address "W2, Wellington House, Wellington
+  St, Cardiff, CF11 9BE." Website wearefio.org.uk confirmed live 2026: "FIO is a Welsh
+  theatre company. We make foreign theatre from Cardiff... We co-create projects with people
+  in response to local social, cultural and political issues, needs and desires." Active 2026:
+  "Helen joined FIO as their General Manager and Senior Producer in 2026." Previous work
+  includes "House of Jollof" and "Arise programme" (confirmed from staff bio). "New Blood"
+  (touring), participatory community projects. "Our office is W2, Wellington St, Cardiff
+  CF11 9BE." District: Canton (CF11 9BE = Canton area). Charity reporting for FY 2022-23
+  confirms active governance and finances; most recent accounts available to Charity
+  Commission from 2023.
+  https://www.wearefio.org.uk/ (accessed 2026-12-04)
+  https://register-of-charities.charitycommission.gov.uk/en/constituency-search?...5067139
+  (Fio charity 1166193 accounts, accessed 2026-12-04)
+
+## Dropped
+
+- **Theatr Genedlaethol Cymru (Theatr Cymru)** (charity 1106032): based Heol y Coleg,
+  Carmarthen SA31 3EQ. NOT Cardiff. DROP.
+- **Wales Arts Health & Wellbeing Network (WAHWN)** (charity 1209241): based 34 Dewing
+  Avenue, Manorbier, Tenby SA70 7TS (Pembrokeshire). NOT Cardiff. DROP.
+- **Articulture**: "Working around our kitchen table in rural Mid Wales" per website.
+  NOT Cardiff. DROP.
+- **Disability Arts Cymru** (charity 1176578): based Yr Atom 18 King Street, Carmarthen
+  SA31 1BH. NOT Cardiff. DROP.
+- **Tramshed Arts** (charity 1026883): based 51-53 Woolwich New Road, London SE18 6ES.
+  NOT Cardiff. DROP.
+- **TEAM Collective Cymru Charity** (company 06693227, formerly National Theatre of
+  Wales): reported closed June 2026; successor Welsh National Theatre is ORG-028.
+  DROP: closed organisation.
+- **Oriel Canfas** (44a Glamorgan Street Canton CF5 1QS, SITE-076): active gallery 2026
+  confirmed from arts.wales and orielcanfas.co.uk. No confirmed charity or company
+  registration number found. Charity 1034245 on arts.wales pages = Arts Council of Wales
+  website template footer, NOT Oriel Canfas. DROP: unregistered org (no company/charity
+  number confirmed).
+- **Curious Parade**: amateur theatre group presenting at Chapter Arts Centre (Frozen Jr.
+  Dec 2026). No confirmed charity or company registration found. DROP.
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. All Scale_Governance, Primary_Discipline, Language_Provision
+and District_Base values reuse established spellings.
