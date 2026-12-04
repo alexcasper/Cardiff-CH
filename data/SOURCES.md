@@ -9490,3 +9490,72 @@ Five new site entries (SITE-172..SITE-176): diverse Cardiff cultural sites acros
   Adamsdown, Tremorfa.' Building-level entry: NoFit State Circus occupies Four Elms Road as HQ
   and community venue.
 
+# Continuation batch 120 — sources (archives/resources, twenty-sixth round)
+
+Five new resource entries (RES-142..RES-146), none at Glamorgan Archives.
+All URLs accessed 2026-12-04.
+
+## data/seeds/archives_resources.csv
+
+- **RES-142 Places of Wales – Tithe Maps of Wales (NLW)**:
+  https://places.library.wales/ (live; a search for 'Roath' returned 403
+  Glamorgan entries).
+  Collection description:
+  https://www.library.wales/catalogues-searching/about-our-collections/maps/tithe-maps-of-wales
+  Over 300,000 entries:
+  https://www.library.wales/catalogues-searching/catalogues/specialist-catalogues
+- **RES-143 Cardiff newspapers in the British Newspaper Archive**:
+  https://www.britishnewspaperarchive.co.uk/titles/western-mail (Western
+  Mail 1869-1959 runs, 26,411 issues, founded by the Marquess of Bute);
+  https://www.britishnewspaperarchive.com/newspapers/wales/south-wales-echo
+  Welsh titles list (Cardiff Times 1858-1900, South Wales Daily News
+  1872-1910, Cardiff and Merthyr Guardian):
+  https://blog.britishnewspaperarchive.co.uk/2018/03/09/welsh-newspapers/
+  Cardiff Libraries eReference (BNA for members):
+  https://www.cardiff.gov.uk/libraryservices (403 Cloudflare to curl; read
+  via the search index).
+  NLW in-building access:
+  https://www.library.wales/catalogues-searching/catalogues/other-resources/a-z-of-external-resources
+  Access value follows the RES-119 (Findmypast) precedent. Not a duplicate
+  of RES-013, which is free Welsh Newspapers Online.
+- **RES-144 Bute Archive at Mount Stuart**:
+  https://www.mountstuart.com/arts/the-bute-collection/access-the-collections
+  (research visits by appointment, £20/day; enquiries suspended until a
+  January 2027 review).
+  TNA Discovery repository record A13531259 / NRA 15459:
+  https://discovery.nationalarchives.gov.uk/details/a/A13531259 (202 to
+  curl; read via the search index).
+  Scope (1158-present; 2nd Marquess built the Bute Docks in Cardiff):
+  SACHA newsletter, Scottish Council on Archives,
+  https://www.scottisharchives.org.uk/wp-content/uploads/2018/10/Issue-47-Autumn-2018-SACHA.pdf
+  Complements RES-034 (NLW Bute Estate Records).
+- **RES-145 Cardiff City Supporters' Trust Oral Histories**:
+  https://www.ccfctrust.org/oral-histories/ (2014 project with the Museum
+  of Cardiff; MP3s live, including one Welsh-language interview).
+  PCW appeal: https://www.ccfctrust.org/city-fans-asked-to-share-memories-with-the-world/
+- **RES-146 Welsh Ballads Online (NLW / Cardiff University Library)**:
+  https://www.library.wales/ballads (about 4,000 ballads, JISC-funded joint
+  project).
+  Cardiff University guide:
+  https://www.cardiff.ac.uk/special-collections/subject-guides/welsh-ballads
+  (403 to curl; read via the search index).
+
+## Dropped / not added (batch 120)
+
+- **Cardiff City FC club archive / proposed museum**: the only reports
+  found are a doubtful aggregator story and a fan-site post about a
+  *proposed* museum. No institutional archive with access terms was
+  verified, so RES-145 covers this area instead.
+- **John Bethell Ninian Park architect papers (Glamorgan Archives D2233)**:
+  left out because the brief asked to look beyond Glamorgan Archives.
+- **Welsh Government open data portals**: the candidates found (StatsWales,
+  DataMapWales layers) are already in data_sources.csv (SRC-017, SRC-001
+  and others). NOTE for coordinator: RES-141 (batch 116, Cadw Listed
+  Buildings dataset) overlaps SRC-001 across tables; flagging for review.
+- **Cardiff RFC digitised archive**: already RES-040.
+
+## Candidate FAC terms (needs alex)
+
+- **Subscription Newspaper Database**: RES-143.
+- **Private Family / Estate Archive (outside Wales)**: RES-144.
+- **Supporters' / Fan Oral History**: RES-145.
