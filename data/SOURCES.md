@@ -8079,3 +8079,80 @@ Five new organisation entries (ORG-124..ORG-128).
   2026-12-04): "Community Wellbeing Choir in Cardiff; meets every Tuesday evening 6.30-8pm at
   Lisvane Old School Community Centre, Lisvane, Cardiff CF14 0SX."
 
+# Continuation batch 99 — sources (archives/resources, twenty-first round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-117…RES-121,
+sequential after RES-116). Per the brief, this round covers mapping, school
+records, parish records, a cemetery community archive and a local-studies
+photograph index. All URLs accessed 2026-12-04. No Welsh titles were
+verified, so the EN name is repeated in CY.
+
+- **RES-117 OS Town Plan of Cardiff 1:500, 1876-79 (NLS)** — Cardiff sheet
+  list (survey 1876-79; publication 1880, one sheet 1900):
+  https://maps.nls.uk/os/townplans-england/cardiff.html
+  Series page: https://maps.nls.uk/os/townplans-england/
+  The custodian is outside Wales, but the content is wholly Cardiff. Distinct
+  from SRC-031 (OS Open Greenspace).
+- **RES-118 Cardiff Primary/Elementary School Records (Glamorgan Archives,
+  EC)** — Epexio catalogue (title confirmed; the body is JS-rendered):
+  https://glamorgan.epexio.com/en/records/EC
+  Item EC32/1: https://glamorgan.epexio.com/en/records/EC/32/1
+  Glamorgan Archives education page (log books, admission registers):
+  https://glamarchives.gov.uk/visiting-us/education/
+  Minority ethnic history research guide (EC41/2/6, EC23/7; 11 Glamorgan
+  schools' admission registers on Find My Past):
+  https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf
+  TNA Discovery, Gladstone Primary (EC10):
+  https://discovery.nationalarchives.gov.uk/details/c/F236084
+  The EC14 Kitchener Road dates come from the Glamorgan Archives Joint
+  Committee report, Jun–Aug 2012:
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20120921/Agenda/Report%20on%20Period%201%20June%20-%2031%20August%202012%20(274k).pdf
+- **RES-119 Glamorgan Parish Registers** — Glamorgan Archives page (Find My
+  Past partnership; free on site, paid from home):
+  https://glamarchives.gov.uk/collection/indexes-and-transcriptions/parish/
+  Glamorgan Archives blog "Parish Records", 23 Jul 2014 (over 6,000
+  entries; Plwyf; St David's RC cholera list):
+  https://glamarchives.wordpress.com/2014/07/23/parish-records/
+  The register scope is the Diocese of Llandaff deposit (incl. Cardiff), not
+  Cardiff-only. Distinct from RES-033 (Jewish community records).
+- **RES-120 Friends of Cathays Cemetery Burial Index** (SITE-048) —
+  Friends' site (12,000+ of an estimated 250,000; founded 2006; charity
+  1138931): https://cathayscemetery.coffeecup.com/
+  News page (first transcribed register volume 1859-1886; 2026 events):
+  https://cathayscemetery.coffeecup.com/news.html
+  Family history page (Bereavement Services registers from 1859,
+  computerised from 1910): https://cathayscemetery.coffeecup.com/familyhistory.html
+  Charity Commission entry: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5011316
+  The site sits on a coffeecup.com website-builder subdomain. It is live,
+  current (Oct 2026 news) and matches the registered charity, so it is not
+  squatted.
+- **RES-121 Cardiff Yesterday Photograph Index (GENUKI)** — index home
+  (36 volumes, 1980-2000; c.7,500 photographs; compiled by Sue Mackay):
+  https://www.genuki.org.uk/big/wal/GLA/Cardiff/Cardiffyes
+  People section (6,438 entries): https://www.genuki.org.uk/big/wal/GLA/Cardiff/Cardiffyes4
+  Completion date (August 2002):
+  https://www.genuki.org.uk/big/wal/GHP/hicks1a
+  This is a finding aid to published books, and the images are not online.
+  Flagged.
+
+## Dropped / not added (batch 99)
+
+- **Cardiff City FC Heritage Collection** — the club museum and online
+  database were only at planning stage (Supporters' Trust, Oct 2025). No
+  public access was verified. Dropped.
+- **Glamorgan Archives "Cardiff City FC, photographs, 1926-1960s"** — the
+  Canfod collection list mis-aligns references (D1370 resolves on Epexio
+  to Cardiff Collieries Ltd), so the reference could not be verified.
+  Dropped.
+- **Welsh Tithe Maps / Places of Wales (NLW)** — Wales-wide; no
+  Cardiff-specific record was verified in this round. Held as a reserve.
+- **Glamorgan Family History Society Cardiff transcriptions** — a members'
+  resource guide only. Not added.
+
+## Candidate FAC terms (needs alex)
+
+- **Historic Mapping** (Resource_Type gap): RES-117.
+- **Genealogical / Vital Records** (resource sub-type): RES-118, RES-119,
+  RES-120.
+- **Finding Aid / Index** (Resource_Type for indexes to non-digitised
+  material): RES-121.
