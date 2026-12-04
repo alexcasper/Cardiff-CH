@@ -10577,3 +10577,74 @@ Hall concert-venue archive.
 - Theatr Clwyd records (Behind the Curtain project): held for Mold-based theatre; not
   Cardiff-held/ Cardiff-relevant.
 
+# Continuation batch 136 — sources (events, thirty-first round)
+
+Five new event entries (EVT-170..EVT-174). All URLs accessed 2026-12-04.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-170 Halloween @ The Hall: House of Horrors**:
+  https://www.llanrumneyhall.org/post/halloween-the-hall-welcome-to-our-house-of-horrors-2026
+  (200; fifth year, 29-30 Oct 2026, 4:30pm-9pm; neurodivergent sessions
+  4:15pm; programme detail).
+  https://www.eventbrite.co.uk/e/llanrumney-halls-house-of-horrors-2026-tickets-2002415146607
+  (organiser: Llanrumney Hall Community Trust).
+- **EVT-171 Grow Cardiff Harvest Festival & AGM**:
+  https://www.eventbrite.co.uk/e/harvest-festival-agm-tickets-2002998103246
+  (organiser Grow Cardiff; 19 Oct 2026, Dusty Forge/ACE Grow Well garden,
+  460 Cowbridge Road West CF5 5BZ; free; AGM 2:15pm).
+  https://c3sc.org.uk/grow-cardiff-harvest-festival-19th-october-2026-1245-3pm-agm-from-215pm/
+  Annual recurrence: C3SC 10-year anniversary & Harvest Festival (2024):
+  https://c3sc.org.uk/tag/grow-cardiff/
+- **EVT-172 Visit My Mosque Open Day (Cardiff mosques)**: national
+  campaign site (11th year; 19-20 Sep 2026; 250+ mosques):
+  https://vmm.mcb.org.uk/
+  Cardiff participation (Al-Ikhlas Culture and Education Centre,
+  Mackintosh Place, Adamsdown, Sat 19 Sep 2026, 11am-3pm; 2021-census
+  context): https://hyphenonline.com/2026/09/15/visit-my-mosque-2026-weekend-event-muslim-council-of-britain/
+  Earlier Cardiff participants Dar Ul-Isra and Shah Jalal Mosque (SITE-145):
+  worldinterfaithharmonyweek.com event pages (2018).
+  Distinct from EVT-129 (Eid al-Fitr open-air prayer).
+- **EVT-173 Cardiff Holi Festival (Lo Lounge)**: promoter page
+  https://www.fatsoma.com/e/ujvijvol/cardiff-s-biggest-holi-festival-2026-biggest-holi-celebration-in-wales
+  (G.O.A.T Events UK; third year - 1,200+ attendees 2024 and 2025; Sun
+  1 Mar 2026, 3pm-11pm; Lo Lounge, Porth Teigr Way CF10 4GA).
+  Language English. Scale Commercial (ticketed promoter event, not the
+  Hindu Cultural Association's religious observances).
+- **EVT-174 Pontcanna Christmas Market (Kings Road Yard)**: venue/organiser
+  site https://www.kingsroadyard.co.uk/ (200).
+  2026 programme (six weekends, 14 Nov-20 Dec 2026, 10am-4pm):
+  https://happeningnext.com/event/pontcanna-christmas-market-eid3a0e8hrnmb
+  and trader listings (ninthwaveclothing.co.uk/pages/out-and-about;
+  loveandlovelier.co.uk/events).
+  'Every weekend until Christmas ... free entry': headsuppenarth.co.uk/christmas
+  Distinct from EVT-160 (Crafty Legs at Insole Court) and EVT-008 (city
+  market/Winter Wonderland). SITE-123 Kings Road Yard.
+
+## Dropped / not added (batch 136)
+
+- **Cardiff Big Weekend**: annual 1993-2011 and 2017 only (Pride Cymru's
+  Big Weekend); no revival. The Lord Mayor's civic festival does not run
+  under that name any more.
+- **Holi at Bute Park (Cardiff University Residence Life, 7 Mar 2026,
+  free)**: one-off student event listing; no annual series verified.
+- **Winter Makers Market / Father Christmas at Insole Court** (6 Dec /
+  5-19 Dec 2026): organiser pages are aggregator listings only; recurrence
+  not established; also adjacent to EVT-160 (Crafty Legs at Insole).
+- **Mermaid Quay Christmas Market**: adjacent to EVT-064 Christmas Magic
+  by the Bay (Mermaid Quay); not disambiguated.
+- **Wonderfest at Railway Gardens (Platfform 4YP)**: adjacent to EVT-094
+  Wonderfest Cardiff by the same charity; not disambiguated.
+- **Cardiff Victorian Christmas Market (Queen Street)**: new for 2026.
+- **Red Dragon Centre Dragon Boat Festival / Winter Fandom Fest**: only
+  past or single editions found (also dropped in batch 122).
+- **Eid al-Adha open-air prayer**: covered conceptually by EVT-129 (Eid
+  al-Fitr); no separate organiser source found in this round.
+
+## Candidate FAC terms (needs alex)
+
+- **Heritage House Halloween / Scare Attraction**: EVT-170.
+- **Community Growing Harvest Festival**: EVT-171.
+- **Interfaith Open Doors Day**: EVT-172.
+- **Colours Festival (Holi)**: EVT-173.
+- **Yard/Quarter Weekend Market**: EVT-174.
