@@ -4119,3 +4119,107 @@ publications, cited per entry.
 - Recurring point: several RES rows now cite `glamorgan.epexio.com`, while
   older rows (RES-021, 025, 026, 028, 029) still use the dead
   `canfod.glamarchives.gov.uk` (see batch 25 note).
+
+---
+
+# Continuation batch 44 — sources
+
+Four new event entries (EVT-064..EVT-067). Pool ran dry at 4; see shortfall note.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-064 Christmas Magic by the Bay (Mermaid Quay)** — Annual track record confirmed with
+  THREE consecutive years:
+  2024: newsfromwales.co.uk (5 Nov 2024): "Cardiff Bay Reindeer Trail... After two successful
+  years of our Christmas trail, we are delighted to be back" = 2024 is 3rd year (2022,
+  2023, 2024); Mermaid Quay was a participating venue.
+  2025: itsoncardiff.co.uk confirmed "Mermaid Quay is set to sparkle this winter as the
+  Cardiff Bay waterfront destination unveils its 2025 Christmas programme... popular free
+  Elf Workshops return" at mermaidquay.co.uk/christmas-at-mermaid-quay.
+  2026: visitcardiff.com (26 Nov 2026): "Christmas magic is coming to Mermaid Quay this
+  festive season, with a programme of free family activities, Christmas crafts, storytelling,
+  festive entertainment and a Christmas trail... Saturday 28 November to Sunday 20 December."
+  Language_Provision Bilingual: cardiffdaily.co.uk (18 Nov 2026) explicitly confirms
+  "Welsh-language choir performances" in 2026 programme. Access Free Entry confirmed:
+  "All activities are free to attend" (visitcardiff.com). Scale_Governance Commercial:
+  Mermaid Quay is a commercial retail/leisure destination (Mermaid Quay Ltd, CF10 5BZ).
+  https://www.visitcardiff.com/2026/11/mermaid-quay-unveils-its-christmas-schedule-of-free-family-fun/
+  (accessed 2026-12-04)
+  https://itsoncardiff.co.uk/mermaid-quay-unveils-its-christmas-plans (2025 programme)
+  https://newsfromwales.co.uk/reindeer-on-the-loose-in-cardiff-bay-for-festive-trail/
+  (2024; confirms 3rd year)
+  https://www.mermaidquay.co.uk/ (accessed 2026-12-04)
+
+- **EVT-065 Wales Screen Summit** — walesscreensummit.com confirms 2025 edition: "Wales Screen
+  Summit: 7th and 8th October at the Parkgate Hotel, Cardiff." Full agenda confirmed with
+  sessions including: Eve Myles in conversation; Geraint Evans (S4C CEO); Tim Davie (BBC
+  Director-General); S4C Hansh pitching competition. Annual recurrence confirmed: Parkgate
+  Hotel blog (daviestanner.com, Oct 7 2024): "Since its opening in 2021 The Parkgate Hotel
+  has rapidly become a popular choice for conferences and events including the... Wales Screen
+  Summit" = multi-year track record (at least 2021 through 2025). gov.wales FOI (atisn26693,
+  Mar 2026) describes WSS as "a leading annual event for the film and television industry in
+  Wales." Language_Provision Bilingual: agenda opens with bilingual "CROESO / WELCOME FROM
+  EMYR AFAN OBE, SUMMIT FOUNDER" and Day 2 begins with "CROESO/WELCOME BACK DAY 2"; S4C
+  Welsh-language broadcaster is a prominent speaker/sponsor. Scale_Governance Independent /
+  Grassroots: privately organised by Emyr Afan OBE (not government-funded event). Discipline
+  Film: covers film and television screen production industry.
+  https://www.walesscreensummit.com/ (accessed 2026-12-04)
+  https://www.walesscreensummit.com/summit-info/ (2025 full agenda; accessed 2026-12-04)
+  https://daviestanner.com/the-parkgate-hotel-wins-prestigious-aa-hotel-of-the-year-for-wales/
+  (confirms annual recurrence since 2021; accessed 2026-12-04)
+
+- **EVT-066 Black Welsh Music Awards** — inaugural event confirmed: production78.co.uk case
+  study: "The Black Welsh Music Awards recognises excellence in music of Black origin...
+  400 invited guests made up of members of the MOBO community and Welsh music industry
+  celebrities attended the inaugural event on Saturday 4th October 2025 at the Dora
+  Stoutzker Hall, in the Royal Welsh College of Music and Drama. 12 Awards were presented
+  to over 40 nominees, including a Lifetime Achievement Award for Dame Shirley Bassey
+  CH DBE." 2026 edition confirmed: blackwelshmusicawards.org.uk (accessed 2026-12-04):
+  "Be part of BWMA 2026, buy your tickets and enter the Elevate Challenge for your chance
+  to perform live at The O2." Two editions confirm annual recurrence (2025 inaugural +
+  2026 on sale). NOT a duplicate of EVT-035 (Black History Wales Music Festival): EVT-035
+  is a music festival; BWMA is a separate awards ceremony at RWCMD. Venue: Dora Stoutzker
+  Hall, RWCMD, Castle Grounds, Cathays Park Cardiff CF10 3ER (inaugural 2025 venue; 2026
+  venue not yet announced). Language_Provision English: no bilingual provision confirmed
+  from BWMA website (the "Welsh Language tracks" mentioned is a musical genre category,
+  not an event language provision). District: Cathays (RWCMD Cathays Park).
+  https://blackwelshmusicawards.org.uk/ (accessed 2026-12-04)
+  https://www.production78.co.uk/case-studies/black-welsh-music-awards (inaugural 2025)
+  gov.wales FOI atisn26693 (10 March 2026) confirms Oct 4 2025 at RWCMD Cardiff
+
+- **EVT-067 Wales Media Awards** — journalistscharity.org.uk confirms: "Wales Media Awards
+  2025 – winners announced – Celebrating the best in Welsh journalism, held in Cardiff on
+  Friday, 16th January 2026 at Cardiff's Parkgate Hotel." Annual recurrence confirmed:
+  gov.wales FOI (atisn26693, Mar 2026): "For 2023, 2024 and 2025, Creative Wales / Welsh
+  Government hosted table of 10 at the Wales Media Awards" = THREE consecutive years
+  (2023, 2024, 2025 editions = ceremonies in Jan 2024, Jan 2025, Jan 2026). Language
+  Provision Bilingual: journalistscharity.org.uk article states "The awards recognise
+  individuals who have demonstrated outstanding commitment and contribution to journalism
+  in Wales in both English and Welsh." Around 200 guests attend (substantial Cardiff event).
+  Discipline Literature: journalism/media awards = recognition of written and broadcast
+  Welsh journalism; closest taxonomy value is Literature. Scale_Governance Independent /
+  Grassroots: Journalists' Charity (independent charity). Venue: Parkgate Hotel, Westgate
+  Street, Cardiff CF10 1DA (consistent venue 2024–2026 confirmed).
+  https://journalistscharity.org.uk/wales-media-awards-2025/ (accessed 2026-12-04)
+  https://journalistscharity.org.uk/journalists-charitys-wales-media-awards-2025-announced/
+  (accessed 2026-12-04)
+  gov.wales FOI atisn26693 (10 March 2026) confirms annual track record 2023–2025
+
+## Dropped — EVT-068 (pool ran dry)
+
+- **BAFTA Cymru**: confirmed at ICC Wales, Newport. NOT Cardiff. DROP.
+- **Cardiff Design Festival**: Wikipedia confirms annual but 2026 date not announced on
+  offyougo.uk — consistent DROP from earlier batches.
+- **BBC Proms in the Park Wales**: no 2026 Cardiff edition confirmed.
+- **Great Welsh Beer and Cider Festival**: no 2026 edition confirmed post-COVID.
+- **Cardiff Open Studios**: no named annual multi-venue programme found (Tudor Lane Open
+  Day EVT-062 covers the specific Canopi studio open day; no broader Cardiff Open Studios
+  programme identified).
+- **Wonder Cinema Cardiff Outdoor Festival**: no prior-year track record confirmed from
+  wondercinema.co.uk (2026 appears to be their primary/first Cardiff event).
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. Discipline "Literature" for journalism awards (EVT-067)
+reuses the established taxonomy value; this application to journalism/media awards (rather
+than purely literary events) is noted for alex's review.
