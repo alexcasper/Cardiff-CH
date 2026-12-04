@@ -10436,3 +10436,76 @@ maintaining events in rotation (wrap watch cleared this round).
   Distinct from EVT-008 (Christmas Market & Winter Wonderland attractions): this entry covers the
   annual city-wide civic illumination tradition itself.
 
+# Continuation batch 134 — sources (organisations, thirtieth round)
+
+Four new organisation entries (ORG-168..ORG-171). The brief allowed up to
+five: a fifth strong candidate (Hayaat Women Trust) turned out to be an
+existing row (ORG-106), so the last slot was left unused rather than
+padded. All URLs accessed 2026-12-04.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-168 Cardiff Yemeni Community Association (CYCA)**:
+  https://yca-cardiff.org.uk/ and /about.html (community-based
+  organisation for the long-existing Yemeni community; first Yemeni
+  migration to Cardiff 1862; women's and youth programmes; 116 Bute
+  Street / Portland House CF10 5EQ).
+  Charity Commission: charity 1059257, registered 15 November 1996,
+  working name Yemeni Community Association:
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/1059257/contact-information
+  District: Bute Street/Butetown → `Cardiff Bay`, following ORG-042.
+  Language `Bilingual`: the charity's website is English-only, but the
+  association works in Wales' bilingual civic context; flagged for alex in
+  case a stricter English-only reading is wanted.
+- **ORG-169 Cardiff Yacht Club**: https://www.cardiffyachtclub.org.uk/
+  https://www.cardiffyachtclub.org.uk/about-us/history-1 (founded 1900 at
+  the Avondale Hotel, Clarence Road, Butetown; Bute silver cups with
+  Cardiff County Council; clubhouse 1958/1981/2001).
+  Not a duplicate of ORG-155 Cardiff Bay Yacht Club (Ferry Road,
+  founded 1932 as Penarth Motor Boat and Sailing Club).
+- **ORG-170 Llandaff Rowing Club**: https://llandaffrc.com/ ('Rowing for
+  Everyone'; 2026 Annual Regatta under British Rowing rules).
+  Founding (1946 merger of Taff Rowing Club 1879 and Cardiff Rowing Club
+  1884; medals at the 1962 Empire Games and 1980 Moscow Olympics):
+  https://en.wikipedia.org/wiki/Llandaff_Rowing_Club
+  Affiliations Welsh Rowing/British Rowing (boat code LLA) per the same
+  sources.
+- **ORG-171 Friends of Llandaff Cathedral**: Charity Commission charity
+  1195865 (CIO):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5185106/full-print
+  ('provides grants for the maintenance and enhancement of Llandaff
+  Cathedral ... supports its traditions of worship including its music
+  and choirs'; website llandaffcathedral.org.uk/friends).
+  Cathedral notices (February 2026 PDF on llandaffcathedral.org.uk):
+  'an independent charity founded to provide invaluable support to the
+  Cathedral's life; its fabric, music and heritage'; distinct from the
+  cathedral's own charity 1159090.
+  Records D132 at Glamorgan Archives (canfod.glamarchives.gov.uk/collections)
+  = RES-069.
+  Note: the separate domain llandafffriends.org.uk (given in the notices
+  PDF) did not resolve on 2026-12-04, so the row uses the
+  llandaffcathedral.org.uk/friends/ page given in the Charity
+  Commission record.
+
+## Dropped / not added (batch 134)
+
+- **Hayaat Women Trust** (Young Queens Somali girls' arts project; Butetown
+  Community Centre; charity 1155727): already ORG-106.
+- **Cardiff City Rowing Club** (Channel View, founded 2004): club website
+  unreachable on 2026-12-04; only governing-body listings (Welsh Rowing /
+  British Rowing affiliation lists) verify it, with no organiser page.
+- **Al Naeem magazine / DOCKS magazine** (Butetown creative collectives):
+  no verified websites (Instagram-only per press coverage), so they could
+  not be cited to a stable URL. Possible later candidates if a website
+  appears.
+- **Cardiff & Avonside Railway Society**: discussion-group railway society;
+  no public programme found.
+- **Station friends groups**: none found for any Cardiff station in 2026.
+- **Steam/engine preservation beyond ORG-143**: no other Cardiff-based
+  group found (the Garden Rail article is by a member of ORG-143 itself).
+
+## Candidate FAC terms (needs alex)
+
+- **Heritage Sailing / Rowing Club**: ORG-169, ORG-170.
+- **Diaspora Community Association**: ORG-168.
+- **Cathedral Friends / Fabric Trust**: ORG-171.
