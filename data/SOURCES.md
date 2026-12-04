@@ -7763,3 +7763,61 @@ Per entry:
 - **Historic Shopping Arcade** (architecture sub-type): SITE-138, SITE-139
   (cf. SITE-036).
 - **District value: Llanrumney** (for the held Llanrumney Hall).
+
+---
+
+# Continuation batch 94 — sources
+
+Five new organisation entries (ORG-119..ORG-123).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-119 Cardiff Civic Society** — register-of-charities.charitycommission.gov.uk/en/charity-
+  search/-/charity-details/517544/charity-overview (charity 517544; accessed 2026-12-04):
+  "Charity reporting is up to date (on time); aims: to promote high standards of planning,
+  architecture and environment affecting the City of Cardiff; provide education on the environment,
+  history, natural history and architecture; and to secure the preservation, conservation,
+  protection, development and improvement of features of historic/public interest in the City
+  of Cardiff"; address 94 Ryder Street Cardiff CF11 9BU; registered 1986; income £1,622 (year
+  ending 31 March 2025). cardiffcivicsociety.org (accessed 2026-12-04): confirms active civic
+  society with annual programme of events and conservation campaigns in Cardiff.
+
+- **ORG-120 The Forget-me-not Chorus Cardiff** — register-of-charities.charitycommission.gov.uk/
+  charity-search/-/charity-details/5033883 (charity 1151812; accessed 2026-12-04):
+  "Charity reporting is up to date (on time); Forget-me-not Chorus supports those living with and
+  alongside dementia through the power of song; Inclusive singing sessions in community, care home,
+  hospital and online settings empower participants to use their creative voice: stimulating pride,
+  improving wellbeing and challenging stigma; FMNC began in South Wales in 2011 but has now expanded
+  its musical community across Wales and the UK"; address 11-13 Penhill Road Cardiff CF11 9PQ;
+  income £369,293 (year ending 30 April 2026); 9 trustees, 35 volunteers; last filed Nov 2025 on
+  time (opencharities.uk/ew/1151812 accessed 2026-12-04).
+
+- **ORG-121 Jones the Dance Cyf** — find-and-update.company-information.service.gov.uk/company/
+  09725605 (company 09725605; accessed 2026-12-04): "Confirmation statement 9 August 2025 filed 8
+  October 2025 (on time); Total exemption accounts to 31 March 2025 filed 18 December 2025 (on
+  time); registered office changed to The Coach House Rear of 143 Donald Street Cardiff CF24 4TP
+  on 8 October 2025". register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-
+  details/5163530/contact-information (charity 1196139; accessed 2026-12-04): "Charity reporting is
+  up to date (on time); The Coach House Rear of 143 Donald Street Cardiff CF24 4TP"; income £220k
+  (March 2025 year end); ACW grant £52,767; "making, sharing and presenting the highest quality and
+  bold contemporary dance in Wales since 2014" (jonesthedance.com, accessed 2026-12-04).
+
+- **ORG-122 Tongwynlais Temperance Band** — register-of-charities.charitycommission.gov.uk/en/
+  charity-search/-/charity-details/4029135/accounts-and-annual-returns (charity 1117861; accessed
+  2026-12-04): "Annual return 31 March 2025 received 30 January 2026 (on time)"; address 92 Ty
+  Mawr Road Llandaff North Cardiff CF14 2FQ; income £92,483 (March 2025 year end); 30 volunteers;
+  working name: The Tongwynlais Music Academy. Charity annual report 2024-25 (accessed 2026-12-04):
+  "Its basis is in North Cardiff, and it operates throughout the UK; The band is fortunate to own
+  its premises at 92 Ty Mawr Road, Llandaff North." tongwynlaisband.wales (accessed 2026-12-04):
+  confirms active programme of concerts and music education.
+
+- **ORG-123 Paul Kirner's Theatre Organ Collection** — opencharities.uk/ew/1176604 (charity 1176604;
+  accessed 2026-12-04): "Registered; Reporting: Up to date; address 37 Windsor Clive Drive, St.
+  Fagans, CARDIFF CF5 6HQ; Objects: To preserve and present Theatre Organs and their music to
+  advance the appreciation with the public for generations to come. To acquire and preserve those
+  theatre organs which are of historic and educational value for the benefit of the public. To have
+  a working exhibition of these instruments; income £536,381 (year ending 4 April 2025); 0
+  employees; 12 volunteers; £25,000 government grants; registered 10 January 2018."
+  ukcharityfinder.com/c/1176604/paul-kirner-s-theatre-organ-collection (accessed 2026-12-04):
+  confirms Cardiff CF5 6HQ address and active status.
+
