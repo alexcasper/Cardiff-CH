@@ -8933,3 +8933,66 @@ EVT-140 with no gap. All URLs accessed 2026-12-04.
 - **Horticultural / Village Show**: EVT-141.
 - **Lunchtime Recital Series**: EVT-142 (cf. EVT-075).
 - **Social / Participatory Folk Dance**: EVT-143.
+
+---
+
+# Continuation batch 111 — sources
+
+Five new archive/resource entries (RES-132..RES-136): Cardiff maritime, theatrical, women's
+organisation and immigrant community archives at Glamorgan Archives.
+
+## data/seeds/archives_resources.csv
+
+- **RES-132 Cardiff Pilotage Authority Records (DPIL)** — glamorgan.epexio.com/en/records/DPIL
+  (accessed 2026-12-04): full catalogue entry title 'Cardiff Pilotage Authority; Steam Pilot Boat
+  Co; Bristol Channel Pilot Association Records, 1807–1968; DPIL; 206 items; minute books,
+  bye-laws, financial documents, correspondences, personnel, photographs and miscellaneous records;
+  Conditions of access: No restrictions; Background: separate Cardiff Pilotage Board established
+  1861 under Bristol Channel Pilotage Act; peak of 120 licensed pilots in 1890s; Language:
+  English.' glamarchives.gov.uk/wp-content/uploads/2015/10/MaritimeRevised.pdf (accessed
+  2026-12-04): 'Cardiff Pilotage Authority, 1807-1968 DPIL, DX84/1, DX914; records include
+  minute books, bye-laws, financial records, correspondence, personnel records and photographs;
+  register of births, marriages and deaths of Cardiff pilots, 1810-1971; register of pilots
+  giving dates of birth, marriage, licences, superannuation and deaths of pilots, wives and
+  children's details, 1840s-1970s.'
+
+- **RES-133 Theatre Royal Cardiff Records (D821)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-04): 'Theatre Royal, Cardiff, Records / Cofnodion y Theatr Frenhinol,
+  Caerdydd, 1885-1895, D821' listed as a separate collection. glamarchives.gov.uk/events/curtain-
+  up-exploring-our-pantomime-past/ (accessed 2026-12-04): 'the playbills of Cardiff's Theatre
+  Royal... playbills give a wonderful insight into the pantomimes performed there between 1885
+  and 1895, ranging from familiar stories like Aladdin and his Wonderful Lamp and Babes in the
+  Wood to others... including Blue Beard, Pretty Little Red Riding Hood and The Wonderful
+  Adventures of Sinbad the Sailor; Glamorgan Archives has recently completed a project to
+  catalogue and conserve this rare collection; The Theatre Royal in Cardiff stood on the corner
+  of Wood Street and St Mary Street.' glamarchives.wordpress.com/tag/theatre-royal/ (accessed
+  2026-12-04): confirms D'Oyly Carte opera company performances and digital playbills also
+  partially under D452.
+
+- **RES-134 Jenny Sloman Collection (D1635)** — glamarchives.wordpress.com/tag/newsletter/
+  (accessed 2026-12-04), Glamorgan Archives Newsletter December 2025: 'An addition to the Jenny
+  Sloman Collection was received from a family member in November, comprising a minute book of
+  the Cardiff Women's Guild of the Transport and General Workers Union in Wales. Jenny Sloman
+  joined the Workers' Union, later the Transport and General Workers' Union, as a shorthand
+  typist at their Cardiff Office in 1920. She worked to raise the profile of and improve women's
+  rights in the workplace, and set up the Women's Guild of the Transport and General Workers'
+  Union in Wales.' glamarchives.gov.uk/ (accessed 2026-12-04): confirms Glamorgan Archives as
+  custodian.
+
+- **RES-135 Women's Institutes Glamorgan Records (DXNO)** — cardiff.moderngov.co.uk/documents/
+  s80698/Report.pdf (accessed 2026-12-04): 'Women's Institutes, Glamorgan Records (DXNO) — An
+  additional deposit of Women's Institute records has been received and includes minute books,
+  accounts and photographs. The records are from branches across... Cadoxton (Barry), Beulah,
+  Cardiff, Tonyrefail, Efail Isaf, Llanmaes, Gwaelod-y-Garth...' glamarchives.gov.uk/ (accessed
+  2026-12-04): confirms Glamorgan Archives as custodian for DXNO series.
+
+- **RES-136 Cardiff Norwegian Society Records (D181)** — glamarchives.wordpress.com/tag/
+  newsletter/ (accessed 2026-12-04), Glamorgan Archives Newsletter March 2026: 'The second
+  collection which I am currently working with is the Cardiff Norwegian Society collection. Many
+  of these records relate to the Norwegian Church in Cardiff Bay and the Norwegian Seamen's
+  Mission. The majority of the records were acquired by Allan Milne whilst researching the
+  Norwegian community in Cardiff and in locations a little further afield. There are papers in
+  this collection that are written entirely in Norwegian, which poses a challenge in understanding
+  their content for non-Norwegians like myself.' canfod.glamarchives.gov.uk/collections (accessed
+  2026-12-04): 'Cardiff Norwegian Society, Records, 19th century-20th century, D181.'
+
