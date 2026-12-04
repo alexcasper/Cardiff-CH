@@ -7648,3 +7648,57 @@ Cathays, Llandaff) are used and flagged; see the candidate terms below.
 - **Gig-Theatre** (Performing Arts sub-genre): ORG-118.
 - **West African / Griot Music Heritage** (Intangible Heritage sub-theme):
   ORG-116.
+
+---
+
+# Continuation batch 92 — sources
+
+Five new event entries (EVT-121..EVT-125).
+
+## data/seeds/events_festivals.csv
+
+- **EVT-121 FDUK – Fulldome UK Festival** — fulldome.org.uk/ (accessed 2026-12-04): "FDUK 2026, CULTVR
+  Lab Cardiff, 9-10 Oct 2026; Fulldome UK is back this October; the longest running immersive arts
+  festival in the UK; FDUK returns for 2026." cultvr.cymru/author/janire/ (accessed 2026-12-04):
+  "FDUK 2024 returns to Cardiff... building on last year's successful debut in Wales; FDUK 2024 will
+  take place on Friday 11th and Saturday 12th October." wearecardiff.wales/ (accessed 2026-12-04):
+  "We are incredibly proud to be hosting FDUK for the second year in a row; Fulldome UK is the UK's
+  longest running immersive arts festival and fulldome artists and filmmakers from around the world
+  will be descending on Cardiff." Confirms annual Cardiff editions: 2023 (debut), 2024, 2025, 2026.
+
+- **EVT-122 CDF 10K (Cardiff 10k)** — cardiff10k.cymru/2026-kidney-wales-cdf-10k-everything-you-need-
+  to-know/ (accessed 2026-12-04): "The Kidney Wales CDF 10K will be returning to the Welsh capital on
+  Sunday 6 September 2026 and this year marks the 40th anniversary of the event; event based in Cardiff's
+  city centre with all races starting and finishing in King Edward VII Avenue; event village on the City
+  Hall Lawns; route passes Cardiff Castle, Central Square, Principality Stadium, Pontcanna, Sophia
+  Gardens." cardiff10k.cymru/2025-brecon-carreg-cdf-10k-everything-you-need-to-know/ (accessed
+  2026-12-04): "The 39th Brecon Carreg CDF 10K is returning to the Welsh capital on Sunday 7 September
+  2025." welshathletics.org/en/competition/results/discipline/road (accessed 2026-12-04): "Cardiff 10k
+  2026; 06.09.2026." Annual September race confirmed since 1987 (40th edition in 2026).
+
+- **EVT-123 St David's Day Run Cardiff** — welshathletics.org/en/competition/results/view/st-david-s-
+  day-run-2026 (accessed 2026-12-04): "St David's Day Run 2026; DATE: SUNDAY 1ST MARCH; LOCATION:
+  CARDIFF BAY; starting at the Norwegian Church; Cardiff Bay out and back course past Senedd, Pierhead
+  Building, Roald Dahl Plass, Wales Millennium Centre." worldsmarathons.com/marathon/st-davids-day-run
+  (accessed 2026-12-04): "St David's Day Run; Cardiff, United Kingdom; 06 Mar 2027; Bute Park, North
+  Road, Cardiff CF10 3ER; Half marathon, 10km, 5km; organised by Phoenix South Wales." 2026 at Cardiff
+  Bay, 2027 at Bute Park — venue varies annually.
+
+- **EVT-124 Cardiff MoRun** — mo-running.com/cardiff (accessed 2026-12-04): "MoRunning comes to Cardiff;
+  Bute Park, Coopers Field, Cardiff CF10 3DX; 09:30am, Sunday 1st Nov [2026]; 1.5k, 5k, 10k & Half
+  Marathon MoRun; Entries close 24 October 2026." worldsmarathons.com/marathon/cardiff-15k-5k10k-half-
+  marathon-morun (accessed 2026-12-04): "Cardiff 1.5k, 5k, 10k & Half Marathon MoRun; 01 Nov 2026;
+  Bute Park, Coopers Field, Cardiff." MoRunning is a national UK series of annual November charity runs
+  supporting Movember (men's health).
+
+- **EVT-125 The Great Cardiff Feast (Queen Street)** — nation.cymru/culture/food-festival-announce-
+  final-summer-event-heading-to-cardiffs-busiest-high-street (accessed 2026-12-04): "The Great Cardiff
+  Feast set to return to Queen Street; Thursday 24 to Sunday 27 September; The September edition follows
+  three Great Cardiff Feast events already held in the city this year, making this the fourth and final
+  opportunity to experience the event in 2026." stallfinder.com/event/the-great-cardiff-feast-118873/
+  260917/ (accessed 2026-12-04): "Queen Street, Cardiff CF10 2GR; 24-09-2026 to 27-09-2026; around 50
+  independent traders including street food vendors, artisan crafts, dessert stalls; DJs and entertainment
+  throughout; free entry, family-friendly and dog-friendly." skiddle.com (accessed 2026-12-04):
+  "Thursday 16th April - Sunday 27th September 2026; Queen Street, Cardiff CF10 2GR" confirming multiple
+  2026 editions.
+
