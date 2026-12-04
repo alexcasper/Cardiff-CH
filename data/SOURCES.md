@@ -6811,3 +6811,79 @@ Five new organisation entries (ORG-106..ORG-110).
   marginalised communities, Cardiff." No confirmed public website found. District_Base Roath:
   Bethlehem Court Eyre Street CF24 2JT = Roath area of Cardiff.
 
+# Continuation batch 79 — sources (events, seventeenth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-102…EVT-106,
+sequential after EVT-101). All URLs accessed 2026-12-04; organiser pages are
+cited first. No Welsh titles were verified, so the EN name is repeated in CY.
+
+- **EVT-102 After Dark: Science on Show** (SITE-001) — organiser page (10 Feb
+  2027, 6–9pm, free, booking from 10 Dec):
+  https://museum.wales/cardiff/whatson/12832/After-Dark-Science-on-Show/
+  Cardiff Astronomical Society ("The annual Museum After Dark event is back
+  in February 2027"; 18 Feb 2026 "per annual tradition", c.1,500 guests):
+  https://www.cardiff-astronomical-society.co.uk/
+  The 2023 edition (22 Feb 2023) appears on the Cardiff Science Festival
+  events list, a domain flagged in batch 73; it is not cited as a source.
+  "Bilingual" follows the Amgueddfa Cymru bilingual events norm and is not
+  stated on the page. Flagged. Discipline is "Heritage & Archaeology"
+  because there is no science facet (cf. EVT-079).
+- **EVT-103 BBC NOW Christmas Concerts** (SITE-067) — BBC event page, The
+  Magic of Christmas, 18 Dec 2026: https://www.bbc.co.uk/events/eqf5q9
+  2025 edition, Christmas Celebrations, 18 Dec 2025:
+  https://www.bbc.com/events/e4zqwh
+  2021 St David's Hall edition (BBC NOW concert programmes archive, 2021-22
+  "Christmas Celebrations [15th Dec, St David's Hall…]"):
+  https://www.bbc.co.uk/programmes/articles/dd3cf4d0-897e-461e-b667-45f48ad744e8
+  The concert title changes each year, so the row is named as a series.
+  Distinct from EVT-053 (WNO New Year).
+- **EVT-104 Makers Guild Wales Christmas Show** (SITE-044) — organiser page
+  ("Christmas Gifts", 7 Nov 2026–3 Jan 2027):
+  https://www.makersguildinwales.org.uk/christmasgifts.html
+  Past exhibitions page ("MGW WINTER SHOW 2024 9 November 2024 – 5 January
+  2025"): https://www.makersguildinwales.org.uk/exhibitions-346897.html
+  Opening event, 6 Nov 2026 (organiser X post): https://x.com/MakersWales/status/2118652198565433723
+  A 2025 edition was not found, so recurrence rests on 2024 and 2026.
+  Flagged. The show title varies between "Winter Show" and "Christmas Gifts".
+- **EVT-105 St Fagans Ghost Tours** (SITE-002) — organiser page, 2026 (3–9
+  Dec; "held in English"):
+  https://museum.wales/stfagans/whatson/13010/St-Fagans-Ghost-Tours/
+  Castle tours, 2026 (4–10 Dec): https://museum.wales/stfagans/whatson/13009/St-Fagans-Castle-Ghost-Tours/
+  2025 editions: https://museum.wales/stfagans/whatson/12305/St-Fagans-Ghost-Tours/
+  and https://museum.wales/stfagans/whatson/12307/St-Fagans-Castle-Ghost-Tours/
+  Distinct from EVT-073 (Halloween Nights).
+- **EVT-106 Wales Goes Pop!** (SITE-010) — the organiser domain
+  walesgoespop.co.uk currently serves an unedited website-builder template
+  ("123 Example Street, San Francisco") and is NOT cited. Evidence instead:
+  - Songkick festival listing reproducing the organiser's announcement
+    (3–5 Apr 2026, The Gate):
+    https://www.songkick.com/festivals/584339-wales-goes-pop/id/42840644-wales-goes-pop-2026
+  - Venue homepage (The Gate) referencing the Easter 2026 weekend:
+    https://www.thegate.org.uk/
+  - Festival report ("expand year on year"; The Gate and Paradise Garden):
+    https://www.godisinthetvzine.co.uk/2026/04/10/festival-report-wales-goes-pop-2026
+
+  No 2027 date has been seen. Flagged for the coordinator; drop the row if
+  the template domain is treated as disqualifying.
+
+## Dropped / not added (batch 79)
+
+- **Cardiff New Year's Eve / Calennig** — Visit Cardiff confirms no city
+  celebration in 2026. Dropped.
+- **Cardiff Independent Film Festival** — the last edition found was 2016.
+  Dropped.
+- **Makers Fair @ Craft in the Bay** (Jan 2025, Jan–Feb 2026) — the same
+  organiser and venue as EVT-104, and a sale rather than an event of
+  cultural content. Not added.
+- **Cardiff Community Cinema Club** — 2025 pilot, now a year-round
+  screening programme rather than a festival. Not added.
+- **Festive Music Performances (National Museum Cardiff / St Fagans)** —
+  overlaps EVT-074 Carols in the Chapel and choir programming. Not added.
+- **Insole Court Cadw Open Doors tour** — part of EVT-017 Open Doors.
+
+## Candidate FAC terms (needs alex)
+
+- **Science Engagement / Public Science** (Discipline gap): EVT-102.
+- **Craft / Making** (raised again from batch 65): EVT-104.
+- **Folklore / Ghost Heritage Tours** (theme): EVT-105.
+- **Indie / Alternative Pop** (genre): EVT-106.
