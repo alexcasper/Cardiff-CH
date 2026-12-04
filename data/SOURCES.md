@@ -5287,3 +5287,82 @@ Five new event entries (EVT-078..EVT-082).
 No new taxonomy terms introduced. Discipline "Heritage & Archaeology; Literature" (EVT-079 for
 social science research festival) reuses established values; application to social sciences is
 noted for review.
+# Continuation batch 57 — sources (sites, thirteenth round)
+
+Five new sites in `data/seeds/sites_venues.csv` (SITE-097…SITE-101,
+sequential after SITE-096). All URLs accessed 2026-12-04.
+
+- **SITE-097 Firing Line: Museum of The Queen's Dragoon Guards and The
+  Royal Welsh** (Parent_Site_ID SITE-005) — Wikipedia (accredited
+  charitable museum, est. 2010, lower floor of the Cardiff Castle
+  Interpretation Centre; Welsh name "Amgueddfa'r Milwr Cymreig"):
+  https://en.wikipedia.org/wiki/Firing_Line:_Cardiff_Castle_Museum_of_the_Welsh_Soldier
+  Cardiff Castle page (entry included in the Castle ticket):
+  https://www.cardiffcastle.com/visit/see-do/firing-line/
+  Museum site (title confirmed, HTTP 200): https://www.cardiffcastlemuseum.org.uk/
+  QDG page (Interpretation Centre, Cardiff Castle): https://www.qdg.org.uk/museum/
+  Tenant note: a tenant museum inside the SITE-005 castle grounds (its own
+  charity), not a separate building row. Its archive-side counterpart is
+  the Welch Regiment collection at Glamorgan Archives (DX229, deferred in
+  batch 55). The Welsh name is from Wikipedia only (flagged).
+- **SITE-098 Eglwys Dewi Sant** — Cadw listed building 13787, Grade II:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13787
+  Wikipedia (services exclusively in Welsh; reconsecrated 1956):
+  https://en.wikipedia.org/wiki/Eglwys_Dewi_Sant,_Cardiff
+  Official site (HTTP 200): https://www.eglwysdewisant.org.uk/
+  Concert-venue link: Arts Active Cardiff Classical (EVT-076). Building-level
+  row with no tenant rows.
+- **SITE-099 Cardiff University School of Music Concert Hall** — Cadw listed
+  building 87961, Grade II ("School of Music, Cardiff University"; Welsh
+  report "Yr Ysgol Cerddoriaeth, Prifysgol Caerdydd"; 1970, Alex Gordon and
+  Partners with Alun Hoddinott; 250 seats; foyer and box office for public
+  concerts):
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=87961
+  University facilities page (250-seat Concert Hall; annual concert series):
+  https://www.cardiff.ac.uk/music/about-us/facilities — returned a
+  Cloudflare 403 to curl; content confirmed via search snippet and the UG
+  prospectus PDF
+  (https://www.cardiff.ac.uk/__data/assets/pdf_file/0010/134110/UGMusic2025-Edition_2-Web.pdf;
+  flagged).
+  The row is the concert hall within the listed School building. No Welsh
+  name for the hall itself was verified, so EN is repeated in CY.
+- **SITE-100 St Mary the Virgin Church, Butetown** — Cadw listed building
+  13981, Grade II (1843, John Foster; painted apse, Searle apostles,
+  Westlake altarpiece 1884; community Butetown):
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13981
+  Wikipedia: https://en.wikipedia.org/wiki/St_Mary%27s_Church,_Cardiff
+  Church in Wales heritage record:
+  https://heritage.churchinwales.org.uk/church-heritage-record-st-mary-the-virgin-bute-street-cardiff-4524
+  District: Cardiff Bay (an established value covering Butetown,
+  precedent SITE-038/SITE-071; flagged). Visual Arts reflects the
+  decorative scheme.
+- **SITE-101 St Edward's Church, Roath** — Wikipedia (Willmott & Smith,
+  completed 1915): https://en.wikipedia.org/wiki/St_Edward%27s_Church,_Roath
+  Church in Wales heritage record (daughter church; not listed):
+  https://heritage.churchinwales.org.uk/church-heritage-record-st-edward-roath-4172
+  Concert-venue evidence: St Edward's newsletters (Jazz@Penylan afternoon
+  sessions 27 Jun 2026 — EVT-072; concerts Oct 2026):
+  http://www.roath.org.uk/StEdward/Newsletter/pdf/nltrinity3.pdf ,
+  http://www.roath.org.uk/StEdward/Newsletter/pdf/nlstedward.pdf
+  ORG-061 Cardiff Baroque row (2 May 2026 concert at St Edward's).
+  Not heritage-designated; included as a recurring community concert venue
+  (flagged as the weakest row).
+
+## Dropped / not added (batch 57)
+
+- **The Moon (Womanby Street)** — closed November 2024; its successor The
+  New Moon closed in October 2025 (Herald.Wales). Dropped.
+- **Roath Park Conservatory** — horticultural rather than cultural. Not
+  added.
+- **Kings Road Yard (Pontcanna)** — a commercial food yard with occasional
+  concerts; no official/council source for cultural use. Not added.
+- No verification drops. Candidate space is narrowing: what remains is
+  mostly churches and minor sub-sites.
+
+## Candidate FAC terms (needs alex)
+
+- **Military / Regimental Heritage** (discipline): SITE-097.
+- **Faith / Sacred Heritage** (site type): SITE-098, SITE-100, SITE-101
+  (repeat of the batch 23 candidate).
+- **University Performance Venue** (site type): SITE-099 (cf. SITE-032,
+  SITE-073).
