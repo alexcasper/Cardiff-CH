@@ -8027,3 +8027,55 @@ cited first. No Welsh titles were verified, so the EN name is repeated in CY.
 - **Artists' Moving Image** (Film sub-genre): EVT-127.
 - **Religious Festival / Faith Community Gathering** (theme): EVT-128,
   EVT-129 (cf. EVT-034, EVT-056).
+
+---
+
+# Continuation batch 98 — sources
+
+Five new organisation entries (ORG-124..ORG-128).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-124 Cardiff Archaeological Society** — register-of-charities.charitycommission.gov.uk/en/
+  about-the-register-of-charities/-/charity-details/225579/full-print (charity 225579; accessed
+  2026-12-04): "Charity reporting is up to date (on time); Annual return 31 December 2025 received
+  02 May 2026 (on time); To provide information on Archaeological matters by means of lectures and
+  field visits; Fostering an active interest in field archaeology amongst the young people of South
+  Wales"; address 9 Cwm Nofydd Cardiff CF14 6JX; registered 08 November 1963; website
+  cardiffarchsoc.btck.co.uk.
+
+- **ORG-125 Cardiff Bangladeshi Society** — register-of-charities.charitycommission.gov.uk/en/
+  charity-search/-/charity-details/5104596/full-print (charity 1175699; accessed 2026-12-04):
+  "Charity reporting is up to date (on time); Annual return 31 March 2025 received 24 January 2026
+  (on time); charitable objects include TO ADVANCE BANGLADESHI AND WELSH CULTURE AND HERITAGE;
+  promote the Bangladeshi and Welsh Cultural heritage, encourage integration to the British and
+  Welsh Society"; address 31 Craddock Street Cardiff CF11 6EX; registered 13 November 2017
+  (formerly Cardiff Bangladeshi Reference Group / CBRG); website cardiffbangladeshisociety.org.
+
+- **ORG-126 Taageero Cymru CIC** — find-and-update.company-information.service.gov.uk/company/
+  15455866 (company 15455866; accessed 2026-12-04): "TAAGEERO CIC; Active (checked November 2026);
+  Grangetown Pavilion, Grange Gardens, Cardiff, CF11 7LT; Incorporated 31 January 2024; SIC 85520
+  Cultural education; 3 directors." gov.wales/sites/default/files/publications/2026-09/
+  atisn27362doc1_0.pdf Welsh Government BAME Community Heritage grants (accessed 2026-12-04):
+  "Taageero Cymru; £1,585 grant; Cardiff; The project seeks to offer cultural dancing workshops
+  and host guest speakers to discuss poetry, history and storytelling; mainly Somali community
+  and the wider community" (confirmed in both 2024-25 and earlier grant rounds). NOTE: Second year
+  accounts (year ending Jan 2026) due Oct 2026, potentially ~2 months late; company remains Active.
+
+- **ORG-127 Capital Youth Music** — register-of-charities.charitycommission.gov.uk/en/charity-
+  search/-/charity-details/5236646/full-print (charity 1209091; accessed 2026-12-04): "Recently
+  registered; Musical coaching, ensembles, and peer-to-peer mentoring opportunities for children
+  and young people; Hawthorn Primary School Hawthorn Road East Cardiff CF14 2LR; charitable
+  objects: provide affordable and high-quality musical education, ensemble experiences and mentoring
+  for young people under 25 in Cardiff and Vale of Glamorgan areas; registered 11 July 2024."
+  capitalyouthmusic.wales (accessed 2026-12-04): confirms active programme (SIC 85520 Cultural
+  education confirmed on register).
+
+- **ORG-128 Choirs for Good Ltd** — find-and-update.company-information.service.gov.uk/company/
+  13017954 (company 13017954; accessed 2026-12-04): "CHOIRS FOR GOOD LTD; Active; 14 Clos
+  William, Rhiwbina, Cardiff CF14 6QJ; SIC 85520 Cultural education; last accounts 31 January
+  2026 filed 12 October 2026 (on time); confirmation statement 27 September 2026 (on time);
+  incorporated 13 November 2020." choirsforgood.com/service-page/choirs-for-good-cardiff (accessed
+  2026-12-04): "Community Wellbeing Choir in Cardiff; meets every Tuesday evening 6.30-8pm at
+  Lisvane Old School Community Centre, Lisvane, Cardiff CF14 0SX."
+
