@@ -6023,3 +6023,83 @@ catalogue title is English-only, EN is repeated in CY.
   RES-077…RES-080.
 - **Writers' Society / Literary Association** (theme): RES-081.
 - **Jewish Cardiff** (community heritage theme): RES-077, RES-078.
+
+---
+
+# Continuation batch 68 — sources
+
+Five new organisation entries (ORG-091..ORG-095).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-091 Ardour Academy Ltd** — find-and-update.company-information.service.gov.uk/company/
+  11736387 (accessed 2026-12-04): company 11736387 ARDOUR ACADEMY LTD; registered office moved
+  Jul 2026 to 29 Windsor Place Cardiff CF10 3BZ (from Unit 14 & 15 The Globe Centre Wellfield
+  Road CF24 3PE); private company limited by guarantee without share capital (not-for-profit);
+  SIC 86900; total exemption accounts up to 31 Dec 2025 filed 10 Aug 2026 (fully current).
+  ardouracademy.com (accessed 2026-12-04): "not-for-profit organization dedicated to connecting
+  people through the arts, fostering creativity, inclusivity, and cultural enrichment"; activities:
+  dance (belly dance, salsa, Latin, Afro Dance with AFJ Cardiff), yoga, jazz jam, spoken word,
+  Butterfly Soup LGBTQIA+ creative project, drawing, mindfulness; "founded in 2018... nestled
+  in the heart of Cardiff." arts.wales/news-jobs-opportunities/first-58-arts-organisations-wales-
+  receive-funding-arts-capital-investment (16 Sep 2026): "Ardour Academy in Cardiff" listed among
+  58 Cardiff/Wales arts organisations receiving Arts Capital Investment Fund. District_Base City
+  Centre: current registered address 29 Windsor Place CF10 3BZ (city centre); earlier Wellfield
+  Road CF24 (Roath) address still appears on website but company record shows CF10 3BZ from Jul 2026.
+
+- **ORG-092 Wild Rhythm CIC** — find-and-update.company-information.service.gov.uk/company/
+  14833981 (accessed 2026-12-04): company 14833981 WILD RHYTHM CIC; Studio F39, Meanwhile House,
+  Williams Way, Cardiff CF10 5DY (moved Jan 2025 from 113-116 Bute Street CF10 5EQ); incorporated
+  28 Apr 2023; CIC; micro company accounts up to 30 Apr 2025 filed 29 Oct 2025; CS01 28 Apr 2025.
+  wildrhythm.co.uk (accessed 2026-12-04): "not-for-profit organisation based in Cardiff, South
+  Wales, with community and wellbeing being at the heart of what we do; we offer workshops and
+  experiences using nature and sound"; public events Oct/Nov 2026 at WOMB Yoga Studio 99 Woodville
+  Road CF24 4DY and Bute Park CF10 3ER confirmed. Welsh Government St David's Day 2026 Pilot
+  Support Fund (llyw.cymru/sites/default/files/publications/2026-04/atisn26815_0.pdf, accessed
+  2026-12-04): "Wild Rhythm CIC Cardiff, RCT, VoG" listed as grant recipient. District_Base
+  Cardiff Bay: CF10 5DY Meanwhile House Williams Way = Cardiff Bay/Butetown area.
+
+- **ORG-093 Kokoro Arts Ltd** — find-and-update.company-information.service.gov.uk/company/
+  12094491 (accessed 2026-12-04): company 12094491 KOKORO ARTS LTD; 16 City Lofts Crwys Road
+  Cardiff CF24 4PN; SIC 85520 (cultural education) + 90010 (performing arts) + 90030 (artistic
+  creation); accounts publication Mar 2026; active 23 Nov 2026 (menna.ai checked) and 3 Oct 2026
+  (rooplex.co.uk checked). kokoroartsltd.co.uk (accessed 2026-12-04): "Kokoro Arts delivers
+  skills training, CPD, and facilitation opportunities to young and emerging artists working in
+  Dance, Digital Arts, and Storytelling; we support Youth Work in Wales, champion inclusion,
+  accessibility and cultural diversity; supported by Arts Council Wales, Welsh Government,
+  National Lottery Funding, Erasmus+, Taith Wales"; Dance Beyond Borders international residency
+  Jun 2026 (Latvia); ADRA (Gŵyl Dawns Sgrin / Screen Dance Festival) Apr 2026; Performers
+  Network Cardiff. arts.wales Arts Capital Investment Fund (16 Sep 2026): listed Cardiff
+  recipient. Language_Provision Bilingual: website at /en/ path suggests Welsh language version;
+  "ADRA - Gŵyl Dawns Sgrin" is Welsh festival name confirmed from linktr.ee/kokoroarts.
+
+- **ORG-094 Arcade Cardiff CIO (Arcadecampfa)** — register-of-charities.charitycommission.
+  gov.uk/en/charity-search/?p_p_id=...&regId=1217166 (accessed 2026-12-04): charity 1217166
+  ARCADE CARDIFF CIO; registered CIO Foundation 10 Mar 2026; "recently registered."
+  opencharities.uk/ew/1217166 (accessed 2026-12-04): address Braeval Street Studios Rear
+  11-13 Braeval Street Caerdydd CF24 4SJ; also known as "Arcadecampfa" (Welsh name on
+  Charity Commission); objects "TO ADVANCE AND PROMOTE CONTEMPORARY VISUAL ARTS FOR THE
+  BENEFIT OF THE PUBLIC, ORGANISING COMMUNITY EVENTS, TALKS, PERFORMANCE AND EXHIBITIONS
+  IN SOUTH WALES THAT PROMOTE ARTS, EDUCATION AND SKILLS DEVELOPMENT; PROVIDING ACCESS TO
+  EXHIBITION SPACES TO VIEW WELSH AND OTHER CONTEMPORARY VISUAL ARTISTS; PROVIDING TRAINING
+  AND OTHER SIMILAR RESOURCES TO THE PUBLIC PROMOTING PARTNERSHIPS WITHIN THE COMMUNITY TO
+  PROMOTE THE ARTS." governanceregister.com/charity/1217166 (updated 4 Oct 2026): 3 trustees
+  chaired by Helen Clifford. No confirmed public website found; Website field left blank.
+  Language_Provision Bilingual: Welsh name "Arcadecampfa" confirmed from Charity Commission
+  register. District_Base Roath: Braeval Street CF24 4SJ = Roath area of Cardiff.
+
+- **ORG-095 Papertrail (Llwybr Papur / Papertrail Cyf)** — find-and-update.company-information.
+  service.gov.uk/company/09187512 (accessed 2026-12-04): company 09187512 LLWYBR PAPUR/
+  PAPERTRAIL CYF; 19 Carmarthen Street Cardiff CF5 1QG; SIC 90030 (artistic creation);
+  incorporated Aug 2014 (12 years active). register-of-charities.charitycommission.gov.uk/cy/
+  charity-search/-/charity-details/5262449 (accessed 2026-12-04): charity 1216054 LLWYBR
+  PAPUR/PAPERTRAIL CYF; registered 4 Dec 2025 (recently registered; accounts not yet due).
+  papertrail.org.uk (accessed 2026-12-04): "We present untold stories to audiences in new
+  and engaging ways; each production blends distinctive writing with adventurous staging, and
+  involves working alongside communities in the creation of the work; Papertrail creates bespoke
+  theatre & workshops for a wide-range of settings"; confirmed productions: A Night in the Clink
+  (set in the Clink restaurant at HMP Cardiff), A Visit. Charity registered in Welsh (governing
+  document filed in Welsh per Charity Commission record). Language_Provision Bilingual: Welsh
+  name "Llwybr Papur" and bilingual charity registration confirm bilingual identity.
+  District_Base Canton: 19 Carmarthen Street CF5 1QG = Canton area of Cardiff.
+
