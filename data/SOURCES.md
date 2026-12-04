@@ -9620,3 +9620,76 @@ photography, philately, maritime heritage, guided heritage tourism, and local hi
   more disciplines — could be added in a future batch if 5 strong candidates unavailable.
 - RHS Flower Show Cardiff: discontinued after 2019; DROPPED (not currently active).
 
+# Continuation batch 122 — sources (events, twenty-eighth round)
+
+Three new event entries (EVT-154..EVT-156). The brief allowed up to five;
+only three candidates passed verification, so the remaining slots were not
+padded. All URLs accessed 2026-12-04.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-154 Cardiff Model Railway Show**: organiser site
+  https://www.cardiffmodelrailwayshow.co.uk/ (38th show 31 Oct-1 Nov 2026,
+  Sophia Gardens Cricket Ground = SITE-060, admission £10, under-15s free,
+  organiser Cardiff Model Railway Clubs).
+  2025 (37th) edition, 1-2 Nov 2025 (20 layouts, 'Cardiff Canton Shed'):
+  https://happeningnext.com/event/cardiff-model-railway-exhibition-2025-eid3a0c89srmi
+  (an aggregator copy of the organiser listing). The same edition is also on
+  trainsporters.com (403 to curl) and rcts.org.uk (now 404); both were read
+  via the search index. The organiser site itself still shows '2025 Raffle
+  Prizes' and the 37th-exhibition metadata.
+- **EVT-155 Vinyl Daze Cardiff Record & CD Fair**: organiser page
+  https://www.vinyldazerecordfairs.co.uk/record-and-cd-fairs (Cardiff dates
+  13 Dec 2026; 10 Jan, 25 Apr, 12 Sep, 12 Dec 2027; St Mary's Church Hall,
+  Whitchurch CF14 2EA; 10am-3pm; £1).
+  St Mary's Church Hall has no SITE row, so the venue is described in
+  Venue_Notes.
+- **EVT-156 Heath Park Miniature Railway Public Open Days**: organiser site
+  https://www.heathparkminiaturerailway.co.uk/ (open March-October 1-5pm,
+  no booking, Cardiff Model Engineering Society charity 1123252 = ORG-143).
+  The open-day calendar on the site loads by JavaScript, so specific dates
+  come from listings:
+  https://journalism-school.cardiff.ac.uk/thecardiffian/2026/03/20/rain-cant-dampen-a-thrilling-day-out-on-this-beloved-railway/
+  (2026 season opened in March; £2.80; next open day 5 Apr);
+  Railway Modeller Nov 2026 'Societies & Clubs' listing
+  (https://pocketmags.com/au/railway-modeller-magazine/november-2026/articles/societies-amp-clubs,
+  read via the search index): Sunday 11 Oct, 1300-1700, £2.80.
+  "12 open days per year": BRM club profile (read via the search index).
+  Heath Park has no SITE row, so the venue is described in Venue_Notes.
+
+## Dropped / not added (batch 122)
+
+- **Cardiff Book Festival**: no 2026 dates on any primary source
+  (aggregators say 'date not announced').
+- **Cardiff Dance Festival** (dance.wales): the site lists only the
+  Rencontres numériques collaboration in Senegal (June 2026) and a 2019
+  archive. No current Cardiff festival edition was found.
+- **Grangetown Festival** (Grangetown Community Action, since 1978): the
+  community site says only 'Sat in June ... (details tbc)' with no year or
+  date, so no current-year primary source.
+- **Roxe Jam** (Sevenoaks Park): last held 2012.
+  **Meeting of Styles Cymru** (3-5 Jul 2026): inaugural edition, with no
+  recurrence established.
+- **Eisteddfod Grangetown** (7 Jun 2026): first edition only.
+- **Indie Beer Fest Wales** (DEPOT, 9-11 Jul 2026): billed as 'brand-new',
+  not yet recurring.
+- **Llandaff Cathedral Summer Fair / Ffair Hâf** (31 Aug 2026): there is a
+  current-year organiser page, but I found no evidence of earlier editions
+  to show it is annual.
+- **Red Dragon Centre Dragon Boat Festival**: only a 2025 edition was found.
+  **Winter Fandom Fest** (5-6 Dec 2026): no evidence of recurrence.
+- **Cardiff Dragon Boat Festival** (Race The Dragon): its last event page
+  is May 2018 (expired).
+- **CardiffMADE Winter Open Exhibition**: the page's dates are internally
+  inconsistent ('15.01.25 - 31.01.26').
+- **Whitchurch Food & Drink Festival**: the 2026 organiser pages are for
+  Whitchurch, Shropshire. The Cardiff-located claims come only from a
+  low-quality aggregator (cardiffdaily.co.uk), so it was not added.
+- **WOW Wales One World Film Festival 2026**: held in Bangor, Aberystwyth,
+  Swansea and Fishguard, not Cardiff.
+
+## Candidate FAC terms (needs alex)
+
+- **Hobby / Enthusiast Exhibition (model railways)**: EVT-154.
+- **Collectors' Fair (records)**: EVT-155.
+- **Heritage Miniature Railway Open Day**: EVT-156.
