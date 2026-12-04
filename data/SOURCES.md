@@ -8609,3 +8609,54 @@ Five new organisation entries (ORG-134..ORG-138).
   volunteers." NOTE: building-level venue is SITE-144; this entry is the operating charitable
   association.
 
+
+---
+
+# Continuation batch 108 — sources
+
+Five new site entries (SITE-157..SITE-161): civic monuments and public art verified against
+Cardiff Council's Public Art Register and national databases.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-157 Betty Campbell Monument** — monumentalwelshwomen.com/betty-campbell (accessed
+  2026-12-04): "unveiled by members of her family on 29th September 2021; by renowned artist
+  Eve Shepherd; located outside the new HMRC building near Central Square, Cardiff, opposite the
+  BBC Cymru Wales headquarters; the very first statue of a real Welsh woman in Wales." artuk.org/
+  discover/artworks/betty-campbell-19342017-mbe-311754 (accessed 2026-12-04): "Central Square,
+  Cardiff CF10 1FS; piazza outside the HMRC Building at 6 Central Square; bronze; Eve Shepherd
+  and Castle Fine Arts." en.wikipedia.org/wiki/Statue_of_Betty_Campbell (accessed 2026-12-04):
+  confirms 2021 unveiling after public vote.
+
+- **SITE-158 Rhodri Morgan Statue** — bbc.com/news/articles/cdej03npznzo (accessed 2026-12-04):
+  "9 July 2026; bronze statue of Rhodri Morgan unveiled in Cardiff Bay; in front of the Pierhead
+  Building; depicts Morgan looking up toward the Welsh Parliament he helped to create, standing in
+  casual clothes alongside his dog, Tel; designed by sculptor Andy Edwards; completed at Castle
+  Fine Arts Foundry in Llanrhaeadr-ym-Mochnant." nation.cymru/news/the-statue-of-a-man-and-his-dog-
+  that-symbolises-wales-democratic-progress (accessed 2026-12-04): "unveiled outside the Senedd's
+  Pierhead Building." en.wikipedia.org/wiki/List_of_public_art_in_Cardiff (accessed 2026-12-04):
+  "Statue of Rhodri Morgan, Outside the Pierhead Building, 2026, Andy Edwards." NOTE: sited in
+  front of the Pierhead Building (SITE-040); parent reference denotes adjacent civic setting.
+
+- **SITE-159 Antarctic 100 – Captain Scott Memorial** — cardiff.gov.uk Public Art Register
+  (Public Art Register - English (21E).pdf, accessed 2026-12-04): "Antarctic 100 - Captain Scott
+  Memorial; Jonathon Williams 2003; Waterfront Park, Cardiff Bay; The mosaic sculpture overlooks
+  the point in the Bay where Captain Scott's ship the Terranova set sail from Cardiff in 1910."
+  vanderkrogt.net/statues/object.php?webpage=ST&record=gbwa015 (accessed 2026-12-04): "Unveiled on
+  6 June 2003; overlooks the old outer lock gates at Roath Basin." outdoorcardiff.com Public Art
+  along the Taff Trail (accessed 2026-12-04): confirms Waterfront Park location.
+
+- **SITE-160 Statue of Ivor Novello** — artuk.org/discover/artworks/ivor-novello-18931951-301989
+  (accessed 2026-12-04): "Ivor Novello (1893-1951); Peter W. Nicholas; Roald Dahl Plass, Cardiff
+  CF10 4PZ; 2009; bronze, pink granite & slate; unveiled 27 June 2009." cardiff.gov.uk Public Art
+  Register (accessed 2026-12-04): "Statue of Ivor Novello, Peter Nicholas 2009, Roald Dahl Plass."
+  en.wikipedia.org/wiki/List_of_public_art_in_Cardiff (accessed 2026-12-04): confirms.
+
+- **SITE-161 South African War Memorial** — cardiff.gov.uk Public Art Register (Public Art
+  Register - English (21E).pdf, accessed 2026-12-04): "the South African War Memorial by Albert
+  Toft (1909) which stands at the southern end of King Edward VII Avenue between the Law Courts
+  and City Hall; the Civic Centre in Cathays Park contains an array of monuments and sculptures
+  from the early 20th century." en.wikipedia.org/wiki/List_of_public_art_in_Cardiff (accessed
+  2026-12-04): lists the memorial in the Cathays Park civic centre ensemble (City Hall, National
+  Museum, Law Courts, Welsh National War Memorial SITE-053).
+
