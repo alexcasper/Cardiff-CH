@@ -9206,3 +9206,54 @@ Five new event entries (EVT-144..EVT-148). All URLs accessed 2026-12-04.
   EVT-025).
 - **Spoken Word / Poetry Night**: EVT-144.
 - **Night Market / After-hours Market Event**: EVT-145.
+
+---
+
+# Continuation batch 115 — sources
+
+Five new site entries (SITE-167..SITE-171): community hubs and heritage venues across
+underrepresented districts (Llandaff, Canton, Caerau & Ely, Tongwynlais/North Cardiff).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-167 St Michael's Centre Llandaff** — stmichaelscentre.org.uk/events (accessed
+  2026-12-04): 'Groups and Activities at St Michael's Centre; Community Gatherings; Local Events;
+  activities including Synergy male voice choir, yoga, weekly lunch club; Contact the Centre to
+  find out how we can help with hosting your group, club, meeting or classes.'
+  livingmags.co.uk/st-michaels-centre-the-most-unique-conferencing-centre-in-cardiff/ (accessed
+  2026-12-04): 'Owned by the Church in Wales, this Grade II listed building; St Michael's
+  Theological College site became St Michael's Centre in 2016; St Michael's has been part of
+  the Llandaff community for over a century; they already welcome local community groups and
+  host family events; 54 Cardiff Road, Llandaff, Cardiff CF5 2YJ.'
+
+- **SITE-168 Canton Community Hub (Tŷ'r Groes Hub)** — eventslist.co.uk/cardiff/events/
+  celebrating-our-afro-welsh-heritage-culture-community-connection-2026-10-17 (accessed
+  2026-12-04): 'Celebrating Our Afro-Welsh Heritage: Culture, Community & Connection 17 October
+  2026 at Canton Community Hub in Cardiff; This event is part of Black History Month; The Canton
+  Community Hub, Tŷ'r Groes Hub, Leckwith Road, Cardiff, CF11 8GT.' cardiff.moderngov.co.uk/
+  documents/s74509/Appendix%20B.pdf (accessed 2026-12-04): 'Ely & Caerau Community Hub,
+  Treseder Way Entrance, Ely, Cardiff, CF5 5BQ' and 'Canton Community Hall Leckwith Rd Canton
+  Cardiff CF11 8HP' (confirms Leckwith Road, Canton location).
+
+- **SITE-169 Western Leisure Centre (Ely)** — 360exp.net/venues/88599018-cce6-47a1-ac91-
+  df6b036fb5bd (accessed 2026-12-04): 'Western Leisure Centre Cardiff; Upcoming events: CYMRU
+  HORROR CON 10 Oct 2026 (Free); CARDiff Card Show #18 12 Dec 2026 (Free); Caerau Ln, Cardiff
+  CF5 5HJ, UK.' cardiff.moderngov.co.uk/documents/s74509/Appendix%20B.pdf (accessed 2026-12-04):
+  'Western Leisure Centre, (The Community Room), Caerau Lane, Cardiff, CF5 5HJ' — confirms
+  community room for public meetings and events. rlssuk.tahdah.me (accessed 2026-12-04): 'GLL
+  Western Leisure Centre; Caerau Lane, Ely, Cardiff, CF5 5HJ.'
+
+- **SITE-170 Whitchurch Hub** — whitchurchhistory.cymru/news-and-events/ (accessed 2026-12-04):
+  'Whitchurch Hub CF14 7XA; events 2026: Whitchurch Reminiscence Group 7 Jul 2026; The Newport
+  Ship lecture 8 Apr 2026; The History of Tongwynlais Toll House 11 Feb 2026; AWEN Reminiscence
+  Group Monthly Meeting (Community Room of Whitchurch Hub, Park Road, CF14 7XA).'
+  dementiafriendlycardiff.co.uk/locations/whitchurch-hub/ (accessed 2026-12-04): 'Park Road,
+  Whitchurch, Cardiff, CF14 7XA; Reminiscences Group and Goldies sessions ongoing 2026.'
+
+- **SITE-171 Tongwynlais Village Hall** — happeningnext.com/event/skills-lab-skate-andamp-
+  progress-session-eid3a0eaq9kd5 (accessed 2026-12-04): 'Skills Lab - Skate & Progress Session
+  Sat Dec 12 2026; Tongwynlais Village Hall, 13 Merthyr Road, Cardiff, CF15 7LF.' happeningnext.
+  com (accessed 2026-12-04): confirms regular weekly sessions Nov-Dec 2026 at the same address.
+  cardiff.moderngov.co.uk/documents/s74509/Appendix%20B.pdf (accessed 2026-12-04): 'The Village
+  Hall, Merthyr Road, Tongwynlais, Cardiff, CF15 7LF' — listed as Cardiff Council polling station.
+
