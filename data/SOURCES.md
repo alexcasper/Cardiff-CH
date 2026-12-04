@@ -6400,3 +6400,82 @@ Note: bead description stated SITE-102..106 (stale IDs already filled by batch 6
   Week 2026 participant (cocktailweek.com, accessed 2026-12-04): "Took part in Cardiff Cocktail
   Week 2026; 76-77 Saint Mary Street Cardiff CF10 1FA." Access Free Entry: bar is generally
   free entry; most events shown as free or low cover (£4).
+# Continuation batch 73 — sources (events, fifteenth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-092…EVT-096,
+sequential after EVT-091). All URLs accessed 2026-12-04; organiser pages are
+cited first.
+
+- **EVT-092 Sherman Theatre Christmas Show** (SITE-007) — organiser listing
+  (The Merry Adventures of Maid Marian 27 Nov 2026–2 Jan 2027; Pinocchio
+  23 Nov 2026–2 Jan 2027): https://www.shermantheatre.co.uk/whats-on/
+  "The Sherman has staged Christmas productions for more than 40 years"; with
+  Theatr Iolo: https://www.britishtheatre.com/cs/posts/merry-adventures-of-maid-marian-sherman-theatre-cast-2026
+  Pinocchio in English and Welsh (Sherman press release on ACW):
+  https://arts.wales/news-jobs-opportunities/sherman-theatre-team-award-winning-welsh-playwright-jennifer-lunn-for
+  No Welsh title was verified, so the EN name is repeated.
+- **EVT-093 Llandaff Cathedral Choir Christmas Concert** (SITE-033) —
+  organiser page ("the Cathedral Choir give their annual Christmas
+  Concert", 19 Dec 2026; full Christmas programme):
+  https://www.llandaffcathedral.org.uk/blog/2026/10/06/experience-christmas-at-llandaff-cathedral/
+  Nine Lessons and Carols FAQ (free, unticketed):
+  https://www.llandaffcathedral.org.uk/blog/2026/11/30/2026-carol-services-frequently-asked-questions/
+  "English" is inferred; the page states no language. Flagged.
+- **EVT-094 Wonderfest Cardiff** (no site; venue prose) — organiser page
+  ("our annual festival…", Railway Gardens, Splott, 22 Aug 2026):
+  https://platfform4yp.org/wonderfest-2026/
+  Festival site: https://wonderfest.co.uk/
+  2025 edition (Grange Pavilion, 13 Sep 2025):
+  https://platfform4yp.org/cy/cardiff-wonderfest-2025/
+  2024 edition, "free event" (C3SC; returned 429 to curl, seen in the
+  search snippet): https://c3sc.org.uk/wonderfest-cardiff-7th-september-at-grange-pavilion/
+  "Free Entry" rests on the 2024 notice; the 2026 page states no price.
+  Flagged. Railway Gardens has no SITE row, and Splott is not an established
+  District value.
+- **EVT-095 Norwegian Constitution Day (Syttende Mai) Cardiff** (SITE-009) —
+  organiser post ("the annual Constitution Day parade and celebration in
+  Cardiff", 17 May 2026 timings):
+  https://welshnorwegian.org/2026/05/10/constitution-day-norwegian-national-day-sunday-17-may-2026/
+  Society homepage ("celebrated… every year with a 'tog'"):
+  https://welshnorwegian.org/
+  Parade tradition from c.2006, and 2005 and 2025 editions:
+  https://welshnorwegian.org/tag/history/
+- **EVT-096 Festival of Light and Friendship** (SITE-009) — organiser
+  programme post (6 Dec 2026; readings in Welsh, Norwegian and English;
+  "free of charge and open to all"; 2025 edition photo):
+  https://welshnorwegian.org/2026/12/01/festival-of-light-and-friendship-2026-programme/
+  "Our annual Festival of Light and Friendship…":
+  https://welshnorwegian.org/2026/11/04/festival-of-light-and-friendship-2026/
+
+## Dropped / not added (batch 73)
+
+- **Cardiff Science Festival** — the 2026 edition is evidenced by partners
+  (Cardiff University SHARE blog, 16 Feb 2026; CSA Catapult news), but the
+  organiser domain cardiffsciencefestival.co.uk shows stale dates (2022 or
+  2025, depending on the fetch) and a long block of hotel spam links. It
+  looks SEO-compromised. Dropped under the "not squatted" rule; it can be
+  revisited if a clean organiser page appears.
+- **Eid al-Fitr prayer at Blackweir Fields** — held in 2025 and 2026
+  (WalesOnline; The Cardiffian), but there is no organiser page (Dar
+  Ul-Isra / Al-Manar). News sources only. Dropped.
+- **BBC NOW St David's Day concert** — the last listed edition is 2023 at
+  St David's Hall. No current-year edition. Dropped.
+- **Feast On Cardiff** (debut 2026, commercial) and **Great Wales Drinks
+  Festival** (2026) — debut editions. Dropped.
+- **Great Welsh Beer & Cider Festival** — CAMRA marks it "Closed Long Term"
+  since 2019. Dropped.
+- **Whitchurch Food & Drink Festival** — the only source (cardiffdaily.co.uk)
+  gives conflicting dates and venues and conflates it with Whitchurch,
+  Shropshire. Unreliable. Dropped.
+- **Somali Week Festival (Cardiff strand)** — Cardiff events in 2025 (Kayd
+  trustees' report) and a 2026 Cardiff mention on the organiser's X account,
+  but no 2026 Cardiff event page. Dropped.
+- **Cardiff Dance Festival** — archive pages only (CDF15, CDF19). Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Diaspora / Nordic Heritage** (theme): EVT-095, EVT-096 (cf. EVT-083
+  Norwegian Church route).
+- **Faith / Seasonal Calendar Custom** (raised again): EVT-093, EVT-096.
+- **Youth Wellbeing / Health & Arts** (theme): EVT-094.
+- **Splott** (District value): EVT-094.
