@@ -7412,3 +7412,55 @@ come from the TNA accession lines. All URLs accessed 2026-12-04.
   RES-102.
 - **Peace / Civic Arts Competition Records** (theme): RES-103.
 - **Unrealised Cultural Projects** (theme): RES-105.
+
+---
+
+# Continuation batch 88 — sources
+
+Five new event entries (EVT-116..EVT-120).
+
+## data/seeds/events_festivals.csv
+
+- **EVT-116 Make Music Day at National Museum Cardiff** — makemusicday.co.uk/event-listings/
+  (accessed 2026-12-04): "Make Music Day at Cardiff National Museum; National Museum Cardiff CF10 3NP;
+  4 music groups performing in the entrance hall: Sessile Quartet (11am), Nia Tyler (12pm), Barry
+  Community Choir (1pm), Spectrum Singers (2pm)." sciencetheguide.com (accessed 2026-12-04): "Make
+  Music Day / Fête de la Musique is an annual free music day held on 21 June (the summer solstice);
+  UK adopted as Make Music Day in 2013; run by Making Music charity." remitly.com/blog/en-gb/culture/
+  world-music-day-in-the-uk/ (accessed 2026-12-04): "World Music Day 2026 falls on Sunday 21 June."
+
+- **EVT-117 CraftFolk Cardiff Bay Market Series** — craftfolk.com/Craftfolk%20April%20Events.htm
+  (accessed 2026-12-04): "Easter in Cardiff Bay 2026, Upper level of Roald Dahl Plass (opposite Wales
+  Millennium Centre), Good Friday 3 to Bank Holiday Monday 6 April, 10am–5.30pm; distinctive red and
+  white canvas stalls; genuine artists and craftspeople." cardiffharbour.com/events/craftfolk-market-
+  august-bank-holiday/ (accessed 2026-12-04): "CraftFolk Market – August Bank Holiday, August 29–31
+  2026, 10am–5.30pm, upper level of Roald Dahl Plass; market consists of a range of talented exhibitors,
+  demonstration stalls and children's workshops." visitcardiff.com/food-drink-festival/ (accessed
+  2026-12-04): "Craft*folK will be back once again to curate the Crafters Market [at Cardiff Food &
+  Drink Festival July 3-5 2026]."
+
+- **EVT-118 British Science Week Cardiff** — museum.wales/whatson/?date_range=2026-03-15 (accessed
+  2026-12-04): "British Science Week – Explorer Dome, Fully booked, 15 March 2026, National Museum
+  Cardiff, 10.30am, 11.30am, 12.30pm & 2pm, £5pp." britishscienceweek.org (via sciencetheguide.com,
+  accessed 2026-12-04): "British Science Week 2026, 13–22 March; ten days of science across the UK;
+  runs annually since 1994; theme: 'Change'; thousands of events in schools, museums, universities and
+  community venues." Note: EVT-079 (ESRC Festival of Social Science) and EVT-108 (Pint of Science)
+  are distinct science events.
+
+- **EVT-119 Cardiff Marathon** — myfitquests.com/running-events/cardiff-marathon-2026-10-04/ (accessed
+  2026-12-04): "Cardiff Marathon; This event took place on Sunday 4 October 2026; Wales's biggest
+  marathon through the streets of the capital; Start: Cardiff City Centre." Note: distinct from EVT-015
+  (Cardiff Half Marathon) which covers the half-marathon (21.1km) distance; both events held on 4 Oct
+  2026 as part of Cardiff Road Races weekend but as separate competitive races. endometriosis-uk.org:
+  "Cardiff Half Marathon 2026, 4th October 2026." Welsh name "Marathon Caerdydd" follows the confirmed
+  Welsh form for the event (consistent with EVT-015's "Hanner Marathon Caerdydd").
+
+- **EVT-120 Refugee Week Wales (Cardiff)** — wrc.wales/refugee-week/ (accessed 2026-12-04): "Join us
+  for Refugee Week in Wales, 15–21 June 2026; at the Welsh Refugee Council, we're absolutely buzzing
+  to be leading Refugee Week in Wales, in partnership with the amazing Counterpoints." businesswales.gov.
+  wales/news-and-blog/refugee-week-2026 (accessed 2026-12-04): "Refugee Week 2026, 15 to 21 June,
+  theme: Courage; Refugee Week is the world's largest arts and culture festival celebrating the
+  contributions, creativity and resilience of refugees and people seeking sanctuary." refugeeweek.org
+  (accessed 2026-12-04): "Refugee Week is a partnership project coordinated by Counterpoints Arts."
+  Welsh Refugee Council address confirmed: 120 Broadway, Roath, Cardiff CF24 1NJ (from wrc.wales).
+
