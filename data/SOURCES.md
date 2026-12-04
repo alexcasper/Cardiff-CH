@@ -10246,3 +10246,50 @@ so EVT-165/166 were left unused rather than padded. All URLs accessed
 
 - **Community Food / Harvest Festival**: EVT-162, EVT-163.
 - **Summer Fete (Community Trust)**: EVT-164.
+
+---
+
+# Continuation batch 131 — sources
+
+Five new site entries (SITE-187..SITE-191): surviving Victorian/Edwardian pub interiors, railway
+heritage, tramway heritage, and a statutory-listed water feature.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-187 The Cottage (St Mary Street)** — camra.org.uk/pubs/cottage-cardiff-132868 (accessed
+  2026-12-04; last updated 15/11/2026, last surveyed 23/06/2026): 'The Cottage, 25 St Mary Street,
+  City Centre, Cardiff CF10 1AA; ornate wood and glass frontage, long narrow interior; built around
+  1750, one of the oldest inns in Cardiff; Grade II Listed (circa 1895); Cadw reference 21648; Asset
+  of Community Value.' No live pub website found; empty Website + SOURCES citation is the accepted
+  pattern.
+
+- **SITE-188 The Prince of Wales (Former Theatre)** — jdwetherspoon.com/pubs/the-prince-of-wales-
+  cardiff (accessed 2026-12-04): '81-83 St Mary Street, CF10 1FA; grade II listed; former Prince of
+  Wales Theatre; Richard Burton, Noel Coward and Laurence Olivier performed here; built 1878; later
+  cinema, nightclub, converted to pub 1999; open daily 8am-1am.' camra.org.uk (last surveyed
+  12/02/2026, accessed 2026-12-04): 'Wales' biggest pub; two storeys of former theatre; dramatic
+  pub ceiling; Grade-II listed.'
+
+- **SITE-189 Cardiff Bay Railway Station (Bute Street)** — en.wikipedia.org/wiki/Cardiff_Bay_
+  railway_station (accessed 2026-12-04): '1840s station building is a Grade II* listed building;
+  origin of first steam-powered passenger train service in Wales; TfW services; Platform 2 opened
+  26 May 2025; 2025/26 passengers 0.685 million.' seearoundbritain.com (accessed 2026-12-04):
+  '2026: Bute Street station building, Grade II* listed.' Wikipedia listed-buildings-in-Cardiff
+  (accessed 2026-12-04): Grade II*, 1840, Butetown, HB 13963.
+
+- **SITE-190 Hayes Island Snack Bar** — cadwpublic-api.azurewebsites.net id=18053 (accessed
+  2026-12-04): 'Grade II listed; designated 13/12/1996; built 1911 as depot for parcels service
+  operated by Cardiff City Tramways (1911-1942); became snack bar after cessation; rare survival of
+  Cardiff's tramway system; group value with other Hayes Island listed buildings.' nearbywiki
+  (accessed 2026-12-04): 'operated by the Worton family since 2013 under licence from Cardiff
+  Council; oldest operating snack bar in Wales; The Hayes CF10 1AH.' Note: Welsh name field is
+  indicative translation; no confirmed official Welsh trading name found.
+
+- **SITE-191 Italianate Marble Fountain, Dutch Garden (St Fagans Castle)** — cadwpublic-api.
+  azurewebsites.net id=82224 (accessed 2026-12-04): 'Fountain to north of St Fagans Castle in the
+  Dutch Garden; Grade II listed; designated 28/11/2003; Cadw reference 82224; placed in the Dutch
+  Garden in about 1850 as part of improvements undertaken by the Windsor family.' Cadw Park &
+  Garden report id=220 (accessed 2026-12-04): 'St Fagans Castle Registered Historic Park & Garden,
+  Grade I; Grade II Listed Italianate marble fountain (LB 82224) at centre of the parterre.'
+  Sub-site of SITE-087 (St Fagans Castle and Gardens).
+
