@@ -5827,3 +5827,65 @@ Four new event entries (EVT-088..EVT-091); pool genuinely dry at 4 — EVT-092 n
   - Church of Noise (ArtHole, 12–16 Oct): inaugural 2026 per visitcardiff.com description; not confirmed recurring
   - Llais yr Afon (Pierhead, Nov 2026–Feb 2027): one-off touring exhibition by Small World Theatre; not annual Cardiff event
   - Wales International Busking Festival: no Cardiff-based festival found
+# Continuation batch 65 — sources (sites, thirteenth round b)
+
+Five new sub-sites in `data/seeds/sites_venues.csv` (SITE-107…SITE-111,
+sequential after SITE-106). All URLs accessed 2026-12-04; Last_Verified
+2026-12-04.
+
+**Building-level vs tenant-level note:** all five are spaces or buildings
+*inside* existing sites. They carry Parent_Site_ID SITE-003 (Wales Millennium
+Centre) or SITE-002 (St Fagans National Museum of History) and do not
+duplicate the parent rows. SITE-108 Dance House is a space within the WMC
+building. Its resident company, NDCWales, is already ORG-011 (tenant-level),
+so this row is the venue only.
+
+- **SITE-107 Cabaret (WMC)** — WMC page (150 seats around the stage, own
+  bar; drag, comedy, burlesque, live music, gig theatre):
+  https://www.wmc.org.uk/en/your-visit/our-spaces/cabaret
+  Wikipedia WMC (140-seat venue replacing Ffresh in the 2022/23 refurbishment;
+  opened February 2023): https://en.wikipedia.org/wiki/Wales_Millennium_Centre
+  Capacity differs between sources (150 per WMC, 140 per Wikipedia), so the
+  row cites both. No Welsh name was verified (the WMC Welsh URL returns
+  404), so the EN name is repeated.
+- **SITE-108 Dance House (WMC)** — https://dancehouse.wales/ (live; site of
+  NDCWales); WMC venue page: https://www.wmc.org.uk/venues/dance-house
+  Wikipedia NDCWales (Blue Room with 100 retractable seats; Man Gwyn studio):
+  https://en.wikipedia.org/wiki/National_Dance_Company_Wales
+  No Welsh name was verified, so the EN name is repeated.
+- **SITE-109 Pen-rhiw Chapel / Capel Pen-rhiw** — https://museum.wales/collections/historic-buildings/26/Pen-rhiw-Chapel/
+  Welsh title: https://amgueddfa.cymru/casgliadau/adeiladau-hanesyddol/26/
+  Wikipedia (Grade II; opened at St Fagans 1956):
+  https://en.wikipedia.org/wiki/Capel_Pen_Rhiw
+  Already referenced as the venue in EVT-074's Venue_Notes; this row gives
+  it a site ID.
+- **SITE-110 Oakdale Workmen's Institute** — https://museum.wales/collections/historic-buildings/25/Oakdale-Workmens-Institute/
+  Wikipedia: https://en.wikipedia.org/wiki/Oakdale_Workmen's_Institute
+  The museum gives 1916 as the build date; Wikipedia gives foundation stone
+  1916 and opening 1917. Both are cited.
+- **SITE-111 Gweithdy** — https://museum.wales/collections/historic-buildings/12/Gweithdy/
+  Wikipedia St Fagans (Feilden Clegg Bradley Studios; opened July 2017;
+  listed "2016 (opened 2018)" in the structures table):
+  https://en.wikipedia.org/wiki/St_Fagans_National_Museum_of_History
+  The opening date is inconsistent within Wikipedia (2017 text vs 2018
+  table), so the row cites July 2017 with the October 2018 project completion.
+
+## Dropped / not added (batch 65)
+
+- **Llys Llywelyn (St Fagans)** — verified on museum.wales, but it is
+  primarily a schools sleepover venue. Deferred to a later round, not
+  dropped for lack of evidence.
+- **Annwn Immersive: Bocs + Arcêd, Wolfson Studio and Radio Platfform
+  (WMC)** — listed as WMC spaces. Wolfson is a rehearsal room only; Bocs and
+  Radio Platfform were not researched this round. Deferred.
+- **Cardiff Theatre Café (St Andrew's Coffee Court, Wellfield Road)** —
+  aggregator listings only (eventslist, stayhappening); no operator site
+  found. Dropped.
+
+## Candidate FAC terms (needs alex)
+
+- **Cabaret / Drag & Variety** (discipline/genre): SITE-107.
+- **Dance** (Discipline facet, recurring candidate): SITE-108.
+- **Re-erected Historic Building** (site type): SITE-109, SITE-110 (cf.
+  SITE-058, SITE-082).
+- **Craft / Making** (discipline): SITE-111.
