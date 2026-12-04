@@ -9082,3 +9082,63 @@ Cadw-registered historic parks / green heritage spaces. All URLs accessed
   (cf. SITE-049, SITE-117).
 - **Country Park / Local Nature Reserve**: SITE-166.
 - **Family Mausoleum**: SITE-162.
+
+---
+
+# Continuation batch 113 — sources
+
+Five new organisation entries (ORG-143..ORG-147): engineering heritage, genealogical society,
+park conservation, lifelong learning, and male choral tradition in Cardiff.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-143 Cardiff Model Engineering Society** — register-of-charities.charitycommission.gov.uk/
+  en/charity-search/-/charity-details/4036176 (charity 1123252; accessed 2026-12-04): 'Charity
+  reporting is up to date (on time); Cardiff Model Engineering Society King George V Drive East
+  Heath Park Cardiff CF14 4AW; income £116,103 (year ending 31 August 2025).' opencharities.uk/
+  ew/1123252.md (accessed 2026-12-04): 'Last filed June 19, 2026; income £116,103, expenditure
+  £90,631 (year ending 31 August 2025); Registered March 19, 2008; Objects: THE ADVANCEMENT OF
+  PUBLIC EDUCATION IN ENGINEERING AND CONSTRUCTION SKILLS, TRADITION AND HERITAGE IN PARTICULAR,
+  BUT NOT EXCLUSIVELY, THROUGH THE ACQUISITION, CONSTRUCTION, MAINTENANCE AND EXHIBITION OF
+  ENGINEERING MODELS AND HOLDING OF TALKS, DEMONSTRATIONS, WORKSHOPS AND OTHER FORMS OF
+  COMMUNICATION.'
+
+- **ORG-144 Glamorgan Family History Society** — register-of-charities.charitycommission.gov.uk/
+  en/about-the-register-of-charities/-/charity-details/1059537/full-print (charity 1059537;
+  accessed 2026-12-04): 'Charity reporting is up to date (on time); 5 consecutive annual returns
+  all on time (most recent 31 August 2025 filed 25 March 2026); standard registration 2 December
+  1996; To help people to research their Family history; Areas of operation include Cardiff;
+  registered contact address: 15 St Brides Road Aberkenfig Bridgend CF32 9PY; Cardiff Branch
+  among branches across Glamorgan.' europeanheritagedays.com/en/node/686157 (accessed
+  2026-12-04): 'Open Doors - Glamorgan Archives, 12 September 2026; Meet members of the Glamorgan
+  Family History Society who will be giving two free short talks at Glamorgan Archives, Clos Parc
+  Morgannwg, Leckwith, Cardiff, CF11 8AW.' NOTE: registered admin address in Bridgend CF32;
+  District_Base Llandaff (Glamorgan Archives CF11 8AW is principal Cardiff venue).
+
+- **ORG-145 The Friends of Roath Park** — register-of-charities.charitycommission.gov.uk/en/
+  charity-search/?...regId=1166651 (charity 1166651; accessed 2026-12-04): 'Charity reporting is
+  up to date (on time); Activities: gardening and description walks in Roath Park, Cardiff;
+  income £1,995 (year ending 31 March 2026); contact address: 24 Southcourt Road Penylan Cardiff
+  CF23 9DA.' opencharity.wales/charity/1166651 (accessed 2026-12-04): '5 annual returns all
+  received early (most recent filed 110 days early on 13 October 2026); charitable purposes
+  include preserving and/or enhancing structures including those of architectural or historical
+  importance in Roath Park; Welsh name: Cyfeillion Parc Y Rhath.'
+
+- **ORG-146 Cardiff u3a** — cardiffu3a.org.uk (accessed 2026-12-04): 'The Cardiff u3a was formed
+  in 1987 and is one of nearly 1000 autonomous u3as throughout the UK; registered charity No:
+  1033518; groups range across creative arts, languages, science and other areas of interest;
+  Over 40 groups currently active; Monthly Meetings: City United Reform Church, Windsor Place,
+  Cardiff, CF10 3BZ; Cardiff u3a Magazine 2026 published; AGM 8th December 2026 at usual venue
+  Meeting Room 1, URC, Windsor Place.' register-of-charities.charitycommission.gov.uk/en/
+  charity-search/-/charity-details/1033518/contact-information (accessed 2026-12-04): 'Charity
+  reporting is up to date (on time); Address: c/o United Reformed Church Windsor Place Cardiff
+  CF10 3BZ.'
+
+- **ORG-147 Cardiff Male Choir** — register-of-charities.charitycommission.gov.uk/en/about-the-
+  register-of-charities/-/charity-details/508562 (charity 508562; accessed 2026-12-04): 'Charity
+  reporting is up to date (on time); Activities: Cardiff Male Choir provide free concerts to other
+  charities' events to enable them to raise money for their causes; income £10,872 (year ending
+  31 December 2025).' register-of-charities.charitycommission.gov.uk/en/about-the-register-of-
+  charities/-/charity-details/508562/contact-information (accessed 2026-12-04): 'Address: 144
+  TY GLAS ROAD LLANISHEN CARDIFF CF14 5EH.'
+
