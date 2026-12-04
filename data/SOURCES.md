@@ -9984,3 +9984,44 @@ Five new organisation entries (ORG-158..ORG-162). All URLs accessed
 - **Scottish Country Dance / Diaspora Folk Dance Group**: ORG-162.
 - **Friends Group**: ORG-160, repeating the batch 118 term.
 - **Community Instrument Club**: ORG-161.
+
+---
+
+# Continuation batch 127 — sources
+
+Five new site entries (SITE-182..SITE-186): Cardiff International White Water, Cardiff Castle
+Victorian Apartments, and three St Fagans historic buildings (mill, farmhouses).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-182 Cardiff International White Water (CIWW)** — ciww.com (accessed 2026-12-04):
+  'Cardiff International White Water, Watkiss Way, Cardiff Bay, CF11 0SY; first on-demand white
+  water facility in the UK.' visitwales.com/activity/cardiff-international-white-water-532651
+  (accessed 2026-12-04): 'Already one of Cardiff's top tourism destinations; © Cardiff
+  International White Water 2026.' Hosts Paddlefest (EVT-157) and Park Jam (EVT-159).
+
+- **SITE-183 Cardiff Castle Victorian Apartments** — cadwpublic-api.azurewebsites.net (accessed
+  2026-12-04): 'From 1868, Third Marquess of Bute employed William Burges to transform the castle
+  into High Victorian medieval fantasy; Clock Tower with Winter Smoking Room, Summer Smoking Room;
+  Arab Room (Islamic vault, gold leaf ceiling); Banqueting Hall.' cadw.gov.wales (Trailblazers -
+  William Burges booklet, 2026): 'Cardiff Castle Clock Tower; Arab Room ceiling covered with gold
+  leaf; Banqueting Hall open timber roof with fan vaulting.' Sub-site of SITE-005 (Cardiff Castle).
+  Grade I listed building. Building-level entry; tenancy: Cardiff Council.
+
+- **SITE-184 Melin Bompren Corn Mill (St Fagans)** — museum.wales/collections/historic-buildings/
+  22/Melin-Bompren-Corn-Mill/ (accessed 2026-12-04): 'Two-storeyed water mill built 1853 at Cross
+  Inn, New Quay, Ceredigion; moved to St Fagans 1970; opened to public 1977; typical of hundreds of
+  mills in Wales.' museum.wales/stfagans/living-museum/ (accessed 2026-12-04): 'Melin Bompren Corn
+  Mill is typical of a Cardiganshire water-driven mill, built to convert corn into flour.' Sub-site
+  of SITE-002.
+
+- **SITE-185 Abernodwydd Farmhouse (St Fagans)** — museum.wales/collections/historic-buildings/1/
+  Abernodwydd-Farmhouse/ (accessed 2026-12-04): 'Timber-framed farmhouse with thatched roof; built
+  1678 as open hall; from Llangadfan, Powys (Montgomeryshire); moved to St Fagans 1951; Grade II
+  listed.' Sub-site of SITE-002.
+
+- **SITE-186 Cilewent Farmhouse (St Fagans)** — museum.wales/stfagans/buildings/cilewent/
+  (accessed 2026-12-04): 'Cilewent farmhouse is a tŷ hir (long house); originally built 1470 and
+  1734 at Dyffryn Claerwen (Llansanffraid Cwmteuddwr), near Rhayader, Powys; moved to St Fagans
+  1959; furnished as 1750; Grade 2 listed.' Sub-site of SITE-002.
+
