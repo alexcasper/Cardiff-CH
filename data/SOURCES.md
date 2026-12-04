@@ -5366,3 +5366,108 @@ sequential after SITE-096). All URLs accessed 2026-12-04.
   (repeat of the batch 23 candidate).
 - **University Performance Venue** (site type): SITE-099 (cf. SITE-032,
   SITE-073).
+
+---
+
+# Continuation batch 58 — sources
+
+Five new archive/resource entries (RES-067..RES-071).
+
+## data/seeds/archives_resources.csv
+
+- **RES-067 Women's Archive of Wales Collections (Glamorgan Archives, DWAW series)** —
+  womensarchivewales.org/en/getfile/documents/List-of-Collections.pdf confirmed (accessed
+  2026-12-04): full list of collections deposited by Women's Archive of Wales/Archif Menywod
+  Cymru at Glamorgan Archives. Cardiff-specific collections include: DWAW6 — Caroline Joll
+  Papers (Cardiff Women's Liberation Movement, Welsh Women's Aid, 1979-1989); DWAW52 —
+  Cardiff Women's Centre Records; DWAW1 — Older Lesbian Network Wales Records; DWAW29 —
+  Jennie Cuthbert of Cardiff (ILP Summer Schools photographs); DWAW19 — Mona James of
+  Rhiwbina Cardiff Family Memoirs; also "Women for Life on Earth Collection: photographs,
+  newsletters, correspondence relating to setting up march from Cardiff to Greenham Common
+  in 1981." Administrative collection of Women's Archive of Wales itself: DWAW7/8, National
+  Archives reference GB 0214 DWAW8. "Queering Glamorgan" research guide (Glamorgan Archives,
+  Aug 2018) confirms the DWAW collections as "especially valuable" for LGBT history in
+  Cardiff. Language_Provision Bilingual: Women's Archive of Wales operates bilingually
+  (Archif Menywod Cymru); some collections are in Welsh.
+  https://www.womensarchivewales.org/ (accessed 2026-12-04)
+  https://glamarchives.gov.uk/ (accessed 2026-12-04)
+
+- **RES-068 National Eisteddfod of Wales Records (NLW Archives)** — archives.library.wales
+  confirmed (accessed 2026-12-04): two catalogued collections:
+  (1) archives.library.wales/index.php/national-eisteddfod-of-wales-2 — historical papers
+  1887-1926 of the National Eisteddfod of Wales.
+  (2) archives.library.wales/index.php/national-eisteddfod-6 — R.L. Gapper Papers 1934-1979:
+  "Papers accumulated by R. L. Gapper as a consequence of his activities with the National
+  Eisteddfod, including correspondence, minutes of meetings, constitutional business, reports,
+  prospectuses, accounts, bills and receipts, adjudications, programmes, exhibition catalogues,
+  plans and sketches of art works commissioned for the Eisteddfod (notably regalia, certificates,
+  medals and pavilions), notes, photographs and press cuttings."
+  NLW collections page (library.wales/catalogues-searching/about-our-collections/archives):
+  "archives of a number of cultural institutions such as the National Eisteddfod, Arts Council
+  of Wales and Welsh National Opera" — explicitly confirms NLW holds National Eisteddfod
+  institutional records. Modern papers require data protection form. Language_Provision
+  Welsh-first (Cymraeg); Bilingual: National Eisteddfod is a Welsh-first institution.
+  https://archives.library.wales/index.php/national-eisteddfod-of-wales-2 (accessed 2026-12-04)
+  https://archives.library.wales/index.php/national-eisteddfod-6 (accessed 2026-12-04)
+  https://www.library.wales/catalogues-searching/about-our-collections/archives
+  (accessed 2026-12-04)
+
+- **RES-069 Friends of Llandaff Cathedral Records (Glamorgan Archives, D132)** — Canfod
+  (canfod.glamarchives.gov.uk/collections, accessed 2026-12-04) confirms: "Friends of
+  Llandaff Cathedral, Records 1984-2025 D132." Also confirmed from Glamorgan Archives
+  quarterly committee reports (cardiff.moderngov.co.uk):
+  - Accession 2022/81, Reference D127: "Friends of Llandaff Cathedral Records — Eighty-ninth
+    annual report, 2021-2022."
+  - Accession 2023/52, Reference D127: "Friends of Llandaff Cathedral Records — Ninetieth
+    annual report, 2022-2023."
+  Note: D127 appears to be a separate but related accession for annual reports, while D132
+  is the main collection (1984-2025). Language_Provision English: Friends of Llandaff
+  Cathedral is primarily an English-language organisation; Diocese of Llandaff has bilingual
+  provision but the specific Friends records are likely primarily in English.
+  https://canfod.glamarchives.gov.uk/collections (accessed 2026-12-04)
+  https://cardiff.moderngov.co.uk/documents/s70397/Item%204%20Cover%20report.pdf (D127 ref)
+  (accessed 2026-12-04)
+
+- **RES-070 National Dance Company Wales (NDCWales / Diversions) Archive (NLW)** —
+  archives.library.wales/index.php/national-dance-company-wales-diversions-archive confirmed
+  (accessed 2026-12-04): "Papers, 1983-2013, of National Dance Company Wales, formerly known
+  as Diversions, comprising: BOX 1 — Three files containing scrapbooks compiled by Ann Sholem,
+  each comprising a potted history and chronology of the creation of National Dance Company for
+  Wales, formerly Diversions, together with press cuttings, photographs, cards, letters and
+  printed flyers and programmes chronicling the history of National Dance Company Wales from
+  1983 to 2013. BOX 2 (1983-2002)... BOX 3 (2003-2009)... BOX 4 (2010-2013)... plus 3
+  oversized wallets." "Donated by Ann Sholem, Cardiff, co-founder and former artistic director
+  of National Dance Company Wales, May 2023." "National Dance Company Wales (Cwmni Dawns
+  Cenedlaethol Cymru), also known as NDCWales, was co-founded in 1983 by Ann Sholem and her
+  husband Roy Campbell-Moore. Now resident at Cardiff's Wales Millennium Centre [SITE-003]."
+  NDCWales is ORG-011 in this dataset. Also 11 related items at People's Collection Wales
+  (peoplescollection.wales/discover/tags/214586, accessed 2026-12-04).
+  https://archives.library.wales/index.php/national-dance-company-wales-diversions-archive
+  (accessed 2026-12-04)
+
+- **RES-071 Cardiff Reds Choir Records (Côr Cochion Caerdydd, Glamorgan Archives, D65)** —
+  canfod.glamarchives.gov.uk/collections confirms: "Cofnodion Côr Cochion Caerdydd / Cardiff
+  Reds Choir, Records 1983-2014 D65" (accessed 2026-12-04). Content confirmed from National
+  Archives accession digests:
+  - 2006 digest (nationalarchives.gov.uk/accessions/2006/06digests/music.htm): "Glamorgan
+    Record Office — Cor Cochion Caerdydd (Cardiff Red Choir): corresp and photographs
+    2003-2006 (D254)"
+  - 2007 digest (nationalarchives.gov.uk/accessions/2007/07digests/music.htm): "Glamorgan
+    Record Office — Cor Cochion Caerdydd (Cardiff Red Choir): corresp, minutes, accounts
+    and other papers 2001-2002 (D254)"
+  Note: earlier accessions are under reference D254; the main consolidated collection is
+  D65 (1983-2014). Language_Provision Welsh-first (Cymraeg); Bilingual: Côr Cochion
+  Caerdydd is a Welsh-language choir founded in Cardiff in 1983 with strong Welsh cultural
+  and political identity.
+  https://canfod.glamarchives.gov.uk/collections (accessed 2026-12-04)
+  https://www.nationalarchives.gov.uk/accessions/2006/06digests/music.htm (accessed 2026-12-04)
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. Discipline "Music; Heritage & Archaeology" (RES-071) and
+"Heritage & Archaeology; Music" (RES-069) reuse established taxonomy values.
+Note for alex: "Intangible Heritage" as a Discipline was considered for RES-067 (Women's
+Archive of Wales — capturing oral traditions, feminist cultural practices) and RES-071
+(Côr Cochion — Welsh-language choir tradition) but was replaced with "Heritage & Archaeology"
+to stay within the confirmed taxonomy. If "Intangible Heritage" is confirmed as a valid
+archives Discipline value, these entries should be updated.
