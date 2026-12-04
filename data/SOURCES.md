@@ -7217,3 +7217,84 @@ Five new site/venue entries (SITE-127..SITE-131).
   status and multiple ticketed Dec 2026 events from independent ticketing platforms. Alex to confirm
   current operational status before merging this entry to main.
 
+
+# Continuation batch 85 — sources (events, nineteenth round)
+
+Four new events in `data/seeds/events_festivals.csv` (EVT-112…EVT-115,
+sequential after EVT-111). FOUR rows, not five: a fifth verifiable,
+recurring, non-duplicate Cardiff event with a current-year primary source
+was not found this round (see drops). All URLs accessed 2026-12-04. No
+Welsh titles were verified, so the EN name is repeated in CY.
+
+- **EVT-112 Feast On Cardiff** (SITE-030 Bute Park; Coopers Field) —
+  organiser site (21–23 May 2027; "Feast On Cardiff is back!"):
+  https://cardiff.feaston.co.uk/
+  Return announcement (2026 debut drew 15,000):
+  https://nation.cymru/news/food-festival-set-to-return-with-expanded-line-up-after-welsh-debut
+  Park listing (Coopers Field): https://bute-park.com/major_event/feast-on-cardiff/
+  Recurrence rests on the 2026 debut plus the confirmed 2027 edition.
+  Discipline "Music" follows the EVT-022 precedent (no food facet).
+- **EVT-113 Mid-Autumn Festival (Cardiff Confucius Institute)** (no fixed
+  site; venues in prose) — organiser news, 2026 weekend:
+  https://www.cardiff.ac.uk/news/view/3099974-cardiff-confucius-institute-celebrates-mid-autumn-festival-with-weekend-of-cultural-events-across-cardiff
+  2025 edition (28 Sep 2025, National Museum Cardiff):
+  https://events.cardiff.ac.uk/view/mid-autumn-festival-event-2025/
+  Venue page (26 Sep 2026): https://thereddragoncentre.co.uk/mid-autumn-festival/
+  Attendance of over 4,700 (UCFL Wales report, Nov 2026):
+  https://university-council-for-languages.org/wp-content/uploads/2026/11/UCFL.-Wales-Report.-Nov-2026.pdf
+  Both cardiff.ac.uk pages return 403 to curl. The events page was read
+  via web_extract. The news page body was only partly rendered by
+  web_extract; its 2026 details come from the search-result text. Flagged.
+- **EVT-114 National Windrush Day Celebration (Race Council Cymru)**
+  (SITE-039) — organiser Eventbrite listing, 22 Jun 2026 at the Senedd:
+  https://www.eventbrite.co.uk/e/national-windrush-day-celebration-78-tickets-1991350235159
+  2025 edition (26 Jun 2025, Senedd; "annual event"; "8th year of
+  celebration in Wales"):
+  https://www.voice-online.co.uk/news/uk-news/2025/06/21/uk-marks-windrush-day-with-events-nationwide
+  2023 edition (75th anniversary, march to the Senedd):
+  https://www.walesonline.co.uk/news/emotion-poetry-song-cardiff-bay-27182481
+  Gwent PCC, 23 Jun 2026 ("joined the annual celebrations… at the Senedd"):
+  https://www.gwent.pcc.police.uk/en/news-room/celebrating-the-windrush-generation-1/
+  Race Council Cymru is ORG-009. Distinct from EVT-035 Black History
+  Wales Music Festival.
+- **EVT-115 Chinese Cultural Heritage Day (St Fagans)** (SITE-002) —
+  organiser announcement, 13 Jun 2026:
+  https://chineseinwales.org.uk/news/join-us-for-chinese-cultural-heritage-day-and-celebrate-the-richness-of-chinese-culture/
+  Inaugural 2024 edition (8 Jun 2024, 5,500+ visitors):
+  https://chineseinwales.org.uk/news/cchd24-pr/
+  2026 recap (over 4,500 visitors): https://chineseinwales.org.uk/category/cultural/
+  Visit Cardiff listing: https://www.visitcardiff.com/events/chinese-cultural-heritage-day/
+  A 2025 edition was not found, so recurrence rests on 2024 and 2026.
+  Flagged.
+
+## Dropped / not added (batch 85)
+
+- **Grangetown Festival** (since 1978, Grangetown Community Action) — the
+  only current page (grangetowncardiff.co.uk) lists "Sat in June… details
+  tbc" beside 2025 dates; no 2026 primary source. Dropped.
+- **Cardiff Male Choir Annual Summer Concert (Llandaff Cathedral)** —
+  aggregators only, with conflicting dates (22 May vs 5 Jun 2026); the
+  organiser domains did not resolve. Dropped.
+- **Literary Escape Festival Cardiff** — a touring fair whose first Cardiff
+  edition was 2026; not yet recurring in Cardiff. Not added.
+- **Eisteddfod Grangetown** — first held 7 Jun 2026; not yet recurring.
+  Not added (revisit in 2027).
+- **Love Grangetown** — Cardiff University community co-design and planning
+  event rather than a cultural event. Not added.
+- **Everywoman Festival (Insole Court)** — health and wellbeing fair; no
+  2026 edition found. Dropped.
+- **Insole Court Village Show** — horticultural and produce show; only an
+  aggregator listing. Not added.
+- **Pride Cymru Big Weekend** — already EVT-021.
+- **WOW Wales One World Film Festival** — 2026 programme is in Bangor,
+  Aberystwyth, Swansea and Fishguard, not Cardiff.
+- **St Fagans Christmas Makers Market** — same organiser as EVT-081 South
+  Wales Makers Market.
+
+## Candidate FAC terms (needs alex)
+
+- **Food Festival / Culinary Culture** (Discipline gap; raised again):
+  EVT-112.
+- **Chinese / East Asian Diaspora Heritage** (theme): EVT-113, EVT-115
+  (cf. EVT-045).
+- **Commemoration / Diaspora Heritage Day** (event type): EVT-114.
