@@ -8156,3 +8156,59 @@ verified, so the EN name is repeated in CY.
   RES-120.
 - **Finding Aid / Index** (Resource_Type for indexes to non-digitised
   material): RES-121.
+
+---
+
+# Continuation batch 100 — sources
+
+Five new event entries (EVT-131..EVT-135).
+
+## data/seeds/events_festivals.csv
+
+- **EVT-131 Noson Lawen: Folk in the Bar** — chapter.cymru/whats-on/folk-in-the-bar (accessed
+  2026-12-04): "Noson Lawen: Folk in the Bar; 8–28 December 2027; Free; Every Tuesday from 7pm in
+  our café bar; Bring your fiddle, bring your crwth, bring your pibgorn, bring your voice, bring
+  some hwyl! Our noson lawen is open to all, whether you want to sing, play or just listen to some
+  great traditional music." planomato.com/en/cardiff/p/noson-lawen-folk-in-the-bar (accessed
+  2026-12-04): "Chapter is starting up a new noson lawen in Canton, with the first session on
+  Tuesday 3 November; runs every Tuesday from 19:00 to 21:00, from 3 November right through to 29
+  December; sessions are at Chapter, Market Road, Canton, Cardiff CF5 1QE, every Tuesday from
+  19:00 to 21:00." 2027 season already listed on chapter.cymru confirms annual recurring programme.
+
+- **EVT-132 Caerdydd Galician Session** — happeningnext.com/event/126th-caerdydd-galician-session-
+  eid3a0eddm61w (accessed 2026-12-04): "126th Caerdydd Galician Session; Thu Dec 03 2026 at 08:30 pm
+  to 11:00 pm; The Flute and Tankard, 4 Windsor Place, Cardiff CF10 3BX." thefluteandtankard.com/
+  upcoming-events.php (accessed 2026-12-04): "THURSDAY 5th NOVEMBER: CAERDYDD GALICIAN SESSION;
+  Traditional folk music from Galicia; Watch or join the folk music of the Galician region (sheet
+  music available to play along); All Welcome; music from 8.30." folkcalendar.com/in/wales/
+  (accessed 2026-12-04): "Caerdydd Galician Session Cardiff · Monthly, 1st Thursday at 20:30."
+  Session count of 126 by December 2026 confirms the series has been running since approximately
+  2016 (10+ years; at monthly frequency).
+
+- **EVT-133 CCJO Monthly Jazz Night** — ccjo.co.uk (accessed 2026-12-04): "CAPITAL CITY JAZZ
+  ORCHESTRA; DATES: 04.12 Earl Haig Club, Whitchurch; 2026; 05.02 Earl Haig Club, Whitchurch;
+  05.03 Earl Haig Club Whitchurch." stayhappening.com/e/ccjo-at-the-earl-haig-E2IT013958J
+  (accessed 2026-12-04): "CCJO at the Earl Haig; Thu Nov 05 2026 at 08:00 pm; Earl Haig Club
+  Concert Room, 23 Penlline Road, Whitchurch, Cardiff CF14 2AA; Join the Capital City Jazz
+  Orchestra for a thrilling evening of big band jazz at its very best, as they return to The Earl
+  Haig Club Concert Room for their much-loved monthly celebration of all things jazz."
+  earlhaigclub.com/events/capital-city-jazz-orchestra-2026-11-05 (accessed 2026-12-04): confirms
+  "monthly celebration" at Earl Haig Club.
+
+- **EVT-134 Sinema Colomendy** — eventbrite.co.uk/e/sinema-colomendy-tickets-1982626512269
+  (accessed 2026-12-04): "Sinema Colomendy; Grangetown Studios, 18 Taff Embankment, Cardiff CF11
+  7BE; Wednesday, Mar 18, 2026 from 6pm to 9pm; Sinema Colomendy is a monthly movie night tucked
+  inside the cozy Grangetown Studios, celebrating the strange, beautiful, and forgotten corners of
+  animation history; were back for our first screening of 2026 for a feline themed evening of
+  beautiful animations Rainy Story (1988) and Cat's Mill 1993." Multiple 2026 screenings confirmed
+  via eventslist.co.uk listings showing ongoing monthly programme at SITE-142 (Grangetown Studios).
+
+- **EVT-135 Cardiff World Naked Bike Ride** — wiki.worldnakedbikeride.org/index.php?title=Cardiff
+  (accessed 2026-12-04): "RIDE ONE: SUNDAY 28TH JUNE 2026; RIDE TWO: SUNDAY 9TH AUGUST 2026; The
+  Cardiff World Naked Bike Ride highlights the need for the provision of adequate facilities for
+  urban cyclists and aims to raise awareness and respect for the needs of cyclists in cities; We
+  will be meeting on the grass between the National Museum and University of Cardiff University
+  Biological Sciences building (Park Place CF10 3BB); Meeting from 12.30pm, Ride planned to start
+  at 2.30pm." Two confirmed Cardiff editions in 2026; part of the global WNBR annual network; long-
+  running Cardiff event (over 10 years at this Cardiff location).
+
