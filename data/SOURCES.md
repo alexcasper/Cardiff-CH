@@ -7821,3 +7821,70 @@ Five new organisation entries (ORG-119..ORG-123).
   ukcharityfinder.com/c/1176604/paul-kirner-s-theatre-organ-collection (accessed 2026-12-04):
   confirms Cardiff CF5 6HQ address and active status.
 
+# Continuation batch 95 — sources (archives/resources, twentieth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-112…RES-116,
+sequential after RES-111). Per the brief, this round avoids NLW personal
+papers, Amgueddfa Cymru Images and Insole Court. It covers oral history
+projects (three), a broadcasting archive and a university open dataset.
+All URLs accessed 2026-12-04.
+
+- **RES-112 Windrush Cymru Oral History Collection** — project site
+  (bilingual title "Our Voices, Our Stories, Our History / Ein Lleisiau, Ein
+  Straeon, Ein Hanes"): https://www.windrushcymru.org.uk/
+  Race Council Cymru project page (NLHF funded; St Fagans as repository):
+  https://racecouncilcymru.org.uk/Windrush-Heritage-Project/
+  People's Collection Wales item (Edna Henry interview, Cardiff, 2019):
+  https://www.peoplescollection.wales/items/1848411
+  Senedd 2020 exhibition: https://senedd.wales/visit/exhibitions/past-exhibitions/windrush-cymru-celebrating-the-lives-and-journeys-of-a-generation/
+  The Museum Wales Collections Online record (Glaston Loderick) was seen
+  only in a search result; it is not cited as a primary URL.
+- **RES-113 Hineni Oral History and Portrait Collection** — People's
+  Collection Wales project account: https://www.peoplescollection.wales/users/8294
+  Museum Wales Collections Online item AV 11760:
+  https://museum.wales/collections/online/object/619171d5-84fc-35f3-941f-2d105353da79/
+  Heritage Fund news (over £33,000, 2010; 60 interviewees; Cardiff Story
+  exhibition): https://www.heritagefund.org.uk/news/memories-south-wales-jewish-communities-shared-cardiff-exhibition
+  BBC News: https://www.bbc.com/news/uk-wales-south-east-wales-19554891
+- **RES-114 Butetown: A Town of Many** — People's Collection Wales
+  collection: https://www.peoplescollection.wales/collections/1685741
+  The project's own external link is a Facebook page, not cited as primary.
+  The People's Collection Wales collection is the custodial record.
+- **RES-115 ITV Cymru Wales Film and Video Archive (NLW)** — NLW collection
+  page (acquired 2012; over 200,000 items; from 1958):
+  https://www.library.wales/catalogues-searching/about-our-collections/screen-sound-archive/audio-visual-collections/itv
+  ITV News Wales (c.250,000 items; housed at NLW since 2014 after the move
+  from Culverhouse Cross to Cardiff Bay):
+  https://www.itv.com/news/wales/2018-01-12/twws-land-of-song-when-10-million-people-heard-welsh-sung-across-the-uk
+  Wales Broadcast Archive: https://www.library.wales/wales-broadcast-archive
+  The itv.com page times out to curl (000) but loads via web_extract (TWW
+  Land of Song broadcast from the Pontcanna studios). The archive-location
+  sentence was seen in the search-result text of the same page, not in the
+  extracted body.
+  This is a named sub-collection within RES-017 and RES-052. Item counts
+  differ between the two sources; both are recorded. Flagged for possible
+  overlap.
+- **RES-116 CorCenCC** — project download page: https://corcencc.org/download/
+  Cardiff University research data repository record (Version 1.0.0):
+  https://research-data.cardiff.ac.uk/articles/dataset/CorCenCC_Corpws_Cenedlaethol_Cymraeg_Cyfoes_the_National_Corpus_of_Contemporary_Welsh_Version_1_0_0_/27053194
+  The Cardiff link is the custodian (Cardiff University) rather than the
+  content, which is Wales-wide Welsh. Resource_Type "Library & Curatorial
+  Archive" is the nearest established value for a language corpus.
+  corcencc.org returned 406 to curl but read normally via web_extract.
+  Flagged.
+
+## Dropped / not added (batch 95)
+
+- **VCS Cymru Chronicle Project oral histories** — overlaps RES-050 VCS
+  Cymru Records.
+- **BHAC 1990s oral history interviews (Tiger Bay and the World)** —
+  covered by RES-012 and RES-021.
+- **Wales Broadcast Archive (whole)** — already RES-052.
+
+## Candidate FAC terms (needs alex)
+
+- **Diaspora / Migration Oral History** (resource sub-type): RES-112,
+  RES-113, RES-114.
+- **Broadcast Archive** (Resource_Type distinct from general Sound, Film &
+  Photo Archive): RES-115 (cf. RES-052).
+- **Open Language Corpus / Research Dataset** (Resource_Type gap): RES-116.
