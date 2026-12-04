@@ -4829,3 +4829,105 @@ Cardiff Council's moderngov site.
   Arts).
 - **New Writing / Playwriting** (theme): RES-058.
 - **Theatre for Young Audiences** (theme): RES-059.
+
+---
+
+# Continuation batch 52 — sources
+
+Five new site entries (SITE-092..SITE-096).
+
+## data/seeds/sites_venues.csv
+
+- **SITE-092 Wolf Studios Wales** — bad-wolf.com/wolf-studios-wales/ confirmed live (accessed
+  2026-12-04): "With an overall footprint of 255,000 sq.ft., Wolf Studios Wales offers 137,000
+  sq.ft. of stage space across 7 stages, with one stage at 57.5ft [tallest in Wales]." "The
+  only Studio in the UK built by producers for producers." Address confirmed from LinkedIn
+  (accessed 2026-12-04): "Glass Avenue, Cardiff, CF24 5EN, GB." Companies House: Bad Wolf
+  Studios Wales Ltd (company 10393289) at "Wolf Studios Wales Trident Industrial Park, Glass
+  Avenue, Cardiff, United Kingdom, CF24 5EN." Newest company incorporated 3 Sep 2026 at same
+  address (Bad Wolf (Red3) Ltd, company 17435480) confirms continued active use in 2026.
+  Productions include Doctor Who, His Dark Materials, A Discovery of Witches, Industry.
+  Discipline Film: premier commercial film and TV production studio. Scale_Governance
+  Commercial: operated by Bad Wolf (private production company). Tubes.media confirms: "Only
+  what Wolf Studios Wales publishes itself is listed here, checked on 2026-09-05."
+  BUILDING-LEVEL / TENANT NOTE: ORG-062 (Screen Alliance Wales, company 10787283) has its
+  registered office at "Wolf Studios Wales, Building 1, Glass Avenue, Cardiff CF24 5EN" — it
+  is a TENANT organisation within the Wolf Studios Wales complex. SITE-092 is the building-
+  level SITE for the whole Wolf Studios Wales complex.
+  https://bad-wolf.com/wolf-studios-wales/ (accessed 2026-12-04)
+  https://find-and-update.company-information.service.gov.uk/company/10393289 (accessed 2026-12-04)
+
+- **SITE-093 Blackweir Fields** — blackweirlive.com/aboutus confirmed live (accessed
+  2026-12-04): "Blackweir is back for its second year — the dynamic outdoor concert series
+  returns to Blackweir Fields, Cardiff in Summer 2026. Located in the heart of the city,
+  Blackweir Fields is the ideal setting for large-scale open-air shows, welcoming up to
+  35,000 guests a night. Just a short walk from the iconic Cardiff Castle and within close
+  proximity to Cardiff University, it offers a unique backdrop for a truly memorable summer
+  of live music." Address: "2 Blackweir Terrace, Cardiff, CF10 3EA." Operated by DEPOT Live
+  and Cuffe & Taylor (confirmed from promogogo.com listing). CF10 3EA = City Centre
+  postcode, adjacent to Bute Park (SITE-030). Event link: EVT-063 (Blackweir Live) uses this
+  venue for the annual outdoor concert series (2025 debut, 2026 second year, 2027 planned).
+  Capacity 35,000 (stated on official blackweirlive.com page). Scale_Governance Commercial:
+  operated by commercial promoters DEPOT Live and Cuffe & Taylor. All shows in 2026 "marked
+  as BSL interpreted" (theriffreport.co.uk).
+  https://www.blackweirlive.com/aboutus (accessed 2026-12-04)
+  https://radar.promogogo.com/venue/635a7ecb-bff3-4045-97f3-5d5865de9d7e (accessed 2026-12-04)
+
+- **SITE-094 Spit & Sawdust** — spitandsawdust.co.uk confirmed live (accessed 2026-12-04):
+  "Unit B, Rhymney River Bridge Road, Cardiff, CF239AF" and "WHAT THREE WORDS
+  ///rally.impose.budget." "A safe, inclusive, community-focused space built for skating,
+  creativity, and hanging out." "Spit and Sawdust is a community-focused space where everyone
+  is welcome... The skatepark is step-free with plenty of room to move around, and there's an
+  accessible toilet and seating on site. Our events, art programme, and café are all part of
+  the same open, inclusive vibe and are designed to be welcoming to everyone." Arts programme
+  confirmed from Articulture Wales: "Spit & Sawdust, Cardiff" as host of the Tyfu a Rhannu /
+  Grow & Share Outdoor Arts Showcase (Tuesday 13 October 2026, 10.30am–2.30pm). Songkick
+  confirms active live music programme (Drew Danburry Nov 2026 concert; Shlug, RAD (UK)
+  previous events). CF23 9AF = east Cardiff; District "Roath" is the nearest established
+  value (Penylan/Llanrumney area not separately established in this dataset).
+  Language_Provision English: website and all materials are in English only; no Welsh
+  provision confirmed.
+  https://www.spitandsawdust.co.uk/visit/ (accessed 2026-12-04)
+  https://articulture-wales.co.uk/ (13 Oct 2026 event at Spit & Sawdust, accessed 2026-12-04)
+
+- **SITE-095 Church of St German of Auxerre (St German's Church)** — Cadw Listed Building
+  reference 13806 confirmed from cadwpublic-api.azurewebsites.net/reports/listedbuilding/
+  FullReport?id=13806 (accessed 2026-12-04): "Grade I; Status Designated; Date of Designation
+  12/02/1952; Name of Property: Church of St German of Auxerre; Community: Adamsdown;
+  Unitary Authority: Cardiff. History: 1881-1884. By G F Bodley (1827-1907), and T Garner
+  (1839-1900), architects; replaced earlier iron church. Reason for designation: Graded I as
+  amongst the finest C19 religious buildings in Wales. An extremely refined and elegant church
+  by an important and influential architect." Wikipedia (en.wikipedia.org/wiki/St_German's_
+  Church, accessed 2026-12-04): "St German's Church (Welsh: Eglwys Sant Garmon) is a
+  nineteenth-century Church in Wales parish church in Adamsdown, Cardiff, Wales dedicated to
+  St Germanus of Auxerre. The building, located on the corner of Star Street and Metal Street,
+  is a Grade I Listed building." Address: corner of Star Street and Metal Street, Adamsdown,
+  Cardiff (CF24 postcode area). Language_Provision Bilingual: Church in Wales parish church
+  with bilingual services (confirmed from Church in Wales national policy). Discipline:
+  "Heritage & Archaeology; Music" (Grade I listed architecture + choral/organ music tradition).
+  District "Roath": Adamsdown is not an established District_Base value; Roath is the nearest
+  established value.
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13806
+  (accessed 2026-12-04)
+  https://en.wikipedia.org/wiki/St_German%27s_Church (accessed 2026-12-04)
+
+- **SITE-096 Red Dragon Centre (ODEON Cardiff)** — thereddragoncentre.co.uk confirmed live
+  (accessed 2026-12-04): "The Red Dragon Centre, Atlantic Wharf, Cardiff CF10 4JY." ODEON
+  section: "Welcome to South Wales' Premier Cinema Destination. ODEON Cardiff offers an
+  exceptional cinematic experience with 12 cutting-edge screens and premium facilities...
+  ODEON Cardiff is the only cinema in South Wales with a state-of-the-art digital IMAX®
+  Laser screen." Cultural events: "Winter Fandom Fest (5-6 Dec 2026) — festive celebration
+  of comics, anime, Pokémon"; "Carols and Characters (19 Dec 2026)." Also participates in
+  Cardiff Bay Reindeer Trail (confirmed from earlier batch 44 research: "Red Dragon Centre"
+  as a participating venue in the annual Cardiff Bay Christmas trail). Discipline Film:
+  12-screen IMAX cinema. Scale_Governance Commercial: private commercial entertainment
+  complex. District Cardiff Bay: Atlantic Wharf CF10 4JY = Cardiff Bay.
+  https://thereddragoncentre.co.uk/ (accessed 2026-12-04)
+  https://thereddragoncentre.co.uk/venues/odeon/ (accessed 2026-12-04)
+
+## Candidate FAC terms (needs alex)
+
+No new taxonomy terms introduced. Discipline values "Film," "Music," "Visual Arts,"
+"Heritage & Archaeology" all reuse established taxonomy values. Access values "Restricted
+(industry access)" for SITE-092 is a new Access value not previously established in the
+seeds — alex to review and confirm this Access pattern for professional production facilities.
