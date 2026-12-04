@@ -9848,3 +9848,54 @@ Five new site entries (SITE-177..SITE-181). All URLs accessed 2026-12-04.
 - **Utility-operated (not-for-profit) Visitor Attraction**: a possible
   Scale_Governance gap for SITE-177.
 - District value **Lisvane** (mapped to `Tongwynlais (North Cardiff)`).
+
+---
+
+# Continuation batch 125 — sources
+
+Five new event entries (EVT-157..EVT-161): Cardiff paddlesport festivals, weekly farmers
+market, monthly craft market, and annual free concert series. Full-5 delivery maintaining
+events in rotation (wrap watch resolved for this round).
+
+## data/seeds/events_festivals.csv
+
+- **EVT-157 CIWW Paddlefest** — visitcardiff.com/events/ciww-paddlefest-2026/ (accessed
+  2026-12-04): 'CIWW Paddlefest 2026, 03 May 2026, 10:00–18:00, Cardiff International White Water,
+  Watkiss Way, Cardiff Bay, CF11 0SY; It's back for another year.' ciww.com/ (accessed 2026-12-04):
+  'CIWW Paddlefest 2026, the wait is over for another year; 2025 Paddlefest also confirmed' —
+  multi-year annual event established; Boater X, Ducky Derby, Freestyle Jam, live music.
+
+- **EVT-158 Riverside Market Cardiff** — riversidemarket.org.uk/riversidemarket (accessed
+  2026-12-04): 'Sundays - 10:00am - 2:00pm; original Cardiff Farmers' Market; opposite Principality
+  Stadium; 6th December 2026 — Check out the exciting Traders this Sunday!' Traders confirmed:
+  Pettigrew Bakeries, Moist, Calon Tempeh and others. The original Cardiff Farmers' Market, running
+  weekly year-round.
+
+- **EVT-159 Palm & Pyranha Park Jam at CIWW Cardiff** — ciww.com/blog/2026/10/06/palm-and-pyranha-
+  park-jam-2026-everything-you-need-to-know/ (accessed 2026-12-04): 'The Palm and Pyranha team are
+  on route to Cardiff once again for their Park Jam tour; Saturday 17th October.' ciww.com/blog/
+  2026/10/28/palm-and-pyranha-park-jam-2026/ (accessed 2026-12-04): 'This years tour stopped once
+  again here in Cardiff International White Water in the heart of Cardiff Bay.' kayaksession.com/the-
+  palm-pyranha-park-jam-returns-save-the-dates/ (accessed 2026-12-04, pub. Mar 30 2026): 'Cardiff
+  International White Water, UK, Saturday 17th October, 2026' — confirms annual touring event
+  (Hohenlimburg May, River Dee Oct 10, Cardiff Oct 17 in 2026 calendar).
+
+- **EVT-160 Crafty Legs Craft Market at Insole Court** — folkair.com/gigs/crafty-legs-craft-market-
+  insole-court (accessed 2026-12-04): 'Crafty Legs Craft Market, Insole Court, 55 Fairwater Road,
+  Cardiff CF5 2; 5 dates, 16 August 2026 to 20 December 2026 (Aug 16, Oct 18, Nov 15, Dec 20);
+  Crafty Legs Events brings a vibrant craft market to Insole Court showcasing locally made gifts,
+  artisan foods and handmade treats; last checked 16 October 2026.' futureinns.co.uk/cardiff/whats-
+  on-and-local-events/christmas-market (accessed 2026-12-04): 'Farmers Market at Insole Court;
+  10am to 4pm; Free entry; Insole Court, Llandaff.' SITE-034 Insole Court confirmed as Primary
+  Site.
+
+- **EVT-161 Royal Welsh College of Music & Drama Concert Series at National Museum Cardiff** —
+  museum.wales/cardiff/whatson/13072/Music-at-the-Museum/ (accessed 2026-12-04): 'The Royal Welsh
+  College of Music and Drama returns with a free concert series at the National Museum Cardiff;
+  Autumn and Winter programme: Remembrance 11 November (1pm, Bute Voices + RWCMD vocal students),
+  Christmas Jazz 2 December (1pm, RWCMD jazz vocalists); Free entry, drop-in; 11 November–2
+  December 2026.' museum.wales/cardiff/whatson/12872/Royal-Welsh-College-of-Music--Drama-Concert-
+  Series-Spring-2026/ (accessed 2026-12-04): 'Royal Welsh College of Music & Drama Concert Series:
+  Spring 2026, 11–25 March 2026; Free' — confirms multiple annual seasons (Spring, Autumn, Winter).
+  SITE-001 National Museum Cardiff confirmed as Primary Site.
+
