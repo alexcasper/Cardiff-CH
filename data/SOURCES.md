@@ -4931,3 +4931,82 @@ No new taxonomy terms introduced. Discipline values "Film," "Music," "Visual Art
 "Heritage & Archaeology" all reuse established taxonomy values. Access values "Restricted
 (industry access)" for SITE-092 is a new Access value not previously established in the
 seeds — alex to review and confirm this Access pattern for professional production facilities.
+# Continuation batch 53 — sources (events, twelfth round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-073…EVT-077,
+sequential after EVT-072). All URLs accessed 2026-12-04.
+
+- **EVT-073 Halloween Nights at St Fagans / Nosweithiau Calan Gaeaf**
+  (SITE-002) — organiser page: "Halloween Nights is returning for 2026";
+  29–31 October 2026, 5.30–9pm; £16; Wicker Man burned nightly; sold out;
+  mailing list for "the 2027 event":
+  https://museum.wales/stfagans/whatson/12348/Halloween-Nights-/
+  FAQ page (Wicker Man at 8.30pm on Cilewent Field):
+  https://museum.wales/whatson/faqs-halloween/
+  Welsh title "Nosweithiau Calan Gaeaf | Halloween Nights" comes from the
+  ticket listing as mirrored on eventslist.co.uk; the amgueddfa.cymru page
+  timed out to curl (flagged):
+  https://eventslist.co.uk/cardiff/events/nosweithiau-calan-gaeaf-halloween-nights-2026-10-29
+- **EVT-074 Carols in the Chapel / Canu yn y Capel** (SITE-002) — 2026
+  organiser page (5–20 December 2026; £7; sessions in Welsh or English;
+  Pen-rhiw Chapel): https://museum.wales/stfagans/whatson/13012/Carols-in-the-Chapel/
+  2025 edition (6–7, 13–14 & 20–21 December 2025; £6), showing recurrence:
+  https://museum.wales/stfagans/whatson/12751/Carols-in-the-Chapel/
+  Welsh title (page title "Canu yn y Capel | Museum Wales"):
+  https://amgueddfa.cymru/sainffagan/digwyddiadau/13012/
+  Distinct from EVT-056 Plygain (Welsh-first January service, also at
+  SITE-002).
+- **EVT-075 Monthly Organ Recital (National Museum Cardiff)** (SITE-001) —
+  organiser page ("The last Friday of each month … free, lunchtime
+  concert"; Gallery 4; 2026 performers Feb–Nov; tickets listed 27 Nov 2026
+  and 29 Jan–26 Mar 2027):
+  https://museum.wales/cardiff/whatson/12915/Monthly-Organ-Recital-/
+  No Welsh title verified (the Welsh page timed out), so EN is repeated.
+  Language follows the Amgueddfa Cymru precedent (EVT-041; flagged).
+- **EVT-076 Cardiff Classical Lunchtime Concerts (Arts Active)** — organiser
+  news post, 1 Sep 2026 ("the return of the Cardiff Classical Lunchtime
+  Concerts for a new Autumn season … Following the success of previous
+  seasons"; TicketSource or on the door):
+  https://artsactive.org.uk/en/2026/09/01/cardiff-classical-lunchtime-concerts-autumn-season-now-on-sale/
+  Venue example (Eglwys Dewi Sant, 1 Dec 2026, Guy Johnston) is from the
+  Arts Active event page as indexed by search; that page now returns 404
+  (event past/rotated). Venue_Notes are therefore indicative (flagged).
+  The organiser is ORG-006.
+- **EVT-077 UTSAV – International Festival for Indian Performing Arts in
+  Wales** (SITE-073 Richard Burton Theatre, inside SITE-017) — venue page
+  (Sun 13 Sep, 3–6.30pm; Richard Burton Theatre; £10–£25):
+  https://www.rwcmd.ac.uk/events/utsav-2026-international-festival-for-indian-performing-arts-in-wales
+  Visit Cardiff listing ("Samarpan's 'UTSAV' returns"; supported by Arts
+  Council Wales):
+  https://www.visitcardiff.com/events/samarpans-utsav-returns-for-another-eclectic-celebration-of-south-asian-arts/
+  Herald.Wales (inaugural UTSAV in 2025; Samarpan is Cardiff-based):
+  https://herald.wales/south-wales/cardiff-south-wales/samarpan-announce-2026-programme-of-indian-arts-culture-in-wales/
+  Two editions (2025, 2026) are confirmed. A 2027 date is not yet
+  announced.
+
+## Dropped / not added (batch 53)
+
+- **BAFTA Cymru Awards** — the 2026 ceremony was at ICC Wales, Newport, not
+  Cardiff. Dropped.
+- **Wales Book of the Year ceremony** — 2026 at Galeri Caernarfon. Dropped.
+- **Cardiff Harbour Festival** — no current-year organiser source;
+  cardiffharbour.com lists no 2026 festival. Dropped.
+- **Rum & Reggae Fest Cardiff** — 2026 is the touring brand's first Cardiff
+  edition and it is commercial. Dropped.
+- **Canna Festival (Kings Road Yard)** — "a new one-day celebration",
+  2026 only. Dropped until a second edition.
+- **St Edward's Music & Arts Festival (Roath)** — parish festival
+  mentioned only in the church newsletter. Not taken.
+- **Eisteddfod Caerdydd** — local eisteddfod cited on cy.wikipedia, but no
+  current organiser page found. Dropped.
+- **Christmas South Wales Makers Market at St Fagans** — verified, but it
+  overlaps the market type of EVT-069 and adds a third SITE-002 row.
+  Deferred.
+
+## Candidate FAC terms (needs alex)
+
+- **Faith / Seasonal Calendar Custom** (event type): EVT-073 (Calan Gaeaf),
+  EVT-074 (cf. EVT-055, EVT-056).
+- **South Asian Arts / Diaspora Arts** (community facet): EVT-077 (cf.
+  EVT-014, EVT-034).
+- **Dance** (discipline): EVT-077 (repeat of the batch 51 candidate).
