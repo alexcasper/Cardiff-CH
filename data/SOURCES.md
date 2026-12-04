@@ -6547,3 +6547,69 @@ Five new organisation entries (ORG-101..ORG-105).
   Wales, £14,580, Asylum seekers and refugees, Cardiff." District_Base Roath: 121 Carlisle
   Street CF24 2PB is in Splott; nearest established District_Base is Roath.
 
+# Continuation batch 75 — sources (archives/resources, sixteenth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-092…RES-096,
+sequential after RES-091). All URLs accessed 2026-12-04. EN is repeated in CY
+(no verified Welsh catalogue titles).
+
+- **RES-092 St David's Hall Records (Glamorgan Archives, D2012)** — Glamorgan
+  Archives Joint Committee public reports pack, 14 March 2025 (accessions
+  report: "St David's Hall/Neuadd Dewi Sant Records (D2012) A large
+  collection of records…"; parsed with pdfplumber):
+  https://cardiff.moderngov.co.uk/documents/g8568/Public+reports+pack+14th-Mar-2025+14.00+Glamorgan+Archives+Joint+Committee.pdf?T=10
+  This was dropped in batch 51 because https://glamorgan.epexio.com/en/records/D2012
+  still returns "Page not found". It is now added on the strength of the
+  official GAJC accession report; the catalogue entry is not yet live.
+  Flagged. The "Arts and Theatres Manager" is read as Cardiff Council's
+  (the hall is council-run); the report does not name the council. Flagged.
+- **RES-093 Percy Thomas Partnership Records (D975)** — catalogue title
+  "Percy Thomas Partnership of Cardiff, Architects and Planning Consultants
+  Records" (description "Architectural drawings and reports"):
+  https://glamorgan.epexio.com/en/records/D975
+  TNA accessions 2013, Glamorgan Archives ("architectural drawings and
+  reports c1920-1989 (D975)"):
+  https://www.nationalarchives.gov.uk/accessions/2013/13returns/13ac214.htm
+  Glamorgan Archives annual report 2014 (Bute Building, Temple of Peace, WMC
+  design): https://glamarchives.gov.uk/wp-content/uploads/2015/10/Glamorgan-Archives-2014-annual-report.pdf
+- **RES-094 Peter Randles Millennium Stadium Papers (D952)** — catalogue
+  title "Peter Randles of Saundersfoot, Papers" (Millennium Stadium contract
+  and project drawings): https://glamorgan.epexio.com/en/records/D952
+  TNA accessions 2013 entry (D952) and GA 2014 annual report, as above.
+- **RES-095 Construction of the Wales Millennium Centre (TNA WA 19)** — TNA
+  catalogue series page (1996-2015; 103 paper + 994 digital files; held at
+  Kew): https://beta.nationalarchives.gov.uk/catalogue/id/C16900311/
+  The custodian is outside Wales (cf. RES-085, RES-091). Resource_Type is
+  "Regional Public Archive", the nearest established value for a national
+  public record office. Flagged.
+- **RES-096 Cardiff Council Art Collection on Art UK** — Art UK collection
+  page (359 artworks by 98 artists; Art UK Partner; six venues):
+  https://artuk.org/visit/collection/cardiff-council-2108
+  Venue page example (Museum of Cardiff, 104 artworks):
+  https://artuk.org/visit/venues/museum-of-cardiff-7930
+  artuk.org returns a Cloudflare 403 to curl; it was read via web_extract
+  and search snippets. Flagged. The count is given as c.359 (the search
+  snippet says 350). The SITE links (Castle SITE-005, City Hall SITE-042)
+  are my inference from Art UK venue names.
+
+## Dropped / not added (batch 75)
+
+- **Vale of Glamorgan Festival Records (GA D1530)** — not Cardiff.
+- **Ceri Richards manuscripts / Kyffin Williams Archive (NLW)** — creators
+  have no Cardiff link (Swansea / Anglesey).
+- **HTV politics unit press releases (NLW)** — single file, political.
+- **OpenPlaques Cardiff** — already SRC-034 in data_sources; not duplicated.
+- **Amgueddfa Cymru Collections Online** — considered, but it likely
+  overlaps RES-001 and SRC-028. Not added.
+- Candidate space: NLW fonds searches for Cardiff arts bodies (operatic,
+  choral, ballet, film societies) returned nothing new. The remaining seams
+  are TNA/GAJC accession reports for recent Glamorgan Archives deposits and
+  Art UK collections (Cardiff University, Cardiff Met, Llandaff Cathedral).
+
+## Candidate FAC terms (needs alex)
+
+- **Architectural Practice Records** (resource type): RES-093.
+- **Building / Construction Records of Cultural Venues** (theme): RES-094,
+  RES-095.
+- **Public Art Collection (civic)** (theme): RES-096.
+- **Uncatalogued Recent Accession** (access status): RES-092.
