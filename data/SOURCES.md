@@ -4405,3 +4405,69 @@ Five new archive/resource entries (RES-052..RES-056).
 
 No new taxonomy terms introduced. Discipline "Architecture" (RES-056 for the opera house
 architectural competition papers) reuses the established taxonomy value.
+# Continuation batch 47 — sources (organisations, tenth round)
+
+Five new organisations in `data/seeds/organisations_agents.csv`
+(ORG-063…ORG-067, sequential after ORG-062). All URLs accessed 2026-12-04.
+
+- **ORG-063 Anthem. Music Fund Wales / Anthem. Cronfa Gerdd Cymru** —
+  Charity Commission 1182024 (registered 13 Feb 2019; working name Anthem.
+  Cronfa Gerdd Cymru; address Temple of Peace CF10 3AP):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5126265/full-print
+  Companies House 11240995 (Active; accounts to 31 Mar 2026):
+  https://find-and-update.company-information.service.gov.uk/company/11240995
+  Official site: https://anthem.wales/
+  Scale "National Institution" follows the precedent of other Wales-wide
+  development charities (ORG-020, ORG-035; flagged). Building link: the
+  tenant at SITE-047 Temple of Peace (building-level row); cf. ORG-024
+  Cymru Global at the same building.
+- **ORG-064 Sound Progression** — Charity Commission 1190897 (CIO, 17 Aug
+  2020; principal address 117 Fairwater Grove West CF5 2JP; 2024-25 report):
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5155252/contact-information
+  Programmes and hubs page: https://soundprogression.co.uk/programmes/
+  District: Fairwater is not an established value, so the row uses Caerau &
+  Ely (neighbouring district; the charity has a hub at North Ely Youth Club
+  CF5 4DP; flagged).
+- **ORG-065 ArtHole CIC** — Companies House 14476430 (Active; inc. 10 Nov
+  2022; SIC 90040; CS01 9 Nov 2026):
+  https://find-and-update.company-information.service.gov.uk/company/14476430
+  https://artholecardiff.com/ (returned a bot-check 403 to curl; content
+  confirmed via search snippet showing the Canton address and mission).
+- **ORG-066 Côrdydd** — Charity Commission 1177910 (reporting up to date):
+  https://opencharities.uk/ew/1177910
+  Official site, news 2025-26 (Cyngerdd Trysori 21 Nov 2026 in the RWCMD
+  hall; rehearses at Salem Chapel, Canton): http://www.cordydd.org.uk/
+  2026 National Eisteddfod results (mixed choir: 1. Côrdydd):
+  https://cy.wikipedia.org/wiki/Eisteddfod_Genedlaethol_Cymru_y_Garreg_Las_2026
+- **ORG-067 Cardiff Queer Orchestra CIC** — Companies House 16424189
+  (Active; inc. 1 May 2025; SIC 90010; registered office Crwys Road, Roath):
+  https://find-and-update.company-information.service.gov.uk/company/16424189
+  Open Collective (mission statement; event 20 Jun 2026 at ArtHole CIC):
+  https://opencollective.com/cardiffqueerorchestra ,
+  https://opencollective.com/cardiffqueerorchestra/events/a-day-at-the-ballet-8abc5fed
+  A young org with a thin footprint (flagged). No dedicated website was
+  found.
+
+## Dropped / not added (batch 47)
+
+- **Ballet Nimba** — Companies House 07962167 dissolved 26 Jan 2021; no
+  current successor verified.
+- **Firefly Press** — registered office moved to Caerphilly in Dec 2024
+  (Companies House 11555210); no longer Cardiff-based.
+- **Wales Arts Review Ltd** — Companies House 09229847 dissolved 11 Nov
+  2025; walesartsreview.org now serves an unrelated gambling page (domain
+  lapsed/squatted).
+- **Cardiff Fringe Theatre Festival CIC** — Companies House 10053334
+  dissolved 20 Apr 2021.
+- **The Cardiff Male Choir** (charity 508562) — active, but it rehearses
+  at Whitchurch and its address is Llanishen; neither is an established
+  District_Base. Deferred.
+- **Beacons Cymru CIC** — registered in Treorchy; **Creu Cymru** —
+  Newport. Not Cardiff-based.
+
+## Candidate FAC terms (needs alex)
+
+- **District values**: Fairwater (ORG-064), Whitchurch / Llanishen (Cardiff
+  Male Choir; deferred).
+- **Youth Music** (discipline or audience facet): ORG-063, ORG-064.
+- **LGBTQ+ / Queer Arts** (community facet): ORG-067 (cf. ORG-023, ORG-048).
