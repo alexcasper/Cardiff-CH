@@ -4576,3 +4576,81 @@ and Status values reuse established spellings.
 Note on SRC-048 Bilingual_Support "Mostly English": Cardiff Council meetings are primarily
 in English; some Welsh-language submissions noted. For fully Welsh-language council data,
 see Gwynedd or Ceredigion councils on the same OpenCouncil API.
+# Continuation batch 49 — sources (events, eleventh round)
+
+Five new events in `data/seeds/events_festivals.csv` (EVT-068…EVT-072,
+sequential after EVT-067). All URLs accessed 2026-12-04.
+
+- **EVT-068 Welsh Museums Festival / Gŵyl Amgueddfeydd Cymru** — Museums
+  Federation Cymru (organiser), "24 October – 1 November 2026":
+  https://museumsfederation.cymru/welsh-museums-festival/
+  Welsh Government press release (12th year; 60+ museums; participants
+  include Museum of Cardiff and National Museum Cardiff; bilingual title):
+  https://media.service.gov.wales/news/spooky-season-and-kinder-for-the-planet-hwyl-focus-for-welsh-museums-festival-2026
+  Cardiff example: Museum of Cardiff zine workshop, 29 Oct 2026, "part of
+  the Welsh Museums Festival", free entry:
+  https://cardiffmuseum.com/whatson/halloween-zines-workshop/
+  A Wales-wide event with Cardiff venues (precedent EVT-017 Open Doors).
+  Scale "National Institution" and Access "Free Entry" are judgement calls
+  based on the Cardiff events checked (flagged).
+- **EVT-069 Snapped Up Market (The Printhaus)** (SITE-004) — organiser page
+  (next event 12-13 Dec 2026 at Chapter; free entry; "back in our 15th
+  year"; December market plus summer edition "bi-annual"):
+  https://www.theprinthaus.org/snapped-up-market
+  Summer 2026 edition ("Snapped up market 6 – 7th June 2026"), Cardiff
+  Print Workshop: https://cardiffprintworkshop.co.uk/category/exhibition/
+- **EVT-070 Ffotogallery Photo Book Fair** (SITE-011) — organiser page ("Our
+  annual Photo Book Fair … Saturday 24th October 2026"; part of the Ffoto
+  Cymru 2026 events listing):
+  https://www.ffotogallery.org/whats-on-listings/photo-book-fair-2026
+  Access: the page mentions no ticketing, and SITE-011 is a free-entry
+  gallery, so "Free Entry" is used (flagged). No Welsh title was verified,
+  so EN is repeated in CY.
+- **EVT-071 Rhostio Rooftop Comedy Festival** — ticketing pages published by
+  the promoter ("Joe Dehuai presents"; "Now in its fourth year, Roasted
+  Comedy … six weeks of double bill previews"; Tuesdays 7, 14, 21, 28 Jul
+  and 4 Aug 2026; Rhostio Speciality Coffee, Crwys Road):
+  https://jokepit.com/comedy-in/cardiff/rhostio-rooftop-comedy-festival-lil-wenker-alex-ki/64579
+  https://jokepit.com/comedy-in/cardiff/rhostio-rooftop-comedy-festival-joe-dehuai-sallyan/64582
+  Jokepit is the promoter's ticketing platform. No standalone organiser
+  website was found (flagged).
+- **EVT-072 Jazz@Penylan Festival** — Companies House 16998473 (Jazz at
+  Penylan Festival CIC; inc. 29 Jan 2026; 105 Melrose Avenue, Penylan):
+  https://find-and-update.company-information.service.gov.uk/company/16998473
+  St Edward's Church, Roath newsletter No. 2612 (21 Jun 2026): "a new local
+  Jazz Festival on Saturday (27 June)"; venues; line-up; £32 all-day ticket:
+  http://www.roath.org.uk/StEdward/Newsletter/pdf/nltrinity3.pdf
+  Arts Council of Wales grant 360G-ACW-TC825 (£1,500; 3 Feb 2026), via
+  the DCMS National Lottery grants API:
+  https://nationallottery.dcms.gov.uk/api/v1/grants/?ordering=good_cause_area__name&page=405
+  Only the inaugural 2026 edition is confirmed (precedent EVT-066). A
+  Morning Star review names The Gate (SITE-010) as an evening venue, which
+  conflicts with the 2026 newsletter; Venue_Notes follow the newsletter
+  (flagged). The TicketSource page returned 403 to curl.
+
+## Dropped / not added (batch 49)
+
+- **Trans Pride Cardiff** — established 2018 (Museum of Transology page),
+  but third-party listings give conflicting 2026 dates (23 Aug vs 26 Sep)
+  and no organiser page beyond Instagram was found. Dropped.
+- **Cardiff-Somali Heritage and Art Festival (Kayd)** — Cardiff edition
+  confirmed for 2025 only (Kayd trustees' report; Eventbrite 18 Oct 2025
+  at St Fagans). No Cardiff-specific 2026 primary source. Dropped.
+- **Cardiff Science Festival** — official site still shows the 2025
+  edition; only a participant blog for 2026; also outside the cultural
+  disciplines. Dropped.
+- **Cardiff Book Festival / Cardiff Comedy Festival / Cardiff Independent
+  Film Festival** — no current-year primary source (aggregators only).
+  Dropped.
+- **WOW Film Festival 2026** — no Cardiff venue in 2026. Dropped.
+- **Open Doors at Cathays Cemetery** — a sub-event of EVT-017. Not added.
+- **SugarPages Indie Author Book Fair (Cardiff Bay)** — recurring (2 May
+  and 21 Nov 2026), but sourced only from Eventbrite and aggregators and
+  held at a hotel. Deferred.
+
+## Candidate FAC terms (needs alex)
+
+- **Comedy** (discipline): EVT-071 (raised before for SITE-064 The Glee
+  Club).
+- **Craft / Makers Market** (event type): EVT-069.
+- **Photobook / Artists' Publishing** (event type): EVT-070.
