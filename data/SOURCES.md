@@ -5110,3 +5110,73 @@ Four new organisation entries (ORG-072..ORG-075). Pool ran dry at 4; see shortfa
 
 No new taxonomy terms introduced. All Scale_Governance, Primary_Discipline, Language_Provision
 and District_Base values reuse established spellings.
+# Continuation batch 55 — sources (archives/resources, twelfth round)
+
+Five new resources in `data/seeds/archives_resources.csv` (RES-062…RES-066,
+sequential after RES-061). All URLs accessed 2026-12-04. Glamorgan Archives
+epexio pages are JavaScript-rendered, so only the official title and meta
+description could be fetched (all HTTP 200). Detail comes from Glamorgan
+Archives' 2024 research guide
+(https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf),
+Joint Committee reports and People's Collection Wales, cited per entry.
+
+- **RES-062 Cardiff Dockland Community Photographs (DXGC29)** — epexio
+  title "Cardiff dockland community; Photographs"; description
+  "photographs … taken between 1900-1920, many by Fred Petersen of Bute
+  Street. Fred Petersen was Danish …":
+  https://glamorgan.epexio.com/en/records/DXGC29
+  Research guide (2024), "Photographs / art work": diversity of the Docks
+  community; DXGC29/36 Samuel Benjamin Swen Sawyer; "available digitally on
+  the Glamorgan Archives website". That statement is the basis for Access
+  "Free Entry / Digital Open Access" (flagged).
+- **RES-063 Stanley Travers Photographer Records (DSTP)** — epexio title;
+  description "Photographs and negatives of buildings and events in Cardiff
+  and south Wales": https://glamorgan.epexio.com/en/records/DSTP
+  Research guide (2024): "a well-known Cardiff photographer"; Cardiff Docks,
+  the redevelopment of Cardiff Bay, the Matsushita factory. No date range
+  is stated in either source (flagged).
+- **RES-064 Charles Street Arts Foundation, Cardiff, Records (D20)** —
+  epexio title; description "annual reports; papers relating to personnel,
+  funding and the Community Arts Programme; papers, programmes and
+  photographs …": https://glamorgan.epexio.com/en/records/D20
+  People's Collection Wales poster citing "Ref: Glamorgan Archives, D20/16"
+  ('Real Live Music' benefit concert; screen-printed by Fingerprints, 56
+  Mackintosh Place, Cardiff): https://www.peoplescollection.wales/items/629486
+  No date range is visible (flagged).
+- **RES-065 Alex Bird, Printer, Collection (D1500)** — epexio title "Casgliad
+  Alex Bird, Argraffydd / Alex Bird, Printer, Collection":
+  https://glamorgan.epexio.com/en/records/D1500
+  Accession 2017/186 (posters; Co-Operative Development Association
+  exhibition photographs; Minny Street chapel report; 1962-1990s), from the
+  Glamorgan Archives Joint Committee quarterly report:
+  https://cardiff.moderngov.co.uk/documents/s18949/quarterly%20report.pdf
+  Anti-Apartheid poster D1500/1/3: research guide (2024).
+  Oral history (Fingerprints co-op; Cardiff People's Paper), recorded at
+  Glamorgan Archives 6 Dec 2016: https://www.peoplescollection.wales/items/544645
+- **RES-066 Cardiff Residents Against the Barrage, Papers (D350)** — epexio
+  title; description "minutes, newscuttings, official reports, surveys,
+  photographs, plans and Parliamentary Bill papers; also records of
+  Pontcanna Residents Against …": https://glamorgan.epexio.com/en/records/D350
+  Research guide (2024): impact of the barrage on south Cardiff
+  communities. Cultural relevance is heritage / social history (flagged).
+
+## Dropped / not added (batch 55)
+
+- **Cardiff Caledonian Society Records (D677)** — verified, but marginal
+  cultural focus (second deferral).
+- **Cardiff Borough Police Force Records (DCONC)** — not cultural.
+- **Welch Regiment Museum collection (DX229)** — military museum collection;
+  the Cardiff-cultural link is indirect.
+- **Cardiff Council "Public Works of Art" map layer** (ishare.cardiff.gov.uk)
+  — the layer is visible in the map UI, but no stable dataset URL or
+  documented download was verified. Dropped. It is a better fit for
+  data_sources if an endpoint is found.
+- Candidate space: Cardiff-specific Glamorgan Archives collections cited in
+  official guides are close to exhausted. Future archive rounds will
+  mostly depend on title-only epexio records.
+
+## Candidate FAC terms (needs alex)
+
+- **Commercial / Studio Photography** (resource type): RES-062, RES-063.
+- **Activism & Protest Ephemera** (theme): RES-065, RES-066.
+- **Community Arts Movement** (theme): RES-064.
