@@ -15054,3 +15054,55 @@ Orgs added: QDG Heritage Trust (ORG-254), SHIFT Cardiff CIC (ORG-255), Breakthro
 - Youth Performing Arts Training CIC (new Org_Type: Breakthrough Theatre Arts, ORG-256)
 - Bilingual Drama & Theatre Production Company (new Org_Type: TRIONGL, ORG-257)
 - Community Radio & Creative Media Training CIC (new Org_Type: Native Radio CIC, ORG-258)
+
+---
+
+# Continuation batch 206 — archives/resources (RES-281..285)
+
+Five new entries, all accessed 2026-12-05. Accession lines come from Appendix I of three Glamorgan
+Archivist quarterly reports, read inside the Joint Committee public reports packs (curl HTTP 200,
+pdfplumber text): Dec 2025-Feb 2026 (pack 13 Mar 2026), Sep-Nov 2025 (pack 12 Dec 2025) and
+Jun-Aug 2025 (pack 12 Sep 2025). Catalogue titles/scope read from glamorgan.epexio.com record-page
+HTML meta via curl (HTTP 200; JS body not rendered).
+
+## data/seeds/archives_resources.csv
+
+- **RES-281 Llandaff Cathedral Choral Society, Records (DLCS)** — https://glamorgan.epexio.com/en/records/DLCS
+  (accessed 2026-12-05): records 1938-2017 (minute books 1938-1976, account books 1969-1979,
+  correspondence); accrual 2026/1 (AGM minutes 2024, concert flyers/programmes 2024-2025) in
+  https://cardiff.moderngov.co.uk/documents/g8803/Public%20reports%20pack%2013th-Mar-2026%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (accessed 2026-12-05). Cross-ref ORG-075.
+- **RES-282 Cardiff Cymmrodorion Society Records / Cofnodion Cymrodorion Caerdydd (D2179)** —
+  https://cardiff.moderngov.co.uk/documents/g8803/Public%20reports%20pack%2013th-Mar-2026%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (accessed 2026-12-05): accession 2026/9, St David's Day programme City Hall 1929 and dinner menu
+  Park Hotel 1937; https://glamorgan.epexio.com/en/records/D2179 (accessed 2026-12-05; Welsh-only title,
+  used verbatim as Name_CY); English name from NLW authority record
+  https://archives.library.wales/index.php/cardiff-cymmrodorion-society (accessed 2026-12-05).
+- **RES-283 Black Alliance Records (D2153)** — https://cardiff.moderngov.co.uk/documents/g8776/Public%20reports%20pack%2012th-Dec-2025%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (accessed 2026-12-05): accession 2025/137, 20th
+  century; https://glamorgan.epexio.com/en/records/D2153 (accessed 2026-12-05): 'established in 1970 in
+  Butetown ... advocated for the rights of black people'.
+- **RES-284 Ian Horsburgh of Cardiff Papers (D2130)** — https://cardiff.moderngov.co.uk/documents/g8750/Public%20reports%20pack%2012th-Sep-2025%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (accessed 2026-12-05): accession
+  2025/102, 1970s-1986 (Cardiff Community Concern newsheet 1975; Jenny Walker band photo in Grassroots
+  Coffee Bar; City Centre Youth Project Youth Arts Festival programme 1986);
+  https://glamorgan.epexio.com/en/records/D2130 (accessed 2026-12-05); context
+  https://www.theguardian.com/cardiff/2010/may/25/grassroots-cardiff-city-centre-youth-project (accessed 2026-12-05).
+- **RES-285 David McLees of Cardiff Papers (D2126)** — https://cardiff.moderngov.co.uk/documents/g8750/Public%20reports%20pack%2012th-Sep-2025%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (accessed 2026-12-05): accession 2025/79,
+  c1990s-2000s, research notes and slides of Cardiff buildings; https://glamorgan.epexio.com/en/records/D2126
+  (accessed 2026-12-05).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'; RES-282 uses the
+catalogue's own Welsh title.
+
+## Dropped / not added
+- Chris Colclough of Cardiff, Photographer, Records (D2176; Wales Millennium Centre construction
+  negatives): epexio record returns 'Page not found' - accession not yet publicly catalogued; revisit.
+- Dilys Jackson of Cardiff, Collection (D2123): content is papers on a Penarth actor and Greenham Common
+  cuttings; Cardiff link is only the collector - weak scope.
+- Temple of Peace photographs (D2186): Temple of Peace archive already RES-138; a c1938 photo set is
+  marginal.
+- Other Cardiff accessions in these three reports (Windsor Place / Woodside Court deeds, solicitors'
+  deeds D212, Girl Guide logbook D2185, Llandaff 50 Plus D2187, United Services Mess D2157, Petty
+  Sessions PSCBO, electoral registers, school log books D2128/D2166, St Michael's College D741, family
+  papers): civic/legal/personal rather than cultural, or accruals; revisit candidates.
+- Carried: D2222, DX736, D1894, D2207, D2210 remain unused revisit candidates.
+
+## Candidate FAC terms (needs alex)
+- None.
