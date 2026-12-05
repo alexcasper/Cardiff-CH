@@ -11497,3 +11497,65 @@ NLW Archives & Manuscripts catalogue record. All URLs accessed 2026-12-04.
 - **Welsh-language Chapel Deposit (closed or continuing congregation)**:
   RES-183, RES-184.
 - **Calvinistic Methodist / Presbyterian Chapel Deposit (CMA)**: RES-185.
+
+---
+
+# Continuation batch 150 — sources
+
+Five new site entries (SITE-207..211): two Carnegie libraries, a Grade I listed chapel at a
+theological college, and two Cardiff community hub libraries serving Cardiff Bay and east Cardiff.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-207 Cathays Branch and Heritage Library (Carnegie Library, Fairoak Road)** —
+  britishlistedbuildings.co.uk/300013681 (accessed 2026-12-04): 'Cathays Library; Grade II*;
+  Fairoak Road, Cardiff; September 2026 photograph.' Cadw reference 13681 (accessed 2026-12-04):
+  'Carnegie library by Speir & Bevan; Arts and Crafts style; butterfly plan; Grade II*.'
+  cardiffhubs.co.uk/hub/cathays-branch-and-heritage-library/ (accessed 2026-12-04): 'Fairoak
+  Road, Cathays, CF24 4PW; Autumn Themed Scavenger Hunt, October 26, 2026.'
+
+- **SITE-208 Whitchurch Free Library (Carnegie Library, Park Road)** — Cadw FullReport
+  id=26715 (accessed 2026-12-04): 'Whitchurch Free Library; Grade II; 31/05/2002; built 1904
+  by R and S Williams of Cardiff; petitioned Carnegie Foundation 1899.' wikidata.org/wiki/
+  Q29503585 (last edited 5 Mar 2026, accessed 2026-12-04): 'Park Road, Whitchurch, Cardiff,
+  CF14 7XA; Carnegie library.' wikipedia.org/wiki/Listed_buildings_in_Cardiff (accessed
+  2026-12-04): 'Whitchurch Library, Park Road; 1904; a Carnegie Library.'
+
+- **SITE-209 Chapel of St Michael's College (St Padarn's Institute Chapel)** —
+  thewrennreport.co.uk (accessed 2026-12-04): 'Grade I; 54 Cardiff Road, Llandaff.' Cadw
+  FullReport id=82676 (accessed 2026-12-04): 'Grade I; Designated 27/04/2004; exceptional
+  example of post-war ecclesiastical architecture; modernism fused with vernacular and arts
+  and crafts.' stpadarns.contentfiles.net NLM Programme 2026 (accessed 2026-12-04): 'St
+  Padarn's Institute, 54 Cardiff Road, Cardiff, CF5 2YJ; events at St Padarn's: 15–17 May,
+  5–6 Oct, 19–20 Nov 2026.'
+
+- **SITE-210 Butetown Hub (Plas Iona, Butetown)** — cardiffhubs.co.uk/hub/butetown-hub/
+  (accessed 2026-12-04): 'Plas Iona, Butetown, CF10 5HW; Full Library service; Welsh language
+  publications; Reading and relaxation area; Parent and toddler groups.'
+
+- **SITE-211 Llanedeyrn Powerhouse Hub (Roundwood, Llanedeyrn)** — cardiffhubs.co.uk/hubs/
+  (accessed 2026-12-04): 'Llanedeyrn Powerhouse Hub; Roundwood, CF23 9PN; Full Library service,
+  Welsh language publications, Reading and relaxation area.' libraries.global/library-networks/
+  wales-cardiff (checked 25 Oct 2026, accessed 2026-12-04): 'Llanedeyrn Library; Cardiff,
+  CF23 9EG.'
+
+## Candidate FAC terms (needs alex)
+
+- **Llanedeyrn (District)** — SITE-211 is in Llanedeyrn, CF23 9PN (east Cardiff suburb); the
+  established taxonomy has no specific District label for Llanedeyrn. 'Roath' used as nearest
+  established value. This repeats the east Cardiff mapping issue flagged at SITE-197
+  (Llanrumney, 'Cardiff Bay' precedent) and SITE-202..204 (St Mellons, Rumney, Llanedeyrn
+  churches). A dedicated 'Llanedeyrn / East Cardiff' or similar District label would better
+  represent CF3/CF23 east Cardiff communities — flagged for alex.
+
+## Drops with reasons
+- **Mansion House, Cardiff** (Richmond Road CF24 3UN): Cardiff Council put the building up for
+  sale in June 2025 (Wikipedia confirmed June 2026, Savills marketing confirmed); no longer in
+  civic use as a Lord Mayor's venue; DROPPED.
+- **Roath Library** (Newport Road CF24 0DF, Grade II listed, 1900-01): Wikidata confirms
+  closure in November 2014; DROPPED.
+- **Victoria Park / Bandstand**: already in table as SITE-057 and SITE-078.
+- **Canton Library**: already in table as SITE-054.
+- **Whitchurch Library Gardens**: already in table as SITE-102 (gardens only; SITE-208 is the
+  building).
+
