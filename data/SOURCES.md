@@ -12682,3 +12682,67 @@ each row's Source_Provenance.
   (currently generic 'Cultural Site / Venue' with Parent_Site_ID SITE-002).
 - **Lychgate / Churchyard Structure**: SITE-246.
 - **District labels for Old St Mellons** (SITE-246, also SITE-202).
+
+---
+
+# Continuation batch 168 — sources
+
+Four new event entries (EVT-189..192) from the deliberate second look at the events pool.
+Four entries only: the pool is genuinely close to dry — several brief-suggested spaces
+checked and dropped (see Drops below).
+
+## data/seeds/events_festivals.csv
+
+- **EVT-189 Llandaf Festival (Llandaff Cathedral Festival)** — llandaff-festival.com (accessed
+  2026-12-04): 'Discover our 2026 programme; See you for next year's Festival: 29 June - 4 July
+  2027'; 'for the first time in 9 years, 2022 saw the regeneration of the Llandaff Cathedral
+  Festival; 27 events, with 22 of them free'; 'grown into the Llandaf Festival, with events
+  taking place across the community; celebrates music, arts, ideas and creativity.'
+  visitcardiff.com/events/llandaf-festival/ (accessed 2026-12-04): 'Date(s) 30 Jun 2026 -
+  05 Jul 2026; Venue: Llandaff Cathedral, Cathedral Close, Llandaff, Cardiff CF5 2LA; Across
+  six days, music, ideas, and community come together; rooted in heritage, enriched by new
+  venues.' Primary_Site_ID=SITE-033 (Llandaff Cathedral).
+
+- **EVT-190 Whitchurch Food & Drink Festival** — cardiffdaily.co.uk/local/whitchurch/
+  successful-relaunch-way-for-whitchurch-food-festival/ (13 February 2026, accessed
+  2026-12-04): 'scheduled to return in summer 2026 following a highly successful relaunch
+  event in 2025; 50+ stalls showcasing Welsh produce, street food, craft ales, and live chef
+  demonstrations; Held at Whitchurch Recreation Ground, Cardiff; runs over two days with free
+  entry and paid parking; Confirmed for 17-18 July 2026.' No official standalone website found;
+  citation accepted per empty-Website rule.
+
+- **EVT-191 RWCMD Graduation Ceremonies** — rwcmd.ac.uk/graduation-livestream (accessed
+  2026-12-04): 'Friends and family will be able to access a live stream of the 9 & 10 July
+  graduation ceremonies; Class of 2026, 10 July 10am (Undergraduate Music); 10 July 1pm
+  (Undergraduate Drama); 9 July 1pm (Postgraduate Music); 9 July 4pm (Postgraduate Drama &
+  Arts Management).' rwcmd.ac.uk/news/rwcmds-honorary-fellows-2026 (25 June 2026, accessed
+  2026-12-04): 'Our 2026 Fellows will be honoured at our graduation ceremonies in the Dora
+  Stoutzker Hall across Thursday 9th and Friday 10th July.' Primary_Site_ID=SITE-017 (RWCMD).
+
+- **EVT-192 Cardiff University Graduation Ceremonies** — futureinns.co.uk/cardiff/special-
+  offers/cardiff-graduations (accessed 2026-12-04): 'The ceremonies will run throughout the
+  day and take place between 13 and 17 July 2026; Cardiff University graduations are usually
+  held at the Wales Millennium Centre; registration, academic dress collection and official
+  photography take place in City Hall.' Primary_Site_ID=SITE-003 (Wales Millennium Centre);
+  City Hall = SITE-042 noted in Venue_Notes.
+
+## Candidate FAC terms (needs alex)
+- None added this batch.
+
+## Drops with reasons (second-look spaces checked)
+- Cardiff Food & Drink Festival = EVT-022 (ALREADY in table; initial scan missed it).
+- Chinese Cultural Heritage Day = EVT-115 (ALREADY in table).
+- Butetown Carnival = EVT-023; St Fagans Food Festival = EVT-024; Diwali Mela = EVT-034;
+  Lunar New Year = EVT-045; Eid al-Fitr = EVT-129; Holi = EVT-173 (all covered).
+- Cardiff City of Ale: cancelled 2020, 2027 relaunch 'early stages of planning' — uncertain,
+  no confirmed 2026 edition; DROPPED (cardiff.camra.org.uk).
+- Great Welsh Beer & Cider Festival: CAMRA status 'Closed Long Term... future uncertain' as
+  of 15/11/2026, last held 2019; DROPPED.
+- Wales Airshow: Swansea Bay, not Cardiff; DROPPED.
+- Vaisakhi Nagar Kirtan Cardiff: no Cardiff-specific procession found in BBC/aggregator
+  coverage; DROPPED.
+- Cardiff Book Festival: aggregator listings only, no confirmed 2026 primary source; DROPPED.
+- Steam/rail galas: Blaenavon Railway (Torfaen) and Gwili Railway (Carmarthenshire) — outside
+  Cardiff; DROPPED.
+- Open Doors Cardiff = EVT-017 (already in table).
+
