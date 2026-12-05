@@ -16256,3 +16256,59 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 228 — archives/resources (RES-346..350)
+
+Five new entries, all accessed 2026-12-05. CARDIFF-LINK FLAGS: RES-349 (Welsh Historic Gardens
+Trust, Mid and South Glamorgan Branch - regional body; Cardiff subject = Jekyll plans for The Court,
+St Fagans) and RES-350 (Major Aubrey Jackman of Bath - creator from Bath; Cardiff subject = the Cardiff
+Tattoo, plus a Cardiff body: Cardiff Council Tattoo Committee minutes) qualify only via the Cardiff
+repository plus Cardiff subject matter / a Cardiff body. Source stratum: legacy Data/ quarterly-report
+PDFs for 2010-2012 (the b227 hold-list). Catalogue titles/scope from glamorgan.epexio.com record-page
+HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-346 Keith Tucker, Collection (D834)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20120316/Agenda/Report%20of%20the%20period%201%20December%202011%20%E2%80%93%2029%20February%202012%20(851k).pdf
+  (accessed 2026-12-05): accession 2011/163, Sherman Theatre / New Theatre / Splott AOS programmes,
+  1974-1980s (report title 'Cardiff theatre programmes'); https://glamorgan.epexio.com/en/records/D834
+  (accessed 2026-12-05; catalogue title 'Keith Tucker, Collection' used).
+- **RES-347 Dale Owen of Cardiff and Penarth, Architect, Papers (D900)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20120921/Agenda/Report%20on%20Period%201%20June%20-%2031%20August%202012%20(274k).pdf
+  (accessed 2026-12-05): accession 2012/145, 1949-1997; https://glamorgan.epexio.com/en/records/D900
+  (accessed 2026-12-05); creator https://en.wikipedia.org/wiki/Dale_Owen (raw wikitext, accessed
+  2026-12-05: BBC Broadcasting House Cardiff, St Fagans entrance building; Whitchurch Grammar and Welsh
+  School of Architecture). Treated as a Cardiff creator (Cardiff-trained and Cardiff-practising; later
+  Penarth practice) - not flagged.
+- **RES-348 Gilbert Taylor of Cardiff, Papers (D748)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20110311/Agenda/Report%20on%20the%20period%201%20December%202010%20to%2028%20February%202011%20(107k).pdf
+  (accessed 2026-12-05): accession 2010/341, c1937-1938; https://glamorgan.epexio.com/en/records/D748
+  (accessed 2026-12-05); context https://historypoints.org/index.php?page=spanish-civil-war-memorial-cardiff
+  (accessed 2026-12-05).
+- **RES-349 Welsh Historic Gardens Trust, Mid And South Glamorgan Branch Records (D699)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20100625/Agenda/Report%20on%20the%20period%201%20March%20%E2%80%93%2031%20May%202010%20(255k).pdf
+  and the Jekyll accrual in
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20121207/Agenda/Report%20on%20the%20period%201%20September%20-%2030%20November%202012%20(408k).pdf
+  (both accessed 2026-12-05); https://glamorgan.epexio.com/en/records/D699 (accessed 2026-12-05). FLAG.
+- **RES-350 Major Aubrey Jackman of Bath, Papers (D706)** — Mar-May 2010 report URL above (accessed
+  2026-12-05): accession 2010/143, Cardiff Tattoo papers 1964-1986; https://glamorgan.epexio.com/en/records/D706
+  (accessed 2026-12-05; includes minutes of the Cardiff Council Tattoo Committee). FLAG. The Tattoo's
+  venue is not stated in either source and is not claimed in the row (a Free Library press source that
+  places it at Cardiff Castle could not be fetched this session).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- D672 Dr Douglas Bassett of Cardiff, papers on Cardiff history: epexio returns 'Page not found' -
+  not yet catalogued; revisit.
+- D1051 Garwyn Young of Cardiff and D785 Remy Lloyd-Jones photograph collections: mixed Cardiff/
+  Vale/valleys coverage; revisit candidates.
+- D822 Cardiff and District Railway Enthusiast Society: reference collision with D822 Chant family
+  photograph remains unresolved.
+- RES-180 / RES-343 D677 reference conflict (b227) still awaits a coordinator decision; untouched.
+
+## Candidate FAC terms (needs alex)
+- None.
