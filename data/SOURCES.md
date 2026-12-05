@@ -11815,3 +11815,73 @@ Greek Orthodox, Hindu, Jewish and Sikh communities, plus the national amateur th
 - Hindu Cultural Association (Wales) / India Centre Cardiff — already ORG-074.
 - Penarth Operatic and Dramatic Society — Penarth-based (Vale of Glamorgan), not Cardiff; DROPPED.
 
+
+---
+
+# Continuation batch 155 — sources (sites, thirty-fifth round)
+
+Five new site entries (SITE-217..SITE-221): two Grade II / Grade I listed
+houses, a scheduled medieval motte, a literary blue-plaque birthplace and a
+listed Victorian hotel now used as a creative market. All URLs accessed
+2026-12-04; full quotes are in each row's Source_Provenance.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-217 Park House, 20 Park Place**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13772
+  (Cadw 13772, Grade I, 25/01/1966; William Burges, 1871-5);
+  https://en.wikipedia.org/wiki/Park_House,_Cardiff (restaurant closed
+  2023); https://cadw.gov.wales/sites/default/files/2026-01/Trailblazers%20%20William%20Burges%20booklet.pdf.
+  Privately owned with no current public use, so Access is Restricted.
+- **SITE-218 The Mansion House, Richmond Road**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=26661
+  (Cadw 26661, Grade II, 24/05/2002); https://en.wikipedia.org/wiki/Mansion_House,_Cardiff
+  (Lord Mayor's residence to 1995; put up for sale June 2025);
+  https://www.walesonline.co.uk/news/wales-news/major-changes-one-cardiffs-most-31884108;
+  https://www.cardiff.gov.uk/lordmayorcharity (returns 403 to curl; read via
+  the search index). FLAG: whether the 2025 sale completed is unknown;
+  alex/coordinator may prefer to hold this row until ownership is known.
+- **SITE-219 Twmpath Castle (Twmpath Motte), Rhiwbina**:
+  https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3465
+  (Scheduled Monument GM017, 23/07/1930); https://en.wikipedia.org/wiki/Twmpath_Castle
+  (Welsh name Caer Cynwrig). Public access wasn't verified, so Access is
+  Restricted. Scale 'Civic / Municipal' reflects state scheduling, not
+  ownership.
+- **SITE-220 Roald Dahl's Birthplace (Villa Marie / Ty Gwyn, Llandaff)**:
+  https://openplaques.org/plaques/42674 (blue plaque by the Welsh Norwegian
+  Society and Llandaff Society);
+  https://www.visitwales.com/things-do/culture/cultural-activities/trip-around-welsh-places-inspired-roald-dahl;
+  https://en.wikipedia.org/wiki/Roald_Dahl. A private house; only the plaque
+  is publicly visible. The CY name is a constructed label, not an official
+  name.
+- **SITE-221 The Corporation / Corp Market, Canton**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=25857
+  (Cadw 25857, Grade II, 08/11/2001; hotel of 1889);
+  https://en.wikipedia.org/wiki/The_Corporation,_Cardiff (reopened November
+  2021 as Corp Market); https://www.twinmade.com/twimadeblog (2026 craft
+  workshop programme at Corp Market). No official Corp Market site was
+  verified, so the Website field uses Wikipedia.
+
+## Dropped / not added (batch 155)
+
+- **Castle Emporium, Womanby Street** (former Castle cinema, 1913-21):
+  closed in 2021 when traders were evicted (WalesOnline:
+  https://www.walesonline.co.uk/news/wales-news/traders-castle-emporium-cardiff-devastated-21712196).
+  Its traders moved to Corp Market (SITE-221).
+- **Undertone, Park Place**: no upcoming events (gigsty listing); current
+  operation unconfirmed.
+- **Cardiff Bay railway station**: already SITE-189.
+- **Melingriffith water pump and Glamorganshire Canal**: already SITE-105
+  and SITE-166.
+- **Victorian swimming baths**: no surviving Cardiff example found.
+- **Roald Dahl sweet-shop plaque, 11 High Street, Llandaff**: held back to
+  avoid two near-duplicate Dahl plaque rows in one batch; candidate for a
+  later batch.
+
+## Candidate FAC terms (needs alex)
+
+- **Literary Birthplace / Blue Plaque Site**: SITE-220.
+- **Scheduled Monument (earthwork)**: SITE-219.
+- **Heritage Building in Private / Uncertain Ownership**: SITE-217,
+  SITE-218.
+- **Adaptive-reuse Creative Market**: SITE-221.
