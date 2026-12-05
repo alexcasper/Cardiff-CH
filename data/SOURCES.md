@@ -16093,3 +16093,54 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 225 — archives/resources (RES-331..335)
+
+Five new entries, all accessed 2026-12-05. No Cardiff-link flags: all five creators/bodies are
+Cardiff-based (Norena Shopland, RES-332, is 'Originally from Cardiff' per WEN Wales). Sources:
+standalone Glamorgan Archivist report PDFs for Dec 2016-Feb 2017 (s15299) and Dec 2018-Feb 2019
+(s27945), and the 16 Sep 2016 (g2821, Welsh-language cover) and 13 Sep 2019 (g3980) Joint Committee
+packs. Catalogue titles/scope from glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-331 Whitchurch Male Choir, Cardiff, Papers (D1403)** —
+  https://cardiff.moderngov.co.uk/documents/s15299/quarter%20rpt.pdf (accessed 2026-12-05): accession
+  2017/6, member's papers, 20th century; https://glamorgan.epexio.com/en/records/D1403 (accessed
+  2026-12-05); https://www.nationalarchives.gov.uk/accessions/2017/17returns/17ac214.htm (accessed 2026-12-05).
+- **RES-332 Casgliad Norena Shopland Collection (D1227)** — https://glamorgan.epexio.com/en/records/D1227
+  (accessed 2026-12-05; bilingual description, LGBT History Month posters and family papers); accruals in
+  https://cardiff.moderngov.co.uk/documents/s27945/Quarterly%20Report%20Final.pdf (accession 2019/3) and
+  https://cardiff.moderngov.co.uk/documents/g3980/Public%20reports%20pack%2013th-Sep-2019%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessions 2019/85, 131), both accessed 2026-12-05; creator
+  https://wenwales.org.uk/en/welsh-women/norena-shopland (web_extract, accessed 2026-12-05). Language
+  coded Bilingual (bilingual catalogue description).
+- **RES-333 Cardiff and the Vale of Glamorgan Boys' Brigade Battalion, Records (D1285)** —
+  https://cardiff.moderngov.co.uk/documents/g2821/Pecyn%20adroddiadau%20cyhoeddus%2016eg-Medi-2016%2014.00%20Cydbwyllgor%20Archifau%20Morgannwg.pdf?T=10
+  (accessed 2026-12-05): accession 2016/139; https://glamorgan.epexio.com/en/records/D1285 (accessed 2026-12-05).
+- **RES-334 Cardiff Conservation Volunteers, Records (D1229)** — s15299 report URL above (accessed
+  2026-12-05): accrual 2017/14, c2000-2016; https://glamorgan.epexio.com/en/records/D1229 (accessed 2026-12-05).
+- **RES-335 The Friends of Highfields, Cardiff, Records (D1419)** — s15299 report URL above (accessed
+  2026-12-05): accessions 2017/29 and 2017/32, 1973-c2005, plus notable-accessions note on the Highfields
+  Centre for the Disabled, Allensbank Road; https://glamorgan.epexio.com/en/records/D1419 (accessed 2026-12-05).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'; RES-332 uses the
+catalogue's 'Casgliad' form.
+
+## Dropped / not added
+- D1418 Cardiff High School for Boys magazines 'Tua'r Goleuni' (1936-1969): school magazine; RES-278
+  already covers that school's log book - revisit as accrual material.
+- D1401 Cardiff Castle photographs (1890s): small single set; revisit candidate.
+- D1409 Pumping Station, Penarth Road restoration papers, D1642 sea-lock gates photographs, D1647/D1649
+  building plans, BC/MKT market stall applications, D1648 Juvenile Welfare Council plan: civic/industrial.
+- D1420 Malcolm Morgan of Caerphilly, photographer: non-Cardiff creator, mixed press output - flag-row
+  candidate only.
+- D1416 St Mildred Lodge masonic record, D1415/D1364/D1360 family papers, D1359 Cardiff Bay Business
+  Forum, DHJ/D1362 solicitors, D1351 Cardiff People First, D1434 Hearing Impaired group, political
+  deposits (D779, D1394, D1516): not cultural / held.
+- D953 D and J Exports (Maesteg Operatic Society scrapbooks): outside Cardiff.
+
+## Candidate FAC terms (needs alex)
+- None.
