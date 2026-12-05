@@ -10847,3 +10847,72 @@ Five new resource entries (RES-166..RES-170). All URLs accessed 2026-12-04.
 - **Digitised Society Newsletter Run**: RES-168.
 - **Wireless / Communications Heritage Collection**: RES-169.
 - **Multimedia Music Genre Archive**: RES-170.
+# Continuation batch 139 — sources
+
+Five new event entries (EVT-180..EVT-184): charity open gardens, museum family storytelling,
+public lecture series, and two recurring Cardiff markets.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-180 National Garden Scheme Open Gardens (Cardiff)** — ngs.org.uk/gardens/in/cardiff/
+  (accessed 2026-12-04): 'The National Garden Scheme gives visitors unique access to 10 of the
+  best private gardens in Cardiff... raise important funds for charitable causes; gardens listed:
+  100 Pendwyallt Road CF14 7EH; 107 Cyncoed Road CF23 6AD; 17 Maes y Draenog CF15 7JL; 22
+  Dan-y-Coed Road CF23 6NA; 28 Maes y Nant CF15 9EJ; 30 Palace Avenue CF5 2DW; 38 South Rise
+  CF14 0RH; Grangetown Kitchen Garden CF11 7DT; V21 Community Garden CF5 3EF; Waunwyllt CF15 9NF.'
+  wherecanwego.com (accessed 2026-12-04): '30 Palace Avenue — Sat 1 Aug 26, 10:00-18:00, Admission
+  £5, Children free; Grangetown Kitchen Garden — Sat 19 Sep 26, 11:00-17:00, Admission £5;
+  V21 Community Garden — Friday 12 June.' Note: no established Discipline value covers
+  horticultural garden openings; 'Multi-disciplinary' used as nearest value (see Candidate FAC
+  terms below).
+
+- **EVT-181 Storytime with Babis Bach Babies** — museum.wales/whatson/ (accessed 2026-12-04):
+  'Event: Storytime with Babis Bach Babies, National Museum Cardiff, 24 October 2026, 10:30am /
+  12:30pm / 2:30pm, Suitability: Families, £12.50 (Adult & Child), £8.00 Additional, HYNT tickets
+  available, Booking: Welsh & English, BSL and Relaxed sessions; also 5 December 2026 (fully
+  booked)' — recurring bilingual family storytelling sessions at the museum.
+
+- **EVT-182 Science in Health Public Lecture Series** — cardiff.ac.uk/medicine/about-us/engagement/
+  science-in-health (accessed 2026-12-04): 'The Science in Health programme has been running for
+  many years... Public Lectures — open to all; the public lecture series runs monthly between
+  October and April in the form of free Zoom webinars; SiH Public Lectures 2026/2027: Thursday 19th
+  November 2026 19:00 — The Evolution of Colorectal Surgery; Thursday 21st January 2027 — What If
+  Everyone Could Have an MRI?; Thursday 18th February 2027 — Our Future Health in Wales'; series
+  pages for 2025-2026 and 2024-2025 also listed — multi-year annual series.
+
+- **EVT-183 Cardiff Indoor Flea Market (Tremorfa)** — southwaleslife.com/south-wales-markets-2026/
+  (accessed 2026-12-04): 'Cardiff Indoor Flea Market (Tremorfa): operated since 2014, one of the
+  largest antique and collectables sites in Wales; three halls with more than 70 stalls selling
+  china, jewellery, furniture, vinyl, vintage and homewares; Wednesday, Saturday, Sunday and bank
+  holiday Mondays, 9am to 4pm; Unit 2, Clydesmuir Road Industrial Estate, Tremorfa, Cardiff
+  CF24 2QS.' No live market website found; empty Website + SOURCES citation is the accepted
+  pattern.
+
+- **EVT-184 Grangetown World Market (Grange Pavilion)** — cardiff.ac.uk/community (Community
+  Gateway, accessed 2026-12-04): 'The Grangetown World Market and Grangetown Business Forum will
+  have a permanent home at the pavilion' (Grange Pavilion, reopened 2 May 2021). cardiffdaily.co.uk
+  (updated 28 Aug 2026, accessed 2026-12-04): 'The first Grangetown World Market took place on 22
+  July 2017; featured 17 stalls, including nine Grangetown businesses, and attracted more than 200
+  residents.' southwaleslife.com/south-wales-markets-2026/ (accessed 2026-12-04): 'Grangetown
+  World Market (Cardiff): community market at Grange Pavilion, Grange Gardens.' SITE-059 Grange
+  Pavilion as Primary Site. Note: 2026 dates not confirmed in sources — entered as established
+  recurring community market with permanent pavilion home rather than dated annual series.
+
+## Candidate FAC terms (needs alex)
+
+- **Horticulture / Gardens (Discipline)** — EVT-180 (NGS Open Gardens) uses 'Multi-disciplinary'
+  as nearest established value; garden-visiting and horticultural events have no established home
+  in the Discipline vocabulary. Same pattern as RES-150 Science-as-Culture precedent.
+
+## Drops with reasons
+- Cardiff Comedy Festival: 2025 ran as Cardiff Comedy and Music Festival; 2026 date not announced
+  — no current-year primary source; DROPPED.
+- Titan Wales Comic Con: no evidence of prior editions (2026 listing only) — recurrence unproven.
+- Cardiff Open Air Theatre Festival: already in table as EVT-011.
+- Eisteddfod Grangetown (first edition June 2026): single edition so far — recurrence unproven;
+  potential future candidate if repeated.
+- The Big Cardiff Vintage Flea Market (Judy's Vintage Fair at DEPOT, 4 Oct 2026): 2026 date
+  confirmed but series recurrence at DEPOT not verifiable.
+- Museum ExplorAR: ongoing immersive guide experience rather than a recurring event.
+- Monthly Organ Recital = EVT-075 (already in table).
+
