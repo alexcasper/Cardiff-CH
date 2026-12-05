@@ -12218,3 +12218,61 @@ fountain structures.
 - Victoria Park = SITE-057; Victoria Park Bandstand = SITE-078 (already in table); the
   drinking fountain canopy is entered as a sub-site with Parent_Site_ID=SITE-057.
 
+
+---
+
+# Continuation batch 161 — sources (archives/resources, thirty-sixth round)
+
+Five new resource entries (RES-201..RES-205): four collections evidenced in
+The National Archives' Wales accessions digest or GENUKI's Glamorgan
+holdings list, and one RCAHMW collection. All URLs accessed 2026-12-04;
+full quotes are in each row's Notes.
+
+## data/seeds/archives_resources.csv
+
+- **RES-201 Howells (later House of Fraser) department store, Cardiff
+  Records (D1680)**: https://www.nationalarchives.gov.uk/accessions/2023/23digests/wales.htm
+  (TNA 'Major accessions to repositories in 2023 relating to Wales':
+  records c1807-2000 incl deeds of Bethany Baptist Chapel). Distinct from
+  RES-191 (Howell's School).
+- **RES-202 Cardiff Exchange Club Records (D1990)**: same TNA digest
+  (register, candidate book, minutes, letter book, history book,
+  1874-1968). Complements RES-196.
+- **RES-203 Butetown Historic Railway Society Records (D1914)**: same TNA
+  digest (minutes, newsletters, press cuttings c1977-1982).
+- **RES-204 Cardiff Blue Ribbon Choir Records (1893-1932)**:
+  https://www.genuki.org.uk/big/wal/GLA/Cardiff ('Cardiff Blue Ribbon Choir
+  1893-1932: records [Glamorgan Archive Service, Cardiff]'); the society is
+  also named in TNA's older Glamorgan Archives listing
+  (https://beta.nationalarchives.gov.uk/catalogue/id/A13532569/). No
+  reference number published online.
+- **RES-205 Welsh School of Architecture Collection**:
+  https://coflein.gov.uk/en/archive/6202445/ (RCAHMW archive 6202445:
+  ~5,000 items of student course work, early 1960s to late 1980s; page read
+  via the extract tool; Coflein returns 403 to scripted curl). Context on
+  Welsh architectural holdings, including Glamorgan Archives' Cardiff
+  Borough building-regulations plans 1857-1978:
+  https://www.architecture.com/-/media/files/my-local-riba/rsaw-national-archive-for-welsh-architecture-feasibility-study.pdf
+
+## Notes for the coordinator (batch 161)
+
+- **Canfod returned HTTP 000** on 2026-12-04; the generic Canfod
+  collections browse URL is used for the Glamorgan Archives rows
+  (RES-190/193 precedent), so that URL is shared by several rows.
+- **Duplicates avoided (b160 fallback coverage re-checked)**: Cardiff
+  Writers' Circle D1946 is already RES-097, so it is NOT re-added here;
+  Port of Cardiff crew agreements are already RES-048; Howell's School
+  RES-171. Royal Society of Architects in Wales: RSAW holds no own archive
+  (its 2018 feasibility study surveys where Welsh architectural records
+  actually sit); RES-205 records the related WSA collection instead.
+- **Master mariners**: already RES-048 (crew agreements) plus the
+  Sailmakers' Society (CL/MS 4.1166, glamarchives.wordpress.com) held back
+  as a single-blog-source candidate.
+
+## Candidate FAC terms (needs alex)
+
+- **Department Store Archive**: RES-201.
+- **Civic Club Records**: RES-196, RES-202.
+- **Community Heritage Society Deposit**: RES-203.
+- **Temperance-Movement Choir / Society Records**: RES-204.
+- **Architecture School Student Work Collection**: RES-205.
