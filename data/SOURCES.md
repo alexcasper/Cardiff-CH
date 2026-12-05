@@ -12416,3 +12416,68 @@ full quotes are in each row's Notes.
 - **Family History Society Deposit**: RES-208.
 - **Community Maritime Project Archive**: RES-209.
 - **Speakers' Club Archive**: RES-210.
+
+---
+
+# Continuation batch 164 — sources
+
+Five new site entries (SITE-237..241): a Grade II 1881 gasholder retained in the Channel View
+regeneration, a Bute-estate park lodge, the Central Station water tower, and two Castle Quarter
+heritage pubs.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-237 Gas Holder at British Gas Grangetown Works** — Cadw FullReport id=14067 (accessed
+  2026-12-04): 'Gas Holder at British Gas Grangetown Works; Grade II; Designated 20/08/1992;
+  Community Grangetown; Dated 1881; built for Cardiff Gas Light and Coke Company; striking C19
+  gasholder.' cardiffdaily.co.uk (18 February 2026, accessed 2026-12-04): Channel View project
+  topping-out Feb 2026; 'preserving the Grade II-listed gas holder from the 1880s; Retaining
+  the Grade II-listed structure protected by Cadw ensures heritage integration.'
+
+- **SITE-238 Park Lodge, Gabalfa** — britishlistedbuildings.co.uk/300013751-park-lodge-gabalfa
+  (accessed 2026-12-04): 'Park Lodge; Grade II; Listing Date: 19 May 1975; On the left bank of
+  the River Taff at the northern extremity of Cardiff Castle Park; Built 1872-3 for the Bute
+  estate as the north lodge of Cardiff Castle park, probably by estate architect Charles Rigg;
+  part of the important historic landscape of Cardiff Castle Park.' NOTE: Cadw community
+  Gabalfa — no established District label; 'Cathays' used as nearest established value
+  (adjacent); flagged for alex.
+
+- **SITE-239 Water Tower at Cardiff Central Station** — thewrennreport.co.uk (accessed
+  2026-12-04): 'Water Tower at Cardiff Central Station; Grade II; First listed 24 November
+  1998; six concrete ribs arranged in a hexagonal plan; OS grid ST 180 758.' Parent_Site_ID=
+  SITE-224 (Cardiff Central Railway Station).
+
+- **SITE-240 King's Cross Public House / The Corner House** — wikidata.org/wiki/Q13129402
+  (accessed 2026-12-04): 'The Corner House; Grade II listed; Cadw Building ID 21688; 25
+  Caroline Street, Cardiff, CF10 1FF; also known as King's Cross.' cardiff.camra.org.uk/
+  pubguide (accessed 2026-12-04): 'Corner House; Reopened April 2026 under new management.'
+  CAMRA Wales National Inventory (accessed 2026-12-04): 'Victorian corner pub, built in 1891;
+  some of the most ornate ceiling decoration in a Welsh pub; retains a rare Jug and Bottle
+  Department; Listed Status: II.'
+
+- **SITE-241 Sam's Public House (former Terminus Hotel)** — Cadw FullReport id=21660 (accessed
+  2026-12-04): 'Sam's Public House (former Terminus Hotel); Grade II; Designated 30/04/1999;
+  63 St Mary Street; Community Castle; On corner with Mill Lane.' britishlistedbuildings.co.uk/
+  300021660 (accessed 2026-12-04): 'Also known as: Peppermint, Cardiff; Early-to-mid C19
+  public house; formerly The Terminus.'
+
+## Candidate FAC terms (needs alex)
+- **Gabalfa (District)** — SITE-238 Park Lodge is in Gabalfa (Cadw community); Gabalfa has no
+  established District label; 'Cathays' used as nearest adjacent value. Consistent with the
+  east/south-east Cardiff district-gap pattern (SITE-197/202..204 precedent). Flagged for alex.
+
+## Drops with reasons
+- Coal Exchange = SITE-046 (already in table).
+- Tramshed Cardiff = SITE-018 (already in table).
+- Meanwhile House Creative Studios = SITE-114 (already in table).
+- The Potted Pig (former bank vault) = SITE-192 (already in table).
+- Cardiff University School of Music Concert Hall = SITE-099 (already in table — though newly
+  re-listed at Cadw 87961 in June 2026, the site was already covered).
+- Philharmonic Hall music-hall interior = SITE-116 Philharmonic (already in table).
+- Royal Oak (200 Broadway, Roath) = SITE-148 (already in table).
+- Norwegian Church Arts Centre = SITE-009 (already in table).
+- Golden Cross = SITE-052 (already in table).
+- Craig-y-parc Lodge (Pentyrch, Cadw 22820): Pentyrch is a separate village in the Cardiff
+  council area outside the city; marginal for Cardiff-only scope; DROPPED.
+- New Theatre, Park Place = SITE-012 (already in table).
+
