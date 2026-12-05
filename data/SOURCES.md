@@ -10770,3 +10770,80 @@ Five new event entries (EVT-175..EVT-179). All URLs accessed 2026-12-04.
 - **Day-Party Festival (venue-based)**: EVT-177.
 - **Instrument-Community Festival**: EVT-178.
 - **Atmospheric Concert Series (candlelight)**: EVT-179.
+
+---
+
+# Continuation batch 140 — sources (archives/resources, twenty-ninth round B)
+
+Five new resource entries (RES-166..RES-170). All URLs accessed 2026-12-04.
+
+## data/seeds/archives_resources.csv
+
+- **RES-166 Museum of Cardiff (Cardiff Story) Collection**:
+  https://cardiffmuseum.com/objects-and-stories/ (collection, collection
+  online, donations).
+  Museum Data Service record (about 40,000 items; 21,118 documented;
+  accredited museum 2225):
+  https://museumdata.uk/museums/q23531475/
+  Galleries at SITE-006 Museum of Cardiff, The Old Library, The Hayes.
+- **RES-167 Women's Archive Wales Digital Collections**:
+  https://www.peoplescollection.wales/users/3062 (907 items; Voices from
+  the Factory Floor 763 items; Women and Sport: Wales 602 items).
+  https://www.womensarchivewales.org/en/projects (project pages; Equal
+  Pay, Equal Rights? Welsh Government funded).
+  https://www.womensarchivewales.org/en/our-collections
+  Distinct from RES-067 (WAW physical collections deposited at Glamorgan
+  Archives).
+- **RES-168 Roath Local History Society Project Newsletters**:
+  https://www.peoplescollection.wales/items/1755561 (Vol 1 No 5, Mar 1984;
+  'The findings were published in 28 Project Newsletters'; external
+  source roathlocalhistorysociety.org).
+  https://roathlocalhistorysociety.org/ (founded 1978; old parish of
+  Roath). Society = ORG-149.
+- **RES-169 Lavernock-Flat Holm Marconi Wireless Collection**:
+  https://museum.wales/collections/online/object/8ead14f9-c4ad-3e64-942c-fe8b3b18fcfb/
+  (centenary mug 1997.88; Marconi/Kemp/Lavernock associations).
+  https://www.peoplescollection.wales/items/11624 (original apparatus,
+  uploaded by Cardiff Central Library; RCAHMW 'Flat Holm Island' PCW
+  collection).
+  https://www.cardiffharbour.com/flat-holm-island/island-history/
+  ('Are you ready?' slip signed by Marconi and Kemp, held by National
+  Museum Wales; George Kemp was a Cardiff Post Office engineer).
+- **RES-170 Jazz Heritage Wales Collection**:
+  https://jazzheritage.wales/collection/ (donations table; oral histories;
+  Ivy Benson, Beryl Bryden, Stan Tracey, Duke Ellington recordings).
+  https://jazzheritage.wales/ and
+  https://digitalservices.uwtsd.ac.uk/library/special-collections-and-archives/jazz-heritage-wales/
+  (founded 1986 as the Women's Jazz Archive; UWTSD since 2008).
+  NOTE: physically based at the Dylan Thomas Centre / UWTSD, Swansea -
+  outside Cardiff. Included as the principal Welsh jazz archive per the
+  brief's 'jazz archives' theme; its research remit covers Welsh port-city
+  jazz including Cardiff (Wilson's 'Syncopated Ladies'). Flag for alex if
+  a stricter Cardiff-only rule is wanted.
+
+## Dropped / not added (batch 140)
+
+- **Hwb / education archives**: Hwb is a live school platform with no
+  Cardiff-specific historical archive found.
+- **Marconi/wireless heritage beyond RES-169**: the Lavernock end is in
+  the Vale of Glamorgan; Coflein (RES-009) and the Flat Holm Archive
+  (RES-156) already cover the wireless story from the Cardiff side.
+- **Welsh housing association heritage**: Cadwyn Housing Association's
+  'Our Cardiff Heritage Project' (HLF, 2023, Plasnewydd) and its Ely Paper
+  Mill heritage display are projects without a public collection or
+  access point; the 100-years-of-council-housing material is at Glamorgan
+  Archives, which this brief asked to look beyond.
+- **Further PCW Cardiff contributors**: Glamorgan Archives, NLW and Vale
+  of Glamorgan Libraries upload most Cardiff content on PCW; the
+  remaining distinct contributor found (VCS Chronicle Splott photographs)
+  overlaps RES-050 (VCS Cymru Records).
+- **Jazz Heritage Wales soundwalk** (Echoes audiowalk): Swansea-based
+  companion product to RES-170.
+
+## Candidate FAC terms (needs alex)
+
+- **Accredited City Museum Collection**: RES-166.
+- **Equalities / Women's History Digital Project**: RES-167.
+- **Digitised Society Newsletter Run**: RES-168.
+- **Wireless / Communications Heritage Collection**: RES-169.
+- **Multimedia Music Genre Archive**: RES-170.
