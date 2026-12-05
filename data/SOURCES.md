@@ -13577,3 +13577,77 @@ one Women's Institute deposit, and one temperance friendly society photographic 
 - Wesleyan Methodist Central Hall, Charles Street records: only photographs found (D464/5/129),
   not a complete archival collection; dropped.
 
+
+---
+
+# Continuation batch 181 — sources (organisations, forty-second round; milestone: dataset reaches 1000 rows)
+
+Five new organisation entries (ORG-222..ORG-226): three Cardiff Women's
+Institutes and two Welsh-language student-linked bodies. Merged with
+origin/main (995 rows), the dataset totals exactly 1000 rows across all
+tables. Each entry below states its own URL and access date. Full quotes
+are in each row's Source_Provenance.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-222 Birchgrove Women's Institute (charity 1218093)**:
+  https://www.birchgrovewicardiff.org/ (HTTP 200, accessed 2026-12-05;
+  formed 2012, meets at Llwynfedw Gardens Pavilion CF14 4NX);
+  https://opencharities.uk/ew/1218093 (HTTP 200, accessed 2026-12-05);
+  https://www.thewi.org.uk/join-and-support-us/wi-spotlight/wis/birchgrove-wi
+  (HTTP 403 to curl; quoted via the search index, accessed 2026-12-05; the
+  'Cake!' film with Iris Outreach, 2018). District 'Heath' follows the
+  Glamorgan WI Federation venue listing
+  (https://glamorgan.thewi.org.uk/find-wi/birchgrove, 403 to curl; search
+  index, accessed 2026-12-05).
+- **ORG-223 The Eglwys Newydd Women's Institute (charity 1212476)**:
+  https://opencharities.uk/ew/1212476 (HTTP 200, accessed 2026-12-05;
+  registered 10 March 2025, Whitchurch, Cardiff). Minutes deposited at
+  Glamorgan Archives:
+  https://cardiff.moderngov.co.uk/documents/s86760/Report.pdf (HTTP 200,
+  accessed 2026-12-05; DXNO91/1/2; cf. RES-135). No website found.
+- **ORG-224 Whitchurch Women's Institute, Cardiff (charity 1119332)**:
+  https://opencharities.uk/ew/1119332 (HTTP 200, accessed 2026-12-05;
+  registered 22 May 2007; objects include music, drama and crafts);
+  https://communities.urbanodx.com/uk/groups/1119332-whitchurch-womens-institute
+  (HTTP 200, accessed 2026-12-05). FLAG: the meeting venue is not verified
+  from a primary source. whitchurchwi.org.uk is the Hampshire Whitchurch WI
+  and was deliberately not cited.
+- **ORG-225 Y Gym Gym (Cardiff University Welsh Society)**:
+  https://www.cardiffstudents.com/activities/society/ygymgym/ (HTTP 200,
+  accessed 2026-12-05);
+  https://www.cardiffstudents.com/about-cusu/umcc/cymdeithasau/ (HTTP 200,
+  accessed 2026-12-05; over 200 members; Intercollegiate Eisteddfod and
+  Dance). Included as a student society because the brief asked for
+  university Welsh societies.
+- **ORG-226 Aelwyd y Waun Ddyfal**:
+  https://gairrhydd.com/article/article-draft-baffb486-3c32-4478-8c93-f71b96570423
+  (HTTP 200, accessed 2026-12-05; founded 2006, based in Cathays, 20th
+  anniversary concert 12 Dec 2026);
+  https://www.cardiffstudents.com/about-cusu/umcc/cymdeithasau/ (HTTP 200,
+  accessed 2026-12-05); https://mentercaerdydd.cymru/cy/ff%C3%B4nlyfr (HTTP
+  200, accessed 2026-12-05; rehearses Thursdays);
+  https://www.cardiff.ac.uk/__data/assets/pdf_file/0007/1787956/UG-WELSH_2025-Web.pdf
+  (accessed 2026-12-05).
+
+## Dropped / not added (batch 181)
+
+- **Côr Meibion De Cymru (South Wales Male Choir)**: its Cardiff practice
+  group now rehearses in Penarth (Vale of Glamorgan), and its full
+  rehearsals are in Cwmafan - not Cardiff-based.
+- **Canton Chorus**: already ORG-177. **Cardiff Male Choir / Arms Park /
+  Canton RFC MVC**: already covered.
+- **WI Penylan**: a single newsletter mention (St Edward's, Roath); no
+  charity record or own page found.
+- **Cymdeithas Iolo (Welsh cultural student society)**: its society page is
+  stale (Freshers 2022), with no current verifiable content.
+- **Glamorgan Federation of WIs**: its site returns 403 to curl and its
+  base is not verified as Cardiff (its records are RES-135).
+- **Ely/Caerau operatic societies, bonfire/carnival residents' groups,
+  veterans' bands, flying clubs, food-festival committees**: no verifiable
+  current Cardiff organisation found this round.
+
+## Candidate FAC terms (needs alex)
+
+- **Women's Institute / Women's Civic Association**: ORG-222..ORG-224.
+- **Student Cultural Society / Urdd Aelwyd**: ORG-225, ORG-226.
