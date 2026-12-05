@@ -16144,3 +16144,61 @@ catalogue's 'Casgliad' form.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 226 — archives/resources (RES-336..340)
+
+Five new entries, all accessed 2026-12-05. No Cardiff-link flags: all five creators/bodies are
+Cardiff-based. New source stratum: Glamorgan Archivist quarterly reports for Dec 2012-Feb 2013,
+Dec 2013-Feb 2014, Mar-May 2014 and Jun-Aug 2014 (legacy 'Data/Glamorgan Archives Joint Committee/
+<date>/Agenda/' report PDFs, never mined) and the standalone Dec 2015-Feb 2016 report (s9825). All
+curl HTTP 200, pdfplumber text. Catalogue titles/scope from glamorgan.epexio.com record-page HTML meta
+via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-336 South Wales Talking Magazine Association, Cardiff, Records (D1055)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20140314/Agenda/Quarterly%20Report%20(228k).pdf
+  (accessed 2026-12-05; report 1 Dec 2013-28 Feb 2014): accession 2014/19, minutes 1994-2013;
+  https://glamorgan.epexio.com/en/records/D1055 (accessed 2026-12-05): administrative papers and
+  scrapbooks 1971-2021; creator
+  https://herald.wales/national-news/charity/south-wales-talking-magazine-closes-after-50-years-of-serving-the-blind
+  (accessed 2026-12-05). (swtma.com was refused by the extraction tool as an internal address; not used.)
+- **RES-337 Cardiff Historical Information Group, Records (D937)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20130315/Agenda/Report%20of%20the%20Glamorgan%20Archivist%20-%20Period%2001%20December%202012%20-%2028%20February%202013%20(204k).pdf
+  (accessed 2026-12-05): accession 2013/8, c1891-2006; https://glamorgan.epexio.com/en/records/D937
+  (accessed 2026-12-05); context https://www.tumblr.com/cardiffhistory/4157069505/blueplaques (accessed
+  2026-12-05; secondary - founded 1994, responsible for the original 24 blue plaques).
+- **RES-338 Rhiwbina Civic Society, Records (D1324)** —
+  https://cardiff.moderngov.co.uk/documents/s9825/Quarterly%20report%20MARCH%2016.pdf (accessed
+  2026-12-05; report 1 Dec 2015-29 Feb 2016): accession 2016/31, c.1997-2016;
+  https://glamorgan.epexio.com/en/records/D1324 (accessed 2026-12-05). Same society as ORG-200.
+- **RES-339 Leonard Watkins of Ely Scouting Collection (D1066)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20140627/Agenda/Report%20on%20the%20Period%201%20March%20-%2031%20May%202014%20(227k).pdf
+  (accessed 2026-12-05): accession 2014/49, 51st Cardiff (West) Scout Group history 1932-1955;
+  https://glamorgan.epexio.com/en/records/D1066 (accessed 2026-12-05).
+- **RES-340 Dennis Morgan of Cardiff Collection (DX217)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20140926/Agenda/Glamorgan%20Archives%20Agenda%20Item%206%2026-09-14%20(272k).pdf
+  (accessed 2026-12-05; report 1 Jun-31 Aug 2014): accession 2014/146, slides of Cardiff and research
+  files; https://glamorgan.epexio.com/en/records/DX217 (accessed 2026-12-05); creator: Open Library
+  https://openlibrary.org/authors/OL492767A/Dennis_Morgan (title confirmed via
+  https://openlibrary.org/search.json?q=the+cardiff+story+dennis+morgan: 'The Cardiff Story', 1991) and
+  https://www.walesonline.co.uk/news/wales-news/i-played-bomb-blitz-2299800 (both accessed 2026-12-05).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- D1070 Grangetown Community Concern and D1308 Helen Pooley event programmes: community/civic;
+  revisit candidates.
+- D944 National Museum of Wales programme of music (1912), D1266 Roath Park postcard, D1291 Gastineau
+  view of Cardiff, D1259 Hancock's brewery posters (cf. RES-173), D1295 Whitchurch Hospital photograph:
+  single items.
+- D14/U/2 'Bayden' scout hall papers, D1057 St Peter's magazine, D1054 Roath Road Methodist wartime
+  magazine, D1052 Gabalfa Baptist orders of service: small accruals/church items; revisit candidates.
+- DHMP prison, DSWPA police authority, court, deeds, estate agent, school log-book, electoral, council
+  and family deposits: civic/legal/personal.
+- D1051 Garwyn Young and D1079 contractors photographs: mixed; revisit candidates.
+
+## Candidate FAC terms (needs alex)
+- None.
