@@ -14523,3 +14523,59 @@ Drops / checked:
 - Online Learned-Society Lecture Season.
 - Community Choir Seasonal Concert.
 - Short-Film Open Screening Night.
+
+---
+
+# Continuation batch 196 — sources
+
+Five new archive/resource entries (RES-261..265): Llandaff Mothers' Union diocesan records,
+West Grove Unitarian Church, Cardiff School Board, a Grangetown family/chapel collection,
+and Cardiff Patternmakers trade union records.
+
+## data/seeds/archives_resources.csv
+
+- **RES-261 Mothers' Union, Llandaff Diocese, Records (DMUL)** — cardiff.moderngov.co.uk/
+  documents/s90517/Item%204.pdf (accessed 2026-12-05): 'Accession 2025/149; Reference DMUL;
+  current and deposit accounts book 1994-2005; deanery returns 2000-2022.' Also moderngov
+  Sep 2024 quarterly (accessed 2026-12-05): 'Penarth and Barry Deanery MU; Accession 2024/124;
+  Reference DMUL.' Also moderngov Dec 2013-Feb 2014 quarterly (accessed 2026-12-05):
+  'Accession 2014/8, 11; Reference DMUL; Diocesan Council Minutes 1995-2003; Llandaff Deanery
+  Committee Minutes 1995-2001; Gabalfa Branch St Marks MU records 1988-2013.'
+
+- **RES-262 Cardiff Unitarian Church (West Grove), Records (DUNI4)** — discovery.nationalarchives.gov.uk/
+  details/c/F222511 (accessed 2026-12-05): 'Cardiff Unitarian Church (Alternative name: West
+  Grove Unitarian Church); Date 1885-2003; Places: Cardiff, Glamorgan; accounts, minutes books,
+  corresp and other records; held by Glamorgan Archives; Reference DUNI4.' archiveshub.jisc.ac.uk/
+  data/GB-214 (accessed 2026-12-05) also lists the collection.
+
+- **RES-263 Cardiff School Board Records (ESBC)** — discovery.nationalarchives.gov.uk/download/
+  GB%200214%20ESBC(vA2593249) (accessed 2026-12-05): 'Cardiff School Board Papers Collection;
+  Reference code GB0214 ESBC; Glamorgan Archives.' genuki.org.uk/big/wal/GLA/Cardiff (accessed
+  2026-12-05): 'Cardiff School Board records 1875-1926.' glamarchives.wordpress.com (accessed
+  2026-12-05) cites ESB68/21 sub-series (Sites and Buildings Committee 1875-1881).
+
+- **RES-264 Carpenter Family of Grangetown, Cardiff, Collection (D774)** — cardiff.moderngov.co.uk/
+  documents/s88496/Item%204.pdf (accessed 2026-12-05, Jun-Aug 2025 quarterly): 'Carpenter
+  Family of Grangetown, Cardiff, Collection; Accession 2025/71; Reference D774; Ludlow Street
+  Methodist Chapel, Grangetown, minute book, 1968-1977; Chapel history, 2025; photographs,
+  c1970s; papers of William George Wall, WWI, c1917-1919.' Note: distinct from Ludlow Street
+  Sisterhood records (D204, RES-235).
+
+- **RES-265 Cardiff Patternmakers Association, Records** — archiveshub.jisc.ac.uk/data/GB-214
+  (accessed 2026-12-05): 'Cardiff Patternmakers Association, Records.' canfod.glamarchives.gov.uk/
+  collections (accessed 2026-12-05): 'Cardiff Patternmakers Association records comprising
+  of minute books, 1945-1977.' GA reference unverified against quarterly reports; ref cited
+  by name only (D181 may conflict with RES-136 Norwegian Society — per audit guidance).
+
+## Drops with reasons
+- Cardiff Camera Club Records: already RES-051 in table.
+- Coflein and Archwilio HER: already RES-009 and RES-014 in table.
+- Cardiff Pilotage Records: already RES-132 in table.
+- Cardiff Poor Law Union Records: already RES-177 in table.
+- William Hancock and Company, Brewers, Cardiff (D1259, 2015/133): single-poster deposit
+  (1987-1992) — insufficient breadth for a standalone collection entry; DROPPED.
+- Gospel Hall, Bridge Road, Llandaff North (D2147, 2025/124): single document (marriage
+  register 1961-1969 only); DROPPED.
+- City United Reformed Church Cardiff (D957/1/76, 2025/126): single-issue magazine added
+  to existing collection D957; DROPPED.
+
