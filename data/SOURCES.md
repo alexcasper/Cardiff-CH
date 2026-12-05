@@ -10509,3 +10509,71 @@ padded. All URLs accessed 2026-12-04.
 - **Heritage Sailing / Rowing Club**: ORG-169, ORG-170.
 - **Diaspora Community Association**: ORG-168.
 - **Cathedral Friends / Fabric Trust**: ORG-171.
+
+---
+
+# Continuation batch 135 — sources
+
+Five new archive/resource entries (RES-161..RES-165), filling the unclaimed RES-161 gap first:
+Glamorgan Archives collections spanning canal heritage, postcards/photographs, and the St David's
+Hall concert-venue archive.
+
+## data/seeds/archives_resources.csv
+
+- **RES-161 Matthew Williams of Cardiff Collection (D1080)** — cardiff.moderngov.co.uk/documents/
+  s61032/Eitem%208.pdf (Glamorgan Archives Joint Committee accession report, accessed 2026-12-04):
+  'Matthew Williams of Cardiff, Collection (D1080): a bound volume of Acts of Parliament of 1790
+  and 1796 relating to the Glamorganshire Canal... established as being the Glamorganshire Canal
+  Company's own copies, having been signed Thomas Reece, Navigation House, 1809... including
+  numerous annotations, showing that they were in use as working copies; a hand-written index and a
+  Table of Distances, printed by W Williams of Merthyr Tydfil which is believed to be the earliest
+  and only known copy; also Howell's School Llandaff photograph 1937; three glass plate negative
+  photos of Cardiff; illustrated sale catalogue of Cardiff Properties 1964; photographs of
+  decorations in Gorsedd Gardens Cardiff for the 1969 Investiture.' Canfod record page:
+  canfod.glamarchives.gov.uk/en/records/D1080 (accessed 2026-12-04).
+
+- **RES-162 Glamorganshire Canal Weighbridge Records (D1645)** — canfod.glamarchives.gov.uk/
+  collections (Canfod all-collections browse, accessed 2026-12-04): 'Glamorganshire Canal
+  Weighbridge, Records, pre 1940, D1645.' Context from cardiffdaily.co.uk/area-guide/hidden-canals-
+  beneath-cardiff-glamorganshire-canal-history/ (accessed 2026-12-04): 'Glamorganshire Canal,
+  opened in 1794 to connect the industrial communities around Merthyr Tydfil with Cardiff.'
+  Canfod record page: canfod.glamarchives.gov.uk/en/records/D1645.
+
+- **RES-163 Postcards of Cardiff — Dr T F Holley Collection (D332)** — cardiff.moderngov.co.uk/
+  documents/s11002/Quarterly%20report%20JUNE.pdf (Glamorgan Archivist quarterly report Mar–May
+  2016, accessed 2026-12-04): 'Dr T F Holley of Merthyr Tydfil Collection; Accession No: 2016/64;
+  Reference No: D332; Postcards of Cardiff; Date of records: c1910-c1928.'
+
+- **RES-164 Photographs of Cardiff (D187)** — canfod.glamarchives.gov.uk/en/records/D187
+  (accessed 2026-12-04): 'Photographs of Cardiff, 1901-1964; Collection comprising of photographs
+  and postcards of Cardiff; deposited by a private individual, 2001; presented to former Glamorgan
+  Archivist Mrs. M.P. Moore; detailed catalogue is available; No Restrictions; item-level records
+  including Roath Road Methodist Church, Heath Hall Whitchurch Road, King Edward VII's and Queen
+  Alexandra's procession, aerial view of Cardiff city centre, the opening of Clarence Road Bridge,
+  Western Mail and South Wales Echo Offices on St. Mary's Street, Cardiff Gas Tower, The Julian
+  S. Hodge Building, aerial view of Cathays Park 1945.'
+
+- **RES-165 St David's Hall / Neuadd Dewi Sant Records (D2012)** — cardiff.moderngov.co.uk/
+  documents/s84104/AnnualReport2024_paper.pdf (Glamorgan Archives Annual Report 2024, accessed
+  2026-12-04): 'St David's Hall/Neuadd Dewi Sant Records (D2012) A large collection of records has
+  been received from a local theatre; Since opening in 1982 St David's Hall has hosted major events
+  such as the BBC Cardiff Singer of the World, the International Concert Series, the Welsh Proms
+  and the British Academy Cymru Awards; transferred items including newscutting books, brochures,
+  programmes, photographs, visitors' books and posters.' archives.wales/project/behind-the-curtain-
+  exploring-theatre-archives-in-wales/ (accessed 2026-12-04): 'Archives Revealed consortium grant
+  from The National Archives; 2026-28; partnership led by Gwent Archives with... Glamorgan
+  Archives... National Library of Wales; five core archive collections are from Theatr Clwyd,
+  St David's Hall Cardiff, Theatr Gwynedd, Gwent Theatre, and the Mike Pearson Collection.'
+
+## Drops with reasons
+- Hospital Radio Glamorgan (est. 1967, John Wilce Studio, UHW): active broadcaster (DAB launch
+  2026) but no verifiable accessible archive collection of records found; a station is an
+  organisation (ORG-type) rather than an archive resource.
+- Gnome Photographic Products slide projectors (Amgueddfa Cymru 91.12I/14, 91.12I/15): individual
+  objects with Cardiff (Caerphilly Road) association, not a distinct collection-level resource.
+- Theatr Cymru Learning Collection: Welsh-language theatre recordings archive, but company base
+  outside Cardiff and collection is Wales-wide; Cardiff relevance insufficient.
+- Chapter Arts Centre archive (Behind the Curtain project): already in table as RES-024.
+- Theatr Clwyd records (Behind the Curtain project): held for Mold-based theatre; not
+  Cardiff-held/ Cardiff-relevant.
+
