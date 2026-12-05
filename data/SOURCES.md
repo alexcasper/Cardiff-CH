@@ -13312,3 +13312,83 @@ a multicultural community growing/arts project.
 - Probus Club of Cardiff: records at GA (D1978; records 1976-2015) — likely dissolved;
   the archive receipt indicates cessation; DROPPED.
 
+
+---
+
+# Continuation batch 177 — sources (archives/resources, forty-second round)
+
+Five new archive/resource entries (RES-231..RES-235), all Glamorgan Archives
+accessions. Four come from the Glamorgan Archivist's quarterly report for
+March-May 2025; one (RES-235) is from the September-November 2024 report.
+Each entry below states its own URL and access date. The catalogue URL in
+each row is the generic Canfod browse page
+(https://canfod.glamarchives.gov.uk/collections; Canfod returns HTTP 000 to
+curl, precedent RES-196..230). Full quotes are in each row's Notes.
+
+## data/seeds/archives_resources.csv
+
+- **RES-231 W Clarke of Llandaff, Masons, Records (D2117, accession
+  2025/50)**: plans, glass plate negatives, financial records, notebooks
+  and diaries of the Llandaff masons and sculptors (firm dating to 1841;
+  work on Llandaff Cathedral incl. post-war rebuilding, and Cardiff
+  Castle). Source:
+  https://cardiff.moderngov.co.uk/documents/s86760/Report.pdf (HTTP 200,
+  accessed 2026-12-05); also
+  https://glamarchives.wordpress.com/2025/06/06/glamorgan-archives-newsletter-june-2025/
+  (HTTP 200, accessed 2026-12-05); firm history:
+  https://victorianweb.org/sculpture/misc/wclarke/1.html (HTTP 200,
+  accessed 2026-12-05).
+- **RES-232 Archdiocese of Cardiff-Menevia Education Records (D2119,
+  accession 2025/58)**: Catholic school records 1860s-2020s (Heathfield
+  House, St Cuthbert's, Corpus Christi, Archbishop Mostyn, St Richard Gwyn,
+  St David's College, St Illtyd's College). Source:
+  https://cardiff.moderngov.co.uk/documents/s86760/Report.pdf (HTTP 200,
+  accessed 2026-12-05; same report as RES-231); also
+  https://glamarchives.wordpress.com/2025/06/06/glamorgan-archives-newsletter-june-2025/
+  (HTTP 200, accessed 2026-12-05). Distinct from RES-139 (the
+  Archdiocese's own diocesan archives). FLAG: the collection covers the
+  whole archdiocese, not Cardiff only.
+- **RES-233 Rumney Townswomen's Guild Records (D2110, accession 2025/34)**:
+  Executive Committee minute book, scrapbook, members' photograph and
+  programme note, 1946-2018. Source:
+  https://cardiff.moderngov.co.uk/documents/s86760/Report.pdf (HTTP 200,
+  accessed 2026-12-05; same report as RES-231). Rumney is in east Cardiff:
+  https://en.wikipedia.org/wiki/Rumney,_Cardiff (HTTP 200, accessed
+  2026-12-05).
+- **RES-234 Terence Clements of Cardiff Papers - VE Day 50th anniversary,
+  Russell Street, 1995 (D2111, accession 2025/43)**: papers on the Russell
+  Street, Cardiff street celebrations of 1995. Source:
+  https://cardiff.moderngov.co.uk/documents/s86760/Report.pdf (HTTP 200,
+  accessed 2026-12-05; same report as RES-231). Small deposit; contents
+  beyond the accession line not verified.
+- **RES-235 Ludlow Street Sisterhood, Grangetown, Records (D2085, accession
+  2024/176)**: minute book 1929-1974. Source: Glamorgan Archivist's
+  quarterly report, Sep-Nov 2024, Appendix 1 -
+  https://cardiff.moderngov.co.uk/documents/s83446/Item%204%20Report.pdf
+  (HTTP 200, accessed 2026-12-05). Chapel context:
+  https://www.genuki.org.uk/big/wal/GLA/Roath/Chapels (HTTP 200, accessed
+  2026-12-05; Ludlow St English Wesleyan Methodist chapel, Grangetown,
+  1876-77, rebuilt 1895). FLAG: the link between the sisterhood and that
+  chapel is inferred from the street name.
+
+## Dropped / not added (batch 177)
+
+- **Eglwys Newydd (Whitchurch) Women's Institute minutes 2022-2024
+  (DXNO91/1/2)**: an addition to the Women's Institutes Glamorgan
+  collection, already RES-135.
+- **Port of Cardiff Pilotage Boarding Cards, 1876 (D2120)**: overlaps
+  RES-132 (Cardiff Pilotage Authority Records); a two-month run - held back.
+- **Women's Archive of Wales annual reports (DWAW8)**: addition to RES-067.
+- **George Telfer papers (D2118)**: a single Llandaff Home Guard photograph,
+  c1942 - too thin. **Cairns Street lease 1883 (D1954)**: single deed.
+- **Valleys Kids (D2109), Treherbert/Treorchy chapels, Stanwell School,
+  Dinas Powys nursing association, UWC Atlantic**: outside Cardiff.
+- **LGBTQ+ / queer history with Cardiff holdings, Xpress Radio, Lord
+  Mayor's charity fund**: no verifiable archive deposit found this round.
+
+## Candidate FAC terms (needs alex)
+
+- **Craft Workshop / Building-Trade Archive**: RES-231.
+- **Faith-School Records**: RES-232.
+- **Townswomen's Guild Records**: RES-233 (cf. RES-135 WI).
+- **Street-Party / Commemoration Ephemera**: RES-234.
