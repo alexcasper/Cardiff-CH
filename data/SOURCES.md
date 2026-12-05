@@ -10916,3 +10916,55 @@ public lecture series, and two recurring Cardiff markets.
 - Museum ExplorAR: ongoing immersive guide experience rather than a recurring event.
 - Monthly Organ Recital = EVT-075 (already in table).
 
+
+---
+
+# Continuation batch 141 — sources
+
+Five new site entries (SITE-192..196): heritage hospitality venues in converted bank/warehouse
+buildings, a national indoor athletics facility, and a community church hall.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-192 The Potted Pig (27 High Street Bank Vault)** — thepottedpig.com (accessed
+  2026-12-04): '27 High Street, Cardiff, CF10 1PU; EST. 2011 · a bank vault; Still here.
+  Still independent; Christmas 2026.' tripadvisor.co.uk (Travellers' Choice 2026, Nov 2026
+  reviews, accessed 2026-12-04): 'Located in a former bank vault beneath the city; Opened 2011;
+  The Potted Pig is in the downstairs vault of an old bank building.'
+
+- **SITE-193 Bar 44 Cardiff (Westgate Street Canal Warehouse)** — tablejourney.com (checked
+  25 Nov 2026, accessed 2026-12-04): '15-23 Westgate Street, Cardiff CF10 1DD; seasonal tapas
+  in four brick-arched rooms of a former canal warehouse.' ratings.food.gov.uk/business/970545
+  (accessed 2026-12-04): 'inspection 12 March 2026.'
+
+- **SITE-194 National Indoor Athletics Centre (Cardiff Met, Cyncoed)** — sport.wales/content-vault/
+  national-indoor-athletics-centre/ (accessed 2026-12-04): 'opened in 2000; Cardiff Metropolitan
+  University's sports campus at Cyncoed; full competition 200m banked track; 690 spectator seats;
+  CF23 6XD.' nsac.org.uk (accessed 2026-12-04): 'Welsh Junior Indoor T&F Open 1 — 6 Dec 2026,
+  CF23 6XD.' cardiffathletics.org (accessed 2026-12-04): 'Welsh Senior & Para Indoor Championships
+  7-8 Feb 2026.'
+
+- **SITE-195 Kindred Wine Bar (Ivor House, Bridge Street)** — cardiffdaily.co.uk/local/
+  kindred-wine-bar-opens-inside-historic-bank-vault-cardiff-2026/ (May 30, 2026, accessed
+  2026-12-04): 'opened in Cardiff's city centre inside Ivor House — a distinct example of
+  mid-20th-century architecture — previously occupied by Little Man Coffee; retains original
+  historic bank vault which management plans to open for exclusive events.' tripadvisor.com
+  (accessed 2026-12-04): 'Ivor House, Bridge Street, Cardiff CF10 2EE' [address from
+  previous tenant Little Man Coffee at same building].
+
+- **SITE-196 St Catherine's Church Hall (Kings Road, Pontcanna)** — stayhappening.com (accessed
+  2026-12-04): three separate events all confirming address CF11 9DE: 'Dance and Movement
+  20 Oct 2026; Sound Journey 15 Nov 2026; Candlelit Sound Journey 13 Dec 2026 — all at St.
+  Catherine's Church Hall, Kings Road, Pontcanna, Cardiff, CF11 9DE.'
+
+## Drops with reasons
+- Corinthian Club (former HSBC, St Mary Street): no confirmed cultural programme; heritage
+  described only as Grade II listed building, no event evidence.
+- Park House Club (20 Park Place, CF10 3DQ): active planning applications in Oct 2026
+  indicate partial refurbishment underway; operational status unclear; potential future candidate.
+- Cardiff Metropolitan Cathedral of St David = SITE-055 (already in table).
+- St John the Baptist City Parish Church = SITE-050 (already in table).
+- BayArt = SITE-051 (already in table).
+- Cardiff Masonic Hall = SITE-084 (already in table).
+- Chapter Arts Centre = SITE-004 (already in table).
+
