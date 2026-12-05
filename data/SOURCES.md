@@ -14741,3 +14741,52 @@ Drops / checked:
 ## Candidate FAC terms (needs alex)
 - Civic Society Lecture Programme.
 - Welsh-language Branch Meeting Programme.
+
+---
+
+# Continuation batch 200 — sources
+
+Five new archive/resource entries (RES-266..270): all from the Glamorgan Archives quarterly
+report for Jun-Aug 2026, verifying five Cardiff-related deposits. References confirmed from
+the quarterly report verbatim text.
+
+## data/seeds/archives_resources.csv
+
+All five entries sourced from: cardiff.moderngov.co.uk/documents/s96696/Report%20of%20the%
+20Glamorgan%20Archivist%20for%20the%20period%201st%20June%202026%20to%2031st%20August%
+202026.pdf (accessed 2026-12-05).
+
+- **RES-266 Cardiff Triennial Musical Festival Records (D2226)** — Accession 2026/94:
+  'Programme for first performance, 20 Sep 1892; festival prospectuses, 1904 and 1907;
+  date 1892-1907.' Victorian/Edwardian choral and orchestral festival in Cardiff.
+
+- **RES-267 Cardiff Railways Statistics (D2213)** — Accession 2026/71: 'Three volumes
+  of Cardiff Railway Statistics 1907-1921; One volume Bute Docks Trade Statistics
+  1839-1909; date 1839-1916.'
+
+- **RES-268 Llandaff Floral Society Records (D2114)** — Accession 2026/82: 'AGM
+  minutes 1984-2022; committee minutes 1984-2016; membership register 1986-2005;
+  programme cards 1986-2012; photographs 1996-2019; NAFAS Area News 2003-2009;
+  date 1986-2023.'
+
+- **RES-269 Maud Headon, Alderman and Labour Councillor for Grangetown, Papers
+  (D2217)** — Accession 2026/77: 'Diaries, photographs, correspondence; date
+  1908-1977.' Civic figure in Cardiff Grangetown.
+
+- **RES-270 David Williams, Photographer, Collection (D2224)** — Accession 2026/92:
+  'Negatives, contact sheets and prints of Aberfan Disaster, miner's strike march in
+  Cardiff, nurses' protest against Rhydlafar Hospital closure; c1960s-1990s.'
+
+## Drops with reasons
+- Grangetown Local History Society Collection (D1026): already RES-022 in table.
+- Pat Allen of Cardiff Collection (D2215): Cardiff theatre programmes and High School
+  For Girls magazine — also includes non-Cardiff items (Midget Car Racing); insufficient
+  Cardiff-primary scope; DROPPED.
+- Rookwood Hospital Photographs and Ceridwen Lewis Papers (D2192): single-person
+  MBE file; insufficient cultural breadth; DROPPED.
+- Cardiff Patternmakers Association (name-only ref conflict): retained RES-265 from
+  b196; this batch uses only new, verified deposits.
+- GA ref numbers: all five refs (D2226, D2213, D2114, D2217, D2224) verified verbatim
+  from the Jun-Aug 2026 quarterly report on cardiff.moderngov.co.uk; no unconfirmed
+  refs used per batch-192-193 audit guidance.
+
