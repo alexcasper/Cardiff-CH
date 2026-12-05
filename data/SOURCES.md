@@ -14905,3 +14905,53 @@ Name_CY: all catalogue titles are English-only; EN title repeated with the custo
 
 ## Candidate FAC terms (needs alex)
 - None this batch.
+## Batch 203 — ORG-249..253 (5 entries, 2026-12-05)
+Orgs added: Norwegian Church Cardiff Bay (ORG-249), Orbit Theatre (ORG-250), Cantemus Chamber Choir Wales (ORG-251), Côr y Gleision / Cardiff Blues Choir (ORG-252), Greek Cypriot Association of Wales (ORG-253).
+**ORG-249 Norwegian Church Cardiff Bay**
+- opencharity.wales/charity/1195926 (accessed 2026-12-05): charity 1195926 (CIO registered 27 Sep 2021); income £83,674 (y/e 31 Mar 2025); Welsh Government grant £9,000; 'The charity manages the incoming Norwegian Church in Cardiff Bay. It focuses on: Heritage — interpreting the rich history of the church since 1868 and its transfer to the existing site in 1992; Arts — running an arts programme; Community — working with local organisations and hosting events; encouraging Norwegian links with Wales.'
+- register-of-charities.charitycommission.gov.uk (accessed 2026-12-05): charity 1195926 on-time filing record; contact address Cardiff.
+- norwegianchurchcardiff.com/whats-on/ (HTTP 200, accessed 2026-12-05): events incl. Festival of Light and Friendship 6 Dec 2026, Goth Christmas Alternative Market 12 Dec 2026 at the Arts Centre. © 2026 Norwegian Church Arts Centre, Harbour Drive, Cardiff Bay, CF10 4PA. Registered Charity: 1195926W.
+- 360Giving / threesixtygiving.org (accessed 2026-12-05): National Lottery Heritage Fund grant 'Norwegian Church Heritage Research and Outreach Project' £188,287 (Nov 2023) and 'Norwegian Church Collation of Heritage' £51,727 (Aug 2022).
+**ORG-250 Orbit Theatre**
+- register-of-charities.charitycommission.gov.uk (accessed 2026-12-05): charity 258091 (incorporated 15 Oct 1969); company 00964042; income £11,083 (y/e 31 Dec 2025); 25 volunteers; on-time annual returns.
+- Companies House find-and-update.company-information.service.gov.uk/company/00964042 (accessed 2026-12-05): registered office Orbit Warehouse Unit 5 Holden Road Leckwith Cardiff CF11 8TL; Company status Active.
+- getthechance.wales/tag/orbit/ (accessed 2026-12-05): review of The Wonderful Wizard of Oz, New Theatre Cardiff, Apr 2022: 'Orbit Theatre has dazzled and delighted Cardiff audiences for five decades and counting. As Wales' number one amateur theatre company, it has staged productions of everything from Grease to Godspell ... Directed by Rob Thorne Jnr.' facebook.com/OrbitTheatre (accessed 2026-12-05): 'Cardiff's leading non-professional theatrical company. Entertaining Cardiff for over 50 years!' — 3,098 followers, active programme confirmed.
+- FLAG: website orbittheatre.co.uk returned connect_error at research time; row included on basis of Facebook + Companies House + charity register + published review evidence.
+- thealpd.org.uk/show-company/orbit-theatre-company (accessed 2026-12-05): confirms multiple New Theatre Cardiff productions including Copacabana (Oct 2011), My Fair Lady (May 2011), Full Monty (Oct 2010), Wizard of Oz (Jun 2010), all directed by Rob Thorne Jr.
+**ORG-251 Cantemus Chamber Choir Wales**
+- opencharity.wales/charity/1195301 (accessed 2026-12-05): charity 1195301 (CIO registered 26 Jul 2021); income £30,862 (y/e 31 Jul 2025); 30 volunteers; on-time filing. Contact address Cardiff.
+- cantemus.uk (HTTP 200, accessed 2026-12-05): 'In Memoriam, 08 Nov 2026, 19:30, Saint Augustine's Church, Penarth CF64 1BJ; Mark Remembrance with two hauntingly beautiful requiems by Fauré and Howells.' Registered Charity No. 1195301.
+- facebook.com/cantemuswales (accessed 2026-12-05): Facebook post: 'Cantemus Chamber Choir Wales Christmas concert, 7:30pm on Sunday 18th December at St Martin in Roath Church, Cardiff' (prior year performance, confirms Cardiff venue).
+- BBC Radio 4 Sunday Worship recording at Tabernacle Welsh Baptist Church Cardiff 2019 (facebook.com/cantemuswales video, accessed 2026-12-05).
+- FLAG: Concert on 8 Nov 2026 was at Penarth (Vale of Glamorgan), not Cardiff; prior Christmas concerts at Roath confirm Cardiff as primary performance city; district 'City Centre' used as org contact base is Cardiff.
+**ORG-252 Côr y Gleision (Cardiff Blues Choir)**
+- opencharity.wales/charity/1192490 (accessed 2026-12-05): charity 1192490 (CIO registered 23 Nov 2020); income £52,140 (y/e 31 Aug 2025); 9 trustees; contact address Cardiff.
+- corygleision.cardiffblueschoir.co.uk/home (HTTP 200, accessed 2026-12-05): '120+ voices, sopranos to basses; 20 years of singing, since 2006; 3rd National Eisteddfod, mixed choirs, 2026. An award-winning mixed choir from Cardiff. We compete at national level, sing in cathedrals, concert halls and stadiums, and welcome new voices with no auditions.'
+- BBC Cymru Fyw bbc.co.uk/cymrufyw (accessed 2026-12-05): 'O Barc yr Arfau i bedwar llais: Côr y Gleision yn 20 — Mae un o gorau mwyaf Cymru yn dathlu ei ben-blwydd yn 20 oed eleni. Cafodd Côr y Gleision yng Nghaerdydd ei ffurfio … fel rhan o gyfres Codi Canu ar S4C yn ôl yn 2006 … Mae'r côr wedi hen ennill ei blwyf ym Mharc yr Arfau … Ar hyn o bryd mae'r côr wrthi'n paratoi ar gyfer yr Eisteddfod Genedlaethol.' (confirms 20th anniversary 2026, Cardiff Arms Park performances, Eisteddfod preparation).
+- cardiffrugby.wales/supporters-groups/cor-y-gleision/ (accessed 2026-12-05): 'Côr y Gleision was formed in 2006 as part of the S4C series "Codi Canu"... The choir now has more than 120 members. Choir membership is open to all, regardless of age, gender, religion or ethnicity.'
+**ORG-253 Greek Cypriot Association of Wales**
+- register-of-charities.charitycommission.gov.uk (accessed 2026-12-05): charity 1084563; 'Greek Cypriot Association Of Wales, Greek Church Street, CARDIFF CF10 5HA; Charity reporting is up to date (on time); Activities: Fundraising to build a community hall and Greek school which will act as a base for the assoc. Sporting events such as football. The assoc supports a football team playing in the Cardiff Sunday League. Social and cultural events which take place every two months. Organise trips in this country and abroad.' No website on register.
+- membership.c3sc.org.uk/charity/greek-cypriot-association-of-wales-cardiff-2/ (accessed 2026-12-05): 'G.W.A.C. Community Hall, Greek Church Street, Butetown Cardiff CF10 5AH.'
+- gsow.co.uk/greekschoolcardiff (HTTP 200, accessed 2026-12-05): 'situated in the centre of Cardiff at the Greek Cypriot Association of Wales building. The school was officially established in 1984 … In 2009 when the Greek Cypriot Association Building was finished it moved to two classrooms on the first floor. Today we are proud to offer classes Monday-Saturday in a renovated GCAW building at our Greek corner on Greek Church Street.'
+- exa.ai/library/place/lnktflwd613 (accessed 2026-12-05): address 2 Greek Church St, CF10 5HA; phone +447773325818.
+- FLAG: GCAW has no official website (charity register: 'No information available'); Website column left empty; gsow.co.uk cited as evidence source.
+- Income £14,343 (y/e 31 Mar 2025), 3 volunteers, opencharity.wales/charity/1084563.
+## Dropped / not added (batch 203)
+- **Arts Active Trust**: already ORG-006 (PDF-era).
+- **Contemporary Art Society for Wales (CASW)**: already ORG-083 (batch 62).
+- **Llandaff Cathedral Choral Society**: already ORG-075 (batch 54).
+- **Grangetown Local History Society**: already ORG-150 (batch 100 era).
+- **Made in Roath (Pam Common Art Collective)**: already ORG-040 (batch 24).
+- **Llandaff Society**: already ORG-152.
+- **City Voices Cardiff**: already ORG-132 (batch 200 era).
+- **Cor Godre'r Garth**: operational base Efail Isaf, Rhondda Cynon Taf (rehearsals at Neuadd y Pentref, Efail Isaf CF38); opencharity contact address Cardiff but operational location outside boundary — dropped.
+- **Wales Puja Committee**: 2026 Durga Puja and Kali Puja held at Trecenydd Community Centre, Caerphilly (outside Cardiff boundary) — dropped; prior years held at Temple of Peace Cardiff; note as future candidate if primary venue returns to Cardiff.
+- **Cardiff Astronomical Society**: charity contact address in Rhondda Cynon Taf (12 St Peters Close Llanharan CF72 9SD); activity includes Cardiff University venue but registered base is outside Cardiff — dropped.
+- **Artis Community/Cymuned Ltd**: opencharity contact address Rhondda Cynon Taf, primary area of operation Pontyridd/RCT — dropped.
+- **Orbit Theatre website**: orbittheatre.co.uk gave connect_error; row included on other evidence; not researched further this round.
+## Candidate FAC terms (needs alex)
+- Heritage Arts Centre Charity (new Org_Type: Norwegian Church Cardiff Bay, ORG-249)
+- Amateur Musical Theatre Charity (new Org_Type: Orbit Theatre, ORG-250)
+- Auditioned Chamber Choir Charity / CIO (new Org_Type: Cantemus, ORG-251)
+- Open Mixed Choir Charity / CIO (new Org_Type: Côr y Gleision, ORG-252)
+- Diaspora Cultural Community Association (new Org_Type: GCAW, ORG-253)
