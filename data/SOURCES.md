@@ -13525,3 +13525,55 @@ and access date. Full quotes are in each row's Source_Provenance.
 - **Diaspora Heritage Association**: ORG-219, ORG-220, ORG-221.
 - **District label for Riverside (CF11 Tudor St / Cowbridge Rd East
   corridor)**: ORG-220 (also ORG-196).
+
+---
+
+# Continuation batch 180 — sources
+
+Five new archive/resource entries (RES-236..240): three Cardiff Nonconformist church records,
+one Women's Institute deposit, and one temperance friendly society photographic archive.
+
+## data/seeds/archives_resources.csv
+
+- **RES-236 Splott Road Baptist Church, Cardiff, Records (DBAP49)** — cardiff.moderngov.co.uk/
+  documents/s83446/Item%204%20Report.pdf?LLL=0 (accessed 2026-12-05): 'Splott Road Baptist
+  Church, Cardiff, Records; Accession 2024/152; Ref DBAP49; Programmes and orders of service;
+  deed of grant; photographs showing Splott Baptist Court flats; sheet music; structural survey;
+  1911-2002.' Earlier accessions: 2018/12 (minutes 1893-2017) confirmed at moderngov quarterly
+  report Dec 2017-Feb 2018; 2023/130 (marriage registers 1921-1980) confirmed at Dec 2023 report.
+
+- **RES-237 Radyr and Morganstown Women's Institute Records (DXNO9)** — cardiff.moderngov.co.uk/
+  documents/g8165/Public+reports+pack+22nd-Mar-2024 (accessed 2026-12-05): 'Accession 2024/8;
+  Ref DXNO9; Photographs, scrapbooks and programmes; 1960-2018; formed 1957.' Annual Report 2024
+  (cardiff.moderngov.co.uk/documents/s84104/AnnualReport2024_paper.pdf, accessed 2026-12-05):
+  confirms deposit as highlight of year.
+
+- **RES-238 Richmond Road Congregational Church, Cardiff, Records (D1423)** — canfod.glamarchives.gov.uk/
+  collections (accessed 2026-12-05): 'Richmond Road Congregational Church, Cardiff, records;
+  1886-1941; D1423.' cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/
+  20110617/Agenda/Report%20on%20the%20period%201%20March%20-%2031%20May%202011%20(321k).pdf
+  (accessed 2026-12-05): 'Richmond Road Congregational church, Cardiff, records; Accession 2011/34;
+  Ref D784; church meeting minutes 1886-1920, diaconate minutes 1934-1941.' Note: Canfod shows
+  D1423 as the reference; D784 may be an earlier sub-accession.
+
+- **RES-239 Rumney Methodist Church, Cardiff, Records (D477)** — canfod.glamarchives.gov.uk/
+  collections (accessed 2026-12-05): 'Rumney Methodist Church, Cardiff records; 1766-2009; D477.'
+  GA quarterly reports: 2011/15 (D761, 19th-20th century minutes, accounts); 2015/91 (D761,
+  minutes 1988-2013) confirm multiple accessions. 1766 start date indicates early Wesleyan
+  activity in Rumney, east Cardiff (CF3).
+
+- **RES-240 Independent Order of Rechabites, Cardiff, Photographs (D1583)** — cardiff.moderngov.co.uk/
+  documents/s23829/Final%20report.pdf (accessed 2026-12-05): 'Independent Order of Rechabites,
+  Cardiff, Photographs; Accession 2018/99; Ref D1583; Group photographs; Date of records 1919-1947.'
+  Rechabites = temperance-based friendly society; Cardiff branch; photographs document
+  interwar community life.
+
+## Drops with reasons
+- Howard Ireland of Cardiff War Service Records (D1256/2/2): a single person's RAF diary and
+  photographs (1942-1948); sub-item within larger collection; limited cultural breadth —
+  deferred in favour of community/institutional archives with broader scope.
+- City United Reformed Church Cardiff, Records (D957, Accession 2024/166): City Link Church
+  Magazine Nov 2024 only — single-issue deposit with insufficient breadth; deferred.
+- Wesleyan Methodist Central Hall, Charles Street records: only photographs found (D464/5/129),
+  not a complete archival collection; dropped.
+
