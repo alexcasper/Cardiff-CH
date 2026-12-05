@@ -16656,3 +16656,41 @@ Name_CY: no confirmed Welsh titles; EN repeated.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 236 — archives/resources (RES-385..389)
+
+Five new entries (5 of 5), all accessed 2026-12-05. No Cardiff-link flags: all five are periodicals
+published in Cardiff (publication location 'Cardiff' / 'Caerdydd' in the NLW record). Pool: NLW Welsh
+Journals Online title list (journals.library.wales/browse; 958 titles scanned for Cardiff/Caerdydd/
+Llandaff/Glamorgan), each title page read by curl (HTTP 200). Distinct from RES-013 (Welsh Newspapers
+Online) and from SRC-039 (the Welsh Journals service as a data source).
+
+## data/seeds/archives_resources.csv
+
+- **RES-385 Cardiff Libraries Review, 1909-1910** — https://journals.library.wales/browse/2369427
+  (accessed 2026-12-05): monthly literary periodical of the Libraries Committee of Cardiff Corporation.
+- **RES-386 Wawr (Caerdydd), 1850-1851** — https://journals.library.wales/browse/2118451 (accessed
+  2026-12-05): Welsh-language literary monthly edited by Robyn Ddu Eryri; Welsh service name confirmed at
+  https://cylchgronau.llyfrgell.cymru/browse/2118451 (accessed 2026-12-05).
+- **RES-387 Cardiff and South Wales Whip, 1886-1888** — https://journals.library.wales/browse/2438420
+  (accessed 2026-12-05): Cardiff weekly of local news, events and biographical sketches.
+- **RES-388 South Wales Jewish Review, 1905** — https://journals.library.wales/browse/2700084 (accessed
+  2026-12-05): Cardiff-published Jewish community monthly (Judaism, Zionism, music, literature).
+- **RES-389 Adolygydd (Caerdydd), 1850-1853** — https://journals.library.wales/browse/2134998 (accessed
+  2026-12-05): Welsh-language quarterly review founded in Cardiff, later moved to Llanelli.
+
+## Dropped / not added
+- Cardiff Astrological Society Record (2908247): the society's annual reports already form part of
+  RES-361 (Cardiff University) - overlap.
+- Magazine of the University College of South Wales and Monmouthshire (2703524): listed in RES-088.
+- Cardiff University Settlement magazine (2510837): single 1906 issue, social-welfare clubs.
+- Burgess (Cardiff), 1879 (2375403): local-affairs weekly, little cultural content stated - held.
+- Cardiff congregational magazine (2900897): denominational; publication location not stated.
+- Llandaff Diocesan magazine, Morgannwg, Minerva (Swansea), South Wales Athenaeum (Swansea),
+  Cymmrodorion titles (London), South Wales Record Society: not Cardiff publications or regional/national.
+- Art UK: no further Cardiff-body collections found (World Rugby Museum is Twickenham; UWTSD is not Cardiff).
+
+## Candidate FAC terms (needs alex)
+- None.
