@@ -14301,3 +14301,74 @@ the South Wales Coal Annual trade publication.
   Llantrisant branch records; Cardiff appears only as meeting venue for the South Wales &
   Monmouthshire District Council — Cardiff-specific material insufficient; DROPPED.
 
+# Continuation batch 193 — sources (organisations, forty-fifth round)
+
+Three new organisation entries (ORG-237..ORG-239), NOT a full five: most
+other spaces named in the brief either checked out as already covered or
+failed verification (see Drops). Each entry below states its own URL and
+access date.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-237 Rotary Club of Cardiff Breakfast**:
+  https://rotary-ribi.org/clubs/homepage.php?ClubID=1817 (HTTP 200,
+  accessed 2026-12-05; fortnightly Wednesdays 8am at Whitchurch Golf Club -
+  ORG-236's venue; Christmas Carol Service, Cardiff Food Bank, Remembrance
+  collections); https://rotary-ribi.org/clubs/diary.php?ClubID=1817 (HTTP
+  200, accessed 2026-12-05; active 2026-27 diary). Distinct from ORG-213
+  (Cardiff Bay Rotary).
+- **ORG-238 Glamorgan Family History Society Cardiff & Vale Branch**:
+  https://www.glamfhs.org.uk/events/eventdetail/28/-/cardiff-vale-branch-agm-talk-about-online-resources-with-sue-hamer
+  (HTTP 200, accessed 2026-12-05; branch AGM + talk, 6 Oct 2026, 7pm,
+  non-members welcome for the talk); the branch-meetings calendar listing
+  'Cardiff & Vale Branch Meeting @ Glamorgan Archives' (7 Jul 2026, 1 Sep
+  2026) on glamfhs.org.uk (accessed 2026-12-05 via search index);
+  https://glamarchives.gov.uk/events/open-doors-at-glamorgan-archives-5/
+  and https://cadw.gov.wales/open-doors-glamorgan-archives (both HTTP 200,
+  accessed 2026-12-05; free talks at Glamorgan Archives, 12 Sep 2026).
+  FLAG: parent society already ORG-144; this row is only the Cardiff & Vale
+  branch (basedAt Glamorgan Archives, Grangetown).
+- **ORG-239 Clwb Clonc Cardiff** (Welsh learners' conversation circle):
+  https://thingstojoin.com/cardiff/language-exchange/clwb-clonc-welsh-learners-conversation-group
+  (HTTP 200, accessed 2026-12-05; Sundays 11:30-12:30, Welsh, Free,
+  updated 1 Dec 2026);
+  https://thingstojoin.com/cardiff/language-exchange (HTTP 200, accessed
+  2026-12-05; city directory); reddit.com r/Cardiff thread (search index,
+  accessed 2026-12-05: 'Clwb Clonc in Canton ... created by and for
+  learners ... Arthouse 307'). Venue: ArtHole CIC (ORG-065), Unit 3
+  Alexandra House, 307-315 Cowbridge Road East, Canton. EMPTY WEBSITE: the
+  circle has no own page; artholecardiff.com returns HTTP 000 to curl (it
+  is live in a browser per search results, but not verifiable from this
+  seat - hence the citation stands on the directory + reddit listing).
+  FLAG: 'Clwb Clonc' is also the name of an unrelated Natural Resources
+  Wales staff mentoring scheme and of Amgueddfa Cymru museum clubs; this
+  row covers only the Canton learner circle. Language Welsh-first.
+
+## Dropped / not added (batch 193)
+
+- **Cardiff Archaeological Society**: ALREADY COVERED - ORG-124 (with a
+  stale btck.co.uk Website); its live lecture programme
+  (cardiffarchaeologicalsociety.co.uk, HTTP 200, fortnightly Oct-Mar,
+  John Percival Building) confirms ORG-124 is active. Candidate only
+  updated ORG-124's facts, so not added. Suggest coordinator refresh
+  ORG-124's Website to cardiffarchaeologicalsociety.co.uk.
+- **Caerau History and Heritage Society / Caerau Local History Project**: no
+  live org page found; Caerau's heritage bodies are already ORG-007 (CAER
+  Heritage Project) and ORG-235 (Caerau & Ely trust).
+- **Scout groups** (1st Whitchurch Cardiff, 1st Roath, 29th Cardiff):
+  evidenced only by a competition results table and charity-register
+  entries, no live group page - dropped (cf. ORG-184 Gang Show).
+- **Rotary Club of Cardiff (midday club)**: only stale listings; the
+  Breakfast club (ORG-237) has the live page.
+- **Residents' associations (Llandaff/Cathays), Rhiwbina RFC, Llanishen
+  Falcons, literary societies, South Wales Geologists' Association**:
+  nothing verifiable found from live primary sources.
+- **Whitchurch Historical Society**: placeholder row was written and then
+  DELETED from the seed before commit (verification failure - no live
+  source). Confirmed the seed tail is ORG-236 after rollback.
+
+## Candidate FAC terms (needs alex)
+
+- **Service Club (Breakfast Rotary)**: ORG-237 (cf. ORG-213).
+- **Genealogy Society Branch**: ORG-238 (cf. ORG-144).
+- **Welsh Learners' Conversation Circle**: ORG-239 (cf. ORG-004).
