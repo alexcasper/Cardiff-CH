@@ -15457,3 +15457,57 @@ multiple discovery pools. See Drops section for full accounting.
 ### Candidate FAC terms (new Org_Type values introduced, Batch 213)
 - Youth-Led Creative Arts CIC (ORG-274 Creative Circle Cardiff C.I.C.)
 - Church Music Friends & Scholarship Charity (ORG-275 The Friends of St Martin's Music)
+
+---
+
+# Continuation batch 214 — archives/resources (RES-301..305)
+
+Five new entries, all accessed 2026-12-05. CARDIFF-LINK FLAGS: RES-303 (artist born in Richmond,
+Yorkshire), RES-304 (collector from Bridgend) and RES-305 (collector's home town not stated) qualify
+only via the Cardiff repository plus Cardiff subject matter. Accession lines from Glamorgan Archivist
+quarterly reports: 1 May-31 July 2021 (standalone report PDF) and 1 Dec 2019-29 Feb 2020 (in the
+13 Mar 2020 Joint Committee public reports pack); both curl HTTP 200, pdfplumber text. Catalogue
+titles/scope from glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-301 Cyncoed Theatre Records (D1793)** —
+  https://cardiff.moderngov.co.uk/documents/s51180/GAJC_Aug_FinalReport.pdf (accessed 2026-12-05):
+  accession 2021/12, programmes and posters 1978-1996; https://glamorgan.epexio.com/en/records/D1793
+  (accessed 2026-12-05).
+- **RES-302 Cardiff Eagle Motor Cycle and Car Club Records (D1811)** — same report URL (accessed
+  2026-12-05): accession 2021/42, scramble programme 1954, founder's history, minutes 1968-1974;
+  https://glamorgan.epexio.com/en/records/D1811 (accessed 2026-12-05).
+- **RES-303 Gertrude M Bradley Papers (D1753)** —
+  https://cardiff.moderngov.co.uk/documents/g3982/Public%20reports%20pack%2013th-Mar-2020%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2020/14, 1912 preparatory drawings for Cardiff Royal Infirmary
+  Coronation Ward tile murals; https://glamorgan.epexio.com/en/records/D1753 (accessed 2026-12-05);
+  https://www.nationalarchives.gov.uk/accessions/2020/20returns/20ac214.htm (accessed 2026-12-05);
+  creator origin https://www.artbiogs.co.uk/1/artists/bradley-gertrude-may (accessed 2026-12-05). FLAG.
+- **RES-304 Dr Frank Jarman of Bridgend Collection (D1750)** — same Mar 2020 pack URL (accessed
+  2026-12-05): accession 2020/11, Cardiff Orchestral Society concert programmes 1939-1940;
+  https://glamorgan.epexio.com/en/records/D1750 (accessed 2026-12-05); society context
+  https://historyonthedole.wordpress.com/2014/09/14/the-orchestral-life-of-victorian-cardiff (web_extract,
+  accessed 2026-12-05: formed 1881). FLAG.
+- **RES-305 Mr Roy Hockin Collection (D1759)** — same Mar 2020 pack URL (accessed 2026-12-05):
+  accession 2020/29, Cardiff and District AFL handbooks 1956-1959, WRU programmes 1962/1964, Festival of
+  Wales Son et Lumiere, Buddy Holly 1958 and Paul Robeson programmes; https://glamorgan.epexio.com/en/records/D1759
+  (accessed 2026-12-05). FLAG.
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- H J B Wills Photographer of Cardiff Records (D1813) and Cardiff Castle William Burges Collection
+  (D1808): both epexio records return 'Page not found' (re-checked after a pause) - not yet publicly
+  catalogued; the Burges plans are under NMCT conservation with cataloguing funding still to be sought.
+  Strong revisit candidates.
+- Hodge Family theatrical scrapbooks (D1751): already RES-099. CRAB papers (D1745): RES-066.
+- William George Chamberlain, Musician (D1814) and Wales Women's Rights Committee (D1812): no Cardiff
+  link stated in either source.
+- Chris Webb Cardiff and Barry Ephemera (D1748): mixed Cardiff/Barry ephemera; held back.
+- Cardiff Bay Barrage papers (D1828-D1830), Lord Mayor's secretary (D1803), Burial Board (BUBC), deeds
+  and family papers: civic/personal, not cultural.
+- Remaining 2019-2021 accessions: outside Cardiff.
+
+## Candidate FAC terms (needs alex)
+- None.
