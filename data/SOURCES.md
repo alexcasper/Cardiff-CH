@@ -14019,3 +14019,52 @@ Sophiaworks. Each entry below states its own URL and access date.
 - **Public Lecture Series**: EVT-193..EVT-195 (cf. EVT-182).
 - **Seasonal Community Custom (Bonfire Night)**: EVT-196, EVT-197 (cf.
   EVT-043).
+
+---
+
+# Continuation batch 188 — sources
+
+Five new archive/resource entries (RES-251..255): a Cardiff journalist/newspaper staff papers
+collection, two Cardiff chapel records, one Roath URC record, and a Victorian intellectual club.
+
+## data/seeds/archives_resources.csv
+
+- **RES-251 A.W. McKinty of Cardiff Collection (D89)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-05): 'A. W. McKinty of Cardiff, Collection; 1873-2008; D89.'
+  nationalarchives.gov.uk/accessions/2019/19returns/19ac214.htm (accessed 2026-12-05):
+  'Staff papers of Western Mail and South Wales Echo 1966-1986 (D80 [later D89]).'
+  Cardiff journalist collection, includes Monthermer Road Presbyterian Church photographs.
+
+- **RES-252 Tabernacl Welsh Baptist Church, The Hayes, Cardiff, Records (D933)** —
+  cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20130315/Agenda/
+  Report%20of%20the%20Glamorgan%20Archivist%20-%20Period%2001%20December%202012%20-
+  %2028%20February%202013%20(204k).pdf (accessed 2026-12-05): 'Tabernacl Welsh Baptist
+  Church, The Hayes, Cardiff, Records; Accession 2012/235; Ref D933; Photographs, roll of
+  honour, plan, address; 19th-20th century.' Welsh-language Baptist chapel on The Hayes.
+
+- **RES-253 Roath Park United Reformed Church Records (D601)** — cardiff.moderngov.co.uk
+  quarterly report Dec 2012-Feb 2013 (accessed 2026-12-05): 'Roath Park United Reformed
+  Church Records; Accession 2012/243; Ref D601; Deacons/Elders minutes; church meeting
+  minutes; choir minutes; Sunday School teachers minutes.'
+
+- **RES-254 Minster Road United Reformed Church, Cardiff, Records (D756)** —
+  cardiff.moderngov.co.uk quarterly report Dec 2012-Feb 2013 (accessed 2026-12-05):
+  'Minster Road United Reformed Church Records; Accession 2012/244; Ref D756; Minutes of
+  Elders' meetings, quarterly church meetings, AGMs; membership roll; Friendship League
+  register.' Also 2019 quarterly (cardiff.moderngov.co.uk/documents/s36441/quarterly%20
+  report.pdf, accessed 2026-12-05): 'Accession 2019/177; marriage register 2001-2004.'
+
+- **RES-255 The Fortnightly Club, Cardiff, Records (D1715)** — nationalarchives.gov.uk/
+  accessions/2019/19returns/19ac214.htm (accessed 2026-12-05): 'The Fortnightly Club,
+  Cardiff: records rel to meetings and creation of club, academic papers and journals read
+  at meetings and corresp 1880-1986 (D1715).' Victorian intellectual/literary club.
+
+## Drops with reasons
+- South Wales Intercultural Community Arts (SWICA) Carnival Records (D1298): already
+  RES-046 in table.
+- Howells (House of Fraser) Department Store Records (D1680): already RES-201 in table.
+- Cardiff Naturalists' Society Collection: already RES-028 in table.
+- Cardiff New/Reform Synagogue Records (D1718): covered in batch 185.
+- Welsh Church Fund: Vale of Glamorgan-administered fund; no Cardiff-specific archive
+  collection found at Glamorgan Archives; DROPPED.
+
