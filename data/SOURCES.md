@@ -13701,3 +13701,75 @@ the Red Choir's performance archive.
 - Women's Archive of Wales (DWAW): covers all of Wales, not specifically Cardiff-focused;
   already has items in the dataset context; deferred.
 
+
+---
+
+# Continuation batch 183 — sources (organisations, forty-third round)
+
+Five new organisation entries (ORG-227..ORG-231): a student drama society,
+three amateur orchestras and a community wind band. Each entry below states
+its own URL and access date. Full quotes are in each row's
+Source_Provenance.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-227 Act One Drama Society (Cardiff University)**:
+  https://www.cardiffstudents.com/activities/society/actone/ (HTTP 200,
+  accessed 2026-12-05; 'Cardiff's largest drama society', Staging a Coup,
+  Hardcore24, past productions);
+  https://www.cardiffstudents.com/activities/societies/events/ (HTTP 200,
+  accessed 2026-12-05; The Sherlock Panto, Porters, 4-6 Dec 2026).
+- **ORG-228 Cardiff Chamber Orchestra**:
+  https://cardiffchamberorch.wixsite.com/cardiff-chamber-orch (HTTP 200,
+  accessed 2026-12-05; Christmas concert with Llandaff Cathedral Choral
+  Society, 5 Dec 2026);
+  https://cardiffchamberorch.wixsite.com/cardiff-chamber-orch/blank-1 (HTTP
+  200, accessed 2026-12-05; formed June 2021 by RWCMD graduates; rehearses
+  Tuesdays at St John the Evangelist, Canton). FLAG: the
+  amateurorchestras.org.uk directory gives Monday rehearsals at Stanwell
+  Road Baptist; the orchestra's own site is preferred.
+- **ORG-229 Roath Chamber Orchestra (formerly St Anne's Orchestra)**:
+  https://amateurorchestras.org.uk/owales.htm (HTTP 200, accessed
+  2026-12-05; founded Sept 2013; Urban Crofters, Crofts St);
+  https://charliebarber.co.uk/diary/ (HTTP 200, accessed 2026-12-05;
+  Sinfonia Britannica 22 Nov 2026);
+  https://happeningnext.com/event/christmas-concert-eid3a0ecp0jnu (HTTP 200,
+  accessed 2026-12-05; Christmas concert 6 Dec 2026). No own website found.
+- **ORG-230 St Edward's Chamber Orchestra, Roath**:
+  https://amateurorchestras.org.uk/owales.htm (HTTP 200, accessed
+  2026-12-05; three concerts a year, Monday evenings, sister String
+  Orchestra); https://www.roath.org.uk/StEdward/Community/ChamberOrchestra.php
+  (HTTP 200, accessed 2026-12-05; orchestra practice listed 7 Dec 2026);
+  https://charliebarber.co.uk/diary/ (HTTP 200, accessed 2026-12-05;
+  'Stamping Ground', 14 Dec 2026). Venue is SITE-101. Personal contact
+  details were not copied.
+- **ORG-231 City of Cardiff Concert Band (CU Windband Society)**:
+  https://www.cardiffstudents.com/activities/society/windband/ (HTTP 200,
+  accessed 2026-12-05; non-auditioned, open to non-students, tours, SW
+  Universities Band Fest wins); https://amateurorchestras.org.uk/owales.htm
+  (HTTP 200, accessed 2026-12-05; 'formed in 2001');
+  https://www.norwegianchurchcardiff.com/events/cardiff-wind-band/ (HTTP
+  200, accessed 2026-12-05; 'founded on 2nd October 2002'; Queer Fringe
+  Festival). FLAG: the two sources give different founding dates.
+
+## Dropped / not added (batch 183)
+
+- **Cardiff City Pipe Band**: its domain cardiffcitypipeband.com does not
+  resolve, and it is listed only in a global directory.
+- **Royal British Legion Band of Wales (Rumney)**: the only source is a
+  LinkedIn profile.
+- **Cardiff Trans Singers / Songbirds Choir**: only an Eventbrite listing
+  for a joint concert; no organisational page found.
+- **Cardiff Queer Book Club, Cardiff LIT Sapphic Book Club**: Eventbrite
+  event listings only.
+- **Cardiff Amateur Flute Ensemble, Cardiff Friendly Strings**: directory
+  entries only, and the Friendly Strings entry dates from 2017 - currency
+  not verified.
+- **Pride Cymru, Cardiff Queer Orchestra, St Alban's Concert Band, Scout
+  and Guide Gang Show**: already covered (ORG-048, ORG-067, ORG-178,
+  ORG-184).
+
+## Candidate FAC terms (needs alex)
+
+- **Amateur Orchestra / Community Ensemble**: ORG-228..ORG-231.
+- **Student Cultural Society**: ORG-227, ORG-231 (cf. ORG-225).
