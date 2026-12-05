@@ -12481,3 +12481,77 @@ heritage pubs.
   council area outside the city; marginal for Cardiff-only scope; DROPPED.
 - New Theatre, Park Place = SITE-012 (already in table).
 
+
+---
+
+# Continuation batch 165 — sources (organisations, thirty-eighth round)
+
+Five new organisation entries (ORG-202..ORG-206): a community radio station,
+a pub-heritage campaigning branch and three choirs. All URLs accessed
+2026-12-04; full quotes are in each row's Source_Provenance.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-202 Radio Cardiff (98.7 FM)**: https://radiocardiff.org/ (live;
+  'Cardiff's Community Radio; Bringing you the diverse sounds of the
+  capital'; 2026 posts incl. the station's history: VCS until 2019, Safer
+  Wales since 2019, Meanwhile House studio since 2021);
+  https://www.vcscymru.org.uk/whats-on/radio-cardiff/ (only community radio
+  station in the city; 120+ volunteers; weekly reach 26,365; 98.7 FM).
+  District Cardiff Bay follows the Meanwhile House studio (SITE-114).
+- **ORG-203 CAMRA Cardiff Branch**: https://camra.org.uk/locations/branches/cardiff-121
+  (live branch page; contact info@cardiff.camra.org.uk);
+  https://camra.org.uk/pubs/old-arcade-cardiff-132910 ('Information for this
+  venue is provided by the Cardiff Branch of CAMRA'; 'Real Heritage Pub';
+  last updated 13/09/2026); https://camra.org.uk/index.php/pubs/great-western-cardiff-133061;
+  https://camra.org.uk/pubs/branch/cardiff-121 ('pubs and clubs as social
+  centres and part of the UK's cultural heritage').
+- **ORG-204 Côr Caerdydd**: https://www.choirs.org.uk/C.html (British
+  Choirs on the Net: formed 1992; ~65 members; ten National Eisteddfod
+  wins; Proms; Wednesday rehearsals); https://mentercaerdydd.cymru/en/directory
+  (Wesley Methodist Church, Cowbridge Road East);
+  https://nation.cymru/culture/welsh-choir-marks-end-of-an-era-with-new-recordings/
+  (2026 recordings; founding conductor stepping down after ~35 years). No
+  own website verified, so Website is empty.
+- **ORG-205 Côr Cochion Caerdydd (Cardiff Reds Choir)**:
+  https://corcochion.wordpress.com/about/ (live; formed during the Miners'
+  Strike; Hayes street-singing; Friday rehearsals at Cardiff University);
+  https://campaignchoirs.org.uk/participating-choirs/ (Campaign Choirs
+  Network; MD Wendy Lewis);
+  https://occhimagazine.com/sound-survival-and-self-discovery-ani-glass-unveils-phantasmagoria/
+  (2025/26 feature: a member 'for over four decades').
+- **ORG-206 Canton RFC Male Voice Choir**:
+  https://www.pitchero.com/clubs/cantonrfc/a/choir-32427.html (club site:
+  Wednesday rehearsals at the clubhouse, open to the public; Lawrenny
+  Avenue CF11 8BR); https://www.choirs.org.uk/C.html (formed over 20 years
+  ago by former players); https://traveltrade.visitwales.com/fact-sheets/heritage-and-culture/male-voice-choir-rehearsals
+  (Visit Wales rehearsal fact sheet).
+
+## Dropped / not added (batch 165)
+
+- **Cardiff Book Festival (CIO 1171146)**: dormant - UK Charity Finder shows
+  £0 income in recent years and no festival since; not a going concern.
+- **Lisvane Bookfest 2026**: organised by Lisvane Community Library; an
+  event rather than a standing cultural organisation (candidate for the
+  events table, not this one).
+- **Literary Escape Festival Cardiff**: a one-day visiting event organised
+  by an outside company (Literary Escape Co), not a Cardiff organisation.
+- **Cardiff Military Wives Choir**: active (Remembrance Sunday 2026;
+  Operation Mincemeat memorial performance, Sept 2026), but it is a chapter
+  of the national Military Wives Choirs network; held back as a possible
+  follow-up if alex wants network chapters in the dataset.
+- **Côr Hen Nodiant, Côr Merched Canna, Castell Coch Choral Society,
+  Cantemus Chamber Choir, The People's Show Choir Cardiff**: verified
+  active, held back for a future choirs batch - the five-row limit was
+  reached with Radio Cardiff, CAMRA and three choirs of distinct types
+  (Eisteddfod mixed choir, campaign street choir, rugby-club male-voice
+  choir).
+
+## Candidate FAC terms (needs alex)
+
+- **Community Radio Station**: ORG-202.
+- **Pub-Heritage Campaigning Branch**: ORG-203.
+- **Competition Choir (Eisteddfod)**: ORG-204.
+- **Campaign Street Choir**: ORG-205.
+- **Sports-Club Choir**: ORG-206 (would let rugby-club choirs sit outside
+  plain 'choir' typing).
