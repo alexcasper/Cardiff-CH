@@ -14068,3 +14068,62 @@ collection, two Cardiff chapel records, one Roath URC record, and a Victorian in
 - Welsh Church Fund: Vale of Glamorgan-administered fund; no Cardiff-specific archive
   collection found at Glamorgan Archives; DROPPED.
 
+# Continuation batch 189 — sources (organisations, forty-fourth round)
+
+Five new organisation entries (ORG-232..ORG-236). Four of them are the
+organisers behind batch-187 events (EVT-193, EVT-194, EVT-196, EVT-197).
+Each entry below states its own URL and access date; full quotes are in
+each row's Source_Provenance.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-232 Cardiff Scientific Society** (founded 1926):
+  https://www.cardiffscientificsociety.org/history.htm (HTTP 200, accessed
+  2026-12-05);
+  https://www.cardiffscientificsociety.org/media/CSS2026-27.pdf (HTTP 200,
+  accessed 2026-12-05). Organiser of EVT-193.
+- **ORG-233 Public Philosophy in Cardiff (Royal Institute of Philosophy
+  Cardiff branch)**: https://www.publicphilosophycardiff.co.uk/ (HTTP 200,
+  accessed 2026-12-05); the Cardiff University philosophy research-theme
+  page returns 403 to curl and was quoted via the search index (accessed
+  2026-12-05). Producer of EVT-194. FLAG: Scale set to National
+  Institution (an RIP branch within Cardiff University).
+- **ORG-234 Cardiff Community Cinema Club**:
+  https://ffilmcymruwales.com/news-and-events/sustainable-cinema-spotlight-latest-funding-ffilm-cymru-wales
+  (HTTP 200, accessed 2026-12-05);
+  https://www.eventbrite.co.uk/o/108900396751 (HTTP 200, accessed
+  2026-12-05; 28 Nov 2026 screening via the search index). Pilot 2025,
+  expanded 2026 - a young organisation, but funded and currently active.
+- **ORG-235 Caerau and Ely Sports Trust (Caerau & Ely Community Trust)**:
+  https://opencharities.uk/ew/1181604 (HTTP 200, accessed 2026-12-05;
+  charity 1181604); https://www.trybooking.com/uk/FYFS (HTTP 200, accessed
+  2026-12-05; organiser account 'Caerau Ely Sports Trust');
+  https://uk.news.yahoo.com/bonfire-night-2026-firework-displays-042000928.html
+  (HTTP 200, accessed 2026-12-05). Organiser of EVT-197. FLAG for
+  coordinator: EVT-197 names the organiser 'Caerau & Ely Community Trust'
+  (press usage); the charity register and the booking account say 'Caerau
+  and Ely Sports Trust'. EVT-197 itself was not edited.
+- **ORG-236 Whitchurch (Cardiff) Golf Club** (founded 1914):
+  https://www.whitchurchcardiffgolfclub.co.uk/ (HTTP 200, accessed
+  2026-12-05); https://www.whitchurchcardiffgolfclub.co.uk/fireworks-night/
+  (HTTP 200, accessed 2026-12-05). Organiser of EVT-196. FLAG: a sports
+  club, included only as that event's organising agent.
+
+## Dropped / not added (batch 189)
+
+- **Hodge Foundation** (EVT-195 sponsor): website thehodgefoundation.org.uk
+  does not resolve (HTTP 000); its role is as a grant-maker co-hosting with
+  NMHII, which is a university institute - not added.
+- **Cardiff Cine Society (1946-2006)**: defunct; known only from a 2026 Rumney
+  LHS talk title.
+- **Cardiff Philosophy (Question Everything!) Meetup**: a Meetup group with
+  no organiser site; overlaps ORG-233.
+- **ACE (Action in Caerau & Ely)**: a general regeneration charity, not the
+  fireworks organiser.
+- **Made in Roath**: already ORG-040. No Cardiff food-festival committee or
+  heritage-open-days organiser with a live primary source was found.
+
+## Candidate FAC terms (needs alex)
+
+- **Learned / Lecture Society**: ORG-232, ORG-233 (cf. ORG-180).
+- **Community Film Society**: ORG-234.
