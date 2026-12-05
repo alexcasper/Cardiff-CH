@@ -16694,3 +16694,48 @@ Online) and from SRC-039 (the Welsh Journals service as a data source).
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 237 — archives/resources (RES-390..393)
+
+Four new entries (4 of 5 — ran dry; RES-394 not used), all accessed 2026-12-05. New pool: TNA Discovery
+API (discovery.nationalarchives.gov.uk/API/search/records, JSON) keyword sweeps for Cardiff + cultural
+terms, filtered to Welsh repositories and diffed by reference against the table; each hit confirmed on the
+repository's own catalogue page. One Cardiff-link flag: RES-393 (Bert Hardy, London-born creator; Cardiff
+University repository + Tiger Bay subject matter + acquired by a Cardiff University school).
+
+## data/seeds/archives_resources.csv
+
+- **RES-390 Alfred H. Carter, Printer, Cardiff, Records (D39)** — https://glamorgan.epexio.com/en/records/D39
+  (accessed 2026-12-05); https://discovery.nationalarchives.gov.uk/details/r/N14084696 (accessed 2026-12-05).
+- **RES-391 Photographic Records of E Turner & Sons Limited, Builders and Contractors, Cardiff (D1079)** —
+  https://glamorgan.epexio.com/en/records/D1079 (accessed 2026-12-05); Glamorgan Archivist's report 1 March-31 May 2014,
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20140627/Agenda/Report%20on%20the%20Period%201%20March%20-%2031%20May%202014%20(227k).pdf
+  (accessed 2026-12-05); https://www.walesonline.co.uk/lifestyle/nostalgia/can-you-turn-detective-help-7890321 (accessed 2026-12-05).
+- **RES-392 Peter Bridger of Cardiff, Papers (D535)** — https://glamorgan.epexio.com/en/records/D535 (accessed
+  2026-12-05); https://discovery.nationalarchives.gov.uk/details/r/N14883330 (accessed 2026-12-05).
+- **RES-393 Bert Hardy Archive (Cardiff University Special Collections, GB 1239 875)** [Cardiff-link flag] —
+  https://www.cardiff.ac.uk/community/our-local-community-projects/community-projects-in-wales-and-further-afield/2023-projects/bert-hardy-archive-opening-up-a-photojournalist-collection-to-communities,-culture-and-new-partnerships
+  (accessed 2026-12-05); https://discovery.nationalarchives.gov.uk/details/r/N19416463 (accessed 2026-12-05);
+  https://www.bbc.com/news/articles/c79edpj39r2o (accessed 2026-12-05).
+
+Discovery HTML detail pages return a 202 bot-check; the same records were read through the Discovery API JSON
+(HTTP 200). Name_CY: GA form 'Archifau Morgannwg'; RES-393 follows the RES-361 Cardiff University form.
+
+## Dropped / not added
+- D1473 St James' Amateur Operatic Society = Colin Sendell papers (RES-308); D502 Norwegian Society (RES-136);
+  Cardiff Blue Ribbon Choir (RES-204); Morfydd Owen compositions (RES-031); Cymmrodorion Cardiff branch account
+  book at NLW (body covered by RES-282); Chapter Art Centre papers NLW ex 2526 (inside RES-024); Cardiff MSS
+  sub-collections (Patti letters, G E Robinson) — inside RES-055.
+- Failing the Cardiff-link rule: Dr Terence Rees Papers (Barry-born, NLW), Martin Ridley Collection (Bournemouth
+  photographer, NLW), Mackworth opera scores and Adrian Gibson slides (Cardiff University; no Cardiff subject),
+  Cardiff University 801 theatre reviews (Sunday Times cuttings, no Cardiff subject), John Stuart Williams Papers
+  (Cardiff link not stated).
+- Thin / single items (held): NLW Misc. Vol. 410 Minute Book of the Dramatic Committee, University College,
+  Cardiff, 1898-1900 (no scope note); NLW ex 1882 Hijinx Theatre script (one typescript).
+- Not cultural / mixed: D876 Christopher Lowell transparencies (Cardiff + valleys), DCE Cardiff University
+  Settlement (social welfare), D1177, D1902, Italian consulate Acc 1997/58 (scope 'records' only).
+
+## Candidate FAC terms (needs alex)
+- None.
