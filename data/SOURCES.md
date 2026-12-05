@@ -15866,3 +15866,68 @@ catalogue's own Welsh title.
 
 ## Candidate FAC terms (needs alex)
 - None.
+---
+## Batch 221 (ORG-291..293) — 2026-12-05
+NOTE: 3 entries only. Pool exhausted after full screening of opencharity.wales
+Cardiff arts list (newest-registered AND income-sorted views, all 212 charities
+accounted for), national bodies check (Literature Wales, Trac Cymru — dropped
+on strict registered-office geographic rule), RWCMD/National Eisteddfod (already
+covered), sports clubs, LGBTQ+ orgs, diaspora schools and grantmaker trusts.
+No padding added.
+### ORG-291 Menter Caerdydd
+- Charity Commission reg. 1098606 (company 04576565): https://opencharity.wales/charity/1098606 (accessed 2026-12-05): "Menter Caerdydd promotes the Welsh language through open play services, family provision, children's clubs, adult training courses, social activities, learner activities and Welsh use in the private sector"; latest expenditure £958,823; registered 17 Jul 2003
+- Companies House: https://find-and-update.company-information.service.gov.uk/company/04576565 (accessed 2026-12-05): registered office Yr Hen Lyfrgell, Yr Ais, Caerdydd CF10 1BH, Active
+- Website: https://www.mentercaerdydd.cymru (accessed 2026-12-05): Cardiff Welsh-medium directory (Ffonlyfr) and community programme
+- Tafwyl at Cardiff Castle 2026 confirmed via ORG-199 Windrush Cymru Elders CydSeinio stage reference
+### ORG-292 g39
+- Charity Commission reg. 1181492 (company 03938363): FY2025 accounts via https://register-of-charities.charitycommission.gov.uk (accessed 2026-12-05): "Objects: advance and promote contemporary visual arts... by providing exhibition space for Welsh and other contemporary visual artists"; 3 exhibition seasons 2025; 2,119 public programme participants; 264 artist development beneficiaries; ACW Multi Year Funding £140,085 (3.5% uplift Apr 2025); registered office G39 Oxford Street Cardiff CF24 3DT
+- Figures: https://opencharity.wales/charity/1181492 (accessed 2026-12-05): income £182,520 / spending £205,622 (y/e 31 Dec 2025); 17 volunteers; £171,239 government grants
+- Website: https://g39.org (accessed 2026-12-05): Pam Open Exhibition 2026 hosted at g39 (launch 17 Oct, open 21 Oct–21 Nov 2026)
+- "Heaven in the Ground" Feb–May 2026: https://nation.cymru/culture/new-exhibition-reimagining-the-underground-as-a-sacred-space-comes-to-cardiff (accessed 2026-12-05)
+- NOTE: g39 was previously referenced only in cross-references (ORG-040, ORG-264); this is its first dedicated row — a significant omission now corrected
+### ORG-293 Madni Muslim Community Centre Trust
+- Charity Commission reg. 1155972: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5042597/full-print (accessed 2026-12-05): registered 28 Feb 2014; "Teaching Mother Tongue, Arabic and Quranic Classes for Adults and Children; Study Circles for Adults Men & Women; Social Gatherings for Community Cohesion, Interfaith activities"; What it works on includes Arts/culture/heritage/science; address via Muslim Council of Wales Broadway House CF24 1PU
+- Website: https://madnicardiff.co.uk (accessed 2026-12-05): Madni Masjid, 1A Dalcross St, Cardiff CF24 4SE; CIO 1155972
+- Figures: https://opencharity.wales/charity/1155972 (accessed 2026-12-05): income £162,046 / spending £57,861 (y/e 31 Dec 2025); £11,013 government grants; 4 volunteers
+- Included per Grangetown Muslim Cultural Centre ORG-175 precedent
+### Drops (Batch 221)
+**Geographic (strict registered-office rule):**
+- Literature Wales / Llenyddiaeth Cymru (charity 1146560, company 7779153): registered office Tŷ Newydd, Llanystumdwy, Gwynedd LL52 0LW — Cardiff office at WMC (Glyn Jones Centre) noted, but registered office out-of-Cardiff = drop per rule (cf. CIWA and Community Music Wales precedents)
+- Trac Cymru / Music Traditions Wales (charity 1085422, company 04106014): registered office Gorphwysfa Chapel, New Road, Skewen, Neath SA10 6YF — geographic drop
+- Trans Aid Cymru: Cardiff mutual aid — welfare, not cultural arts (also check omitted)
+**Removed / dormant / strike-off:**
+- Cardiff Umbrella CIC (14867587): Active proposal to strike off (carried from batch 211); Creative Cardiff profile describes Capitol Shopping Centre space
+**Commercial sports clubs (weak cultural fit, not padded):**
+- Cardiff Rugby Club Limited (11826673) / Cardiff Rugby Football Club Limited (04813993): professional commercial sports businesses (WRU-owned); Sport-as-Culture discipline reserved for community/heritage bodies in this dataset (ORG-170, 236, 280, 287); flagged for future decision by alex if professional clubs are wanted
+- Cardiff City FC (professional football): same reasoning
+**Generic grantmakers (not Cardiff-cultural specific):**
+- Brian and Jill Moss Charitable Trust (1084664): general grantmaker via Deloitte Cardiff, funds worldwide across all causes — no Cardiff cultural specificity
+- The Mary Homfray Charitable Trust (273564): family grantmaker — same reasoning
+**Religious-primary:**
+- Greek Orthodox Community of St Nicholas Cardiff (1078008): Greek church community; overlaps Greek Cypriot Association of Wales ORG-253 (same church) — skipped to avoid near-duplication
+- Gaidz UK (1201340): Armenian Bible manuscript study — carried drop from batch 219
+- The Dean and Chapter of Llandaff Cathedral (1219575): registered 2026 current year — carried drop
+**Incorporated in current calendar year (2026):**
+- Canolfan Canna (1220259) — carried drop
+**Primarily welfare:**
+- Llandaff North Community Association (511082): community facility charity (£2.1M income) — community centres treated as venues (SITE) not ORG in this dataset
+- Kaleidoscope Project (1115017): drug/alcohol recovery — welfare
+- Struggles 2 Smiles (1196092) — carried drop from batch 219
+**Previously covered (screened this batch):**
+- RWCMD (charity 1139282, £21.1M income) — already ORG-068
+- National Eisteddfod (1155539) — already ORG-052
+- Pride Cymru (1137744) — already ORG-048
+- Taking Flight (1131762) — already ORG-026
+- Everyman Theatre Cardiff (04041470) — already ORG-053
+- Cardiff Archaeological Society (225579) — already ORG-124
+- Cardiff Naturalists' Society (1092496) — already ORG-039
+- Cardiff Museum Development Trust (1135241) — already ORG-087
+- Cardiff Scientific Society — already ORG-232
+- Two Rhythms / Touch Trust (1078995) — already ORG-036
+- Sherman Cymru / Sherman Theatre — already ORG-019
+- NoFit State (1102850) — already in list (ORG-002 area / site cross-refs)
+- Iris Prize, UCAN, Sound Progression, Arts Active, Grangetown MCC, Jones the Dance, Derek Williams Trust, Makers Guild, ProMo Cymru, Community Foundation Wales, Artes Mundi, Clwb Ifor Bach — all already ORG rows
+### Candidate FAC terms (new Org_Type values introduced, Batch 221)
+- Welsh-Language Community Promotion Organisation (ORG-291 Menter Caerdydd)
+- Artist-Run Contemporary Visual Art Gallery & Resource Unit (ORG-292 g39)
+- Muslim Community Centre & Supplementary Classes Trust (ORG-293 Madni Muslim Community Centre Trust)
