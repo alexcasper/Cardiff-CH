@@ -11257,3 +11257,58 @@ full quotes are in each row's Source_Provenance.
 - **Former Church School / Village Community Rooms**: SITE-198.
 - **Branch Library Hub**: SITE-199, SITE-200.
 - **Waterfront Engineering Landmark**: SITE-201.
+
+---
+
+# Continuation batch 146 — sources
+
+Five new archive/resource entries (RES-176..180): all held at Glamorgan Archives (Clos Parc
+Morgannwg, Leckwith, Cardiff CF11 8AW), confirmed from the Canfod online catalogue. This
+batch focuses on school records, civic welfare records, trade union history, chapel archives,
+and women's professional history.
+
+## data/seeds/archives_resources.csv
+
+- **RES-176 Canton High School Records (P150CW)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-04): 'Canton High School, Records; 1907–2014; P150CW.' Also:
+  canfod.glamarchives.gov.uk/collections: 'Canton High School, Cardiff, centenary papers;
+  c1934–2011; D808.' (D808 centenary papers are a separate sub-collection.) Cardiff Council
+  newsroom (cardiffnewsroom.co.uk/releases/c25/37122.html, 29 Apr 2026): confirms Canton High
+  School originally opened 1907 as 'Canton Municipal Secondary School.'
+
+- **RES-177 Cardiff Poor Law Union Records (D648/UC)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-04): 'Cardiff Poor Law Union Records; 1830–1930; D648.'
+  canfod.glamarchives.gov.uk/en/records/UC/58 (accessed 2026-12-04): 'Cardiff Poor Law Union
+  Records...Papers relating to the payment of school fees for pauper children, 1870–1872;
+  including lists of children attending Llandaff Girls School; Bute Town National Schools; etc.'
+  Reference UC confirmed at Glamorgan Archives CF11 8AW.
+
+- **RES-178 UNISON Cardiff County Branch Records (D1411)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-04): 'Unison, Cardiff County Branch, Records; Mar 2010; D1411.'
+  canfod.glamarchives.gov.uk/en/records/D1411/1/2/19 (accessed 2026-12-04): confirms sub-record
+  'National Health and Unemployment Insurance Register.' glamarchives.wordpress.com (Sep 2025
+  newsletter, accessed 2026-12-04): 'Amalgamated Society of Railway Servants: Kenfig Hill Branch
+  Records... [context of trade union deposits at Glamorgan Archives].'
+
+- **RES-179 Cardiff and District Congregational Board Records** —
+  canfod.glamarchives.gov.uk/collections (accessed 2026-12-04): 'Cofnodion Bwrdd Gynulleidfaol
+  Caerdydd a'r Cylch / Cardiff and District Congregational Board Records; 1928–c2001.' Also
+  listed at same session: 'Congregational Federation, Glamorgan, Collection; 1918–1984; D794.'
+
+- **RES-180 Cardiff Business and Professional Women's Club Records (D677)** —
+  canfod.glamarchives.gov.uk/collections (accessed 2026-12-04): 'Cardiff Business and
+  Professional Women's Club, Records; 1940–1999; D677.' Companion collection from same browse:
+  'Cardiff Business and Professional Women's Club' — archive of club affiliated with the British
+  Federation of Business and Professional Women's Clubs.
+
+## Drops with reasons
+- Cardiff Naturalists' Society Collection: already in table as RES-028.
+- Welsh National Opera Records (NLW): held at National Library of Wales, Aberystwyth — not
+  Cardiff-based repository; DROPPED.
+- Cardiff Incorporated Chamber of Commerce Records: already in table as RES-124.
+- Cardiff Bay Development Corporation Records: already in table as RES-025.
+- Cardiff RFC Digital Archive: already in table as RES-040.
+- Museum of Welsh Cricket Collection: already in table as RES-041.
+- Amalgamated Society of Railway Servants, Kenfig Hill Branch: Kenfig Hill = Bridgend, not
+  Cardiff; DROPPED per Cardiff-only scope rule.
+
