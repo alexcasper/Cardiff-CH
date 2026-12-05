@@ -13251,3 +13251,64 @@ curl, precedent RES-196..225). Full quotes are in each row's Notes.
 - **Women's Club Records**: RES-227.
 - **Local History Society Archive**: RES-228 (cf. RES-022).
 - **Citizen Scrapbook of Urban Change**: RES-230.
+
+---
+
+# Continuation batch 176 — sources
+
+Five new organisation entries (ORG-212..216): a heritage writers' circle, a civic Rotary
+club, an east-Cardiff local history society (Rumney), a Welsh-language rugby club, and
+a multicultural community growing/arts project.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-212 Cardiff Writers' Circle** — cardiffwriterscircle.cymru (accessed 2026-12-05):
+  active flash fiction competition Oct 2026. literaturewales.org/writer-group/cardiff-
+  writers-circle (accessed 2026-12-05): meets Heath Community Hall CF14 4EP. cardiff.
+  moderngov.co.uk/documents/s73074/Item%204%20Cover%20Report.pdf (accessed 2026-12-05):
+  'CWC is one of the longest-running creative writing groups in the UK and oldest in Wales;
+  established 6 May 1947; ~40 active members; five annual competitions; Glamorgan Archives
+  D1946 (1947-2022).' Note: no charity registration; unregistered voluntary group.
+
+- **ORG-213 Cardiff Bay Rotary Club** — rotary-ribi.org/clubs/homepage.php?ClubID=1646
+  (accessed 2026-12-05): active Dec 2026 programme (8 Dec talk, 15 Dec Christmas Dinner);
+  Novotel, Schooner Way CF10 4RT. Charity Commission charity 1038796 (ROTARY CLUB OF
+  CARDIFF BAY TRUST FUND), on time, address 15 Eton Court Cardiff CF14 4HZ.
+
+- **ORG-214 Rumney and District Local History Society** — roathlocalhistorysociety.org
+  newsletters March and May 2026 (accessed 2026-12-05): confirms AGM 13 Mar 2026 and
+  film event 14 May 2026; meets second Thursday monthly at Rumney Baptist Church Hall,
+  Tyr-Y-Sarn Road, Rumney CF3 3BD. dewis.wales/ResourceDirectory/ViewResource.aspx?id=5721
+  (accessed 2026-12-05): 'well respected; publishes historical books; CF3 3BD.'
+  ⚠️ District_Base 'Roath' is nearest established taxonomy value; Rumney CF3 3BD is
+  east Cardiff with no specific District taxonomy label — flagged per SITE-197 precedent.
+
+- **ORG-215 Clwb Rygbi Cymry Caerdydd** — nation.cymru/feature/welsh-language-rugby-team-
+  to-celebrate-sixty-year-anniversary (accessed 2026-12-05, published 17 Apr 2026):
+  'formed in 1967; entering 60th year; promoted to WRU Division 1 East Central 2026-27;
+  nomadic existence; vibrant social activities through medium of Welsh.' Companies House
+  10385832 (youth section CLWB RYGBI IEUENCTID CWINS CYMRAEG CAERDYDD CYF, 53 Kings Road
+  Canton CF11 9DA; active, next accounts to 31 Jul 2026).
+
+- **ORG-216 Global Gardens Project** — globalgardensproject.co.uk (accessed 2026-12-05):
+  'Yr Ardd community dance project summer 2026; 10th Birthday Celebration 26 Sep 2026.'
+  farmgarden.org.uk/org/public-profile/60780 (accessed 2026-12-05): 'Flaxland Allotments,
+  Sachville Avenue, Gabalfa, Cardiff, CF14 3NE.' foodcardiff.com Autumn Food Festival 2026
+  programme (accessed 2026-12-05): 'Global Gardens CF14 3NE.' Note: unregistered community
+  project; no charity or CIC registration found; District_Base 'Cathays' per SITE-238
+  (Park Lodge Gabalfa) Gabalfa precedent.
+
+## Drops with reasons
+- Côrdydd: ORG-066 (already in table)
+- Polish Saturday School: ORG-166 (already in table)
+- St Alban's Concert Band: ORG-178 (already in table)
+- Cardiff and Vale Youth Orchestra: ORG-179 (already in table)
+- Cardiff Camera Club: ORG-153 (already in table)
+- Cardiff Naturalists' Society: ORG-039 (already in table)
+- City of Cardiff (Melingriffith) Brass Band: ORG-131 (already in table)
+- Roath Local History Society: ORG-149 (already in table)
+- Llanishen Local History Society: records deposited at GA 2024 (accession 2024/76,
+  reference D1941; records 1990-2005) — likely dissolved; DROPPED as potentially inactive.
+- Probus Club of Cardiff: records at GA (D1978; records 1976-2015) — likely dissolved;
+  the archive receipt indicates cessation; DROPPED.
+
