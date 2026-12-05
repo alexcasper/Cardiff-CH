@@ -15389,3 +15389,71 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+---
+## Batch 213 (ORG-274..275) — 2026-12-05
+NOTE: Only 2 entries delivered. The candidate pool for new Cardiff cultural
+organisations (ORG-001..275) is now extremely thin. Full exhaustion search was
+run across: all 5 pages of opencharity.wales Cardiff arts charities sorted by
+name (212 total), ACW Capital Investment Fund 2026 recipients, ACW Create
+recipients, C3SC member directory, Companies House targeted CIC searches,
+multiple discovery pools. See Drops section for full accounting.
+### ORG-274 Creative Circle Cardiff C.I.C.
+- Companies House company 15578797: https://find-and-update.company-information.service.gov.uk/company/15578797 (accessed 2026-12-05)
+- C3SC member profile: https://membership.c3sc.org.uk/charity/creative-circle-cardiff-cic/ (accessed 2026-12-05): "youth-led creative organisation supporting young people and underrepresented communities to access opportunities within Wales' creative industries"
+- 360Giving: https://grantnav.threesixtygiving.org/grant/360G-tnlcomfund-a0rP200000Da2qMIAR (accessed 2026-12-05): NLCF £20,000 award Jun 2024, ward Butetown Cardiff
+- findthatcharity.uk: ACW grant 'RECLAIM - FROM GRASSROOTS TO GROWTH' £40,500 May 2025 + 'CREATIVE FUTURES' £47,500 Nov 2024 confirmed
+- C3SC new members article: https://c3sc.org.uk/growing-our-community-the-new-members-we-welcomed-from-september/ (accessed 2026-12-05): listed as new C3SC member September 2026
+### ORG-275 The Friends of St Martin's Music
+- Charity Commission reg. 1198708: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5196969/full-print (accessed 2026-12-05): "The Friends of St Martin's Music supports music-making at the Church of St Martin in Roath; grants and awards to choral and organ scholars who are university students; St Martins Vicarage Strathnairn Street Cardiff CF24 3JL; income £17,521 / spending £13,716 (year ending 31 Aug 2025)"
+- Annual accounts PDF: https://files.opencharities.uk/ew/1198708/2025-08-31-accounts.pdf (accessed 2026-12-05): "FOSMM has made a positive impact on the musical life of St Martin in Roath; Choral Evensong costs £1,918; scholarships £10,513; FUTURE PLANS: perform four concerts in 2026 two in May and two later in the year"
+- No website listed on charity register
+### Drops (Batch 213)
+**Previously covered (all checked in this batch before exclusion):**
+- Cardiff Baroque (charity 1213636) — already ORG-061
+- The Forget-me-not Chorus Cardiff (charity 1151812) — already ORG-120
+- Capital Youth Music (charity 1209091) — already ORG-127
+- City Voices Cardiff (charity 1209487) — already ORG-132
+- National Youth Arts Wales (charity 1170643) — already ORG-035
+- The Learned Society of Wales (charity 1168622) — already ORG-130
+- Grangetown Muslim Cultural Centre (charity 700085) — already ORG-175
+- Cardiff Philharmonic Orchestra (charity 1145130) — already ORG-045
+- Cardiff u3a (charity 1033518) — already ORG-146
+- KLAT MAG CIC (company 16048995) — already ORG-090
+- Ardour Academy (company 11736387) — already ORG-091
+- Sound Progression (charity 1190897) — already ORG-064
+- Making Music Changing Lives (charity 1148447) — already ORG-272
+- Mercury Theatre Wales (charity 1185530) — already ORG-117
+- The Other Room (charity 1157886) — already ORG-081
+- Iris Prize Outreach (charity 1149914) — already ORG-023
+- UCAN Productions (charity 1201369) — already ORG-072
+- Makers Guild in Wales (charity 1113675) — already ORG-049
+- Theatr Iolo (charity 1067810) — already ORG-033
+- Rubicon Dance / Welsh Dance Theatre Trust (charity 269068) — already ORG-029
+- City of Cardiff Melingriffith Brass Band (charity 1083583) — already ORG-131
+- Cardiff Male Choir (charity 508562) — already ORG-147
+- Contemporary Art Society for Wales (charity 247947) — already ORG-083
+- National Dance Company Wales (charity 326227) — already ORG-011
+- Music Theatre Wales (charity 1039757) — already ORG-034
+- National Museum of Wales (charity 525774) — already ORG-005
+- ProMo Cymru (charity 1094652) — already ORG-113
+- Friends Museum Wales (charity 701990) — already ORG-180
+**Dropped (geographic or other rule):**
+- Debre Selam Community Hub Ltd (company 17389327) — incorporated 9 Aug 2026 (current year)
+- Ukrainian Hub Cymru Wales (charity 1219099) — incorporated 3 Aug 2026 (current year)
+- Sensory Cynfas/Canvas (charity 1217425) — registered 30 Mar 2026 (current year); address NP12 (not Cardiff)
+- Welsh African Visual and Expressive Arts WAVE CIC (company 16920735) — incorporated Dec 2025; no demonstrable track record or public programme found
+- Disability Arts Cymru (charity 1176578) — registered contact address Carmarthenshire; geographic drop
+- Chinese in Wales Association CIWA (charity 1175444) — head office Swansea SA1; geographic drop
+- Common/Wealth (charity 1185967) — registered address Bradford BD1; geographic drop
+- The Waterloo Association (charity 269938) — national/international military history society; not Cardiff-specific cultural
+- Cardiff Book Festival (charity 1171146) — registered address Pontypridd CF37; geographic drop
+- NAID (charity 1104093) — primarily welfare/Bangladesh relief; not cultural arts
+- The FAN Charity (charity 1134900) — primarily social cohesion conversation groups; not cultural arts programming
+- The Gains Heritage Foundation (charity 1216359) — registered Jan 2026 (current year)
+- The Palaeontographical Society (charity 1216779) — registered Feb 2026 (current year)
+- Cwlwm Celtaidd (charity 1186892) — removed from register 4 Jun 2026 (dissolved)
+- Ministry of Life Education (charity 1217269) — registered Mar 2026 (current year)
+- Young Voices Foundation (charity 1137635) — primarily national/UK-wide school choir programme; not Cardiff-specific cultural org
+### Candidate FAC terms (new Org_Type values introduced, Batch 213)
+- Youth-Led Creative Arts CIC (ORG-274 Creative Circle Cardiff C.I.C.)
+- Church Music Friends & Scholarship Charity (ORG-275 The Friends of St Martin's Music)
