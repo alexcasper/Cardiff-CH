@@ -11126,3 +11126,66 @@ Five new resource entries (RES-171..RES-175). All URLs accessed 2026-12-04.
 - **Corporate Heritage Collection (brewing)**: RES-173.
 - **Hospital Heritage Society Collection**: RES-174.
 - **Transport Preservation Collection**: RES-175.
+
+---
+
+# Continuation batch 144 — sources
+
+Five new organisation entries (ORG-177..181): community music/performing arts groups, a youth
+orchestra support charity, a museum friends society, and a community photography club.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-177 Canton Chorus** — register-of-charities.charitycommission.gov.uk charity 1166663
+  (accessed 2026-12-04): 'CANTON CHORUS; on time FY Aug 2025; Advancing... public education in
+  the art of choral singing... for the benefit of the public in the Canton district of Cardiff.'
+  cantonchorus.org.uk/about (accessed 2026-12-04): 'Established in 1990; Wednesday 7.15pm,
+  Canton Uniting Church CF5 1LQ; next concert 7 Feb 2026 — Brahms Schicksalslied + Dvořák
+  Mass in D; registered charity 1166663.' cantonchorus.org.uk (accessed 2026-12-04): 'winter
+  concert Jan 31st 2027, Church of the Resurrection Ely; Copyright 2026.'
+
+- **ORG-178 St Alban's Concert Band (Cardiff)** — register-of-charities.charitycommission.gov.uk
+  charity 1200284 (accessed 2026-12-04): 'ST ALBAN\'S CONCERT BAND (CARDIFF); CIO registered
+  05 Sep 2022; on time FY May 2024; musical ensemble in Cardiff... also known as St Albans
+  Military Band.' stalbansconcertbandcardiff.org (accessed 2026-12-04): '125 years of history,
+  based in Whitchurch in Cardiff; 2026 concerts: 14 Nov Remembrance — Whitchurch Methodist
+  Church; 12 Dec Christmas — Whitchurch Methodist Church.'
+
+- **ORG-179 Cardiff and Vale Youth Orchestra Association** — register-of-charities.charitycommission
+  .gov.uk charity 510840 (accessed 2026-12-04): 'on time (FY Aug 2025, received 06 May 2026);
+  to advance the musical education of children and young persons in Cardiff County and the Vale
+  of Glamorgan; c/o Mrs R Davies, 19 Windway Road, Cardiff CF5 1AF.'
+  cfmusiceducation.co.uk/youth-orchestra/ (accessed 2026-12-04): 'Founded 1975; rehearses
+  weekly at Cardiff High School; three concerts annually; Term 1 Autumn 2026: 18 Sep–27 Nov.'
+
+- **ORG-180 Friends Museum Wales (Cyfeillion Amgueddfa Cymru)** — register-of-charities
+  .charitycommission.gov.uk charity 701990 (accessed 2026-12-04): 'on time (FY 31 Mar 2026,
+  received 21 Aug 2026); to promote the National Museum Wales; 60 Ardwyn Pantmawr, Cardiff
+  CF14 7HD; www.friendsmuseumwales.org.uk.' friendsmuseumwales.org.uk (accessed 2026-12-04):
+  'Founded 1955; monthly public lectures and Zoom talks on art, history and science; excursions
+  UK and abroad; The Friends funding of Watkin Williams-Wynne organ recitals at NMC resumes
+  following servicing; Registered Charity No. 701990.'
+
+- **ORG-181 Whitchurch (Cardiff) Camera Club** — whitchurchcardiffcameraclub.com (accessed
+  2026-12-04): 'well established, growing, diverse, modern and active camera club; Tuesday
+  7:00–8.30pm, Whitchurch Community Centre, Old Church Road, Whitchurch, Cardiff CF14 1AD;
+  practical evenings, external speakers, inter-club competitions, field visits.'
+  whitchurchcardiffcameraclub.com/join-wcc (accessed 2026-12-04): 'new season starts in
+  September; Tuesday 7:00–8.30pm, Whitchurch Community Centre CF14 1AD.' No charity
+  registration found — unincorporated community club. Precedent: ORG-172 Let's Get Crafty
+  (unincorporated residents' group) established that unincorporated clubs are in scope.
+
+## Drops with reasons
+- Menter Caerdydd: already in table as ORG-004.
+- Penarth Operatic and Dramatic Society (charity 1059300): registered address Penarth, Vale of
+  Glamorgan — not Cardiff-based; DROPPED per Cardiff-only scope rule.
+- Cardiff Camera Club: already in table as ORG-153.
+- City of Cardiff Symphony Orchestra: already in table as ORG-133.
+- Music Theatre Wales: already in table as ORG-034.
+- Ffotogallery Wales: already in table as ORG-014.
+- Eisteddfod Genedlaethol Cymru: already in table as ORG-052.
+- Urdd Gobaith Cymru: registered office Bala, Gwynedd — national organisation, not
+  Cardiff-based for org table purposes; DROPPED.
+- Cymdeithas yr Iaith Gymraeg: headquarters Aberystwyth, advocacy group not arts/culture
+  programme provider; DROPPED.
+
