@@ -11189,3 +11189,71 @@ orchestra support charity, a museum friends society, and a community photography
 - Cymdeithas yr Iaith Gymraeg: headquarters Aberystwyth, advocacy group not arts/culture
   programme provider; DROPPED.
 
+
+---
+
+# Continuation batch 145 — sources (sites, thirty-first round)
+
+Five new site entries (SITE-197..SITE-201). All URLs accessed 2026-12-04;
+full quotes are in each row's Source_Provenance.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-197 Llanrumney Hall (Neuadd Llanrhymni)**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13646
+  (Grade II*, designated 19/05/1975);
+  https://en.wikipedia.org/wiki/Llanrumney_Hall (Welsh name; community trust
+  2015; Cardiff Council owner); https://www.llanrumneyhall.org/ (community
+  hub open since spring 2019; Ball Road CF3 4JJ). The organiser site is live
+  (read via the extract tool) but returns 403 to scripted curl (Wix bot
+  filter). Venue for EVT-164 and EVT-170. District flag: east Cardiff
+  (Llanrumney) has no taxonomy label, so the nearest established value is
+  Roath (SITE-174 STAR Hub precedent). Alex may want an east-Cardiff label.
+- **SITE-198 Old Church Rooms (Radyr)**:
+  https://radyr.org.uk/clubs/local-history/old-church-rooms-history/
+  (1880 National School by John Pritchard; bought by the Community Council 1988);
+  https://radyr.org.uk/directory/674/ and https://radyr.org.uk/directory/
+  (four hire rooms; RMA Film Club; Local History Society);
+  https://www.rmfestival.org.uk/events/ (2026 festival events at the venue).
+  Community Council site radyr-morganstown-cc.gov.uk did not resolve from
+  here; ownership cited via the community site and Dennis Hellyar Architects
+  (https://www.dennishellyar-architects.com/projects/the-old-church-rooms).
+  Note: Radyr Hub (library) shares the Park Road CF15 8DF postcode; it is
+  not added separately.
+- **SITE-199 Rhydypennau Hub (Library) / Hyb Rhydypennau**:
+  https://cardiffhubs.co.uk/hub/rhydypennau-hub/ and
+  https://hybiaucaerdydd.co.uk/hub/rhydypennau-hub/ (Llandennis Road,
+  Cyncoed CF23 6EG; library services). Cyncoed is mapped to Roath (SITE-194
+  precedent).
+- **SITE-200 Llanishen Hub (Library) / Hyb Llanisien**:
+  https://cardiffhubs.co.uk/hub/llanishen-hub/ and
+  https://hybiaucaerdydd.co.uk/hub/llanishen-hub/ (11 Station Road CF14 5LS;
+  library service).
+- **SITE-201 Cardiff Bay Barrage / Morglawdd Bae Caerdydd**:
+  https://en.wikipedia.org/wiki/Cardiff_Bay_Barrage (1994-1999
+  construction; public 2001; 1.1 km; Cardiff Harbour Authority);
+  https://www.cardiffharbour.com/attraction/cardiff-bay-barrage/ (embankment,
+  Skate Plaza; 23 Nov 2026 closure notice);
+  https://www.cardiffharbour.com/attraction/cardiff-bay-trail/.
+  Note: the structure reaches Penarth Head (Vale of Glamorgan) at its west end.
+
+## Dropped / not added (batch 145)
+
+- **Gaiety Cinema, City Road**: demolition is approved (prior approval
+  23/02920/PRAP; 25/00437/FUL granted 28 May 2026; conditions discharged
+  26 Oct 2026). It is being replaced by flats, so it is not a durable site.
+- **Roath Branch Library, Newport Road (Grade II, Cadw 18642)**: closed
+  2014-15 with no current public or cultural use found; held back rather
+  than listed as a venue.
+- **Canton, Avenue (Ely) and Tivoli cinema buildings**: converted to a
+  supermarket, a gym and a garage showroom, with little cinema fabric left
+  (cinematreasures.org).
+- **Radyr Hub**: same Park Road site as SITE-198, so not added separately.
+
+## Candidate FAC terms (needs alex)
+
+- **Geography: East Cardiff (Llanrumney/Rumney/St Mellons)**: SITE-197.
+- **Historic House as Community Hub**: SITE-197.
+- **Former Church School / Village Community Rooms**: SITE-198.
+- **Branch Library Hub**: SITE-199, SITE-200.
+- **Waterfront Engineering Landmark**: SITE-201.
