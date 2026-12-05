@@ -14790,3 +14790,49 @@ All five entries sourced from: cardiff.moderngov.co.uk/documents/s96696/Report%2
   from the Jun-Aug 2026 quarterly report on cardiff.moderngov.co.uk; no unconfirmed
   refs used per batch-192-193 audit guidance.
 
+---
+# Continuation batch 201 — organisations (forty-seventh round; ORG-244..248)
+All accessed 2026-12-05.
+- **ORG-244 Friends of Bute Park** — https://bute-park.com/friends-bute-park/ (Cardiff Council's
+  Bute Park site; HTTP 200, accessed 2026-12-05): "The Friends of Bute Park are a group of residents
+  who love and enjoy Bute Park ... Visitor Centre staffing on Saturdays ... Talks and demonstrations
+  in the meeting room in the Visitor Centre ... Membership costs £10 per year". FLAG: own domain
+  buteparkfriends.org returns HTTP 403 to scripts (live, bot-blocked); council page used as Website.
+- **ORG-245 Cardiff Bach Choir** — https://www.cardiffbachoir.org.uk/ (HTTP 200, accessed 2026-12-05):
+  "mixed voice choir of about 65-70 members ... most frequently at Llandaff Cathedral ... two full
+  concerts per year ... Come and Sing event in October/November ... Next Concert Brahms' Ein Deutsches
+  Requiem Saturday 16th January 2027"; https://www.cardiffbachoir.org.uk/rehearsals.html (rehearsals
+  at Coed Glas Primary School, Llanishen); https://www.cardiffbachoir.org.uk/choirs-history.html
+  (formed 1962 by Clifford Bunford); https://www.cardiffbachoir.org.uk/charitable-status.html (charity
+  1115503) - all HTTP 200, accessed 2026-12-05.
+- **ORG-246 Radyr and Morganstown Local History Society** — https://radyr.org.uk/clubs/local-history/
+  (HTTP 200, accessed 2026-12-05; programme section dated 2020); current activity confirmed by
+  https://www.rmfestival.org.uk/events/festival-walk/ ("Organised by the Radyr & Morganstown Local
+  History Society") and http://cathayscemetery.coffeecup.com/news.html ("Radyr & Morganstown
+  Festival 2026 Heritage Walk - 03 May 2026 ... for the Radyr & Morganstown Local History Society")
+  - both HTTP 200, accessed 2026-12-05. Listed at https://glamorganhistory.org/local-history-societies/.
+- **ORG-247 Lisvane Historical Society** — https://lisvanecommunity.org.uk/the-community/lisvane-history
+  (HTTP 200, accessed 2026-12-05): "established in January 2006 ... Recent Talks were Monday 27 April
+  2026 - Taff and the Tide ... Monday 22nd February 2026 - The History of the Old School".
+- **ORG-248 Lisvane Graig Protection Society** — https://lisvanecommunity.org.uk/social-sport-leisure/lisvane-graig-protection-society
+  (HTTP 200, accessed 2026-12-05): "originally established in 1972 ... produces the Footpaths Around
+  Lisvane booklet ... In collaboration with Lisvane Historical Society, we have produced a Heritage
+  Trail Leaflet ... autumn walk this year was on Saturday 5th of September".
+District FLAGS (strict pool): Llanishen (ORG-245), Radyr (ORG-246) and Lisvane (ORG-247, ORG-248)
+are mapped to 'Tongwynlais (North Cardiff)', the value already used for north-Cardiff suburbs by
+ORG-137/174/185/186/208/218. NOTE for coordinator: the b201 brief lists Lisvane, Llanedeyrn,
+Llanishen and Butetown as "established by use", but none appears in District_Base of
+data/organisations_agents.csv or in data/sites_venues.csv on origin/main abe165c, so the existing
+precedent value was used rather than introducing a new label.
+Drops / checked:
+- Llandaff Society (ORG-152) and Rhiwbina Society (ORG-200) - already ORG rows.
+- Friends of Roath Park (ORG-145), Friends of Cathays Cemetery (ORG-148), Cardiff u3a (ORG-146),
+  Whitchurch History Cymru (ORG-157), RCTS South Wales (ORG-218), Cardiff-Stuttgart (ORG-183) and
+  other twinning bodies - covered.
+- Friends of Whitchurch Hospital - only a press mention of a pre-closure exhibition; no live group.
+- Friends of Victoria Park - Facebook group / X only; no organiser page.
+- Friends of Glamorgan Archives - no such body found (archives newsletter only).
+- Further scout/guide groups - none with live pages beyond those covered.
+## Candidate FAC terms (needs alex)
+- Park Friends Group.
+- Amenity / Footpaths Protection Society.
