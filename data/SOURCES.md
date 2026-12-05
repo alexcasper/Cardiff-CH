@@ -16859,3 +16859,41 @@ precedent).
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 241 — archives/resources (RES-409..413)
+
+Five new entries (5 of 5), all accessed 2026-12-05. Pools: NLW archives keyword browse ('Cardiff' pp.35-50,
+3 rows), Glamorgan Archives standalone quarterly reports not previously mined (s33704, s38136, s48475, s74878,
+s80698, s83446; 1 row), People's Collection Wales held lead (1 row). Borderline Cardiff-by-career: RES-411
+(A.O.H. Jarman, Bangor-born; Cardiff professor and Cardiff resident) and RES-413 (Aneirin Talfan Davies,
+Carmarthenshire-born; BBC Wales, Cardiff, Head of Programmes 1966-70). RES-110 precedent.
+
+## data/seeds/archives_resources.csv
+
+- **RES-409 Lord Callaghan (New Welsh National Assembly Building) Papers (NLW, LORCAL)** —
+  https://archives.library.wales/index.php/lord-callaghan-new-welsh-national-assembly-building-papers (accessed 2026-12-05).
+- **RES-410 Cardiff United Synagogue Choir, 'Dream Of Nations' Papers (Glamorgan Archives, D1710)** —
+  https://glamorgan.epexio.com/en/records/D1710 (accessed 2026-12-05);
+  https://cardiff.moderngov.co.uk/documents/s33704/Report%20for%20the%20period%201%20June%20-%2031%20August%202019.pdf (accessed 2026-12-05);
+  https://www.peoplescollection.wales/items/1008711 (accessed 2026-12-05).
+- **RES-411 Papurau A.O.H Jarman (NLW, AHJARM)** [borderline] —
+  https://archives.library.wales/index.php/papurau-a-o-h-jarman (accessed 2026-12-05);
+  https://biography.wales/article/s6-JARM-HUG-1911.html (accessed 2026-12-05).
+- **RES-412 St Catherine's Church, Canton (PCW)** — https://www.peoplescollection.wales/users/112376 (accessed 2026-12-05).
+- **RES-413 Papurau Aneirin Talfan Davies (NLW, ANEIES)** [borderline] —
+  https://archives.library.wales/index.php/papurau-aneirin-talfan-davies-2 (accessed 2026-12-05).
+
+## Dropped / not added
+- GA standalone reports: D1789 Butetown Free Open-air Carnival Records (single 1983 programme - held), D1790 New
+  Theatre programme 1942 and D1763 Cardiff Castle handbook (single items), D1745 CRAB papers (= RES-066), D1964
+  Royal Arch Masons (= RES-197), D1706 Stanley Soffa and D1709 Schwartz Jewish deposits (general community papers,
+  close to RES-033), D2042 Old Whitchurch postcards (two postcards), D1692 Canton planning study, D1684, D1690,
+  D1300, D1758, D2036, D2049, D2064 (GLHS receipt books; society in RES-022).
+- NLW: New Welsh Review Archive (journal not stated as Cardiff-based; Cardiff donor only), Welsh Teldisc Records
+  (Swansea/Pontardawe), BBC Scripts (= RES-044), Dictionary of Artists in Wales (national), MPs' and politicians'
+  papers.
+
+## Candidate FAC terms (needs alex)
+- None.
