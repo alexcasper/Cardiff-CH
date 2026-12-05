@@ -16469,3 +16469,49 @@ Caerdydd' custodian form (as RES-191) for the Cardiff University rows.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 232 — archives/resources (RES-365..369)
+
+Five new entries (5 of 5), all accessed 2026-12-05. No Cardiff-link flags: all five are Cardiff
+projects or community archives documenting Cardiff (Butetown, Cardiff live music, Cardiff in WWI).
+Pool: People's Collection Wales contributor accounts and collections (web_search
+'site:peoplescollection.wales/users|collections Cardiff ...', then curl of each page; og/meta description
+and item titles read from the HTML, HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-365 Bay Life Archive (People's Collection Wales)** — https://www.peoplescollection.wales/users/9858
+  (accessed 2026-12-05): Butetown community archive of photographs, memorabilia, oral histories and
+  artefacts collected over three decades. Parent account of RES-364.
+- **RES-366 Our City, Our Stories: Cardiff Live Music Heritage Oral History Collection** —
+  https://www.peoplescollection.wales/users/128589 (accessed 2026-12-05): Cardiff Council-led
+  intergenerational oral history project; launch article
+  https://cardiffmusiccity.wales/2026/04/28/our-city-our-stories-new-intergenerational-oral-history-project-launches
+  (accessed 2026-12-05) states recordings are archived at Glamorgan Archives and PCW.
+- **RES-367 Tiger Bay and the Rainbow Club Film and Oral History Collection** —
+  https://www.peoplescollection.wales/collections/1830831 (accessed 2026-12-05): Malcolm Capener's 1950s-60s
+  amateur film of Tiger Bay, late-1980s Tiger Bay and Cardiff Docks oral histories, 2021 responses by
+  Kyle Legall and Catrin M S Davies; uploaded by Unlocking Our Sound Heritage.
+- **RES-368 Cardiff Remembers First World War Collection** —
+  https://www.peoplescollection.wales/users/8796 (accessed 2026-12-05): Heritage Lottery Funded community
+  project on how WWI affected Cardiff; letters and objects.
+- **RES-369 Stories//Straeon: Cardiff Home Front Charities 1914-1920 Collection** —
+  https://www.peoplescollection.wales/users/11538 (accessed 2026-12-05): volunteer project on Cardiff WWI
+  charities. Its listed website http://stories.vcscymru.org.uk did not resolve on 2026-12-05.
+
+Name_CY: no confirmed Welsh titles; EN repeated.
+
+## Dropped / not added
+- PCW 'Paintings by Charles Byrd' (377502, Gathering the Jewels): Cardiff scenes, but the works sit
+  within the Cardiff Council art collection already covered by RES-096.
+- PCW Shaykh Said Ismail (2069496), Neil Sinclair (2065501), Abse family, Somali, Worship in Wales,
+  Jewish families: curated biographical/thematic selections rather than archives - held.
+- PCW Jewish communities oral history clips (1573766): south Wales-wide selection; overlaps RES-113/248.
+- PCW Trinity Drama Group (Penarth), Taylor Swift Eras Tour 2024 (event snapshot), Geoff Charles
+  theatres (Wales-wide), Diversions dance album (covered by RES-070): out of scope or covered.
+- Still held from b231: NLW ex 981 Gwyl Ifan printed material; Dewi-Prys Thomas Papers.
+
+## Candidate FAC terms (needs alex)
+- None.
