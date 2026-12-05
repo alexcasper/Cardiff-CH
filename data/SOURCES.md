@@ -14632,3 +14632,59 @@ Drops / checked:
 - Welsh-language Women's Movement Branch (Merched y Wawr cangen).
 - Conservation-Area Residents' Society.
 - Learned-Society Local Branch (online).
+
+---
+
+# Continuation batch 198 — sources
+
+Five new site entries (SITE-285..289): three Cadw Grade II listed Victorian footbridges in
+Roath Park (early concrete and cast-iron), and the Grade II listed Whitchurch Hospital with
+its separately listed chapel.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-285 Footbridge over Roath Brook in Roath Park Pleasure Gardens** — Cadw FullReport
+  id=14764 (accessed 2026-12-05): 'Grade II; Designated 27/07/1994; Roath community; built
+  1894; rare-surviving early concrete bridge with intricate Celtic detail not normally associated
+  with concrete construction; listed for contribution to Roath Park character and group value.'
+  Parent SITE-049 (Roath Park).
+
+- **SITE-286 Footbridge over Roath Brook near the Lake Dam** — Cadw FullReport id=14765
+  (accessed 2026-12-05): 'Grade II; Designated 27/07/1994; Cyncoed community; reinforced
+  concrete, late C19/early C20, probably c1894; one of 3 botanic garden bridges.' Cadw parks
+  report id=215 (accessed 2026-12-05): 'Three listed bridges (14765; 14766; 14767) span the
+  Nant Fawr between west and east areas of Botanic Garden.' Parent SITE-049.
+
+- **SITE-287 Footbridge over Roath Brook between Lake and Conservatory** — Cadw FullReport
+  id=14767 (accessed 2026-12-05): 'Grade II; Designated 27/07/1994; Cyncoed community;
+  cast-iron; manufactured by J Lysaght Ltd, Bristol; probably c1894; heraldic emblems with 3
+  chevrons of Glamorgan; listed as one of the few original structures in Roath Park.' Parent
+  SITE-049.
+
+- **SITE-288 Whitchurch Hospital (Former Cardiff Lunatic Asylum)** — britishlistedbuildings.co.uk/
+  300011715 (accessed 2026-12-05): 'Grade II; Cadw Source ID 11715; Listing Date 15 April
+  1994; Whitchurch, Cardiff; built 1902-1908; originally Cardiff Lunatic Asylum; architects
+  Messrs Oatley and Skinner of Bristol; recreation hall, bakery, kitchen; Welsh Metropolitan
+  War Hospital 1914-1919; Ministry of Health 1948.' Cadw parks report id=253 (accessed
+  2026-12-05): 'Registered Historic Park & Garden PGW(Gm)66(CDF); Grade II; 2022; grounds
+  of one of the most important Edwardian asylums in Wales; group value with hospital, chapel
+  and six octagonal shelters.'
+
+- **SITE-289 Chapel at Whitchurch Hospital** — Cadw FullReport id=11714 (accessed 2026-12-05):
+  'Grade II; Designated 15/04/1994; Whitchurch, Cardiff; built 1902-1908; designed for 750
+  patients and 150 staff; lancet-style chapel, red brick with Bath stone; aisled nave and
+  chancel; stained glass art-nouveau design; listed for group value with main hospital.' Also
+  coflein.gov.uk/en/site/97192 (accessed 2026-12-05): 'NPRN 97192; Whitchurch, Cardiff;
+  Gothick red brick with castellated chimney tower.' Parent SITE-288.
+
+## Drops with reasons
+- Llandaff Cathedral Chapter House: integral to Llandaff Cathedral (Cadw 13710 Grade I) which
+  is already SITE-033; Chapter House not separately listed; DROPPED.
+- Bishop's Palace, Llandaff: already SITE-056 in table.
+- Fourth Roath Park botanic garden footbridge (Cadw 14766, near conservatory): same group
+  as SITE-286/287; not included to avoid excessive same-type entries.
+- Whitchurch Hospital sixth octagonal shelters: not individually identified with separate
+  Cadw refs in sources checked; DROPPED pending.
+- Rompney Castle (112 Wentloog Road, Rumney): a modern pub name, not a medieval castle
+  heritage site; DROPPED.
+
