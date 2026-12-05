@@ -15511,3 +15511,59 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+---
+## Batch 215 (ORG-276..280) — 2026-12-05
+Pools mined: CICTools Cardiff arts CICs (address-verified against Companies House
+to exclude CF14 8LH default registrations), Welsh Government Grassroots Culture
+Grant FOI PDF (atisn27362doc1_0.pdf, September 2026), ACW Capital Fund recipients,
+Companies House targeted search for new Cardiff performing arts / visual arts CICs.
+### ORG-276 Now in a Minute Media CBC
+- Companies House company 13264714: https://find-and-update.company-information.service.gov.uk/company/13264714 (accessed 2026-12-05)
+- Website: https://nowinaminute.wales (accessed 2026-12-05): "Media by Welsh Muslims; platform, inspire and encourage participation in creative spaces"
+- Halal food festival at WMC Jun 2026 + Henna Craft & Colour Red Dragon Centre May 2026: https://linkedin.com/company/now-in-a-minute-media (accessed 2026-12-05)
+- Eisteddfod panel: https://eisteddfod.wales/festival/2026/programme/where-welsh-and-islamic-creativity-meet (accessed 2026-12-05): "7 August 2026, Societies Tent"
+- Welsh Government Grassroots Culture Grant PDF: https://www.gov.wales/sites/default/files/publications/2026-09/atisn27362doc1_0.pdf (accessed 2026-12-05): £4,000 (2023–24) + £6,000 (2024–25)
+- Address change Oct 2026 confirmed: https://corpium.co.uk/company/13264714-now-in-a-minute-media-cbc (accessed 2026-12-05)
+### ORG-277 Jhoom Arts CIC
+- Companies House company 16792397: https://find-and-update.company-information.service.gov.uk/company/16792397 (accessed 2026-12-05): active CIC, incorporated 17 Oct 2025, SIC 90010 Performing arts
+- Website: https://www.jhoomtheatre.co.uk (accessed 2026-12-05): "Creating work by, for and with the South Asian diaspora in Wales"
+- Directors confirmed: https://insightbase.com/uk/company/jhoom-arts-cic-16792397 (accessed 2026-12-05): Aliya Habib Mohammed CEO, Jafar Iqbal Producer, Sarah Rose Asante-Gregory Writer, Beth House Director
+- Note: Confirmation statement was overdue (due 30 Oct 2026, not yet filed); accounts up to date; company Active status confirmed
+### ORG-278 Our Visual World Ltd
+- Companies House company 16761754: https://find-and-update.company-information.service.gov.uk/company/16761754 (accessed 2026-12-05): incorporated 3 Oct 2025, 59 Clarence Embankment Cardiff CF10 5GR
+- Website: https://ourvisualworld.com/about (accessed 2026-12-05): "Supporting Deaf Visual Artists in South Wales; ACW Connect and Flourish project"
+- Welsh Government Grassroots Culture Grant PDF 2025–26: https://www.gov.wales/sites/default/files/publications/2026-09/atisn27362doc1_0.pdf (accessed 2026-12-05): "Our Visual World; £2,000; Deaf and hard of hearing community; aims to establish permanent visual arts space within Deaf Hub Wales, Cardiff"
+- Partner: Deaf Gwdihŵ CIC (ORG-097) confirmed as mutual company via Endole
+### ORG-279 Art360 Studio CIC
+- Companies House company 13172851: https://find-and-update.company-information.service.gov.uk/company/13172851 (accessed 2026-12-05): active CIC, incorporated 2 Feb 2021, 11 Felbrigg Crescent Pontprennau Cardiff CF23 8SE, SIC 73120+88990
+- Website: http://art360studio.co.uk (accessed 2026-12-05): "ART360 social enterprise to unearth invaluable stories of the unheard using creativity and the arts; VR, video making, photography"
+- Colours of Cardiff project: http://art360studio.co.uk/elementor-648 (accessed 2026-12-05): "Colours of Cardiff has been the beginning of an engaging journey for Art360 Studio"
+- CICTools listing confirms Cardiff arts category: https://cictools.co.uk/cic/13172851 (accessed 2026-12-05)
+- Company objects confirmed: 192.com (accessed 2026-12-05): "To Promote Its Targeted Communities - Minority Ethnic Communities In South Wales Through The Arts"
+### ORG-280 Cricket Wales
+- Charity 1215329 / Companies House 06140182: https://find-and-update.company-information.service.gov.uk/company/06140182 (accessed 2026-12-05): Sophia Gardens Stadium C/O Glamorgan Cricket Cardiff CF11 9XR, Active, SIC 93199
+- Charity registration: https://register-of-charities.charitycommission.gov.uk (accessed 2026-12-05): charity 1215329 registered 13 October 2025
+- Website: https://cricketwales.org.uk (accessed 2026-12-05): "Cricket Wales is a registered charity and one of 39 County Cricket Boards; recognised by Sport Wales and Welsh Government as the National Governing Body for cricket in Wales"
+- Charitable bequest page confirms charity number: https://cricketwales.org.uk/including-a-charitable-gift-in-your-will-to-support-our-work-to-grow-cricket-in-wales (accessed 2026-12-05)
+- Income £1.4M+ 18 staff confirmed via opencharity.wales data
+### Drops (Batch 215)
+**CICTools Cardiff — CF14 8LH default address (Companies House default) — not actual Cardiff:**
+- Canterbury City Show CIC (15523981): registered Canterbury Kent CT1 — CICTools location wrong
+- AVA (RD&D) C.I.C. (14262011): "Operating primarily in Nottingham" per CICTools
+- Multiple others checked individually against Companies House and confirmed non-Cardiff
+**Welsh Gov Grassroots Culture Grant — previously covered or dropped:**
+- All major Cardiff 2023-24 recipients: Fio (ORG-071), Gritty Films (ORG-102), Now in a Minute Theatre (ORG-085), Black Gold Productions (ORG-110), WOW Wales One World Choir (ORG-105), Hayaat Women Trust (ORG-106), Soel Connect (ORG-099), Horn Development Assoc (ORG-100), Route47 CIC (ORG-198), Taageero Cymru (ORG-126), Hindu Cultural Association (ORG-074) — ALL already in existing list
+- Romani Cultural and Arts Company: dissolved 17 Feb 2026 — HARD DROP
+- Black Girls' Space Cardiff: no charity or company registration found — no registered org
+- Wales Maharashtra Mandal Ltd (07791879): Active proposal to strike off — dissolution in progress
+- Community Cooperation Wales CIC (13843679): primarily community inclusion/employability, not cultural arts
+- Paallam Arts: Wrexham-based project per grant geographic area
+**Other drops:**
+- Canterbury City Show CIC: Canterbury Kent — geographic drop
+- Black Girls' Space Cardiff: unincorporated/not registered
+### Candidate FAC terms (new Org_Type values introduced, Batch 215)
+- Welsh Muslim Creative Media & Community CIC (ORG-276 Now in a Minute Media CBC)
+- South Asian Diaspora Theatre Company CIC (ORG-277 Jhoom Arts CIC)
+- Deaf-Led Visual Arts Organisation (ORG-278 Our Visual World Ltd)
+- BAME Community Immersive Arts CIC (ORG-279 Art360 Studio CIC)
+- National Cricket Governance Charity (ORG-280 Cricket Wales)
