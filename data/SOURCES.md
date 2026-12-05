@@ -16568,3 +16568,52 @@ Name_CY: English-only titles repeated with 'Archifau Morgannwg' / 'Casgliadau Ar
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 234 — archives/resources (RES-375..379)
+
+Five new entries (5 of 5), all accessed 2026-12-05. BORDERLINE CARDIFF-LINK NOTE (not non-Cardiff
+creators, but flagged for review): RES-375 Glyn Jones (born Merthyr) and RES-376 Gwyn Jones (born
+Blackwood) are Cardiff by career (Cardiff teaching posts / Cardiff chair of English), held at NLW rather
+than a Cardiff repository - same pattern as RES-110 (John Tripp, NLW). RES-378 is Wales-wide in subject
+but built by a Cardiff body (Horn Development Association, ORG-100). Pools: NLW Archives and Manuscripts
+(3), People's Collection Wales contributor accounts (2). TNA subject digests 2008-2023 and the newest
+Glamorgan pack (g8985, 12 Jun 2026) were re-checked first: no unused Cardiff cultural accessions.
+
+## data/seeds/archives_resources.csv
+
+- **RES-375 Glyn Jones Papers (NLW)** — https://archives.library.wales/index.php/glyn-jones-papers-2
+  (accessed 2026-12-05): GB 0210 GLYNJO, 43 boxes; teaching posts at Wood Street School and Glantaf
+  County School, Cardiff.
+- **RES-376 Gwyn Jones Papers (NLW)** — https://archives.library.wales/index.php/gwyn-jones-papers-2
+  (accessed 2026-12-05): GB 0210 GWYNJONES, 86 boxes; Cardiff chair of English 1964-75, The Welsh
+  Review, national theatre for Wales papers 1962-77.
+- **RES-377 Chronicle: Volunteering in Cardiff 1914-2014 Collection** —
+  https://www.peoplescollection.wales/users/10464 (accessed 2026-12-05): HLF project run by Cardiff
+  volunteers (VCS Cymru site); concert programmes, WWI letters, oral histories.
+- **RES-378 Black, Diverse & Welsh Heritage Collection (Horn Development Association)** —
+  https://www.peoplescollection.wales/users/2187 (accessed 2026-12-05);
+  https://www.peoplescollection.wales/collections/2279746 (accessed 2026-12-05);
+  https://tunein.com/radio/Black-Diverse--Welsh-p1406862 (accessed 2026-12-05: 'created by HDA (Horn
+  Development Association) in Cardiff').
+- **RES-379 Gŵyl Ifan Printed Material, 1979-1987 (NLW ex 981)** —
+  https://archives.library.wales/index.php/miscellaneous-printed-material-relating-to-gwyl-ifan-festival-of-st-john-annual-folk-dance-festival-organised-by-cwmni
+  (accessed 2026-12-05): festival organised by Cwmni Dawns Werin Canolfan Caerdydd (held since b231).
+
+Name_CY: no confirmed Welsh titles; EN repeated.
+
+## Dropped / not added
+- Glamorgan pack g8985 (Mar-May 2026): already mined; remaining items are a magazine accrual, an
+  autograph album, a Sunday-school file (Ebeneser, cf. RES-184) and Chapter (= RES-024).
+- TNA digests: D751 Corinthians (= RES-195), D988 David Morgan store drawings and D1244 greyhound
+  ledger (business), D1473/2 (accrual to RES-308).
+- Behind the Curtain theatre project collections: St David's Hall (= RES-092), Chapter (= RES-024),
+  Mike Pearson (not Cardiff).
+- NLW: Leo Abse papers (political), Alison Bielski (Newport-born; Cardiff link only work/deposit),
+  Peter Hellings, T. Harri Jones, John Stuart Williams (Cardiff link not stated in the records).
+- PCW: Table Tennis in Cardiff (users/31151) - sport, overlaps RES-374 this cycle; held.
+- D1916 Rosemary Chaloner: Cardiff subject still not stated.
+
+## Candidate FAC terms (needs alex)
+- None.
