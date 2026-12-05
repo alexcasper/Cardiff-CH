@@ -16515,3 +16515,56 @@ Name_CY: no confirmed Welsh titles; EN repeated.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 233 — archives/resources (RES-370..374)
+
+Five new entries (5 of 5), all accessed 2026-12-05. CARDIFF-LINK FLAG: RES-370 (Cardiff Castle William
+Burges Collection, D1808) - creator William Burges was London-based; qualifies via the Cardiff repository
+plus Cardiff subject matter (designs for Cardiff Castle). Pools mixed per dispatch: TNA Accessions to
+Repositories returns (Glamorgan Archives ac214, 2015-2023; Cardiff University ac1239, 2013-2023)
+cross-checked against glamorgan.epexio.com record meta and Glamorgan quarterly reports; Cardiff
+University SCA via TNA return plus the SCA's own archives.wales post. No People's Collection Wales rows.
+
+## data/seeds/archives_resources.csv
+
+- **RES-370 Cardiff Castle William Burges Collection (D1808)** —
+  https://www.nationalarchives.gov.uk/accessions/2021/21returns/21ac214.htm (accessed 2026-12-05);
+  quarterly report Mar-Apr 2021 in
+  https://cardiff.moderngov.co.uk/documents/g6622/Public%20reports%20pack%2020th-Aug-2021%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2021/44, c1870s-1880s. Catalogue page glamorgan.epexio.com/en/records/D1808
+  returned 'Page not found' (2026-12-05). FLAG.
+- **RES-371 Cardiff Association of National Trust Members, Records (D1240)** —
+  https://www.nationalarchives.gov.uk/accessions/2015/15returns/15ac214.htm (accessed 2026-12-05);
+  https://glamorgan.epexio.com/en/records/D1240 (accessed 2026-12-05): 1971-2013.
+- **RES-372 Barbier Family Archive (Cardiff University Special Collections)** —
+  https://www.nationalarchives.gov.uk/accessions/2017/17returns/17ac1239.htm (accessed 2026-12-05);
+  https://archives.wales/2019/02/06/the-french-influence-on-welsh-language-revival-in-cardiff (accessed
+  2026-12-05); https://scolarcardiff.wordpress.com/2017/07/04/barbier-family-introduction (accessed
+  2026-12-05). Cardiff University's own collection page returned a bot-check 403.
+- **RES-373 Lilly Huntley, Nursing Sister, Cardiff, Photograph Album (D1248)** —
+  https://www.nationalarchives.gov.uk/accessions/2015/15returns/15ac214.htm (accessed 2026-12-05);
+  https://glamorgan.epexio.com/en/records/D1248 (accessed 2026-12-05).
+- **RES-374 Cardiff and District Table Tennis League Records (D1683)** —
+  https://www.nationalarchives.gov.uk/accessions/2019/19returns/19ac214.htm (accessed 2026-12-05);
+  https://glamorgan.epexio.com/en/records/D1683 (accessed 2026-12-05): 1936-2019.
+
+Name_CY: English-only titles repeated with 'Archifau Morgannwg' / 'Casgliadau Arbennig Prifysgol Caerdydd'.
+
+## Dropped / not added
+- NLW pool tried (keyword browse of archives.library.wales), nothing qualified this round:
+  Dewi-Prys Thomas Papers - fonds 'relating almost exclusively' to Gwynedd County Offices, Caernarfon
+  (no Cardiff subject); Drama Association of Wales Drama Collection (NLW GB 0210 DAWCDDC) - DAW's
+  library is already described within RES-160 (RWCMD); Tŷ Cerdd/WMIC archive - overlaps RES-015;
+  Jazz Heritage Wales - Swansea, already RES-170; Cliff McLucas, Red Hen Press, Wales Anti-Apartheid -
+  no Cardiff subject or not cultural.
+- TNA/Glamorgan: Chapter Arts Centre D1983 (= RES-024); St James' AOS D1473/2 (accrual to RES-308);
+  Brian Jarrett D1894 (mostly non-Cardiff content); Rosemary Chaloner D1916 (Cardiff subject not
+  stated); Albert Victor Chamberlain D1803, Bella Brown D1619, Pamela Hill D1902 (civic/personal);
+  schools, courts, solicitors, pharmacies (not cultural).
+- Cardiff University TNA returns: Hopkin, Pemberton, Chalmers/Cochrane, District Auditors, Waterhouse,
+  Philpott, Reeder, Hardy, Gibson - no Cardiff subject; others already present.
+
+## Candidate FAC terms (needs alex)
+- None.
