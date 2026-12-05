@@ -16202,3 +16202,57 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 227 — archives/resources (RES-341..345)
+
+Five new entries, all accessed 2026-12-05. CARDIFF-LINK FLAG: RES-341 (Victorian Society, South
+Wales Group) is a regional body, not Cardiff-only; it qualifies via the Cardiff repository plus
+Cardiff subject matter (Wyndham Arcade and Roath Mill Gardens case files). REF CONFLICT for the
+coordinator: RES-343 (Cardiff Caledonian Society) carries Glamorgan Archives reference D677, which is
+also given by existing row RES-180 (Cardiff Business and Professional Women's Club, sourced only to a
+Canfod collections browse). The live catalogue (glamorgan.epexio.com/en/records/D677) and the Mar-May
+2010 report both assign D677 to the Caledonian Society, so RES-180's reference looks wrong; RES-180 was
+NOT edited (existing rows untouched) - needs a decision. Source stratum: legacy quarterly-report PDFs
+under cardiff.moderngov.co.uk/Data/Glamorgan Archives Joint Committee/ for 2010-2012 (new). Catalogue
+titles/scope from glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-341 Victorian Society, South Wales Group, Records (DVS)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20121207/Agenda/Report%20on%20the%20period%201%20September%20-%2030%20November%202012%20(408k).pdf
+  (accessed 2026-12-05): accession 2012/203, 1976-2012; https://glamorgan.epexio.com/en/records/DVS
+  (accessed 2026-12-05). FLAG (see top).
+- **RES-342 The Cardiff Institute for the Blind and Batty Shand family (DBLI/C)** — same Sep-Nov 2012
+  report URL (accessed 2026-12-05): accession 2012/201, founded 1865 by Frances Batty Shand;
+  https://glamorgan.epexio.com/en/records/DBLI/C (accessed 2026-12-05).
+- **RES-343 Cardiff Caledonian Society, Records (D677)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20100625/Agenda/Report%20on%20the%20period%201%20March%20%E2%80%93%2031%20May%202010%20(255k).pdf
+  (accessed 2026-12-05): accession 2010/51, 1892-2009, society founded 1886;
+  https://glamorgan.epexio.com/en/records/D677 (accessed 2026-12-05). REF CONFLICT with RES-180 (see top).
+- **RES-344 Audrey Syer of Cardiff; Programmes Collection (D832)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20120316/Agenda/Report%20of%20the%20period%201%20December%202011%20%E2%80%93%2029%20February%202012%20(851k).pdf
+  (accessed 2026-12-05): accession 2011/178, Cardiff theatre programmes 1933-1977;
+  https://glamorgan.epexio.com/en/records/D832 (accessed 2026-12-05).
+- **RES-345 Ivor Novello Statue Fund, Records (D668)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20100312/Agenda/Report%20for%20the%20Period%2031%20December%202009%20to%2028%20February%202010%20(124k).pdf
+  (accessed 2026-12-05): accessions 2010/17-18, fund records 2005-2009; https://glamorgan.epexio.com/en/records/D668
+  (accessed 2026-12-05); statue context https://news.bbc.co.uk/2/hi/uk_news/wales/south_east/8121374.stm
+  (accessed 2026-12-05).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- D834 Cardiff theatre programmes (Sherman, New Theatre, Splott AOS): held - next-batch candidate.
+- D751 Cardiff Corinthians AFC: already RES-195.
+- D706 Major Aubrey Jackman of Bath, Cardiff Tattoo papers: non-Cardiff creator - flag-row candidate.
+- D900 Dale Owen, architect: Cardiff and Penarth practice - next-batch candidate.
+- D822 Cardiff and District Railway Enthusiast Society: report ref collides with the Chant Family
+  Home Guard photograph (D822) - needs catalogue check before use.
+- D748 Gilbert Taylor of Cardiff, International Brigade letters; D672 Dr Douglas Bassett Cardiff
+  history papers; D699 Welsh Historic Gardens Trust (Jekyll plans for The Court, St Fagans): held.
+- Remaining 2010-2013 accessions: civic, industrial, family, school or outside Cardiff.
+
+## Candidate FAC terms (needs alex)
+- None.
