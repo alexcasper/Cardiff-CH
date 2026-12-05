@@ -16818,3 +16818,44 @@ nothing new except DWAW14 (dropped below).
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 240 — archives/resources (RES-404..408)
+
+Five new entries (5 of 5), all accessed 2026-12-05. Pools mixed as directed (no People's Collection Wales):
+NLW archives catalogue keyword browse (3 rows), the Glamorgan Archivist's Dec 2025-Feb 2026 report (1 row),
+Cardiff University Special Collections (1 row). Borderline Cardiff link: RES-407 (Griffith John Williams,
+Ceredigion-born; Cardiff-by-career as lecturer/professor of Welsh at Cardiff 1921-1957; NLW repository; RES-110
+precedent).
+
+## data/seeds/archives_resources.csv
+
+- **RES-404 Archif Cymdeithas yr Iaith Gymraeg, Rhanbarth Morgannwg Gwent (NLW, CYMIAITHMORGWE)** —
+  https://archives.library.wales/index.php/papurau-cymdeithas-yr-iaith-gymraeg-rhanbarth-morgannwg-gwent (accessed 2026-12-05).
+- **RES-405 Chris Colclough of Cardiff, Photographer, Records (Glamorgan Archives, D2176)** —
+  https://cardiff.moderngov.co.uk/documents/s92180/Report.pdf (accessed 2026-12-05); epexio record not yet live
+  (https://glamorgan.epexio.com/en/records/D2176 'Page not found', accessed 2026-12-05);
+  https://artsprofessional.co.uk/magazine/279/case-study/making-impact (accessed 2026-12-05).
+- **RES-406 University College Cardiff Institutional Records (Cardiff University Special Collections)** —
+  https://www.cardiff.ac.uk/special-collections/explore/archives/university-college-cardiff-institutional-records (accessed 2026-12-05).
+- **RES-407 Papurau'r Athro Griffith John Williams (NLW, GJWILL)** [borderline Cardiff-by-career] —
+  https://archives.library.wales/index.php/papuraur-athro-griffith-john-williams-2 (accessed 2026-12-05);
+  https://biography.wales/article/s2-WILL-JOH-1892.html (accessed 2026-12-05);
+  https://www.cardiff.ac.uk/cy/welsh/events/memorial-lectures (accessed 2026-12-05).
+- **RES-408 Papurau Meirion Edwards (o'r BBC) (NLW, MEIEDW)** —
+  https://archives.library.wales/index.php/papurau-meirion-edwards-or-bbc (accessed 2026-12-05).
+
+## Dropped / not added
+- Glamorgan reports s92180 / s96696 / g8985 re-diffed: D2186 Temple of Peace photographs (later reproductions of
+  1938 Western Mail photos; thin, Temple archive is RES-138), D2187 Llandaff 50 Plus Covid newsletter, D2185 Girl
+  Guide logbook, D2210 autograph album, D2196 Ebeneser Sunday school, D957 City URC magazines (religious), D1983
+  Chapter (RES-024), D1894 Brian Jarrett (mixed areas, held).
+- NLW: Tŷ Cerdd Archive WMIC (= RES-015); A.O.H. Jarman papers (Celtic scholarship, Cardiff address only - held);
+  Mari Williams fanzine collection (Conwy collector; some Cardiff fanzines); Tegwen Clee (Plaid Cymru accounts);
+  Victor Hampson-Jones (Maesteg); political/MP papers.
+- Cardiff University SCA: W. G. Collingwood archive (no Cardiff subject); other archive pages already in table
+  (RES-031, RES-083, RES-088, RES-186).
+
+## Candidate FAC terms (needs alex)
+- None.
