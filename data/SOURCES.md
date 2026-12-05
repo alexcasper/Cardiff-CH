@@ -12889,3 +12889,77 @@ heritage structures, and two Grade II former bank buildings in the city centre.
 - 4 Dock Chambers (Emlyn House, Cadw 13968): confirmed heritage dock building but
   deferred to avoid clustering too many Butetown dock entries in one batch.
 
+
+---
+
+# Continuation batch 171 — sources (archives/resources, thirty-ninth round)
+
+Five new archive/resource entries (RES-216..RES-220), all Glamorgan Archives
+accessions of September-November 2023. Each is listed in the Glamorgan
+Archivist's December 2023 quarterly report to the Joint Committee:
+https://cardiff.moderngov.co.uk/documents/s74878/Item%204%20Report.pdf
+(HTTP 200, accessed 2026-12-05; Appendix 1). RES-216 is also corroborated by
+The National Archives' 2023 Wales accessions digest:
+https://www.nationalarchives.gov.uk/accessions/2023/23digests/wales.htm
+(accessed 2026-12-05). The catalogue URL is the generic Canfod browse page,
+https://canfod.glamarchives.gov.uk/collections (Canfod returns 000 to curl;
+precedent RES-196..210). Full quotes are in each row's Notes.
+
+## data/seeds/archives_resources.csv
+
+- **RES-216 Probus Club of Cardiff Records (D1978, accession 2023/137)**:
+  minutes, Secretaries' files, attendance register and photo albums. The
+  report's narrative says the club was formed on the Rotary Club of
+  Cardiff's initiative (inaugural meeting at the Park Hotel, 26 January
+  1976) and ran a programme of speakers. FLAG: dates conflict — 1976-2011
+  in the accession list and TNA digest, 1976-2015 in the narrative. Also
+  the nearest Rotary-linked Cardiff deposit found; no Rotary Club of
+  Cardiff deposit itself was verified.
+- **RES-217 British Railways Philatelic Society (Cardiff Branch) records,
+  Martin Taylor of Llanishen Papers (D1981, accession 2023/142)**: branch
+  minutes 1975-2015, programmes 1976-2015, closure note 2018; Federation of
+  South Wales Philatelic Societies papers 2007-2016.
+- **RES-218 R.P. Culley Presentation Book (D1980, accession 2023/141)**:
+  1906 presentation book to Richard Palethorpe Culley, Cardiff hotelier,
+  for twenty years in business, presented at a Cardiff Coal Exchange
+  luncheon.
+- **RES-219 St James' (Cardiff) Cricket Club photographs and Westgate Hotel
+  leases, Ian Mathias of Sully Collection (D1982, accession 2023/139)**:
+  club photographs 1908-1910; Westgate Hotel leases 1870. The same report's
+  conservation table shows 'D1982/2/1 St James cricket club, photograph -
+  Cleaned, encapsulated'.
+- **RES-220 Cardiff Registration District: Registry of Buildings for
+  Marriages, 1845-1973 (D1969, accession 2023/126)**: register of places of
+  worship certified for marriages. Access may be subject to closure for
+  recent entries.
+
+## Dropped / not added (batch 171)
+
+- **New Theatre (DTHN) and Chapter Arts Centre (D1983) deposits** in the
+  same report: already covered (RES-038, RES-024); the Cardiff Camera Club
+  addition (DCAMC/8) is part of RES-051.
+- **Welsh Football League Records (D1987, 1919-2020)**: an all-south-Wales
+  league, not Cardiff-specific (Cardiff-only rule, cf. RES-170/175 query).
+- **Chapel marriage-register deposits** (Cathedral Road Presbyterian D1970,
+  Splott Road Baptist DBAP49, Clifton Street CM D1973, Tabernacle CM
+  Whitchurch D1974, Tabernacle Baptist The Hayes D933, St Alban on the Moors
+  D1988): single marriage registers only - too thin for separate entries;
+  the D1969 registry (RES-220) is the overarching finding aid.
+- **Cardiff City Police group photograph 1933 (D1972), Captain Widdess
+  certificate 1911 (D1976)**: single items, no cultural angle.
+- **Rotary Club of Cardiff records**: no deposit found (see RES-216 note).
+- **Yemeni/Somali oral history**: the Islam-UK Centre (Cardiff University)
+  interviews with Sheikh Saeed Ismail (2004-2009) survive as published
+  research (blackpresence.co.uk; Ethnic and Racial Studies 2013), with no
+  public archive holding verified. The Horn Development Association's
+  'Heritage of Somalis in Wales' (NLHF, awarded 23/01/2015) has no located
+  output collection. BHAC Somali Elders material falls under RES-012/RES-021.
+  'Dal Mar' newsletter (D800/1/4) is an item inside a larger collection.
+- **Llandaff Cathedral chapter records**: covered under RES-035 (Diocese of
+  Llandaff records, NLW) and RES-069.
+- **Cardiff RFC museum collection**: already RES-040.
+
+## Candidate FAC terms (needs alex)
+
+- **Collecting-Society Records** (philately etc.): RES-217.
+- **Statutory Register / Finding Aid**: RES-220.
