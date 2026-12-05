@@ -15010,3 +15010,47 @@ translations).
 ## Candidate FAC terms (needs alex)
 - None. (ORG-table candidate, not a FAC term: Women's Arts Association Wales, charity 1060383, Llanover
   Hall - no ORG row exists.)
+## Batch 205 — ORG-254..258 (5 entries, 2026-12-05)
+Orgs added: QDG Heritage Trust (ORG-254), SHIFT Cardiff CIC (ORG-255), Breakthrough Theatre Arts (ORG-256), TRIONGL (ORG-257), Native Radio CIC (ORG-258).
+**ORG-254 QDG Heritage Trust (1st The Queen's Dragoon Guards Heritage Trust)**
+- register-of-charities.charitycommission.gov.uk (accessed 2026-12-05): charity 273874 (registered 22 Jul 1977; previous name '1st The Queen's Dragoon Guards Regimental Museum'; income £13,074 y/e 31 Mar 2025; on-time filings; address: Home Headquarters 1st The Queens Dragoon Guards, Maindy Barracks, Cardiff CF14 3YE); activities: 'Museum exhibition has now been incorporated into the new Firing Line Museum at Cardiff Castle. Research and conservation has continued throughout the year.'
+- artuk.org/visit/venues/1st-the-queens-dragoon-guards-heritage-trust-6348 (accessed 2026-12-05): '69 artworks ... Museum or gallery in Cardiff ... 1st The Queen's Dragoon Guards Heritage Trust collection of paintings is held in three locations, namely Firing Line, Cardiff Castle Museum of the Welsh Soldier, Maindy Barracks, Cardiff, and Sennelager, Germany.'
+- heritagefund.org.uk/projects/radical-remedial-conservation-project-1st-queens-dragoon-guards-museum (accessed 2026-12-05): National Lottery Heritage Fund grant £43,400 (awarded 07/05/2004) for conservation project, applicant '1st The Queen's Dragoon Guards', location 'Cathays Local Authority Cardiff'.
+- qdg.org.uk/museum/ (accessed 2026-12-05): museum page confirms location at Firing Line, Cardiff Castle CF10 2RB.
+- NOTE: distinct from ORG-076 Firing Line Ltd (operates the museum building); QDG Heritage Trust is the regimental collection custodian.
+**ORG-255 SHIFT Cardiff CIC**
+- Companies House 15442509 (CIC incorporated 25 Jan 2024; registered office 13 Maitland Place, Cardiff CF11 6TB; SIC not specified on record; Active status accessed 2026-12-05).
+- shiftcardiff.org (HTTP 200, accessed 2026-12-05): 'Since its formation in 2018, SHIFT Cardiff CIC has dedicated itself to the promotion and support of experimental music and performance art in Wales. We have delivered hundreds of live events, residencies, workshops and commissions, supporting artists at all stages of their careers ... SHIFT Cardiff CIC is an artist led, collaborative arts collective & space ... SHIFT works in collaboration & in solidarity with TactileBosch ... Company number: 15442509.'
+- shiftcardiff.org/through-the-floor-radio (HTTP 200, accessed 2026-12-05): 'SHIFT TTF Radio is maintained by a dedicated community of volunteer engineers and programme-makers. No one at SHIFT TTF Radio is paid to make or support programming ... TTF Radio donation.' 'Broadcasting 24/7 from Cardiff, Wales. A community run radio station exploring experimental music, sound art, documentary, spoken word, and field recordings, committed to amplifying work outside the mainstream.'
+- FLAG: CIC incorporated Jan 2024 as legal form of collective active from 2018 — same as Arcade Cardiff CIO precedent (long pre-existing track record, recent legal form change).
+**ORG-256 Breakthrough Theatre Arts**
+- Companies House 13498223 (CIC incorporated 7 Jul 2021; registered office The Hive Harrison Drive St Mellons Cardiff CF3 0PJ; Active status accessed 2026-12-05).
+- breakthroughtheatre.org (HTTP 200, accessed 2026-12-05): 'Breakthrough Theatre Arts C.I.C., The Hive, Harrison Drive, Saint Mellons, Cardiff CF3 0PJ ... To provide accessible, affordable and high quality theatre arts training for children and young adults of East Cardiff and South Wales. Principal Stephie Rees has 25 years experience in the field of Performing Arts Training and Teaching ... Nominated: Inclusive Business of the Year 2023 & 2025. All our coaches are Drama School trained and Industry Professionals.'
+- breakthroughtheatre.org/our-classes (HTTP 200, accessed 2026-12-05): classes include Musical Theatre Year 2–Year 10 (5–7pm), Street & Commercial dance (4–5pm), Lyrical dance, Theatre Year 3–6; 'All classes take place at The Beacon Centre, Harrison Drive, St Mellons.'
+- FLAG: District 'Roath' used per City Voices Cardiff CF23/east-Cardiff precedent (ORG-132); St Mellons CF3 is east Cardiff with no specific established district value in taxonomy or usage.
+**ORG-257 TRIONGL**
+- Companies House 11052339 (SIC 59113 TV programme production + 62012 software development; incorporated 7 Nov 2017; registered office Suite 303 Creative Quarter 8a Morgan Arcade Cardiff CF10 1AF; Active status accessed 2026-12-05).
+- triongl.cymru (HTTP 200, accessed 2026-12-05): 'Blazing onto the scene in 2018, TRIONGL has fast become one of Wales' most exciting and influential drama producers. The Light in the Hall ... was Channel 4's most-watched drama of 2023 ... STAD for S4C ... At our core, we are proudly bilingual. SGRIPT production platform entering beta 2026.'
+- herald.wales (accessed 2026-12-05): 'Cardiff-based theatre company TRIONGL ... spring 2026 tour of Is There Anybody There? ... Arts Council of Wales Night Out scheme ... 10 March Norwegian Church Cardiff ... 27 March Llanover Hall Cardiff.'
+- moma.cymru/en/e/play-is-there-anybody-there (accessed 2026-12-05): 'TRIONGL is a theatre company ... Cardiff based ... Associate Artists at CHAPTER ARTS CENTRE and supported by ARTS COUNCIL WALES.'
+- theeditwales.com (accessed 2026-12-05): confirms 2026 spring tour of 12 Wales venues including Norwegian Church Cardiff 10 Mar 2026 and Llanover Hall Cardiff 27 Mar 2026.
+**ORG-258 Native Radio CIC**
+- Companies House 16401317 (SIC 60100 Radio broadcasting; CIC incorporated 23 Apr 2025; registered office 86-88 Adam Street Cardiff CF24 2FN; Active status; first accounts due).
+- academy.nativeradionline.com (HTTP 200, accessed 2026-12-05): 'Native Next Academy is a free creative training programme powered by Native Radio and funded by The National Lottery, designed for young people. 100% Free Access. South Wales. The 12-Month Journey (Nov 2025 – Nov 2026). Our Partners: BBC Wales, Radio X, University of South Wales, Stiwdio, National Lottery. Funded by The National Lottery Awards for All Wales Fund.'
+- C3SC membership.c3sc.org.uk/charity/native-radio-cic (accessed 2026-12-05): 'Native Radio CIC is a community interest company ... based in Cardiff ... 24/7 radio programming, creative training, industry events, and media opportunities for young people, artists, and underrepresented communities ... 86 - 88 Adam St Cardiff CF24 2FN.'
+- LinkedIn linkedin.com/company/native-radio-cic (accessed 2026-12-05): 'Cardiff, Wales ... Founded 2023 ... Shortlisted for Welsh Enterprise Awards 2026 ... Also based at 116 Bute Street Cardiff CF10 5EQ.'
+- FLAG: CIC incorporated Apr 2025; LinkedIn 'Founded 2023' suggests informal pre-incorporation activity from 2023.
+## Dropped / not added (batch 205)
+- **The Queer Emporium** (company 12573376, CF5 3BG): SIC codes 47190 (Other retail sale) + 56101 (Licensed restaurants) — a commercial entity whose Royal Arcade shop closed 30 Aug 2026; events continue at satellite venues under NLCF funding but company's primary commercial activity has ceased; not a CIC. Dropped.
+- **Comunidad Latinoamericana Cymru (CLAC)**: no Charity Commission or Companies House registration number found; C3SC listing confirms community activity but requires independent registration per schema rules — dropped pending confirmation of registration.
+- **African Community Centre Wales** (charity 1124327): registered address at Swansea Grand Theatre SA1 3QJ (Swansea); Cardiff office at Butetown Hub is secondary; opencharity council area = City of Swansea — geographic drop.
+- **Community Murals CIC** (14319614): registered office 71 Cardiff Road, Taffs Well CF15 7PL — Taffs Well is in Rhondda Cynon Taf, not Cardiff; geographic drop despite 'Cardiff' appearing in town field.
+- **World Kid Lit CIC** (15765635): registered at Museum Place CF10 3BH but organization's events (Sep 2026) were primarily in Sheffield/London/Reading; insufficient Cardiff-specific programming to include; dropped.
+- **Cor Godre'r Garth** (charity 510275): re-confirmed drop from batch 203; rehearsal base Efail Isaf CF38 (RCT).
+- **QDG Heritage Trust website**: qdg.org.uk is a JS-rendered site, some pages not fully accessible; content verified via charity register, Art UK, and NLHF records.
+## Candidate FAC terms (needs alex)
+- Regimental Heritage Trust (new Org_Type: QDG Heritage Trust, ORG-254)
+- Artist-Led Experimental Music & Performance CIC (new Org_Type: SHIFT Cardiff CIC, ORG-255)
+- Youth Performing Arts Training CIC (new Org_Type: Breakthrough Theatre Arts, ORG-256)
+- Bilingual Drama & Theatre Production Company (new Org_Type: TRIONGL, ORG-257)
+- Community Radio & Creative Media Training CIC (new Org_Type: Native Radio CIC, ORG-258)
