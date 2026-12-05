@@ -16416,3 +16416,56 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 231 — archives/resources (RES-360..364)
+
+Five new entries (5 of 5), all accessed 2026-12-05. No Cardiff-link flags: every row is either held
+for/built by a Cardiff body (Cardiff Astrological Society, Cardiff Pickwick Club) or created by a
+Cardiff-based person/project about Cardiff (Aylward - Llandaff organist and Cardiff Musical Society
+conductor; Rabbi Grunis - first communal Rav of Cardiff; NTW Assembly in Butetown). Pools: the Glamorgan
+Archives quarterly-report pool was set aside after b230; this batch mined Cardiff University Special
+Collections web pages, NLW Archives and Manuscripts (archives.library.wales keyword browse) and People's
+Collection Wales collections. Archives Hub location pages and cardiff.ac.uk returned 403 to curl;
+cardiff.ac.uk pages were fetched via the fleet's firecrawl scrape (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-360 Aylward Music Scores (Cardiff University Special Collections)** —
+  https://www.cardiff.ac.uk/special-collections/explore/other-special-collections/aylward-music-scores
+  (accessed 2026-12-05): T. E. Aylward (1844-1933), Llandaff Cathedral organist, conductor of the Cardiff
+  Musical Society, chorus-master of the Cardiff Triennial Festival; scores and concert programmes.
+- **RES-361 Cardiff Astrological Society Collection (Cardiff University Special Collections)** —
+  https://www.cardiff.ac.uk/special-collections/explore/other-special-collections/cardiff-astrological-society-collection
+  (accessed 2026-12-05): society library and early annual reports, ex-Cardiff Public Library (late 1980s);
+  Arthur Mee a key figure.
+- **RES-362 Cardiff Pickwick Club Debates, 1898-1899 (NLW MS 23158C)** —
+  https://archives.library.wales/index.php/cardiff-pickwick-club-2 (accessed 2026-12-05): 200 ff.
+  typescript of debate speeches compiled by the secretary Charles Winn Jones, with a club history.
+- **RES-363 Rabbi Asher Grunis Archive (People's Collection Wales)** —
+  https://www.peoplescollection.wales/collections/1619591 (accessed 2026-12-05): uploaded by the Jewish
+  History Association of Wales; first communal Rav of Cardiff 1921-1937.
+- **RES-364 Remembering the Caribbean in Butetown (NTW Assembly) Collection (People's Collection Wales)** —
+  https://www.peoplescollection.wales/collections/509806 (accessed 2026-12-05): uploaded by Bay Life
+  Archive; National Theatre Wales Assembly at the Old Slipper Baths, Butetown, 29 June 2014.
+
+Name_CY: no confirmed Welsh titles; EN repeated, with the existing 'Casgliadau Arbennig Prifysgol
+Caerdydd' custodian form (as RES-191) for the Cardiff University rows.
+
+## Dropped / not added (held for next batch where noted)
+- NLW ex 981 Gŵyl Ifan printed material, 1979-87 (Cwmni Dawns Werin Canolfan Caerdydd; cf. ORG-055,
+  EVT-054): thin file-level record with no extent - held.
+- Dewi-Prys Thomas Papers (NLW, GB 0210 DEWIPT): Welsh School of Architecture professor in Cardiff, but
+  papers mainly concern 1980-84 work outside Cardiff - held as a borderline/flag candidate.
+- PCW Cardiff Air Raid Collection (378005, RCAHMW-curated) and Neil Sinclair collection (2065501):
+  thematic/curated selections rather than archives - held.
+- PCW Records of Cardiff United Synagogue (2052231): digital surrogate overlapping RES-033.
+- PCW Hansen Shipping Collection: already RES-137.
+- Cardiff University W. G. Collingwood archive, Mackworth scores (Neath), Osman, Tennyson,
+  children's literature: no Cardiff subject or Cardiff creator.
+- NLW Chapter Art Centre papers: overlaps RES-024; Hijinx Theatre scripts: single items.
+- NLW Rhys Williams / Mari Williams fanzine collections: Cardiff link not stated.
+
+## Candidate FAC terms (needs alex)
+- None.
