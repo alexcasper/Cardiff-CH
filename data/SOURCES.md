@@ -13773,3 +13773,53 @@ Source_Provenance.
 
 - **Amateur Orchestra / Community Ensemble**: ORG-228..ORG-231.
 - **Student Cultural Society**: ORG-227, ORG-231 (cf. ORG-225).
+
+---
+
+# Continuation batch 184 — sources
+
+Five new site entries (SITE-267..271): two Grade I/II* Penylan/Roath churches, a Llandaff High
+Victorian lodge, a Grade II* City Centre department store, and a Grade II decorated interior pub.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-267 Church of St Margaret (Waterloo Road, Penylan)** — Cadw FullReport id=13819
+  (accessed 2026-12-05): 'Grade I; Designated 19/05/1975; church by John Prichard 1870; Bute
+  mausoleum 1881-86; Listed Grade I for the outstanding architectural and social significance
+  of the Bute family mausoleum, the only such mausoleum in Wales.' cadw.gov.wales/open-doors-
+  st-margarets-church-roath (accessed 2026-12-05): 'CF23 5AD; Open Doors 20 September 2026.'
+
+- **SITE-268 Church of St Peter (Tredegarville, Roath)** — Cadw FullReport id=13805 (accessed
+  2026-12-05): 'Grade II*; Designated 19/05/1975; especially fine Gothic Revival church with
+  complete scheme of high-quality late C19 and early C20 stained glass.' britishlistedbuildings.
+  co.uk/300013805-church-of-st-peter-roath (accessed 2026-12-05): 'Cadw Source ID 13805;
+  community Plasnewydd/Roath; also known as St Peter's Church, Roath.'
+
+- **SITE-269 Former North Lodge to Rookwood House (15 Llantrisant Road, Llandaff)** — Cadw
+  FullReport id=20276 (accessed 2026-12-05): 'Grade II; Designated 06/08/1998; 15 Llantrisant
+  Road; Built c1881; formerly lodge to Rookwood House; red/brown Radyr stone with yellow and
+  red brickwork in bands and patterns, half-timbering; striking High Victorian lodge with
+  ambitious multiplicity of forms and use of polychromy.'
+
+- **SITE-270 Howells Department Store (St Mary Street)** — Cadw FullReport id=14109 (accessed
+  2026-12-05): 'Grade II*; Designated 01/02/1988; twelve bays N c1875-6/c1889 by W D Blessley;
+  three bay S block by Sir Percy Thomas 1928-30 Beaux-Arts; Graded II* as department store of
+  more than special interest; most distinguished C20 architect in South Wales.' wikipedia.org/
+  wiki/Howells_(department_store) (accessed 2026-12-05): 'closed 26 March 2023; acquired by
+  Thackeray Group 2022 for conversion to aparthotel.'
+
+- **SITE-271 Golden Cross Public House (Hayes Bridge Road/Customhouse Street)** — Cadw FullReport
+  id=13647 (accessed 2026-12-05): 'Grade II; Designated 19/05/1975; at junction Customhouse
+  Street and Hayes Bridge Road.' wikipedia.org/wiki/Golden_Cross,_Cardiff (accessed 2026-12-05):
+  '283 Hayes Bridge Road, CF10 1GH; Grade II reference 13647; completed 1903; decorative tiling
+  and engraved glass interior.' streetdossier.com/bute-terrace (accessed 2026-12-05): food
+  hygiene listing confirms business active 2026.
+
+## Drops with reasons
+- Aneurin Bevan Statue (Queen Street, 1987 by Robert Thomas): no Cadw listed building status
+  confirmed; Wikipedia public art table shows no "Designation" for this statue; DROPPED.
+- Roath Park Bandstand: Cadw/Coflein documents confirm the bandstand "has now gone" (parchmarks
+  only remain on lawn); DROPPED as demolished structure.
+- Eglwys Dewi Sant = SITE-098 (already in table).
+- Hayes Island Snack Bar = SITE-190 (already in table).
+
