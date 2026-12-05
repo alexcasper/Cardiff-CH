@@ -14688,3 +14688,8 @@ its separately listed chapel.
 - Rompney Castle (112 Wentloog Road, Rumney): a modern pub name, not a medieval castle
   heritage site; DROPPED.
 
+District note (batch 198): SITE-285..287 Cadw community areas span Roath/Penylan/Cyncoed;
+District mapped to Roath per established convention (nearest established value; cf.
+SITE-165 Waterloo Gardens/Roath Mill Gardens which Cadw lists under Penylan community,
+and ORG-116). 'Penylan' is not an established District taxonomy value.
+
