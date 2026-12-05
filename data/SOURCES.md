@@ -12343,3 +12343,76 @@ Mackintosh workmen's-institute-turned-sports-club.
   (Cadw 25829): additional listed buildings within the same Maindy Barracks complex; entered
   only the depot school to avoid cluster-duplication.
 
+
+---
+
+# Continuation batch 163 — sources (archives/resources, thirty-seventh round)
+
+Five new resource entries (RES-206..RES-210): three collections evidenced in
+published Glamorgan Archives committee reports or the TNA Wales accessions
+digest, one full Baptist-chapel catalogue (TNA Discovery) and the deposited
+archive of the county family-history society. All URLs accessed 2026-12-04;
+full quotes are in each row's Notes.
+
+## data/seeds/archives_resources.csv
+
+- **RES-206 Cardiff Civic Society Records (D1371)**: the society's own
+  archive at Glamorgan Archives, ORG-119's custodian. Sources:
+  https://cardiff.moderngov.co.uk/documents/s13791/Item%206%20Quarterly%20report%20Sept%20-%20Nov%202016.pdf
+  (accession 2016/159; society formed 1964);
+  https://cardiff.moderngov.co.uk/documents/s70397/Item%204%20Cover%20report.pdf
+  (accession 2023/47, publications 2009-2022);
+  https://cardiff.moderngov.co.uk/documents/s80699/Report.pdf (2023 Annual
+  Report: 'Cardiff Civic Society records, 2000s').
+- **RES-207 Tredegarville English Baptist Church, Cardiff, and Llanishen
+  English Baptist Church Records (DBAP8)**:
+  https://discovery-cdn.nationalarchives.gov.uk/download/GB%200214%20DBAP8
+  (full GB 0214 DBAP8 catalogue: fonds 1897-1960; Tredegarville opened
+  22 May 1862 as an offshoot of Bethany Baptist Chapel; minutes, member
+  registers, cash book, Sunday School minutes; open access).
+- **RES-208 Glamorgan Family History Society Records (D744)**:
+  https://canfod.glamarchives.gov.uk/collections (search-index view:
+  'Glamorgan Family History Society, Records; [1910]-2025; D744'; Canfod
+  itself returned HTTP 000);
+  https://cardiff.moderngov.co.uk/documents/s63829/Item%204%20Cover%20Report.pdf
+  (accessions 2022/63, 93; journal numbers; D37/1/146-147);
+  https://glamarchives.wordpress.com/2024/09/09/glamorgan-archives-newsletter-september-2024/
+  (50th anniversary, 1974; GFHS volunteer indexing; returned HTTP 429 to
+  curl, text read via the search index). FLAG: the society is Glamorgan-wide
+  rather than Cardiff-only; its Cardiff & Vale Branch meets at the Archives.
+- **RES-209 Goleulong / Lightship 2000 Project Records (D1993)**:
+  https://www.nationalarchives.gov.uk/accessions/2023/23digests/wales.htm
+  (TNA accessions digest: project records 1993-2013, incl ship records and
+  chaplaincy material).
+- **RES-210 Cardiff Business Club Records (D1920)**: same TNA digest (list
+  of speakers, annual programme, invitations, Clarence House correspondence
+  c2003-2008).
+
+## Notes for the coordinator (batch 163)
+
+- **Canfod returned HTTP 000** on 2026-12-04; the generic Canfod
+  collections browse URL is used for the Glamorgan Archives rows
+  (RES-190/193 precedent), so that URL is shared by several rows.
+- **Duplicates avoided**: Cardiff United Synagogue's D765 deposit is already
+  inside RES-033 (Cardiff Jewish Community Records, DJR and D765), so no
+  separate row was added. Everyman Theatre Cardiff: still no deposit record
+  found (only scattered items in other repositories); Chapter's records are
+  RES-024. Crew agreements/master mariners: RES-048.
+- **ORCA (Cardiff University research repository)**: theses are
+  green/gold open access there, but orca.cardiff.ac.uk returned HTTP 403 to
+  curl and it is a research-output repository rather than a cultural
+  archive; held back as weak.
+- **Victorian trade directories**: no single Cardiff-focused digitised
+  directory dataset found; directories are embedded in GENUKI and
+  household-name sites. Not added.
+- **Diocese of Llandaff parish magazines on PCW** (user 96841): held back -
+  the majority of uploaded magazines are from Valleys parishes, not
+  Cardiff.
+
+## Candidate FAC terms (needs alex)
+
+- **Civic / Amenity Society Archive**: RES-206.
+- **Chapel Deposit (Baptist mother church and branch)**: RES-207.
+- **Family History Society Deposit**: RES-208.
+- **Community Maritime Project Archive**: RES-209.
+- **Speakers' Club Archive**: RES-210.
