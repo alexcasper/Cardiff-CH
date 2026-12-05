@@ -15690,3 +15690,56 @@ residency cohort, Trac Cymru folk clubs directory, Spit & Sawdust venue trail
 - Public Art Project & Artist Collective (unincorporated) (ORG-283 PWSH Cardiff)
 - Community Printmaking Club & Studio Space CIC (ORG-284 HWBCLWB CIC)
 - Theatre in Education & Youth Arts Charity (ORG-285 Going Public Trust Limited)
+
+---
+
+# Continuation batch 218 — archives/resources (RES-311..315)
+
+Five new entries, all accessed 2026-12-05. CARDIFF-LINK FLAG: RES-313 (collector from Mold,
+Flintshire) qualifies only via the Cardiff repository plus Cardiff subject matter. Two source strata:
+the Jun 2018 Joint Committee pack (report 1 Mar-31 May 2018; curl HTTP 200, pdfplumber text) and the
+TNA 'Major accessions to Cardiff University, 2013' return. Catalogue titles/scope from
+glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-311 Ralph Lucas, Photographs of Cardiff (D1557)** —
+  https://cardiff.moderngov.co.uk/documents/g3383/Public%20reports%20pack%2015th-Jun-2018%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?LLL=0&T=10
+  (accessed 2026-12-05): accessions 2018/48 and 2018/81, photographs of Cardiff's roads and buildings
+  1950-2000; https://glamorgan.epexio.com/en/records/D1557 (accessed 2026-12-05).
+- **RES-312 Leslie Sydney Davies of Cardiff Collection (D1566)** — same Jun 2018 pack URL (accessed
+  2026-12-05): accession 2018/64, photographs and negatives of Cardiff and Barry events; catalogue
+  spelling 'Leslie' used over the report's 'Lesley'; https://glamorgan.epexio.com/en/records/D1566
+  (accessed 2026-12-05).
+- **RES-313 Casgliad Philip Lloyd o'r Wyddgrug / Philip Lloyd of Mold, Collection (D1510)** — same
+  Jun 2018 pack URL (accessed 2026-12-05): accession 2018/74, photographs of Cardiff trams at four
+  termini and the Newport Road depot, 11 July 1949 (last day of service);
+  https://glamorgan.epexio.com/en/records/D1510 (accessed 2026-12-05; bilingual catalogue title, Welsh
+  description). FLAG (see top). Language coded Bilingual (Welsh-first catalogue description).
+- **RES-314 STAR Communities First, Records (D1570)** — same Jun 2018 pack URL (accessed 2026-12-05):
+  accession 2018/78, community newsletters, open-spaces survey, 'Adamsdown Song', 1999-2017;
+  https://glamorgan.epexio.com/en/records/D1570 (accessed 2026-12-05).
+- **RES-315 Bernard Knight Papers (Cardiff University Special Collections and Archives)** —
+  https://www.nationalarchives.gov.uk/accessions/2013/13returns/13ac1239.htm (accessed 2026-12-05):
+  accession 2013/454, papers relating to his literary work 1953-2008. Creator:
+  https://en.wikipedia.org/wiki/Bernard_Knight (accessed 2026-12-05; born Cardiff 3 May 1931; the
+  archive is held at SCA Cardiff University) and
+  https://encyclopedia.com/arts/educational-magazines/knight-bernard-1931 (accessed 2026-12-05).
+
+Name_CY: English-only catalogue titles repeated with the custodian's Welsh name ('Archifau
+Morgannwg' / for RES-315 'Archifau Casgliadau Arbennig ac Archifau Prifysgol Caerdydd'); RES-313 uses
+the catalogue's own bilingual title pair.
+
+## Dropped / not added
+- Beatrice Smith of Cardiff, Collection (D614): the Jun 2018 report describes 'Cor Cochion, Caerdydd,
+  memorabilia', but the catalogue record's scope is Llanbradach floods photograph albums and the
+  address books of a Llanbradach resident - the Cardiff link is not supported by the live catalogue.
+  Revisit if a Cor Cochion accrual is confirmed.
+- CU-return candidates held for later batches: Barbier family of Cardiff (2017/463), Cardiff
+  Universities Social Services (2018/108), plus the b216 hold-list (Jewish-community deposits
+  D1706/D1709/D1710/D1717; D1681/D1230 flag-row candidates).
+- Cardiff Magistrates Court (PSCBO), Cardiff County Council papers (CC/C), deeds (D1568): civic/legal.
+- Remaining Mar-May 2018 accessions: outside Cardiff.
+
+## Candidate FAC terms (needs alex)
+- None.
