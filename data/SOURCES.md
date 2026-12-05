@@ -13445,3 +13445,83 @@ one Cathays chapel, and two Grade II/II* former bank buildings in Butetown/Cardi
 - Roath Court (Cadw 13759): 18th-century country villa now serving as a funeral home
   with no public cultural access; DROPPED.
 
+
+---
+
+# Continuation batch 179 — sources (organisations, forty-first round)
+
+Five new organisation entries (ORG-217..ORG-221): a Scottish country dance
+class, a railway-history society branch, and three diaspora associations
+(Sudanese Nubian, Hong Kong, Sudanese). Each entry below states its own URL
+and access date. Full quotes are in each row's Source_Provenance.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-217 Cardiff-Whitchurch Tuesday Class (RSCDS South Wales Branch)**:
+  https://www.rscds-southwales.org.uk/blog (HTTP 200, accessed 2026-12-05;
+  June Dance 6 June 2026, class 'thriving');
+  https://www.rscds-southwales.org.uk/diary (HTTP 200, accessed 2026-12-05;
+  June Dance 5 June 2027, Rhiwbina Memorial Hall; branch charity 1069188);
+  http://www.rscdsnewhaven.org/cardiff-whitchurch-tuesday-class.html (HTTP
+  200, accessed 2026-12-05; Whitchurch Scout Hall, Penlline Road). Distinct
+  from ORG-162 (Cardiff Caledonian Society Dancers, Mondays, non-teaching).
+- **ORG-218 RCTS South Wales / De Cymru Branch**:
+  https://rcts.org.uk/our-branches/branch-swl-south-wales-de-cymru/ (HTTP
+  200, accessed 2026-12-05; monthly meetings at the Old Church Rooms, Radyr;
+  bulletin Right Tracks / Cledrau Cywir; RCTS CIO 1169995);
+  https://rcts.org.uk/event/40-years-on-the-footplate/ (HTTP 200, accessed
+  2026-12-05); https://radyr.org.uk/clubs/rcts/ (HTTP 200, accessed
+  2026-12-05). Radyr placed under 'Tongwynlais (North Cardiff)' per ORG-208.
+- **ORG-219 Sudanese Nubian Association Cardiff (charity 1215375)**:
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5264929/full-print
+  (HTTP 200, accessed 2026-12-05; CIO registered 15 Oct 2025; preserves
+  Nubian heritage). FLAG: District 'Caerau & Ely' is taken from the
+  registered contact postcode (CF5 3ER, Fairwater/Ely). The charity is
+  newly registered and no public events are verified yet. The register's
+  spelling 'ASSOCATION' is corrected in Name_EN. Personal contact details
+  were deliberately not copied.
+- **ORG-220 Cardiff Hongkongers CIC (Companies House 14798248)**:
+  https://cardiffhkers.wixsite.com/website (HTTP 200, accessed 2026-12-05);
+  https://find-and-update.company-information.service.gov.uk/search/companies?q=CARDIFF+HONGKONGERS+CIC
+  (accessed 2026-12-05; incorporated 13 April 2023);
+  https://membership.c3sc.org.uk/charity/cardiff-hongkongers-cic/ (HTTP 200,
+  accessed 2026-12-05; 30 Tudor Street CF11 6AH);
+  https://hongkongers.org.uk/category/activities/wales/ (HTTP 200, accessed
+  2026-12-05; Mid-Autumn Festival 2023 co-hosted). FLAG: Riverside (Tudor
+  St) has no District label; 'Canton' used as the nearest established
+  value. Cantonese provision is not representable in the language labels.
+- **ORG-221 Sudanese Community Association in Cardiff and South Wales**:
+  https://membership.c3sc.org.uk/charity/sudanese-community-association/
+  (HTTP 200, accessed 2026-12-05; children's cross-cultural classes at the
+  Parade Centre; 3b Pen y Peel Road, Canton). Context:
+  https://www.sudafest.org/festivals-events/sudafest-2021 (HTTP 200,
+  accessed 2026-12-05; 'Cardiff Sudanese Community Dance Group'; link to
+  this association not verified). FLAG: this entry rests on a directory
+  listing only, with no charity registration found - the weakest entry of
+  the batch.
+
+## Dropped / not added (batch 179)
+
+- **Cardiff Model Railway Show / Heath Park Miniature Railway**: organised
+  by Cardiff Model Engineering Society, already ORG-143 (the show is an
+  event, not a new organisation).
+- **Llanishen Local History Society**: its website has been down since
+  2011, and its 2024 archive deposit (RES-228) holds minutes only to 2020.
+  Current activity not verified - dropped.
+- **United Filipinos in Cardiff**: only a single event listing
+  (happeningnext); no organisational footprint found. **Cardiff University
+  / Cardiff Met Filipino and Nepali societies**: student societies, not
+  city community associations (precedent: Cardiff Malayali Society, b169).
+- **Wales Gurkha Community**: Cwmbran-based. **Chinese in Wales
+  Association**: Swansea-headquartered. **Sudafest**: UK-wide with no
+  verified Cardiff base. **Sudanese Community East Cardiff**: C3SC listing
+  only; held back to avoid two thin Sudanese entries.
+- **Polish, Kurdish, Caledonian, Yemeni, Italian, Greek**: already covered
+  (ORG-166, ORG-109, ORG-162, ORG-168, ORG-141, ORG-192).
+
+## Candidate FAC terms (needs alex)
+
+- **Heritage-Railway / Transport-History Society**: ORG-218.
+- **Diaspora Heritage Association**: ORG-219, ORG-220, ORG-221.
+- **District label for Riverside (CF11 Tudor St / Cowbridge Rd East
+  corridor)**: ORG-220 (also ORG-196).
