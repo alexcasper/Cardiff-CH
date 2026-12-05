@@ -15931,3 +15931,61 @@ No padding added.
 - Welsh-Language Community Promotion Organisation (ORG-291 Menter Caerdydd)
 - Artist-Run Contemporary Visual Art Gallery & Resource Unit (ORG-292 g39)
 - Muslim Community Centre & Supplementary Classes Trust (ORG-293 Madni Muslim Community Centre Trust)
+
+---
+
+# Continuation batch 222 — archives/resources (RES-321..325)
+
+Five new entries, all accessed 2026-12-05. No Cardiff-link flags: all five creators/bodies are
+Cardiff-based (Philip Riden, RES-322, was a local-history lecturer at University College, Cardiff —
+confirmed in the catalogue description). Source stratum: the Mar-May 2017 and Jun-Aug 2017 quarterly
+reports (packs g2824 and g3196, previously unmined; g3196 is the Welsh-language pack cover, English
+report text). Catalogue titles/scope from glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-321 John Mahoney of Cardiff, Collection (D1342)** —
+  https://cardiff.moderngov.co.uk/documents/g2824/Public%20reports%20pack%2030th-Jun-2017%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2017/89, photographs of Melingriffith Works, GKN and Cardiff Docks;
+  https://glamorgan.epexio.com/en/records/D1342 (accessed 2026-12-05).
+- **RES-322 Philip Riden Papers (DX446)** — same 30 Jun 2017 pack URL (accessed 2026-12-05):
+  accession 2017/86, photographs of the Heath, Cardiff, collected for Gareth Williams's 'Life on the
+  Heath. The Making of a Cardiff Suburb'; https://glamorgan.epexio.com/en/records/DX446 (accessed
+  2026-12-05; creator Cardiff-based).
+- **RES-323 Cardiff Archaeological Society Records (D717)** — same 30 Jun 2017 pack URL (accessed
+  2026-12-05): accession 2017/79, trip papers; https://glamorgan.epexio.com/en/records/D717 (accessed
+  2026-12-05): committee/lecture minutes, Cosmeston and East Aberthaw excavation records. Society body:
+  ORG-124.
+- **RES-324 Soroptimist International Cardiff and District, Records (D220)** — same 30 Jun 2017 pack
+  URL (accessed 2026-12-05): accession 2017/38, minutes 2006-2015; https://glamorgan.epexio.com/en/records/D220
+  (accessed 2026-12-05).
+- **RES-325 Rev Robert Evans of Cardiff Research Papers (D1513)** —
+  https://cardiff.moderngov.co.uk/documents/g3196/Pecyn%20adroddiadau%20cyhoeddus%2015fed-Rhag-2017%2014.00%20Cydbwyllgor%20Archifau%20Morgannwg.pdf?T=10&LLL=1
+  (accessed 2026-12-05): accession 2017/207, information on Cardiff churches by denomination plus card
+  index, 1940s-2000s; https://glamorgan.epexio.com/en/records/D1513 (accessed 2026-12-05; catalogue
+  title 'Research Papers' used over the report's 'Collection').
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- D220 prefix collision: the b222 dedupe guard initially false-flagged 'D220' against D2203/D2208;
+  guard switched to word-boundary matching (script-side, not a data change).
+- D1624 Queen's Cinema flyer and similar single-item deposits remain dropped (see b220).
+- D60 Peter Morris Athletics Collection (Canton High School programmes): school ephemera; revisit
+  candidate.
+- D1351 Cardiff People First (Pink Ladies Project) and D1434 Hearing Impaired Support Group: social-care
+  community records; revisit candidates if the coordinator wants social-welfare bodies widened.
+- D1505 Hindu Council of Wales Gandhi statue souvenir, D1503 St John Priory photograph (1926): single
+  items.
+- D1514/D1517 family photographs, D1394 Plaid Cymru activist papers, D1440 Reynolds Labour papers,
+  D1429 Whitchurch Ratepayers, D889 Whitchurch Methodist property records, PSCBO court records, D732
+  Taylor transport files: personal/civic/industrial; not cultural.
+- D1449 Cardiff Graving Dock personnel register: industrial single item.
+- D1451/D1453/D1442 deeds: legal.
+- D808 Canton High School photographs, D1616 Cathays High anniversary, DX263 Cardiff High Old Girls:
+  school records; revisit candidates.
+- D1026/3 Grangetown LHS accrual: society already RES-022. DLDS/1 Llandaff Society newsletter: accrual
+  (ORG/RES-069 area). D80/11/5 McKinty accrual: RES-251.
+
+## Candidate FAC terms (needs alex)
+- None.
