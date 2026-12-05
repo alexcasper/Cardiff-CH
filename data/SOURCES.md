@@ -14579,3 +14579,56 @@ and Cardiff Patternmakers trade union records.
 - City United Reformed Church Cardiff (D957/1/76, 2025/126): single-issue magazine added
   to existing collection D957; DROPPED.
 
+# Continuation batch 197 — organisations (forty-sixth round; ORG-240..243)
+
+All accessed 2026-12-05. Four entries only: candidates ran dry after duplicate checks (drops below).
+
+- **ORG-240 Historical Association Cardiff Branch** — https://www.history.org.uk/branches/resource/2675/cardiff-branch-programme
+  (text via search index; direct fetch redirects to a generic page, accessed 2026-12-05):
+  "All enquiries to Professor Peter Edbury ... All talks are free and Zoom/Teams allow us to have
+  speakers from around the world. Cardiff Branch Programme 2026-27" (16 Dec 2026; 17 Mar 2027).
+  https://www.history.org.uk/events/calendar/225/international-merthyr-tydfil-iron-royalty-and-th
+  (HTTP 200, accessed 2026-12-05): "Online via Teams ... Price: Free ... Branch: Cardiff".
+  https://www.history.org.uk/branches/resource/1083/ha-branches-in-wales (HTTP 200, accessed
+  2026-12-05). Not previously an ORG row (organiser of EVT-204). FLAG: online-only; District
+  'Cathays' from the Cardiff University branch contact.
+- **ORG-241 Merched y Wawr Cangen Caerdydd** — https://www.merchedywawr.cymru/cy/eich-rhanbarth/y-de-ddwyrain/caerdydd
+  (HTTP 200, accessed 2026-12-05): "Croeso i gangen Merched y Wawr Caerdydd ... Rhaglen 26 - 27
+  ... Man Cyfarfod: Eglwys Methodist Cyncoed Pryd: 7.00 / 2.30 2ail Dydd Mawrth y mis"; charity
+  506789 (site footer). FLAG: Cyncoed has no District label - nearest established 'Penylan'
+  (SITE-197 precedent).
+- **ORG-242 Rotary Club of Cardiff East** — https://rotary-ribi.org/clubs/homepage.php?ClubID=920
+  (HTTP 200, accessed 2026-12-05): "Join us on Wednesday evenings at The New House Hotel,
+  Thornhill ... Founded in 1956 under Charter No. 82, we are one of eight Rotary clubs in Cardiff,
+  with 25 active members"; Children's Fun Day at Heath Park "in cooperation with Cardiff Model
+  Engineering Society" (ORG-143). https://rotary-ribi.org/clubs/officers.php?ClubID=920 (HTTP 200,
+  accessed 2026-12-05): 2026-27 team. FLAG: Thornhill has no District label - nearest established
+  'Heath' (SITE-197 precedent).
+- **ORG-243 Roath Mill Gardens Conservation Society** — https://www.cardiffcivicsociety.org/partners
+  (HTTP 200, accessed 2026-12-05): "Roath Mill Gardens Conservation Society - The Society protects
+  the beautifull Roath Mill Gardens Conservation Area"; https://www.cardiffcivicsociety.org/blog/blackweir-live-sign-our-open-letter
+  (HTTP 200, accessed 2026-12-05): signatory "Geraint Denison-Kurg, Roath Mill Gardens Conservation
+  Society". Website empty (none found). Site context SITE-165.
+
+Drops / checked:
+- City Voices Cardiff — already ORG-132.
+- Hay Festival — Hay-on-Wye organiser, not a Cardiff organisation (EVT-203 only).
+- Llandaff Society — already ORG-152. Rhiwbina Society ORG-200, Roath LHS ORG-149 covered.
+- Camera clubs — Cardiff Camera Club ORG-153 and Whitchurch Camera Club ORG-181 covered.
+- Twinning — Cardiff-Stuttgart ORG-183, Cardiff Nantes Exchange ORG-182, Société
+  Franco-Britannique ORG-140 covered.
+- Amateur dramatics — WAODS ORG-187, RATS ORG-188, Llandaff Theatre Co ORG-189, Hilltop ORG-190
+  covered; Cardiff Musical Theatre removed from charity register 2009 ("Does not operate");
+  Cardiff Operatic Society — no live primary page (domain does not resolve), only aggregator
+  mentions; Cardiff Cotswold Opera — 2026 productions in Nailsworth/Stroud, not Cardiff-based.
+- Horticultural societies — Rhiwbina Floral Society ORG-191 covered; no other Cardiff society
+  with a current primary page found (search returned Vale/other-county societies).
+- Further WI groups — none beyond ORG-222..224 found with live pages this round.
+- Residents' associations (Cathays/Llandaff) — none with a verifiable live page found.
+- Cymdeithas Iolo (Cardiff University Welsh cultural society) — student society, mentioned only
+  on a university page; not added.
+
+## Candidate FAC terms (needs alex)
+- Welsh-language Women's Movement Branch (Merched y Wawr cangen).
+- Conservation-Area Residents' Society.
+- Learned-Society Local Branch (online).
