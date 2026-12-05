@@ -15238,3 +15238,58 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 - Ceramics & Craft Education CIC (ORG-266 Cardiff Pottery Workshops)
 - Black-Led Music & Artist Development CIC (ORG-267 Tân Cerdd)
 - Hospital Radio Charity (ORG-268 Hospital Radio Glamorgan)
+
+---
+
+# Continuation batch 210 — archives/resources (RES-291..295)
+
+Five new entries, all accessed 2026-12-05. Accession lines from Appendix I of Glamorgan Archivist
+quarterly reports in Joint Committee public reports packs (curl HTTP 200, pdfplumber text):
+14 Jun 2024 (report Mar-May 2024), 22 Mar 2024 (report Dec 2023-Feb 2024), 22 Sep 2023 (report
+Jun-Aug 2023). Catalogue titles/scope from glamorgan.epexio.com record-page HTML meta via curl.
+
+## data/seeds/archives_resources.csv
+
+- **RES-291 Rhys David of Cardiff Papers / Papurau Rhys David o Caerdydd (D2032)** —
+  https://cardiff.moderngov.co.uk/documents/g8374/Public%20reports%20pack%2014th-Jun-2024%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2024/80, relaunch of Rebecca magazine, Arcade, Wales Radical;
+  https://glamorgan.epexio.com/en/records/D2032 (accessed 2026-12-05; bilingual catalogue title, Welsh
+  description - Language_Provision Bilingual).
+- **RES-292 William Kohnstamm of Cardiff Collection (D2007)** —
+  https://cardiff.moderngov.co.uk/documents/g8165/Public%20reports%20pack%2022nd-Mar-2024%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2024/22, anti-Apartheid demonstration Cardiff Jan 1970, Cardiff
+  Labour Party papers 1950s-1980s; https://glamorgan.epexio.com/en/records/D2007 (accessed 2026-12-05).
+- **RES-293 Olwen Hughes, of Rhymney, Artist, Papers (D1955)** —
+  https://cardiff.moderngov.co.uk/documents/g8163/Public%20reports%20pack%2022nd-Sep-2023%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2023/100, drawings and paintings of buildings in Cardiff and the Vale;
+  https://glamorgan.epexio.com/en/records/D1955 (accessed 2026-12-05).
+- **RES-294 Cardiff Medical Society, Records (DCMS)** — https://glamorgan.epexio.com/en/records/DCMS
+  (accessed 2026-12-05): records 1877-2010; accrual 2023/161 and notable-accessions note (established
+  1871 in Cardiff, monthly meetings with invited speakers) in
+  https://cardiff.moderngov.co.uk/documents/g8165/Public%20reports%20pack%2022nd-Mar-2024%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05).
+- **RES-295 St Mellons and Rumney Countryside Magazines (D1958)** —
+  https://cardiff.moderngov.co.uk/documents/g8163/Public%20reports%20pack%2022nd-Sep-2023%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2023/112, magazines 1924-1932; https://glamorgan.epexio.com/en/records/D1958
+  (accessed 2026-12-05).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'; RES-291 uses the
+catalogue's own Welsh title.
+
+## Dropped / not added
+- New Theatre, Cardiff, posters (D1998): accrual to RES-038 (DTHN).
+- St John's Chapter of Royal Arch Masons (D1964): already RES-197. Cardiff Camera Club (DCAMC/8):
+  RES-051. Peter Langham (D1938): RES-198. Cardiff Exchange Club (DXBT/18 listing): RES-202.
+- Parks Department Prosser/Pettigrew items (BC/P): part of Cardiff Borough Records; overlaps RES-128
+  and the borough series - not a distinct collection.
+- Cardiff Union Ely Workhouse block plan (D2011), Cardiff City Police photograph (D1972), Widdess
+  certificate (D1976): single items.
+- Chapel/church marriage-register deposits (DWCONG1, D1970, D1973, D1974, D1975, D1988, D2034,
+  P172CW): registers only, not cultural.
+- Deeds/legal/electoral items (D2016, D2001, D2002, CCF/C/RE), family papers (D2029, D407), St Fagans
+  Conservative branch (D1956): civic/personal, not cultural.
+- Sessions and Sons (D1951), John Richards (D1950), Mary Bell (D1961), Brian Jarrett (D1894): business
+  or out-of-Cardiff focus; not researched further.
+
+## Candidate FAC terms (needs alex)
+- None.
