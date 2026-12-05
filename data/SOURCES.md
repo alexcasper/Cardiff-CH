@@ -11885,3 +11885,57 @@ listed Victorian hotel now used as a creative market. All URLs accessed
 - **Heritage Building in Private / Uncertain Ownership**: SITE-217,
   SITE-218.
 - **Adaptive-reuse Creative Market**: SITE-221.
+
+---
+
+# Continuation batch 156 — sources
+
+Five new archive/resource entries (RES-191..195): a wartime nursing diary collection at Cardiff
+University, Glamorgan Archives sporting records (cricket, football photographs, football club,
+architect papers), and an amateur football records fonds.
+
+## data/seeds/archives_resources.csv
+
+- **RES-191 Priscilla Scott-Ellis Diaries, 1937–1941** — cardiff.ac.uk/special-collections/
+  subject-guides/gender-history/biographies-and-memoirs (accessed 2026-12-04): '9 vols; diaries
+  of the Hon. Priscilla Scott-Ellis (b.1916); 1937-1941; nursing in the Spanish Civil War;
+  Arts and Social Studies Library, Colum Drive, Cardiff, CF10 3EU.' archives.wales/2026/05/18/
+  news-from-crowdcymru/ (accessed 2026-12-04): 'Cardiff University Special Collections &
+  Archives Priscilla Scott-Ellis Diaries' — being digitised and uploaded to People's Collection
+  Wales as part of CrowdCymru project, funded October 2026.
+
+- **RES-192 Glamorgan County Cricket Club Records (D849)** — canfod.glamarchives.gov.uk/en/
+  records/D849 (accessed 2026-12-04): 'D849; Glamorgan County Cricket Club, Records; 1888-1997;
+  Minutes 1888-1995; Appeal Fund 1932-1933; Private Ledger 1925-1964; Letter 1997; 27 volumes,
+  2 papers; No restrictions; Deposited March 2012.' Note: distinct from RES-041 (Museum of
+  Welsh Cricket Collection, cricketmuseum.wales).
+
+- **RES-193 Cardiff City FC Photographs (D1370)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-04): 'Cardiff City FC, photographs; 1926-1960s; D1370.' glamarchives
+  .wordpress.com/2026/ (November 2026, accessed 2026-12-04): D1026/6 (Grangetown Local History
+  Society Collection) includes Arthur Fish contract and team photographs c.1912-1915.
+
+- **RES-194 John Bethell Architect Papers — Ninian Park Stadium (D2233)** — glamarchives
+  .wordpress.com/2026/09/03/glamorgan-archives-newsletter-september-2026/ (accessed 2026-12-04):
+  'John Bethell, Architect Papers, 1970-1973 — D2233; correspondence, plans, and specifications
+  regarding the redevelopment of Ninian Park Stadium; John Bethell was Senior Architect at
+  Cardiff Council, privately appointed by Cardiff City Football Club.'
+
+- **RES-195 Cardiff Corinthians Association Football Club Records (EC)** — canfod
+  .glamarchives.gov.uk/collections (accessed 2026-12-04): 'Cardiff Corinthians Association
+  Football Club, Records; 1898-2005; EC.'
+
+## Drops with reasons
+- Cardiff Rugby Digital Archive = RES-040 (already in table).
+- Museum of Welsh Cricket Collection = RES-041 (already in table).
+- Cardiff Dockland Community Photographs = RES-062 (already in table).
+- Bleddyn Williams of Cardiff, Rugby Player, Papers = RES-125 (already in table).
+- Welsh National Opera Records = RES-020 (already in table).
+- Terence Davies Archive: held at Edge Hill University, Ormskirk (not Cardiff custodian);
+  DROPPED.
+- Cardiff Athletic Club Records (D777): Canfod shows D777 = "Blandy-Jenkins of Llanharan,
+  Estate Collection" — reference number mismatch with rugby museum object IDs; provenance
+  unclear; DROPPED to avoid error.
+- Cardiff Airport/airline heritage: no accessible archive collection found in Cardiff-based
+  custodians with verifiable 2026 access; DROPPED.
+
