@@ -12276,3 +12276,70 @@ full quotes are in each row's Notes.
 - **Community Heritage Society Deposit**: RES-203.
 - **Temperance-Movement Choir / Society Records**: RES-204.
 - **Architecture School Student Work Collection**: RES-205.
+
+---
+
+# Continuation batch 162 — sources
+
+Five new site entries (SITE-232..236): a Cardwell-reform regimental depot building at Maindy,
+two historic city-centre clubs, the former Head Post Office (now Parkgate Hotel), and the
+Mackintosh workmen's-institute-turned-sports-club.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-232 Maindy Barracks — Former Depot School** — Cadw FullReport id=25832 (accessed
+  2026-12-04): 'Former depot school at Maindy Barracks; Grade II; Designated 22/10/2001;
+  Community Cathays; Locality Maindy; Maindy Barracks built in 1877, first occupied by the
+  Royal Glamorgan Militia; one of the best-preserved regimental depots in Wales erected under
+  the Cardwell reforms of the 1870s.' treealive.com/heritage/wls/25832 (accessed 2026-12-04,
+  Cadw GIS 2026-09-07): 'Listed building, Grade II; Cadw reference 25832.'
+
+- **SITE-233 Former County Club** — Cadw FullReport id=21690 (accessed 2026-12-04): 'Former
+  County Club; Grade II; Designated 30/04/1999; Community Castle; Almost opposite Guildhall
+  Place.' treealive.com/heritage/wls/21690 (accessed 2026-12-04, Cadw GIS 2026-09-07):
+  'Listed building, Grade II; Cadw reference 21690; Broad class Recreational.'
+
+- **SITE-234 Glamorgan Staff Club** — treealive.com/heritage/wls/21671 (accessed 2026-12-04,
+  Cadw GIS 2026-09-07): 'Glamorgan Staff Club; Castle, Cardiff; Listed building, Grade II;
+  Date of designation 30 April 1999; Cadw reference 21671; On corner with Quay Street.'
+  thewrennreport.co.uk/building-type/club (accessed 2026-12-04): 'Cardiff 4 buildings —
+  Glamorgan Staff Club II.'
+
+- **SITE-235 Head Post Office (Parkgate Hotel)** — Cadw FullReport id=13825 (accessed
+  2026-12-04): 'Head Post Office; Grade II; Designated 19/05/1975; Community Castle; On corner
+  with Park Street; 1894-7; Designed by Sir Henry Tanner, Chief Architect to Office of Works;
+  first large-scale use of Portland stone in Cardiff.' trefoilinteriors.co.uk/portfolio/
+  the-parkgate-hotel/ (accessed 2026-12-04): 'Redeveloped from two historic civic buildings —
+  the former Head Post Office and the old County Court; grand double height entrance hall with
+  counters on three sides; renovated into Grade-A offices in the 1990s, then into the Parkgate
+  Hotel.'
+
+- **SITE-236 Mackintosh Sports Club** — treealive.com/heritage/wls/14106 (accessed 2026-12-04,
+  Cadw GIS 2026-09-07): 'Mackintosh Sports Club; Roath, Cardiff; Listed building, Grade II;
+  Date of designation 21 September 1984; Cadw reference 14106; Locality Plasnewydd; house of
+  c1800; given to the Corporation of Cardiff in 1890 for use as a workmen's institute
+  (reading room, billiards room, skittle alley, gymnasium); now the Mackintosh Sports Club.'
+  NOTE: Cadw locality Plasnewydd; no established District label for Plasnewydd; 'Roath' used
+  as nearest established value per SITE-197 precedent.
+
+## Candidate FAC terms (needs alex)
+- **Plasnewydd (District)** — SITE-236 Mackintosh Sports Club is in Plasnewydd Square (Cadw
+  locality Plasnewydd, community Roath). Plasnewydd has no established District label; 'Roath'
+  used as nearest value. Consistent with east/south-east Cardiff district-gap pattern
+  (SITE-197/202..204 precedent). Flagged for alex.
+
+## Drops with reasons
+- St John the Baptist City Parish Church = SITE-050 (already in table).
+- The Old Library (Yr Hen Lyfrgell) = SITE-068 (already in table).
+- Llandaff Institute = SITE-103; Oakdale Workmen's Institute = SITE-110 (already in table).
+- St Mary Street heritage pubs: Philharmonic = SITE-116; Cottage = SITE-187; Prince of Wales
+  = SITE-188 (all already in table).
+- St Margaret's Church Bute Mausoleum (Grade I, John Prichard 1881-86) = SITE-162 (already in
+  table — confirmed Open Doors Sep 2026, cadw.gov.wales).
+- Fairwater Conservative Club (Ely Rise, Cadw 13680, Grade II, 19/05/1975, Canton): confirmed
+  candidate but held for a future batch (5-slot full; Primary_Discipline focus this batch on
+  civic/club heritage with stronger cultural programmings).
+- Maindy Barracks Building 1/72 (former Administration Building, HQ RWR) and depot hospital
+  (Cadw 25829): additional listed buildings within the same Maindy Barracks complex; entered
+  only the depot school to avoid cluster-duplication.
+
