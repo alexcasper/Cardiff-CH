@@ -15989,3 +15989,54 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+---
+## Batch 223 (ORG-294..297) — 2026-12-05
+Pools mined: ACW Arts Capital Investment Fund BOTH 2026-27 rounds (16 Sep + 24 Nov
+announcements, all Cardiff recipients screened), Welsh Gov Grassroots Culture Grant
+PDF (FULL Table 1 re-read — every line for all three years screened), unincorporated
+heritage groups via venue accounts.
+NOTE: 4 entries only — 5th slot ran dry (see Drops). No padding.
+### ORG-294 Ffotogallery
+- Charity Commission reg. 513726 / company 01705938: https://www.ffotogallery.org/about (accessed 2026-12-05): "Since 1978 at the forefront of photography and lens-based media in Wales; not-for-profit CLG and registered charity; annual ACW funding"; The Old Sunday School, Fanny Street, Cathays, Cardiff CF24 4EH
+- Ffoto Cymru 2026 programme: https://www.ffotogallery.org (accessed 2026-12-05): "More to Life" (Agyepong/Marsh/Sibungu/Weir) Oct 2–Dec 12 2026; Bindi Vora at Chapter Caffi Bar; Foto Féminas Mobile Library; Turner House
+- Vitrine Collections micro-gallery launch 22 May 2026; Holly Davey acquisition by Amgueddfa Cymru 21 May 2026; Ffocws 2027 announced 18 Nov 2026: https://www.ffotogallery.org (accessed 2026-12-05)
+- ACW Arts Capital Investment Fund recipient (first 58, 16 Sep 2026): https://arts.wales/news-jobs-opportunities/first-58-arts-organisations-wales-receive-funding-arts-capital-investment (accessed 2026-12-05)
+### ORG-295 The Queer Emporium Foundation C.I.C.
+- Companies House company 14589472: https://find-and-update.company-information.service.gov.uk/company/14589472 (accessed 2026-12-05): CIC Active, inc. 12 Jan 2023 (formerly The Queer Emporium Outreach C.I.C. until Jul 2023), Unit 9 Fairwater Workshops Norbury Road Cardiff CF5 3BG, SIC 90020, accounts to 31 Jan 2025 filed
+- Festival story: https://queerfringefestival.com/our-story (accessed 2026-12-05): "non-profit from the team that created The Queer Emporium; platform and pay as many LGBTQ+ artists as possible" (director Yan White)
+- Festival programme across 40+ venues: https://queerfringefestival.com + https://queeremporium.co.uk/pages/our-story (accessed 2026-12-05): "June 2022 — Cardiff's first LGBTQI+ Fringe Festival... 40 venues across the city"
+- DISTINCT from The Queer Emporium C.I.C. (12573376, retail SIC, shop closed Aug 2026 — dropped batch 205); the Foundation is the separate performing-arts/outreach entity
+### ORG-296 Butetown Domino Social Club
+- Butetown Community Association FY2024 accounts: https://opencharities.uk/ew/524130/files/2024-03-31-accounts.html (accessed 2026-12-05): "resident group at the Centre for more than three decades... Rooted in Caribbean culture... weekly early evening sessions... integral part of our esteemed Windrush Generation; Jamaican Independence day domino tournament and dance"
+- Welsh Gov Grassroots Culture Grant PDF: https://www.gov.wales/sites/default/files/publications/2026-09/atisn27362doc1_0.pdf (accessed 2026-12-05): "Bute Town Domino Social Club; £4,992; Event program using the medium of dominos, celebrating Afro Caribbean culture; Cardiff" (2023-24)
+- Cardiff domino tournaments context: https://planetmagazine.org.uk/planet-online/244/yvonne-connikie (accessed 2026-12-05)
+- Unincorporated resident group at Butetown Community Association (charity 524130, Loudoun Square CF10 5JA); included per ORG-261/281/283 precedent
+### ORG-297 Bangladeshi Women's Association of Wales (BWAW)
+- Website: https://bwaw.org.uk (accessed 2026-12-05): "Boishakhi Mela 2026 at Grange Pavilion, Cardiff... 35 years of community service; ~650 visitors; live music, traditional cuisine, cultural performances; in partnership with Bawso and Bangladesh Association Cardiff"
+- Annual cultural calendar: https://bwaw.org.uk/our-events (accessed 2026-12-05): Pohela Falgun, International Mother Tongue Day, Meena Bazar, Bangladesh Independence Day, Pohela Boishakh, Pitha Party, annual picnic, bi-annual awards
+- LinkedIn: https://linkedin.com/company/bangladeshi-women%E2%80%99s-association-of-wales-uk-based-charity (accessed 2026-12-05): founded 1989, HQ Cardiff, volunteer-led
+- Welsh Gov Grassroots Culture Grant PDF 2025-26: £4,970 cultural events programme (Victory Day, Pohela Falgun, Bangladesh Independence Day) (accessed 2026-12-05)
+- Unincorporated association — no CC/CH registration found (distinct from Bangladeshi Women's Association Limited charity 1151816, Tipton); included per ORG-261/281/283 precedent; bilingual Welsh/English web presence
+### Drops (Batch 223)
+**Insufficient verifiable cultural programme:**
+- Ancient Tek Ltd (company 14955375, 14 4th Floor Museum Place CF10 3BH, inc. Jun 2023): ACW Arts Capital Investment Fund recipient (Nov 2026 round) but SIC 85510 Sports and recreation education; no website, no public cultural programme verifiable — cannot evidence cultural activity
+- INJAS Trust / Inderasen Jasodadevi Charitable Trust (charity 1041757, Rhiwau Wenvoe CF5 6AL): primary purpose medical relief (India/UK); Girmitya arts grant was one project; Wenvoe is Vale of Glamorgan — weak cultural fit + geographic flag
+**Previously covered (screened this batch):**
+- CULTVR Ltd — already ORG-089
+- Kokoro Arts Ltd — already ORG-093
+- Arcade Campfa — already ORG-129
+- Kurdish All Wales Association — already ORG-109
+- Spit & Sawdust — already ORG-282
+- Porter's — already ORG-270
+- Vision Fountain — already ORG-273
+- Ardour Academy — already ORG-091
+- All other ACW Capital Fund Cardiff recipients (Chapter, Common/Wealth*, KLAT, NDCW, Rubicon, Sherman, NoFit State, Clwb Ifor Bach, Llanover Hall, Pam Common, Taking Flight, NYAW, Queer Emporium Outreach=ORG-295 this batch) — covered or dropped (*Common/Wealth registered Bradford, geographic)
+- Welsh Singers Showcase — already ORG-259
+**Drops carried / reaffirmed from Grassroots PDF full screening:**
+- Nigerians in Wales Association (Swansea), Grow Cymru (Swansea), ILA Wales (Swansea), Stepping in 4 you (Swansea), BAME Mental Health Support (Swansea), Sudanese Community in Swansea, Urban Circle (Newport), YMCO (Newport), Zimbabwe Newport Volunteering (Newport), Bridgend Malayalee Association (Bridgend), Wales Puja Committee (Bridgend, per earlier dispatch note), Tanio (Bridgend), Tallafi UK (North Wales), Studiomade (North Wales), Done Together (Wrexham), RCT Pride (RCT), Growing Space Pontypridd (RCT), Local Motion Dance (South Wales, disabled dance — unverifiable registration), Rewild Play (project, unverifiable), Language Academy (project, unverifiable), CACIC (partner CIWA, unverifiable registration), Bangladeshi Women's Association grant entry — covered as BWAW ORG-297 this batch
+- Thrive Cardiff (day services for disabled people — welfare primary)
+### Candidate FAC terms (new Org_Type values introduced, Batch 223)
+- National Photography & Lens-Based Media Agency (charitable CLG) (ORG-294 Ffotogallery)
+- LGBTQ+ Festival & Outreach CIC (performing arts support) (ORG-295 The Queer Emporium Foundation C.I.C.)
+- Caribbean Dominoes Heritage Club (unincorporated resident group) (ORG-296 Butetown Domino Social Club)
+- Bangladeshi Cultural Heritage & Women's Community Association (unincorporated) (ORG-297 BWAW)
