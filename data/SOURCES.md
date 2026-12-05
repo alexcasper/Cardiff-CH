@@ -12746,3 +12746,86 @@ checked and dropped (see Drops below).
   Cardiff; DROPPED.
 - Open Doors Cardiff = EVT-017 (already in table).
 
+# Continuation batch 169 — sources (organisations, thirty-ninth round)
+
+Five new organisation entries (ORG-207..ORG-211): a walking group, a
+festival-organising community association, a Bangladeshi welfare-and-culture
+charity, a Salvation Army brass band and a Malayali community association.
+All URLs accessed 2026-12-04; full quotes are in each row's
+Source_Provenance.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-207 Cardiff Ramblers**: ramblers.org.uk 'Upcoming walks with Cardiff
+  Group' listings, live with a December 2026 programme (Ely Trail to the
+  Pumping Station, Parc Cefn Onn to Caerphilly, Mince Pie Walk Radyr-Castell
+  Coch, Rail Rambles, Cardiff Central Strollers), e.g.
+  https://www.ramblers.org.uk/go-walking/group-walks/skirrid-llanvihangel-crucorney-0 ;
+  coach trip page: https://www.ramblers.org.uk/go-walking/events/coach-trip-2026.
+  The group-finder page returns 403 to curl, so the walk listings are the
+  cited evidence.
+- **ORG-208 Radyr & Morganstown Association (RMA)**:
+  https://radyr.org.uk/rmassociation/ (live; formed 1987; QAVS 2015; runs the
+  May Festival, 'now past its 30th year');
+  https://www.rmfestival.org.uk/about/ (live; festival organised by the RMA;
+  2026 charity City Hospice);
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/519036/full-print
+  (charity 519036, formed 1987, umbrella for cultural and sporting
+  organisations). cityhospice.org.uk returned 000 to curl; its quote was
+  read via the search index.
+- **ORG-209 Bangladesh Welfare Association Cardiff Ltd**:
+  https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5032023/full-print
+  (live; charity 1150213; 38 Splott Road CF24 2DA; cultural events);
+  https://nation.cymru/news/city-council-approves-bangladeshi-community-centre-despite-objections/
+  (12 Nov 2026; new community/teaching centre approved at 32 Splott Road);
+  https://www.walesonline.co.uk/news/wales-news/new-community-centre-approved-cardiff-34896718;
+  https://ukcharityfinder.com/c/1150213/bangladesh-welfare-association-cardiff-ltd
+  (returns 403 to curl; read via the search index). DISTINCT from ORG-125
+  Cardiff Bangladeshi Society (charity 1175699, 31 Craddock Street, formed
+  2003). District 'Roath' follows the Splott Road address (Splott/Pengam
+  mapped to Roath per SITE-120/174 precedent).
+- **ORG-210 Canton Band of the Salvation Army**:
+  https://www.salvationarmy.org.uk/cardiff-canton (live; corps at 429
+  Cowbridge Road East; Corps Leader Captain James Jones);
+  https://www.salvationarmy.org.uk/news/honouring-sacrifice-praying-peace-and-reconciliation
+  (6 Nov 2026: Canton Band to provide music at the Welsh National War
+  Memorial on 8 November);
+  https://cardifflife.wales/cardiff-latest/remembrance-sunday-cardiff-2026-national-service-cathays-park/
+  (2 Nov 2026); https://cardiffdaily.co.uk/local/wales-honours-fallen-heroes-at-national-remembrance-sunday-service-cardiff-2026/
+  (9 Nov 2026). Scale 'National Institution' reflects Salvation Army
+  national-body membership (convention used for other national-body
+  chapters).
+- **ORG-211 Cardiff Malayali Association**:
+  https://www.inyourarea.co.uk/news/uukma-wales-regional-art-festival-takes-place-in-penarth
+  (26 Oct 2026; Kalamela festival co-organised 'in association with the
+  Cardiff Malayali Association'). FLAG: the association's own base was not
+  published, so District 'Grangetown' is provisional (centre of south Asian
+  community associations in the dataset); flagged for alex. No own website
+  verified; empty Website accepted. The Kerala Cultural Association
+  Cardiff's cardiffkeralites.uk returned HTTP 000 and is treated as a
+  distinct, currently unresponsive body (dropped, see below).
+
+## Dropped / not added (batch 169)
+
+- **Cardiff Bangladeshi Society**: already ORG-125 (kept distinct from
+  ORG-209's Bangladesh Welfare Association Cardiff Ltd - different charity
+  numbers and addresses).
+- **Kerala Cultural Association Cardiff (cardiffkeralites.uk)**: domain
+  returned HTTP 000 (unresponsive), so not verifiable as live.
+- **Cardiff Malayali Society (Cardiff University)**: a student society, not
+  a city community association.
+- **Amateur boxing/wrestling promotion heritage, whist/bridge clubs,
+  vegan/vegetarian cultural branches, Castle Quarter businesses'
+  associations, school PTAs with cultural fairs**: no verifiable Cardiff
+  candidate with a live cultural programme found this round.
+- **Cardiff RFC supporters' club / vice-president networks**: the club's
+  archive is already RES-040; no separate supporters' association with a
+  verifiable cultural programme found.
+
+## Candidate FAC terms (needs alex)
+
+- **Rambling / Walking Group**: ORG-207.
+- **Festival-Organising Community Association**: ORG-208.
+- **Diaspora Welfare-and-Culture Charity**: ORG-209 (overlaps ORG-125).
+- **Corps Brass Band (Salvation Army tradition)**: ORG-210.
+- **Malayali Community Association**: ORG-211.
