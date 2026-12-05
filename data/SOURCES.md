@@ -14693,3 +14693,51 @@ District mapped to Roath per established convention (nearest established value; 
 SITE-165 Waterloo Gardens/Roath Mill Gardens which Cadw lists under Penylan community,
 and ORG-116). 'Penylan' is not an established District taxonomy value.
 
+# Continuation batch 199 — events (fortieth round; EVT-207..209)
+
+All accessed 2026-12-05. Three entries only: the suggested spaces are now largely covered or
+lack a current-year organiser source (drops below). No padding.
+
+- **EVT-207 Llandaff Society Monthly Lectures** — https://www.llandaffsociety.co.uk/events
+  (HTTP 200, accessed 2026-12-05): "The Society holds monthly lectures on a great variety of topics
+  of local and national interest. These are usually held at the Llandaff Memorial Hall (by the car
+  park) or Insole Court. Admission is £4 for members and £5 for visitors ... 29th January 2027 -
+  2pm - Insole Court ... 29th April - 7pm - The Great Hall, Howell's School Lisbeth David Lecture:
+  Medicines of the Ancient Egyptians by Professor Rosalie David". Organiser ORG-152; venue SITE-034.
+- **EVT-208 Rhiwbina Society Monthly Talks** — https://www.therhiwbinasociety.org/upcoming-events
+  (HTTP 200, accessed 2026-12-05): "Meetings are normally held on the third Tuesday of each month in
+  Canolfan Beulah, starting at 7:30 pm. Admission is £2 for members, £4 for non-members ... Dec 8th
+  Christmas quiz ... Jan 19th Cathays Heritage Trail - Amanda Eades ... Mar 16th The Morgans of
+  Tredegar House". https://www.therhiwbinasociety.org/ (HTTP 200): "We meet on the third Tuesday of
+  the month at 7.30pm (except August and December) in Canolfan Beulah". Organiser ORG-200. Canolfan
+  Beulah has no SITE row - Primary_Site_ID empty with venue prose. CY name repeats EN (no verified
+  Welsh title).
+- **EVT-209 Merched y Wawr Caerdydd Monthly Meetings** — https://www.merchedywawr.cymru/cy/eich-rhanbarth/y-de-ddwyrain/caerdydd
+  (HTTP 200, accessed 2026-12-05): "Rhaglen 26 - 27 ... Man Cyfarfod: Eglwys Methodist Cyncoed Pryd:
+  7.00 / 2.30 2ail Dydd Mawrth y mis". Organiser ORG-241 (b197). Talk titles/names quoted as
+  published (incl. source spellings 'Hyghes', 'Brethin'). FLAG: Access 'Ticketed' denotes
+  membership-based branch meetings; the page publishes no visitor fee. CY name repeats EN.
+
+Drops / checked:
+- Civic Remembrance — EVT-032 covers it. Pride Cymru (EVT-021), Trans Pride (EVT-099) covered.
+- Chinese New Year — EVT-045 (Lunar New Year, Confucius Institute) covered.
+- Cardiff Half Marathon — EVT-015 covered (plus EVT-119/122/123/124 races); no separate fringe event found.
+- Heritage open days — Open Doors (EVT-017) covered.
+- Food festivals — EVT-024, EVT-112, EVT-162 covered; nothing new with a 2026 organiser page.
+- Butetown — Butetown Carnival EVT-023 covered.
+- St Dwynwen's Day — only a commercial one-off paint-along (b195); still nothing recurring.
+- Cardiff Book Festival — cardiffbookfestival.co.uk does not resolve (stale); Lisvane Bookfest is EVT-046.
+- Jewish community — Chabad of South Wales site 403 and no Cardiff public menorah lighting verified
+  (2025 report names Swansea); Cardiff District Law Society "Food and Faith Series: Hanukkah"
+  (14 Dec 2026) is a professional-community series labelled 2026 only.
+- Cymanfa Garolau, Tabernacl, Whitchurch (20 Dec 2026, Eglwys Efengylaidd Gymraeg Caerdydd) —
+  single calendr.360.cymru listing; recurrence not verifiable. Radyr Cymanfa Ganu is part of the
+  Radyr & Morganstown Festival (EVT-107).
+- Open studios — Tudor Lane Open Studios only on Instagram (no organiser page).
+- Winter fire/water events — only Bonfire Night listings (Sophiaworks EVT-043 covered; Lo Lounge
+  commercial, dropped b187).
+- Cardiff Civic Society — events are ad hoc (workshops, a walking tour), not a recurring series.
+
+## Candidate FAC terms (needs alex)
+- Civic Society Lecture Programme.
+- Welsh-language Branch Meeting Programme.
