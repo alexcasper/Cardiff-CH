@@ -12833,3 +12833,59 @@ Source_Provenance.
 - **Diaspora Welfare-and-Culture Charity**: ORG-209 (overlaps ORG-125).
 - **Corps Brass Band (Salvation Army tradition)**: ORG-210.
 - **Malayali Community Association**: ORG-211.
+
+---
+
+# Continuation batch 170 — sources
+
+Five new site entries (SITE-247..251): a Grade II* Gothic-revival chapel, two Cardiff Docks
+heritage structures, and two Grade II former bank buildings in the city centre.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-247 City United Reformed Church (Windsor Place)** — Cadw FullReport id=13831
+  (accessed 2026-12-05): 'City United Reformed Church; Grade II*; Designated 19/05/1975;
+  1866 by Thomas Pilkington, of Edinburgh, for a Scottish Presbyterian congregation;
+  Graded II*, despite alterations, a striking example of Pilkington's individualistic
+  Gothic style.' cadw.gov.wales/open-doors-city-united-reformed-church (accessed 2026-12-05):
+  'Grade II* listed building located in Windsor Place, Cardiff CF10 3BZ.'
+
+- **SITE-248 Bonded Warehouse (Bute East Dock)** — Cadw FullReport id=13957 (accessed
+  2026-12-05): 'Bonded Warehouse; Grade II; Designated 22/03/1966; Butetown; Bute East Dock;
+  At N end of Bute East Dock; fine warehouse building with interesting iron and brick
+  construction from early period of Cardiff Docks.' treealive.com/heritage/wls/13957
+  (accessed 2026-12-05, Cadw GIS 2026-09-07): 'Conversion to offices, late 1980s.'
+
+- **SITE-249 Former HM Customs and Excise Office (Inner Harbour)** — Cadw FullReport
+  id=14059 (accessed 2026-12-05): 'Former H.M.Customs and Excise Office; Grade II;
+  Designated 20/08/1992; Community Butetown; Inner Harbour Area; Between W corner of Roath
+  Basin and sloping sea wall; Built probably c.1870; Neo-Tudor; Distinctive crenellated
+  parapet; Predecessor to Customs and Excise Office in Bute Street; moved and re-aligned
+  circa 1993; Listed for historical interest to Cardiff Docks and for its striking castellated
+  style.'
+
+- **SITE-250 Oz Bar (Former Bank, 112 St Mary Street)** — Cadw FullReport id=14074 (accessed
+  2026-12-05): 'Oz Bar; Grade II; Designated 26/03/1976; 112 St Mary Street; Castle; corner
+  with Guildhall Place; Former bank; Later C19; possibly 1881-2 by W D Blessley, architect;
+  Three storey stuccoed corner building; Late C19 bank with elaborate stucco frontage.'
+
+- **SITE-251 Lloyd's Bank and Chambers (27 High Street)** — Cadw FullReport id=13729
+  (accessed 2026-12-05): 'Lloyd's Bank and Chambers; Grade II; Designated 19/05/1975;
+  27 High Street; Castle; To right (N) of entrance block of Castle Arcade; 1892, Architect
+  J A Chatwin of Birmingham; Classical stone building; Four storeys; Giant order of fluted
+  Corinthian pilasters; Ambitious late C19 classical commercial building.'
+  thewrennreport.co.uk (accessed 2026-12-05): '27 High Street, Castle, CF10 1PU.'
+
+## Drops with reasons
+- Bethany Baptist Church (Cadw 24876): Community Pontypridd (Rhondda Cynon Taff), not
+  Cardiff; DROPPED.
+- Cardiff Cathedral Chapter House: forms part of Llandaff Cathedral (SITE-033, Cadw 13710
+  Grade I) — not a separate listing; sub-site entry not warranted.
+- Llandaff Weir / Radyr Weir: no Cadw listed-building status found; important natural/
+  industrial heritage but no designation that qualifies them as cultural sites under the
+  schema; DROPPED.
+- Cathays High School listed block: current address Crown Way CF14 3XG; no Cadw listing
+  found for the 1907 building; DROPPED (not verifiable as heritage-designated).
+- 4 Dock Chambers (Emlyn House, Cadw 13968): confirmed heritage dock building but
+  deferred to avoid clustering too many Butetown dock entries in one batch.
+
