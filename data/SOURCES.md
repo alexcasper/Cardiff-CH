@@ -11759,3 +11759,59 @@ Source_Provenance.
 - **Adaptive-reuse Faith Building**: SITE-213 (former Irish club), SITE-214
   (former Welsh chapel).
 - **District labels for Adamsdown and Riverside**: SITE-214, SITE-215.
+
+---
+
+# Continuation batch 154 — sources
+
+Five new organisation entries (ORG-192..196): faith-community cultural associations representing
+Greek Orthodox, Hindu, Jewish and Sikh communities, plus the national amateur theatre umbrella body.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-192 Greek Orthodox Community of St Nicholas Cardiff** — register-of-charities
+  .charitycommission.gov.uk/.../3964807/contact-information (accessed 2026-12-04): 'Charity 1078008;
+  on time; Greek Orthodox Church, Greek Church Street, Cardiff CF10 5HA.' opencharity.wales/
+  charity/1078008 (accessed 2026-12-04): 'On register since 1 November 1999; Cardiff;
+  Arts/culture/heritage/science; Education and training.'
+
+- **ORG-193 Sanatan Dharma Mandal and Hindu Community Centre Cardiff** — opencharities.uk/ew/
+  517731 (accessed 2026-12-04): 'Charity 517731; Registered; Last filed Jan 7, 2026 (FY ended
+  March 31, 2025, income £102,614); Seaview Buildings Splott Cardiff CF24 5EB; Objects: To Advance
+  ... The Hindu Religious, Cultural And Social Activities In The Cardiff Area.'
+
+- **ORG-194 Cardiff United Synagogue** — register-of-charities.charitycommission.gov.uk/.../
+  4001434/contact-information (accessed 2026-12-04): 'Charity 1055573; on time; Cyncoed Gardens,
+  Cyncoed Road, Penylan, Cardiff CF23 5SL.' jewishgen.org/jcr-uk/community/card/index.htm (accessed
+  2026-12-04): 'Active; formed 1942; present synagogue at Cyncoed Gardens from 2003.'
+  powerbase.info/index.php/Cardiff_United_Synagogue (accessed 2026-12-04): 'Charity Commission
+  public data extract 21 November 2026, record for Cardiff United Synagogue, registered charity
+  no. 1055573, accessed 22 November 2026.'
+
+- **ORG-195 Drama Association of Wales (Cymdeithas Ddrama Cymru)** — ukcharityfinder.com/c/
+  502186 (accessed 2026-12-04): 'Charity 502186; Registered 04 Apr 1973; Last verified September
+  2026; c/o 10 Brachdy Close, Rumney, Cardiff CF3 3AU; The Umbrella body for amateur theatre in
+  Wales.' dramawales.org.uk (accessed 2026-12-04): domain live, confirms DAW mission.
+  NOTE: registered address is Rumney, CF3 (east Cardiff). No established District taxonomy label
+  for Rumney; 'Roath' used as nearest established value. Flagged for alex — east Cardiff district
+  gap same as SITE-197 precedent.
+
+- **ORG-196 The Sikh Gurdwara Cardiff** — register-of-charities.charitycommission.gov.uk/.../
+  4008060/charity-overview (accessed 2026-12-04): 'THE SIKH GURDWARA, CARDIFF; Charity 1106376;
+  on time; Data for financial year ending 31 March 2026; Music, singing and social values are
+  taught to children and adults.' charitycommission contact page (accessed 2026-12-04): '212A
+  Pearl Street Roath Cardiff CF24 1RD.'
+
+## Candidate FAC terms (needs alex)
+
+- **Rumney (District)** — ORG-195 Drama Association of Wales is registered at Rumney CF3 (east
+  Cardiff); no established District taxonomy label for Rumney. 'Roath' used as nearest value.
+  Same gap as SITE-197/202-204 and ORG-195 — east Cardiff communities lack specific District labels.
+
+## Drops with reasons
+- Cardiff Naturalists' Society — already ORG-039.
+- Contemporary Art Society for Wales (CASW) — already ORG-083.
+- Cardiff u3a — already ORG-146.
+- Hindu Cultural Association (Wales) / India Centre Cardiff — already ORG-074.
+- Penarth Operatic and Dramatic Society — Penarth-based (Vale of Glamorgan), not Cardiff; DROPPED.
+
