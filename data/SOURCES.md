@@ -12151,3 +12151,70 @@ Wales. All URLs accessed 2026-12-04; full quotes are in each row's Notes.
 - **Municipal Photographer Collection**: RES-198.
 - **Self-Advocacy / Learning-Disability Oral History**: RES-199.
 - **Heritage-Derivative Photo Dataset**: RES-200.
+
+---
+
+# Continuation batch 160 — sources
+
+Five new site entries (SITE-227..231): three Victorian/Edwardian shopping arcades not yet in the
+table (completing the Castle Quarter arcade set), and two Grade II listed civic drinking
+fountain structures.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-227 Duke Street Arcade** — Cadw FullReport id=21618 (accessed 2026-12-04): 'Duke Street
+  Arcade, including 11 and 12 Duke Street; Grade II; Designated 31/03/1999; Dated 1902 above
+  entrance, by Ware & Williams, architects; Arcade proper runs S to join High Street Arcade;
+  contributing to City's reputation as City of Arcades.' plota.co.uk (checked 2 Nov 2026,
+  accessed 2026-12-04): 'Grade II listed: Duke Street Arcade' confirmed as planning constraint.
+
+- **SITE-228 High Street Arcade** — Cadw FullReport id=21677 (accessed 2026-12-04): 'High
+  Street Arcade; Grade II; Designated 30/04/1999; Community Castle; Opposite entrance to
+  Castle Arcade.' treealive.com/heritage/wls/21677 (accessed 2026-12-04, Cadw GIS 2026-09-07):
+  'Listed building, Grade II; Date of designation 30 April 1999.' plota.co.uk (checked 2 Nov
+  2026): 'High Street Arcade Cathays Cardiff CF10 1BB; Grade II; approved 5 Aug 2026' (active
+  heritage-protected use).
+
+- **SITE-229 Wyndham Arcade** — Cadw FullReport id=14114 (accessed 2026-12-04): 'Wyndham
+  Arcade — Nos 1-39 (Odd) & Nos 4-32 (Even); Grade II; Designated 09/06/1988; Community Castle;
+  Skewed main frontage to Mill Lane which formerly faced the Glamorganshire Canal; runs through
+  to emerge as a passage at the S side of No 54 St Mary Street.' treealive.com/heritage/wls/
+  14114 (accessed 2026-12-04, Cadw GIS 2026-09-07): 'Listed building, Grade II; 9 June 1988;
+  Cadw reference 14114.'
+
+- **SITE-230 Former Drinking Fountain Canopy, Victoria Park Rose Garden** — Cadw FullReport
+  id=13817 (accessed 2026-12-04): 'Former Drinking Fountain canopy in rose garden of Victoria
+  Park; Grade II; Designated 19/05/1975; Community Canton; In the centre of the circular rose
+  garden at the south end of Victoria Park; Presented to the City of Cardiff in 1908 by his
+  brothers.' memorialdrinkingfountains.wordpress.com/tag/cardiff/ (accessed 2026-12-04):
+  'The fountain at the north east corner of the lake in Victoria Park was erected in 1908.'
+  Parent_Site_ID=SITE-057 (Victoria Park, Canton). Name_CY repeats EN (no confirmed Welsh
+  trading name for this Grade II structure).
+
+- **SITE-231 Bridge over Dock Feeder with Cast Iron Drinking Fountain (Kingsway)** —
+  britishlistedbuildings.co.uk/300013688 (accessed 2026-12-04): 'Grade II Listed Building in
+  Castle (Castell), Cardiff; Listing Date: 19 May 1975; Between Boulevard de Nantes and
+  Greyfriars Road; Drinking Fountain is on E parapet of bridge; The bridge dates from
+  1901-1904, probably by Wm Harpur, Borough Engineer of Cardiff; Inscription: Erected by
+  William Alexander Mayor of Cardiff AD 1860, Cast by the Coalbrookdale Co, Wills Brothers,
+  Sculptors, London.' memorialdrinkingfountains.wordpress.com/tag/cardiff/ (accessed
+  2026-12-04): 'moved several times since initial installation in 1862; donated by Mayor
+  William Alexander; listed a grade II historic building in 1975.'
+
+## Candidate FAC terms (needs alex)
+- None added this batch. Arcades, drinking fountains, and canal bridges all fall under existing
+  Architecture / Heritage & Archaeology / Visual Arts labels.
+
+## Drops with reasons
+- Morgan Quarter = SITE-036; Castle Arcade = SITE-138; Royal Arcade = SITE-139 (already in
+  table — the three remaining Castle Quarter arcades are added in this batch).
+- Dominions Arcade (Queen Street, 1921): no Cadw listing found; not a designated heritage
+  asset; DROPPED.
+- Cardiff YMCA (1910) Trust, The Walk Roath: the trust is an active charity but no verifiable
+  Grade-listed YMCA heritage building was confirmed in session; DROPPED as a site entry
+  (charitable body may be an ORG candidate for a future batch).
+- Welsh National War Memorial = SITE-053; Llandaff War Memorial = SITE-085; Merchant Seafarers'
+  War Memorial = SITE-091; South African War Memorial = SITE-161 (all already in table).
+- Victoria Park = SITE-057; Victoria Park Bandstand = SITE-078 (already in table); the
+  drinking fountain canopy is entered as a sub-site with Parent_Site_ID=SITE-057.
+
