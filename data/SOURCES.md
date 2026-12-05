@@ -11312,3 +11312,65 @@ and women's professional history.
 - Amalgamated Society of Railway Servants, Kenfig Hill Branch: Kenfig Hill = Bridgend, not
   Cardiff; DROPPED per Cardiff-only scope rule.
 
+
+---
+
+# Continuation batch 147 — sources (sites, thirty-second round)
+
+Five new site entries (SITE-202..SITE-206): five medieval parish churches in
+east and north Cardiff that were not yet in the dataset. Each has a Cadw
+listing record plus a live parish or ministry-area page. All URLs accessed
+2026-12-04; full quotes are in each row's Source_Provenance.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-202 St Mellons Parish Church (Church of St Mellon) / Eglwys Llaneirwg**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13865
+  (Grade I, 01/03/1963); https://en.wikipedia.org/wiki/St_Mellons_Church
+  (Welsh Wikipedia interlanguage title 'Eglwys Llaneirwg');
+  https://eastcardiff.church/churches/stmellons/ (CF3 5UP; choir, bell
+  ringing, annual Civic Remembrance). DISTRICT FLAG: Old St Mellons is east
+  Cardiff with no taxonomy label; 'Roath' used per SITE-197 precedent. Alex may
+  want an east-Cardiff label.
+- **SITE-203 St Augustine's Church, Rumney**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13672
+  (Grade II*, 19/05/1975; founded 1108 by tradition);
+  https://en.wikipedia.org/wiki/St_Augustine's_Church,_Rumney;
+  https://eastcardiff.church/churches/rumney/ (CF3 3BA; monthly Choral
+  Evensong; strong choir). DISTRICT FLAG: Rumney is east Cardiff; 'Roath' used
+  per SITE-197 precedent. Alex may want an east-Cardiff label.
+- **SITE-204 St Edeyrn's Church, Llanedeyrn**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13868
+  (Grade II*, 28/01/1963); https://eastcardiff.church/churches/stedeyrns/
+  (CF3 6YA). DISTRICT FLAG: Llanedeyrn is east Cardiff; 'Roath' used per
+  SITE-197 precedent. Alex may want an east-Cardiff label. The Welsh form
+  'Eglwys Sant Edern' appears only as an aggregator alias
+  (britishlistedbuildings), so the English name is repeated.
+- **SITE-205 St Isan's Church, Llanishen**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13726
+  (Grade II*, 12/02/1952; Morris & Co. 1920 and Hardman windows);
+  https://en.wikipedia.org/wiki/St_Isan's_Church; https://parishofllanishen.org.uk/;
+  https://www.churchinwales.org.uk/en/structure/church/4374/ (CF14 5UT).
+- **SITE-206 St Denys Church, Lisvane**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13867
+  (Grade II*, 28/01/1963);
+  https://www.churchinwales.org.uk/en/structure/church/4372/ (CF14 0SJ;
+  monthly Choral Evensong); https://www.stdenyschurch.org.uk/.
+  Not used: the Lisvane Festival 2026 'Baroque Concert at St Denys' lists
+  its venue as Ty Price, 7 Church Road (the church centre), not the church
+  itself.
+
+## Dropped / not added (batch 147)
+
+- **Surviving former cinemas (Coliseum, Avenue, Canton, Tivoli)**: converted
+  into shops, a gym and a garage, with little cinema fabric left. Gaiety
+  demolition is approved (see batch 145).
+- **Working men's clubs and mining or industrial sites, wells and boundary
+  stones**: no candidate found in the time available with both an official
+  record and current cultural or public use.
+
+## Candidate FAC terms (needs alex)
+
+- **Geography: East Cardiff (Rumney / St Mellons / Llanedeyrn)**: SITE-202,
+  SITE-203 and SITE-204; also SITE-197.
+- **Medieval Parish Church (living congregation)**: SITE-202..206.
