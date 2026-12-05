@@ -11632,3 +11632,58 @@ row's Source_Provenance.
 - **Junior / Youth Section of an Amateur Company**: ORG-187, ORG-190.
 - **Floral Art Society (NAFAS)**: ORG-191 (would let floral design sit
   outside 'Visual Arts').
+
+---
+
+# Continuation batch 152 — sources
+
+Five new archive/resource entries (RES-186..190): Cardiff University student newspaper archive,
+Co-operative Wholesale Society Cardiff records, Llandough Hospital records, South American
+Saint Line shipping magazine, and Victorian Cardiff mutual aid society records.
+
+## data/seeds/archives_resources.csv
+
+- **RES-186 Gair Rhydd Student Newspaper Archive** — cardiff.ac.uk/special-collections/explore/
+  archives/university-college-cardiff...student-publications-and-newspapers (accessed 2026-12-04):
+  'Gair Rhydd, 1972–current; Arts and Social Studies Library, Colum Drive, Cardiff, CF10 3EU.'
+  gairrhydd.com/archive (accessed 2026-12-04): 'Autumn 2026 — Issue 1221, 16 November 2026;
+  Issue 1220, 2 November 2026; Issue 1219, 19 October 2026; Spring 2026 — Issue 1216,
+  24 February 2026.' sites.google.com/port.ac.uk/historicstudentnewspapers (accessed 2026-12-04):
+  'Cardiff University; Gair Rhydd (2001–); issuu.com/gairrhydd.'
+
+- **RES-187 CWS of Cardiff Records (D283)** — canfod.glamarchives.gov.uk/collections (accessed
+  2026-12-04): 'CWS of Cardiff, Records; c1940s; D283.'
+
+- **RES-188 Llandough Hospital Records (DHLL)** — nationalarchives.gov.uk/hospital-records/
+  hospitals/2475/ (accessed 2026-12-04): 'Llandough Hospital; records at Glamorgan Archives
+  (DHLL): Administrative 1940-1989, General 1931-1972, Nursing 1931-1972, Staff 1931-1972,
+  Admission 1940-1989, Clinical 1934-1990.' cardiff.moderngov.co.uk/.../Item%204%20Cover%20
+  Report.pdf (Glamorgan Archives Joint Committee September 2023, accessed 2026-12-04): 'Llandough
+  Hospital Records; Accession 2023/107; Reference DHLL; Registers and 14 boxes of slides;
+  Date of records: 20th century; collection of twentieth century patient registers transferred
+  from Llandough Hospital academic library.' infectedbloodinquiry.org.uk PDF (accessed
+  2026-12-04): 'DHLL — Llandough Hospital, Records, 1932-1990; Accession 1995/24, received
+  23/02/1995 from Medical Records Manager, Llandough Hospital Trust.'
+
+- **RES-189 South American Saint Line — 'Reef Knot' House Magazine (D1874)** — cardiff.moderngov
+  .co.uk/documents/s63829/Item%204%20Cover%20Report.pdf (Glamorgan Archives Joint Committee
+  September 2022, accessed 2026-12-04): 'South American Saint Line, Cardiff, Magazines;
+  Accession 2022/56; Reference D1874; Reef Knot the house magazine of the South American Saint
+  Line; Date of records: 1947-1954.' canfod.glamarchives.gov.uk/collections (accessed
+  2026-12-04): confirms 'Abbey Line Shipping Company, of Cardiff, Records 1931-1956 (D557)'
+  alongside D1874, confirming active catalogued collection status.
+
+- **RES-190 Cardiff Sympathetic Society Records (D765)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-04): 'Cardiff Sympathetic Society, Records; 1832-1851; D765.'
+
+## Drops with reasons
+- Foyle Opera Rara Collection: already covered under RES-160 (RWCMD Special Collections and
+  Archives), which explicitly names the Foyle Opera Rara Collection; DROPPED as a separate
+  entry.
+- RWCMD Special Collections and Archives: already RES-011 (RWCMD Archives) and RES-160
+  (RWCMD Special Collections).
+- University Hospital of Wales, Heath (DHUHW): records 1963-1979 at Glamorgan Archives; not
+  added to avoid two hospital entries in one batch; potential future candidate.
+- Cardiff Co-operative Society records at SWCC (Swansea University): records held in Swansea,
+  not Cardiff; DROPPED per Cardiff custodian scope.
+
