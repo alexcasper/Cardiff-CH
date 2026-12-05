@@ -13392,3 +13392,56 @@ curl, precedent RES-196..230). Full quotes are in each row's Notes.
 - **Faith-School Records**: RES-232.
 - **Townswomen's Guild Records**: RES-233 (cf. RES-135 WI).
 - **Street-Party / Commemoration Ephemera**: RES-234.
+
+---
+
+# Continuation batch 178 — sources
+
+Five new site entries (SITE-262..266): two Roath/Albany Road heritage religious buildings,
+one Cathays chapel, and two Grade II/II* former bank buildings in Butetown/Cardiff Bay.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-262 Former Albany Road Methodist Church** — Cadw FullReport id=13645 (accessed
+  2026-12-05): 'Grade II; Designated 19/05/1975; at junction of Albany Road and Wellfield
+  Road, Roath; Built 1897-8 by Jones, Richards & Budgen; ambitious Gothic design with fine
+  tower; now closed as chapel and re-used as a superstore.' plota.co.uk/application/sdcwzmrq
+  (accessed 2026-12-05, checked 6 Oct 2026): Listed Building Consent Approved 4 Sept 2026
+  for mixed-use development; CF24 3LQ.
+
+- **SITE-263 St Andrew's United Reformed Church (Former Roath Park Presbyterian)** — Cadw
+  FullReport id=13753 (accessed 2026-12-05): 'Grade II*; Roath; junction Wellfield Road,
+  Penylan Road and Marlborough Road; 1899-1901 by Habershon, Fawckner & Groves; fine spire;
+  well-preserved interior; architectural contribution to Roath Park district; CF24 3PB.'
+  Planning record (accessed 2026-12-05): coffee van in church courtyard approved Oct 2026
+  confirming active use.
+
+- **SITE-264 Cathays Methodist Church (Crwys Road at Fanny Street)** — Cadw FullReport
+  id=23156 (accessed 2026-12-05): 'Grade II; Designated 04/05/2000; Cathays; at junction
+  with Fanny Street; Built 1890 as Wesleyan chapel; Neo-classical style; rare basilician
+  chapel with clerestory; imposing element of Crwys Road townscape.'
+
+- **SITE-265 Former National Westminster Bank (113–116 Bute Street)** — Cadw FullReport
+  id=13974 (accessed 2026-12-05): 'Grade II*; Designated 25/01/1966; Butetown; Built
+  1926-7 by F C R Palmer and W F C Holden; Magniloquent commercial building amongst the
+  finest of its style in Wales; Grand Banking Hall 24m × 6.3m with Echallion marble.'
+  britishlistedbuildings.co.uk/300013974 (accessed 2026-12-05): '113–116 Bute Street;
+  also Portland House, Cardiff.'
+
+- **SITE-266 Former Midland Bank (Corner Bute Street and James Street)** — Cadw FullReport
+  id=13973 (accessed 2026-12-05): 'Grade II; Designated 19/05/1975; Butetown; corner Bute
+  Street and James Street; Built 1874 for Cory Bros by F. Cutlan; Impressive example of
+  High Victorian Commercial architecture on prominent site.'
+
+## Drops with reasons
+- Cardiff Castle / Burges towers: Cardiff Castle = SITE-005 (already in table); Clock Tower,
+  Herbert Tower etc. are part of same Grade I listed building (Cadw 13662) — sub-site
+  entries not warranted as a separate addition.
+- Animal Wall: SITE-088 (already in table).
+- Old Leckwith Bridge (Cadw 26487, Grade II*): Unitary Authority = Vale of Glamorgan
+  (community Michaelston-le-Pit and Leckwith); only partly in Canton — out of Cardiff
+  scope; DROPPED.
+- Cwrt-yr-Ala House (Cadw 26489): Vale of Glamorgan — out of Cardiff scope; DROPPED.
+- Roath Court (Cadw 13759): 18th-century country villa now serving as a funeral home
+  with no public cultural access; DROPPED.
+
