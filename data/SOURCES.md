@@ -14470,3 +14470,56 @@ block in Cathays Park, and the Cardiff Quakers Meeting House.
 - Cwrt-yr-Ala / Callaghan Square: no specific Cadw-listed structure at Callaghan Square
   identified; modern commercial development; DROPPED.
 
+# Continuation batch 195 — events (thirty-ninth round; EVT-203..206)
+
+All accessed 2026-12-05. Four entries only: the remaining suggested spaces did not yield a
+fifth verifiable, uncovered recurring event (drops below).
+
+- **EVT-203 Hay Festival After hours: Cardiff** — https://hayfestival.com/p-25889-hay-festival-after-hours-cardiff-hay-festival-after-hours-caerdydd.aspx
+  (HTTP 200, accessed 2026-12-05): "Thursday 12 November 2026, 7.30pm | Dydd Iau 12 Tachwedd ...
+  Wales Millennium Centre – The Weston Studio, Cardiff | Canolfan Mileniwm Cymru – Stiwdio
+  Weston"; line-up Craig Revel Horwood, Bob Stanley, Betsan. Prior Cardiff edition:
+  https://hayfestival.com/downloads/reports/Hay-Festival-Year-in-Review-2025.pdf (HTTP 200,
+  accessed 2026-12-05): "Hay Festival After Hours, Cardiff ... 13 November" (2025).
+  Organiser is the Hay-on-Wye-based festival (not a Cardiff org; no ORG row added).
+- **EVT-204 Historical Association Cardiff Branch Talks** — https://www.history.org.uk/events/calendar/225/international-merthyr-tydfil-iron-royalty-and-th
+  (HTTP 200, accessed 2026-12-05): "Takes Place: 16th December 2026 Time: 19:00 Venue: Online
+  via Teams ... How to book: Contact websterp@cardiff.ac.uk for link Price: Free Presenter: Dr
+  Marion Loeffler, Cardiff University ... Branch: Cardiff". Annual branch programme listed under
+  "Cardiff Branch Programme" in the HA branch-programmes index (history.org.uk/branches/categories/branch-programmes,
+  via search index, accessed 2026-12-05). Online-only: Primary_Site_ID empty, Access
+  "Free Entry / Digital".
+- **EVT-205 City Voices Cardiff Christmas Concert (Sing Christmas)** — https://www.cityvoicescardiff.com/NextConcert.html
+  (HTTP 200, accessed 2026-12-05): "SATURDAY 12th and SUNDAY 13th DECEMBER 2026 at 3pm BBC
+  Hoddinott Hall, Wales Millennium Centre ... Join 120 voices ... Conducted by Simon Curtis ...
+  nominated charity is Cardiff Foodbank". Recurrence: http://www.cityvoicescardiff.com/ConcertArchive.html
+  (accessed 2026-12-05): "11th December 2021 - CHRISTMAS! St David's Hall", "14th and 15th
+  December 2024 - In Concert at Christmas, BBC Hoddinott Hall", "17th December 2025 - It's
+  Sounding a Lot Like Christmas! All Nations Centre". Organiser ORG-132; venue SITE-067.
+- **EVT-206 Chapter Moviemaker** — https://www.chapter.cymru/whats-on/chapter-moviemaker
+  (HTTP 200, accessed 2026-12-05): "Tuesday 8 December 2026, 6.00pm Free ... Our monthly
+  showcase of short films and conversations with the filmmakers behind them. All genres and
+  experience levels are welcome, and ideally, submissions should be under 15 minutes long.
+  It's free to attend and to submit a film". Venue SITE-004 Chapter Arts Centre.
+
+Drops / checked:
+- Remembrance Sunday parade — already EVT-032 (National Service of Remembrance for Wales).
+- Community carol services — St Fagans carols (EVT-074), Llandaff Cathedral Choir (EVT-093),
+  Christmas Notes (EVT-139) already covered; no further organiser-sourced recurring carol
+  service with a 2026 primary page found beyond EVT-205.
+- St Dwynwen's Day — only a commercial one-off paint-along (Victoria Fearn Gallery, 15 Jan
+  2027); no recurring organiser-run Cardiff Dwynwen event with a current-year primary source.
+- Menter Caerdydd "Dewi yn y 'Diff" — St David's Day 2026 pilot-funded programme (single
+  year; pilot fund); St David's Day space already covered (EVT-123 etc.).
+- Sporting awards nights — Cardiff Business Awards (business, not cultural), Basketball Wales
+  and WSA awards (national sector events, not Cardiff cultural), CAVC Sports Awards (internal
+  college ceremony): not public cultural events.
+- Learned societies (medical/legal): no public-facing recurring Cardiff programme found
+  (Cardiff Medical Society dropped as members-only in b191).
+- Urdd Eisteddfod sessions, "Tafwch": no Cardiff-specific recurring event page found.
+
+## Candidate FAC terms (needs alex)
+- Touring Literary Festival Satellite (city edition of a national festival).
+- Online Learned-Society Lecture Season.
+- Community Choir Seasonal Concert.
+- Short-Film Open Screening Night.
