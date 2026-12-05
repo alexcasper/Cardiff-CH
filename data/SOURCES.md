@@ -11043,3 +11043,86 @@ Notes, not edited:
   takes place in Penylan (CF23).
 - EVT-178: "13th festival" is inferred from the 2025 "12th Annual Festival" billing
   (held 29 Mar 2025 at Cardiff Masonic Hall), so the month varies.
+
+---
+
+# Continuation batch 143 — sources (archives/resources, thirtieth round)
+
+Five new resource entries (RES-171..RES-175). All URLs accessed 2026-12-04.
+
+## data/seeds/archives_resources.csv
+
+- **RES-171 Howell's School, Llandaff Archives**:
+  https://www.howells-school-llandaff.gdst.net/hywelians/archives/
+  (Governors' Minutes from 1859; registers since 1860; magazines from 1911
+  digitised; Head Archivist Janet Sully; HOWArchive@how.gdst.net).
+  Digital Archives (login on request): https://howellsschool.sds.websds.net/
+  Hywelian Magazine 2026 'From the Archives' report (archive active 2026):
+  https://www.howells-school-llandaff.gdst.net/wp-content/uploads/2026/06/Hywelian-Magazine_2026_Screen.pdf
+  Related, not duplicated: Glamorgan Archives D547 (Howells School,
+  Llandaff, Records 1956-2016; Canfod collections list) and UCL Institute of
+  Education GDS/12/9 (https://archives.ucl.ac.uk/CalmView/Record.aspx?src=CalmView.Catalog&id=GDS/12/9,
+  founding by the Drapers' Company 1860 under Thomas Howell's 1587 bequest).
+- **RES-172 The Llandavian Magazine Archive**:
+  https://cathedral-school-archive.cortes.websds.net/ (Llandavian from 1889;
+  1913 and 1923 editions; annual from 1947; gaps 1957-59, 1976-77,
+  1979-83). Access via the alumni site https://oldllandavians.co.uk/
+  (members' login); archivist contact at
+  https://www.cathedral-school.co.uk/alumni. School = SITE-172.
+- **RES-173 Brains (S.A. Brain & Co.) Heritage Collection**:
+  https://www.peoplescollection.wales/users/10887 (joined 11/01/2017; 73
+  items; 'curated to show the wealth of history and design').
+  Item example (owner S.A. Brain & Co Ltd, uploaded 16/1/2017):
+  https://www.peoplescollection.wales/items/546498
+  Brewery history (1882 founders; Old Brewery closed 1999; move to the
+  Crawshay Street ex-Hancock's site): RCAHMW/Lichfields Brains Brewery
+  Heritage Record 2018, https://coflein.gov.uk/media/230/379/675621.pdf
+  (read via the search index; it returns 403 to scripted fetches)
+- **RES-174 Whitchurch Hospital Historical Society Collection**:
+  https://whitchurchhospital.co.uk/ ('Ten Years On', 15 April 2026: 118 years
+  since opening; 2016 pre-closure exhibition of photographs, uniforms,
+  documents and artefacts) and https://whitchurchhospital.co.uk/?p=1
+  (aims: preserving and publishing information and artefacts).
+  PCW contribution: https://www.peoplescollection.wales/discover/tags/41581
+  (Bed Plaque uploaded by the society). Opening year 1908 (Dr Edwin Goodall,
+  superintendent from opening): https://whitchurchhospital.co.uk/?p=1.
+  Distinct from RES-122.
+- **RES-175 Cardiff Transport Preservation Group Archive and Collection**:
+  https://www.ctpg.co.uk/ (charity created 1992; ex-Western Welsh depot in
+  Barry since 2008; two rallies a year; 2026 content) and
+  https://www.ctpg.co.uk/origin/ (aims; 'growing archive of documents,
+  timetables, uniforms, ticket machines and memorabilia').
+  Vehicles: https://www.ctpg.co.uk/vehicles/ (434 ABO434B donated by the
+  National Museum of Wales 2008; Lynx 258 donated by Cardiff Bus).
+  NARTM member listing: https://www.nartm.org.uk/our-members-and-their-collections
+  NOTE: the depot is in Barry (Vale of Glamorgan), outside Cardiff; this is
+  the RES-170 precedent (Cardiff subject, held outside the city). Flag for
+  alex if a stricter Cardiff-only rule is wanted.
+
+## Dropped / not added (batch 143)
+
+- **Mushin Museum of Anaesthesia (University Hospital of Wales / Cardiff
+  University)**: real collection (200+ items, started 1947), but there is no
+  live official source. mushinmuseum.org.uk does not resolve, the Cardiff
+  University blog returns 403, and the newest evidence is a 2018 paper and a
+  2023 ANZCA citation. Re-check if a current page appears.
+- **University Hospital Llandough museum (Cardiff and Vale UHB)**: active
+  (reopened in the main plaza), but Llandough is in the Vale of Glamorgan,
+  not Cardiff.
+- **Sherman Theatre archive**: archive photographs used in the 2013 40th
+  anniversary project (BBC blog), but no publicly described or accessible
+  archive found.
+- **Everyman Theatre Cardiff**: production galleries only, not an archive.
+- **Tabernacl (The Hayes) and other chapel records**: registers held at
+  Glamorgan Archives or recorded in Coflein (RES-009). No separate
+  chapel-held archive found.
+- **Canton High School, Cardiff High School Old Girls' Association and
+  Cathays High School collections**: all at Glamorgan Archives, which is
+  heavily covered.
+
+## Candidate FAC terms (needs alex)
+
+- **School-held Archive / Alumni Magazine Archive**: RES-171, RES-172.
+- **Corporate Heritage Collection (brewing)**: RES-173.
+- **Hospital Heritage Society Collection**: RES-174.
+- **Transport Preservation Collection**: RES-175.
