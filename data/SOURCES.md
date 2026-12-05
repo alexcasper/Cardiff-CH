@@ -16934,3 +16934,46 @@ TNA Cardiff University accession returns (2015/2020-2025 all 404) gave nothing u
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 243 — archives/resources (RES-418..421)
+
+Four new entries (4 of 5 — ran dry; RES-422 not used), all accessed 2026-12-05. Second consecutive under-fill
+(after batch 242). Cardiff-link flag: RES-420 (Grace Williams, Barry-based; Cardiff repository + collection
+transferred from the Cardiff-deposited Welsh Music Information Centre; trained at UC Cardiff).
+Pools: Cardiff University SCA repository list on Archives Hub (3 rows; record pages fetched via web_extract —
+curl/firecrawl get a Cloudflare 403), People's Collection Wales contributor sweep (30 topic queries, 1 row).
+Also worked without yield: NLW keyword browse ('Cardiff' pp.63-80, Llandaff, Butetown, Tiger Bay, Cardiff Bay),
+Glamorgan Archivist's quarterly reports Sep 2025-Aug 2026 (s90517, s92180, s94654, s96696).
+
+## data/seeds/archives_resources.csv
+
+- **RES-418 Papers of Cymdeithas Cymry'r Eglwys Newydd (Whitchurch Welsh Society) (CU SCA, GB 1239 317)** —
+  https://archiveshub.jisc.ac.uk/search/archives/1b85ce00-7f5b-3fb7-8cdf-13707452da19 (accessed 2026-12-05).
+- **RES-419 Records of Cardiff's Technical Colleges, 1866-1988 (CU SCA, GB 1239 103)** —
+  https://archiveshub.jisc.ac.uk/search/archives/10f4c202-37f3-3508-995a-82086416567d (accessed 2026-12-05).
+- **RES-420 Papers of Grace Williams (CU SCA, gb1239-431)** [Cardiff-link flag] —
+  https://archiveshub.jisc.ac.uk/cardiffuniversity/archives/2fcd5674-36ff-3c7d-9d5b-c6b2362b7e1e (accessed 2026-12-05);
+  https://www.cardiff.ac.uk/special-collections/subject-guides/gender-history/music (accessed 2026-12-05);
+  https://archives.library.wales/index.php/ty-cerdd-archive (accessed 2026-12-05).
+- **RES-421 Table Tennis in Cardiff (PCW)** — https://www.peoplescollection.wales/users/31151 (accessed 2026-12-05).
+
+## Dropped / not added
+- CU SCA list: Cardiff University Photographic Archive 1883-2009 (~RES-089 Crowd Cymru photo collections), Alexander
+  Harvey technical-education papers (inside RES-419's subject), Horsburgh (RES-284), Cardiff Cymmrodorion (RES-282),
+  David Wynne (RES-084), Morfydd Owen (RES-031), Cudlipp (RES-086), Hopkinson (RES-090), Edward Thomas (RES-083),
+  Wales Anti-Apartheid Movement (already present), Richard Reece papers (record page not retrievable — Archives Hub
+  403 and web_extract quota exhausted), Thomas Llyfnwy Thomas scores (Maesteg/USA), academics' papers.
+- GA quarterly reports 2025-26: D1983 Chapter Arts Centre Records (= RES-024), D1894 Brian Jarrett (mixed Bargoed/car
+  club material), D2187 Llandaff 50 Plus newsletter (thin), D2157 United Services Mess, D2151 Renold chain works,
+  D2186 Temple of Peace photos (thin, held).
+- NLW: Institute of Welsh Affairs records (Llandaff-based policy think tank, not cultural), John Osmond / Parliament
+  for Wales Campaign (political), Jonah Jones (Gwynedd), Rev. B. G. Rees (Maesteg), W. Emrys Pride (economic history),
+  Chain papers (Abergavenny).
+- PCW: WRU Archive users/8606 (Wales-Japan rugby items; national), HistoricDockProject users/10368 (docklands not
+  stated as Cardiff), Windrush Project users/28566 (Swansea), Welsh Asian Heritage Project (RCAHMW, Tonfanau), Chinese
+  in Wales 'Our Stories' (Wales-wide), Legacy of Longfields (Swansea), Canari (Pontllanfraith).
+
+## Candidate FAC terms (needs alex)
+- None.
