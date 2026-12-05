@@ -13815,3 +13815,81 @@ SITE-162; SITE-271 Golden Cross/Cadw 13647 = dup of SITE-052 — both dropped in
 - Golden Cross Public House: DUPLICATE of SITE-052 'The Golden Cross' — both reference Cadw
   13647; DROPPED in fixup commit.
 
+
+---
+
+# Continuation batch 185 — sources (archives/resources, forty-fifth round)
+
+Five new archive/resource entries (RES-246..RES-250), all Glamorgan Archives
+accessions taken from the Glamorgan Archivist's quarterly reports to the
+Joint Committee (December 2023 to June 2025). Each entry below states its
+own URL and access date. Each row's catalogue URL is the generic Canfod
+browse page (https://canfod.glamarchives.gov.uk/collections; Canfod returns
+HTTP 000 to curl - precedent RES-196..245). Full quotes are in each row's
+Notes.
+
+## data/seeds/archives_resources.csv
+
+- **RES-246 William Evans of Cardiff Papers (D2022, accession 2024/61)**:
+  Rebecca radical magazine 1973-1982, Roath community newspapers 1974, a
+  1905 Roath Park guide and a 1931 Observatory handbook. Source:
+  https://cardiff.moderngov.co.uk/documents/s78561/Report.pdf (HTTP 200,
+  accessed 2026-12-05), Appendix 1.
+- **RES-247 Cardiff New/Reform Synagogue Records (D1718, accessions 2024/42
+  and 2024/109)**: minutes, covenant deeds, finances, newsletters, Jewish
+  Home for the Aged papers, photographs, c1950s-2011. Sources:
+  https://cardiff.moderngov.co.uk/documents/s78561/Report.pdf (HTTP 200,
+  accessed 2026-12-05) and
+  https://cardiff.moderngov.co.uk/documents/s80698/Report.pdf (HTTP 200,
+  accessed 2026-12-05). Distinct from RES-033 (DJR/D765) and RES-113.
+- **RES-248 Jewish History Association of South Wales Collection (D1719,
+  accession 2024/110)**: Pearl Paints Ltd records, Punch & Die/The
+  Aerozipper magazine, Cardiff Campaign for Soviet Jewry papers, early 20th
+  century-1995. Source:
+  https://cardiff.moderngov.co.uk/documents/s80698/Report.pdf (HTTP 200,
+  accessed 2026-12-05). The collecting body is ORG-163.
+- **RES-249 William Ashley Jones, Cardiff City Council Building Surveyor,
+  Plans (D2035, accession 2024/83)**: 1940s-50s plans for Llanrumney
+  housing, Grangetown and Blackstone Street maisonettes, Wood Street and the
+  Queen Street canal road. Source:
+  https://cardiff.moderngov.co.uk/documents/s78561/Report.pdf (HTTP 200,
+  accessed 2026-12-05), Appendix 1.
+- **RES-250 City United Reformed Church, Cardiff, Records / City Link
+  magazine (D957)**: a collection added to repeatedly. Sources, each
+  listing D957 in Appendix 1:
+  https://cardiff.moderngov.co.uk/documents/s74878/Item%204%20Report.pdf
+  (HTTP 200, accessed 2026-12-05; 2023/123, 145);
+  https://cardiff.moderngov.co.uk/documents/s78561/Report.pdf (HTTP 200,
+  accessed 2026-12-05; 2024/33, 52, 64);
+  https://cardiff.moderngov.co.uk/documents/s80698/Report.pdf (HTTP 200,
+  accessed 2026-12-05; 2024/97);
+  https://cardiff.moderngov.co.uk/documents/s83446/Item%204%20Report.pdf
+  (HTTP 200, accessed 2026-12-05; 2024/166);
+  https://cardiff.moderngov.co.uk/documents/s86760/Report.pdf (HTTP 200,
+  accessed 2026-12-05; 2025/37). FLAG: the scope of the core (pre-2023)
+  deposit is not stated in these reports. Church building: SITE-247.
+
+## Dropped / not added (batch 185)
+
+- **St David's Hall records (D2012)**: already RES-092 / RES-165.
+  **Splott Road Baptist (DBAP49)**: already RES-236. **David Morgan,
+  Royal Arch chapter**: already RES-241 / RES-197.
+- **Simon Richards bus photographs (D2043, 2022-24)**: recent hobby
+  photographs, overlapping RES-175 (Cardiff Transport Preservation Group) -
+  held back.
+- **Nelson Mandela Freedom of the City invitation (D2078), Cardiff Union Ely
+  Workhouse block plan (D2011), 6 Church Road Whitchurch / 32 Mafeking Road
+  / 45 Shirley Road deeds**: single items or single properties.
+- **Clifton Street CM Chapel, Tabernacle CM Whitchurch, Splott Road
+  Wesleyan, St Alban on the Moors RC (marriage registers only)**:
+  registers-only deposits - too thin for a resource row.
+- **Craft masonic lodges, St David's Hospital, coal-trade associations,
+  Butetown/Grangetown resident action groups**: no verifiable Cardiff
+  deposit found in the 2023-25 reports.
+
+## Candidate FAC terms (needs alex)
+
+- **Alternative / Radical Press Collection**: RES-246.
+- **Faith Community (Jewish) Records**: RES-247, RES-248 (cf. RES-033).
+- **Municipal Planning Drawings**: RES-249.
+- **Accruing Church Magazine Series**: RES-250.
