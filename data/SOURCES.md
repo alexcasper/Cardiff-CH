@@ -16780,3 +16780,41 @@ Discovery HTML detail pages return a 202 bot-check; records read through the Dis
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 239 — archives/resources (RES-399..403)
+
+Five new entries (5 of 5), all accessed 2026-12-05. No Cardiff-link flags: every account is run by a
+Cardiff body or project. Pool: People's Collection Wales contributor accounts found via web search
+('site:peoplescollection.wales/users Cardiff ...'), each account page read by curl (HTTP 200) and its
+numeric id grepped against the table. A TNA Discovery API sweep (30 new arts/community terms) yielded
+nothing new except DWAW14 (dropped below).
+
+## data/seeds/archives_resources.csv
+
+- **RES-399 Wonderbrass (PCW)** — https://www.peoplescollection.wales/users/23574 (accessed 2026-12-05).
+- **RES-400 Pride Cymru (PCW)** — https://www.peoplescollection.wales/users/123736 (accessed 2026-12-05).
+- **RES-401 Tiger Bay Tales (PCW)** — https://www.peoplescollection.wales/users/10213 (accessed 2026-12-05).
+- **RES-402 St Pauls Church in Wales WW1 Memorial Stained Glass Window, Grangetown (PCW)** —
+  https://www.peoplescollection.wales/users/18954 (accessed 2026-12-05).
+- **RES-403 The Coal Exchange, Cardiff (PCW)** — https://www.peoplescollection.wales/users/10963 (accessed 2026-12-05).
+
+## Dropped / not added
+- DWAW14 Thalia Campbell papers on the Greenham Common march sculpture in Cardiff City Hall
+  (glamorgan.epexio.com/en/records/DWAW14; news.bbc.co.uk/1/hi/wales/752750.stm) — inside RES-067
+  (Women's Archive of Wales DWAW series, which names the 1981 Cardiff–Greenham march).
+- Not Cardiff: Bute Town History users/2740 (Bute Town, Rhymney), The Windrush Project users/28566 and ACC
+  Young People's Digital Diversity Exchange (African Community Centre / Glynn Vivian, Swansea), Hidden Now
+  Heard (pan-Wales), Treorchy Male Choir, Côr Godre'r Aran, Impelo.
+- Already covered: Amgueddfa Caerdydd users/42011 (RES-008/166), Cardiff University SCA users/29651 (RES-006),
+  Cardiff People First (RES-199), Cardiff table tennis (RES-374), Ted Richards' uploads (Roath LHS newsletters,
+  RES-023/168).
+- Held: St Catherine's Church, Canton users/112376 (church fittings and war-memorial research, 2022 heritage
+  day); Greek Orthodox Church Cardiff users/15800 (12 images, no profile text); Insaafi users/121891 (Grangetown
+  arts org, 1 collection); Wales Puja Committee users/10131 and duplicate 9819; Sir John Ballinger Papers.
+- Not cultural / personal: Nofydd users/10202 (crime books), Extinction Rebellion Cardiff 2019, individual
+  photographers' accounts.
+
+## Candidate FAC terms (needs alex)
+- None.
