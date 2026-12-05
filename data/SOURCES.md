@@ -14251,3 +14251,53 @@ history societies), which already have rows.
 - **Charity Fun Run**: EVT-200 (cf. EVT-122..EVT-124, EVT-185).
 - **Local History Society Talk Season**: EVT-201, EVT-202 (cf. ORG-149,
   ORG-214).
+
+---
+
+# Continuation batch 192 — sources
+
+Five new archive/resource entries (RES-256..260): a Butetown chapel collection, a Cardiff
+building society's business records, a Llandaff scout group archive, coroner's records, and
+the South Wales Coal Annual trade publication.
+
+## data/seeds/archives_resources.csv
+
+- **RES-256 Bethel Baptist Church, Butetown, Cardiff, Records (D764)** — canfod.glamarchives.gov.uk/
+  collections (accessed 2026-12-05): 'Bethel Baptist Church, Butetown, Cardiff, Records;
+  1855-2006; D764.' Baptist chapel in Tiger Bay with 151-year record run.
+
+- **RES-257 Principality Building Society, Cardiff, Records (D1746)** — nationalarchives.gov.uk/
+  accessions/2021/21returns/21ac214.htm (accessed 2026-12-05): 'Principality Building Society,
+  Cardiff: records incl ledgers, minutes, registers of members, passbook registers, closed
+  borrower's accounts, and records of societies taken over (Chatham, Second Chatham, Urban,
+  Maesteg Permanent, Gorseinon Permanent, Aberavon Mutual) c1860-1993 (D1746).' Also
+  cardiff.moderngov.co.uk/documents/s54064/GAJC_FinalReport_Nov21_completed.pdf (accessed
+  2026-12-05): 'Principality Building Society Records; Accession 2021/52, 78, 81; D1746.'
+
+- **RES-258 2nd Llandaff Scout Group, Records (D443)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-05): '2nd Llandaff Scout Group, Records; 1927-1984; D443.'
+
+- **RES-259 Cardiff, Coroner's Records (D801)** — canfod.glamarchives.gov.uk/collections
+  (accessed 2026-12-05): 'Cardiff, Coroner's Records; 1951-1972; D801.' Official records;
+  key source for dock/industrial death inquests and social history.
+
+- **RES-260 South Wales Coal Annual (D809)** — canfod.glamarchives.gov.uk/collections (accessed
+  2026-12-05): 'South Wales Coal Annual; 1903-1932; D809.' Coalfield trade annual; Cardiff
+  was the coal-exporting metropolis the industry sustained.
+
+## Drops with reasons
+- Butetown History and Arts Centre Collection (D1856): already RES-021 in table.
+- Cardiff Bay Development Corporation Records (DCBDC): already RES-025 in table.
+- Tiger Bay and the World Collection: already RES-012 in table.
+- Cardiff Royal Infirmary Records (DHC): already RES-123 in table.
+- Huw Thomas of Cardiff Records (D800): already RES-224 in table; the 'Dal Mar' Somali
+  newsletter is a single item within D800/1/4, not a standalone collection.
+- Cardiff Commonwealth Arts Festival 1965 programmes (DX446/67) and Butetown Carnival 1983
+  programme (D1789): single items within larger collections, not standalone Cardiff
+  collections; DROPPED.
+- Charles Street Arts Foundation (D20): already RES-064; Theatre Royal Cardiff (D821):
+  already RES-133.
+- National Union of Railwaymen (DNUR): Glamorgan Archives holdings are Pontypridd and
+  Llantrisant branch records; Cardiff appears only as meeting venue for the South Wales &
+  Monmouthshire District Council — Cardiff-specific material insufficient; DROPPED.
+
