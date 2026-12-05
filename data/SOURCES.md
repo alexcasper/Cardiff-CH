@@ -15293,3 +15293,51 @@ catalogue's own Welsh title.
 
 ## Candidate FAC terms (needs alex)
 - None.
+---
+## Batch 211 (ORG-269..273) — 2026-12-05
+### ORG-269 Kalejdoscope CIC
+- Companies House company 16017735: https://find-and-update.company-information.service.gov.uk/company/16017735 (accessed 2026-12-05)
+- Cardiff Third Sector Council directory: https://membership.c3sc.org.uk/charity/kalejdoscope (accessed 2026-12-05): "Ptasie Radio – a Polish choir based in Cardiff; support minority communities through art, music, theatre, dance"
+- Taff Love Festival 2026: https://neighbourly.com/project/6a0844dfb36b18a678f7049a/events/6a08492fb36b18a678f7067f (accessed 2026-12-05): "Taff Love Festival 2026, Saturday 27 Jun at Llandaff Rowing Club"
+- National Lottery Community Fund grant confirmed via LinkedIn (Kalejdoscope CIC page, accessed 2026-12-05): "We have received funding from the National Lottery Community Fund for the year ahead"
+- Website: https://kalejdoscopecic.co.uk (HTTP 200 confirmed 2026-12-05; JS-rendered, content via C3SC and LinkedIn)
+### ORG-270 Porter's Community CIC
+- Companies House company 16604505: https://find-and-update.company-information.service.gov.uk/company/16604505 (accessed 2026-12-05)
+- Website: https://porterscardiff.org/news (accessed 2026-12-05): "Porter's is now a Community Interest Company; chaired by David Wilson whose career includes roles with National Dance Company Wales, Aberystwyth Arts Centre and Theatr Brycheiniog"
+- Sound Progression InMotion Autumn 2026: https://arts.wales/news-jobs-opportunities/sound-progression-launches-five-date-inmotion-autumn-season-across-cardiff (accessed 2026-12-05): Porter's listed as one of five InMotion season venues
+- Act One Drama Society (ORG-227): "The Sherlock Panto (FRI) 4th December 7:30pm – 10pm Porters" confirmed via cardiffstudents.com (accessed 2026-12-05)
+### ORG-271 Derek Williams Trust
+- Charity Commission reg. 1015251: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/1015251 (accessed 2026-12-05): "object to advance Public Education in and appreciation of the Arts; income £248,433 (y/e 5 Apr 2026)"
+- Annual report FY 2024/25: https://register-of-charities.charitycommission.gov.uk (PDF accounts accessed 2026-12-05): "Trustees have allocated £206,200 for purchases and grants since 5 April 2025"
+- Website: https://derekwilliamstrust.org (accessed 2026-12-05): "350+ works on long term loan to Amgueddfa Cymru; collection includes Nicholson, Freud, Lowry, Piper, Moore; Artes Mundi Purchase Prize through which the museum acquires major works of international contemporary art"
+- opencharity.wales/charity/1015251 (accessed 2026-12-05): annual return for year to 5 Apr 2026 received on time
+### ORG-272 Making Music Changing Lives (MMCL)
+- Charity Commission reg. 1148447: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/1148447 (accessed 2026-12-05): "MAKING MUSIC CHANGING LIVES (MMCL) CREU CERDDORIAETH NEWID BYWYDAU; 460 Cowbridge Road West Cardiff CF5 5BZ; income £14,059 / spending £23,824 y/e Mar 2025"
+- Website: https://www.makingmusicchanginglives.org (accessed 2026-12-05): "Making Music, Changing Lives (MMCL) develops the skills of children and young people through teaching them how to play a musical instrument; established 2009"
+- Guardian article 15 Sep 2026: https://theguardian.com/music/2026/sep/15/music-education-is-powerful-yet-its-provision-is-frail (accessed 2026-12-05): "MMCL, a Cardiff-based charity established in 2009 to provide musical opportunities in Ely and Caerau; ~40 young people loaned instruments; free or heavily subsidised weekly tuition; youth orchestra; school holiday projects; concerts for local schools; free tickets to professional concerts"
+- opencharity.wales/charity/1148447 (accessed 2026-12-05): 360Giving grant £4,440 confirmed
+### ORG-273 Vision Fountain CIC
+- Companies House company 10495198: https://find-and-update.company-information.service.gov.uk/company/10495198 (accessed 2026-12-05): active CIC, incorporated 24 Nov 2016, SIC 90030 Artistic creation
+- Website: https://www.visionfountain.com (accessed 2026-12-05): "Storytelling-Arts-Heritage-XR; immersive experiences and multimedia exhibitions into communities; 25+ venues, 1200+ VR participants"
+- Cardiff Central Library exhibition: https://www.visionfountain.com (Jan 2026 post): "Wales: A Home from Home multimedia exhibition at Cardiff Central Library Fri 16 Jan – Sat 17 Jan 2026"
+- ACW Arts Capital Investment Fund: https://arts.wales/news-jobs-opportunities/first-58-arts-organisations-wales-receive-funding-arts-capital-investment (16 Sep 2026, accessed 2026-12-05): "Vision Fountain in Cardiff" listed as recipient
+### Drops (Batch 211)
+- **Chinese in Wales Association (CIWA)** (charity 1175444): head office Swansea SA1 3QJ — geographic drop
+- **Polish Women of Wales CIC** (company 17247253): registered 3 Oxford Street Nantgarw Cardiff CF15 7ST — Nantgarw is Caerphilly county borough, geographic drop; also incorporated May 2026 (too new)
+- **Sound Progression** (charity 1190897): already ORG-064
+- **Pam Common Art Collective** (charity 1206985): already ORG-040 (Made in Roath)
+- **Butetown Arts and Culture CIC** (company 15249576): already ORG-042
+- **Chinese in Britain Forum** (charity 1096542): active proposal to strike off at Companies House — dissolution in progress
+- **Cwlwm Celtaidd** (charity 1186892): removed from charity register 4 June 2026 — dissolved
+- **SHIFT Cardiff CIC** (company 15442509): already ORG-255
+- **KLAT MAG CIC** (company 16048995): already ORG-090
+- **Ardour Academy Ltd** (company 11736387): already ORG-091
+- **Sensory Cynfas / Sensory Canvas** (charity 1217425): CIO registered March 2026 — incorporated in current year, no demonstrable track record
+- **The Insight Arts CIC** (company 16930609): registered Dec 2025, no confirmed cultural programme; welfare/social SIC codes primary
+- **Samarpan Arts Foundation** (charity 1220721): registered November 27, 2026 (this week); address Newport NP19 — both too new and geographic drop
+### Candidate FAC terms (new Org_Type values introduced, Batch 211)
+- Immigrant Community Arts & Choir CIC (ORG-269 Kalejdoscope CIC)
+- Grassroots Live Music & Creative Arts Centre CIC (ORG-270 Porter's Community CIC)
+- Fine Art Patron & Acquisition Trust (ORG-271 Derek Williams Trust)
+- Youth Music Education Charity (ORG-272 Making Music Changing Lives)
+- Immersive Media & Heritage Storytelling CIC (ORG-273 Vision Fountain CIC)
