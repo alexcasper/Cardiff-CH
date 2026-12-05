@@ -15193,3 +15193,48 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+---
+## Batch 209 (ORG-264..268) — 2026-12-05
+### ORG-264 Cardiff M.A.D.E C.I.C.
+- Companies House company 08674872: https://find-and-update.company-information.service.gov.uk/company/08674872 (accessed 2026-12-05)
+- Website: https://cardiffmade.com (accessed 2026-12-05): "MADE Gallery – Showcase of Welsh Art and Crafts; curating the latest in Welsh art and showcasing talented artists"
+- Roath Gallery Weekend participation and M.A.D.E. Archive Sale 16/17 May 2026 confirmed at cardiffmade.com
+- ACW CollectorPlan membership confirmed: collectorplan.arts.wales/ referenced on cardiffmade.com footer
+- BritDB/checkcompany.co.uk snapshot Oct 2026: CIC Active, 41 Lochaber Street Cardiff CF24 3LS
+### ORG-265 Aubergine Cafe and Events C.I.C.
+- Companies House company 11567212: https://find-and-update.company-information.service.gov.uk/company/11567212 (accessed 2026-12-05)
+- Website: https://aubergine.world (accessed 2026-12-05): "We exist to unleash the potential of neurodivergence; showcase3 tickets now available"
+- ACW Create Fund second round (Sep 2026) confirmed via Arts Council Wales news and Creative Cardiff listing for Aubergine Arts showcase 13 Dec 2026 at NoFit State Cardiff CF10 5NW
+- Cross-reference: Cardiff Community Cinema Club (ORG-234) uses Aubergine Café weekly for mini-screenings
+### ORG-266 Cardiff Pottery Workshops Foundation CIC
+- Companies House company 10925898: https://find-and-update.company-information.service.gov.uk/company/10925898 (accessed 2026-12-05)
+- Website: https://cardiffpotteryworkshops.com (accessed 2026-12-05): "Founded in 2015… Community Interest Company; second studio in Roath now open; part of Roath (East) weekend show"
+- BritDB bulk snapshot 1 Oct 2026: Active, CF11 8RR, SIC 85590 (Other education n.e.c.)
+- Roath Gallery Weekend participation confirmed at cardiffmade.com (Roath Gallery Weekend content, accessed 2026-12-05)
+### ORG-267 Tân Cerdd CIC
+- Companies House company 13006491: https://find-and-update.company-information.service.gov.uk/company/13006491 (accessed 2026-12-05)
+- Website: https://tancerdd.co.uk (accessed 2026-12-05): Neo Soul Sessions (30+ artists, 5 live bands); TÂN World Music Stage at Brecon Jazz Festival 8 Aug 2026
+- Chapter event page: https://www.chapter.cymru/whats-on/black-trad-music-collective-gospel-sessions (accessed 2026-12-05): "Produced by Tân Cerdd CIC; Supported by Tŷ Cerdd Cronfa Tradd Fund; Black-led Black music CIC committed to championing Black artists in Wales"
+- Backline Cardiff announcement: https://cardiffmusiccity.wales/2026/07/22/backline-cardiff/ (accessed 2026-12-05): Tân Cerdd listed as beneficiary alongside grassroots venues
+- Cardiff Music City Festival 2026: JayaHadADream × Tân Cerdd Black History Month show at The Globe 11 Oct 2026
+### ORG-268 Hospital Radio Glamorgan
+- Charity Commission reg. 504534: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5038157 (accessed 2026-12-05); also opencharity.wales Cardiff arts list entry
+- Website: https://radioglamorgan.com (accessed 2026-12-05): "award-winning hospital radio station; 24 hours a day, 7 days a week; Registered Charity 504534"
+- DAB launch and 60th anniversary: https://cavuhb.nhs.wales/news/latest-news/hospital-radio-glamorgan-launches-on-dab-across-cardiff-and-the-vale-of-glamorgan (3 Mar 2026, accessed 2026-12-05): "60-year milestone in 2026"
+- Annual Report 2025 PDF: https://www.radioglamorgan.com/wp-content/uploads/2026/03/RG-Annual-Report-2025-FINAL.pdf (accessed 2026-12-05): AGM 18 Mar 2026; Welsh language service confirmed ("Rydym yn croesawu galwadau ffôn yn Gymraeg")
+### Drops (Batch 209)
+- **Anna's Song** (charity 1213211, St Fagans CF5): registered May 2025; only 1 workshop delivered to 6 participants Mar 2025; spending only £1,712 of £32,613 income; insufficient cultural track record
+- **Church of Noise Cardiff 2026**: programme by artist S Mark Gubb, no registered Cardiff org; churchofnoise.org is an American 501(c)(3) in Pensacola FL
+- **Pwnc Llosg**: collective hosted by Arts Active Trust (ORG-006), not an independent registered organisation
+- **Cardiff Music City**: managed by Cardiff Council (Civic/Municipal, not a separate org; programmes cited in existing ORG cross-references)
+- **Sŵn Festival**: programme managed by Clwb Ifor Bach (ORG-038)
+- **Community Music Wales / Cerdd Gymunedol Cymru** (charity 1009867): registered office Caerphilly CF83 3GS — geographic drop
+- **Breathe Creative CIC** (company 11596248): registered Blaengarw, Bridgend area — geographic drop
+- **Amplifying Accessibility**: individual project by artist Keys; no registered charity or company number found
+- **Tŷ Cerdd – Music Centre Wales** (charity 1152853): already ORG-020
+### Candidate FAC terms (new Org_Type values introduced, Batch 209)
+- Artist-Led Visual Arts Gallery CIC (ORG-264 Cardiff M.A.D.E)
+- Neurodivergent Arts & Community CIC (ORG-265 Aubergine Cafe and Events)
+- Ceramics & Craft Education CIC (ORG-266 Cardiff Pottery Workshops)
+- Black-Led Music & Artist Development CIC (ORG-267 Tân Cerdd)
+- Hospital Radio Charity (ORG-268 Hospital Radio Glamorgan)
