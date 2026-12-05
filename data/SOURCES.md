@@ -14127,3 +14127,54 @@ each row's Source_Provenance.
 
 - **Learned / Lecture Society**: ORG-232, ORG-233 (cf. ORG-180).
 - **Community Film Society**: ORG-234.
+
+---
+
+# Continuation batch 190 — sources
+
+Five new site entries (SITE-275..279): a Grade I civic-centre law court, a ruined medieval
+Caerau church, a Grade II Ely chapel, a Grade II RC church with Kossowski sculpture, and
+a Grade II Gorsedd Gardens hut.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-275 Law Courts (Cardiff Crown Court, Cathays Park)** — Cadw FullReport id=13736
+  (accessed 2026-12-05): 'Grade I; Designated 25/01/1966; built 1901-1904, Lanchester, Stewart
+  and Rickards; Graded I as ambitious building reflecting Cardiff's claims to be a city of
+  international importance; essential part of Cardiff's civic centre, the finest in Britain.'
+  en.wikipedia.org/wiki/Cathays_Park (accessed 2026-12-05): 'Cardiff Crown Court; I; 1906.'
+
+- **SITE-276 Church of St Mary (Ruined Medieval Church, Caerau)** — wiki.labowski.net/
+  content/wikipedia_en_all_maxi_2026-08/Listed_buildings_in_Cardiff (accessed 2026-12-05):
+  'Church of St. Mary; NE side of Caerau Hillfort; 1980; Ruined possibly 13th century medieval
+  church restored c.1885 by John Prichard; Reference 13406.' Cadw 13406 Grade II.
+  Parent SITE-035 (CAER Heritage Centre & Caerau Hillfort).
+
+- **SITE-277 Ely Methodist Church (Cowbridge Road West / Colin Road)** — wiki.labowski.net
+  Listed_buildings_in_Cardiff (accessed 2026-12-05): 'Ely Methodist Church; corner of Cowbridge
+  Road West and Colin Road; 1999; Built 1911 in a free gothic style with Arts and Crafts
+  influences; Reference 21571.' Cadw 21571 Grade II.
+
+- **SITE-278 Church of St Francis of Assisi RC (Caerau)** — wiki.labowski.net
+  Listed_buildings_in_Cardiff (accessed 2026-12-05): 'Church of St. Francis of Assisi RC;
+  corner of Cowbridge Road West and Caerau Park Road; 2004; Built 1960 to designs of
+  F. R. Bates Son and Price; exterior features a concrete sculpture by Adam Kossowski of
+  St. Francis's vision of Christ on the Cross; Reference 82629.' Cadw 82629 Grade II.
+
+- **SITE-279 Hut in Gorsedd Gardens (Cathays Park)** — Cadw FullReport id=21641 (accessed
+  2026-12-05): 'Grade II; Designated 30/04/1999; About 50m to SE of gorsedd circle; Wooden
+  hut, timber framed with boarded panels; lead-covered hipped gablet roof; Listed for group
+  value with nearby buildings in Cathays Park.' britishlistedbuildings.co.uk/300021641
+  (accessed 2026-12-05): 'Castle (Castell), Cardiff; Grade II; Cadw Source ID 21641.'
+  Gorsedd circle relates to National Eisteddfod / Gorsedd Beirdd Ynys Prydain heritage.
+
+## Drops with reasons
+- National Museum Cardiff = SITE-001 (already in table).
+- Cardiff City Hall = SITE-042 (already in table).
+- Welsh National War Memorial = SITE-053 (already in table).
+- Temple of Peace = SITE-047 (already in table).
+- CAERA Heritage Centre & Caerau Hillfort = SITE-035 (already in table).
+- St Dochdwy's Church: Cadw 13432 is in Llandough, Vale of Glamorgan — outside Cardiff
+  unitary authority; DROPPED (boundary).
+- Pontcanna/Llandaff Fields = SITE-163 (already in table).
+
