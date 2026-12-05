@@ -15341,3 +15341,51 @@ catalogue's own Welsh title.
 - Fine Art Patron & Acquisition Trust (ORG-271 Derek Williams Trust)
 - Youth Music Education Charity (ORG-272 Making Music Changing Lives)
 - Immersive Media & Heritage Storytelling CIC (ORG-273 Vision Fountain CIC)
+
+---
+
+# Continuation batch 212 — archives/resources (RES-296..300)
+
+Five new entries, all accessed 2026-12-05. CARDIFF-LINK FLAGS: RES-298 (collector from Porthcawl)
+and RES-299 (creator's home town not stated) qualify only via the Cardiff repository plus Cardiff
+subject matter / a Cardiff institution. Accession lines from Appendix I of Glamorgan Archivist
+quarterly reports in Joint Committee public reports packs (curl HTTP 200, pdfplumber text): 16 Jun
+2023 (report Mar-May 2023) and 16 Dec 2022 (report Sep-Nov 2022). Catalogue titles/scope from
+glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-296 Richard Pugh of Cardiff Papers (D1933)** —
+  https://cardiff.moderngov.co.uk/documents/g8079/Public%20reports%20pack%2016th-Jun-2023%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2023/49, programmes, newsletters and fliers from Cardiff performing
+  arts venues, 1970s-1980s; https://glamorgan.epexio.com/en/records/D1933 (accessed 2026-12-05).
+- **RES-297 Cardiff Lugansk Twinning Association, Records (D1296)** — same Jun 2023 pack URL
+  (accessed 2026-12-05): accession 2023/38, 1987-2015, exchange-visit photographs and the 2015 Cardiff
+  Story exhibition; https://glamorgan.epexio.com/en/records/D1296 (accessed 2026-12-05).
+- **RES-298 Delyth Mead of Porthcawl Collection (D1925)** — same Jun 2023 pack URL (accessed
+  2026-12-05): accession 2023/33, Cardiff City 1951-1964, Cardiff Rugby 1953-1981, Empire Games Cardiff
+  1958 programmes; https://glamorgan.epexio.com/en/records/D1925 (accessed 2026-12-05). FLAG (see top).
+- **RES-299 Margaret Gwenonwy Morgan Papers (D1919)** — same Jun 2023 pack URL (accessed 2026-12-05):
+  accession 2023/26, student papers from the South Wales Training College for Cookery and the Domestic
+  Arts, Cardiff, 1915-1918; https://glamorgan.epexio.com/en/records/D1919 (accessed 2026-12-05). FLAG.
+- **RES-300 Ely Methodist Church Records (D1897)** —
+  https://cardiff.moderngov.co.uk/documents/g7952/Public%20reports%20pack%2016th-Dec-2022%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2022/106, minutes 1964-2014, 'The Ely Mothers Book of Recipes' 1920s;
+  https://glamorgan.epexio.com/en/records/D1897 (accessed 2026-12-05); Cardiff location
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=21571 (accessed
+  2026-12-05: Grade II, Unitary Authority Cardiff, Community Caerau); building already SITE-277.
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- Welsh Football Magazine 'A Capital Season' (D1936): a single 2022 publication.
+- Star Street Congregational Church (D931): church accounts/minutes and sale notes; held back in favour
+  of RES-300 (cultural element); revisit candidate.
+- Cllr Helen Pooley (D1308), Pamela Rosemary Hill (D1902), Paradice family (D1930), Ireland family
+  (D1256), Jane Williams school papers (D1896): personal/civic papers, not cultural.
+- Howells (House of Fraser) accrual (D1680) and other accruals: not researched as new rows.
+- Brian Jarrett (D1894), Bute Colliery plans (D1878), Peterston-super-Ely council (P48): outside
+  Cardiff or not cultural.
+
+## Candidate FAC terms (needs alex)
+- None.
