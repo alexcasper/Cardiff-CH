@@ -15624,3 +15624,69 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+---
+## Batch 217 (ORG-281..285) — 2026-12-05
+Pools mined: CICTools Cardiff CIC directory (arts + community-social tags, all
+locations verified against Companies House), Creative Cardiff / Hypha Studios
+residency cohort, Trac Cymru folk clubs directory, Spit & Sawdust venue trail
+(Venus and Adonis / MTW opera host), Companies House targeted CIC searches.
+### ORG-281 Rumney Folk Club
+- Website: https://www.rumneyfolkclub.co.uk (HTTP 200, accessed 2026-12-05): "fixture in the local music scene for over 21 years; St Augustine's Church Hall, Whitehall Parade, Rumney, Cardiff CF3 3DJ; next meeting Friday 20th November"
+- 2026 dates + Christmas Folk Night 18 Dec 2026: https://allevents.in/cardiff/christmas-folk-night/200031160348007 (accessed 2026-12-05)
+- Monthly activity reports Sep–Nov 2026 (OCT 16, NOV 20, DEC 11): https://www.glartent.com/GB/Cardiff/224669094210169/Rumney-Folk-Club (accessed 2026-12-05)
+- Trac Cymru folk clubs directory (Cardiff): https://www.trac.cymru/folk-clubs-directory (accessed 2026-12-05)
+- Unincorporated volunteer club; included per ORG-261 CCJO precedent
+### ORG-282 Spit & Sawdust (Skate Cardiff Ltd)
+- Companies House company 08346244: https://find-and-update.company-information.service.gov.uk/company/08346244 (accessed 2026-12-05): SKATE CARDIFF LTD, Spit & Sawdust Rhymney River Bridge Road Cardiff CF23 9AF, CLG Active, inc. 3 Jan 2013, SIC 93110
+- Website: http://spitandsawdust.co.uk (accessed 2026-12-05): "community space in Cardiff that houses a skate park, café, art space and studios; established 2014, run by 2 artists and a skateboarder"
+- Community & creativity programme (exhibitions, 24 Hour Residency, Venus and Adonis, Oct–Nov 2026 events): https://www.spitandsawdust.co.uk/community-creativity (accessed 2026-12-05)
+- Wales Online (Skate Cardiff trading as Spit and Sawdust, Nia Metcalfe director): https://www.walesonline.co.uk/news/local-news/cardiffs-first-indoor-skate-park-6795057 (accessed 2026-12-05)
+- Music Theatre Wales Scorched Earth Trilogy hosted at Spit & Sawdust: musictheatre.wales/cardiff (accessed 2026-12-05)
+### ORG-283 PWSH Cardiff
+- Website: https://www.pwshcardiff.co.uk/about (HTTP 200, accessed 2026-12-05): "ever-evolving public art project, Cardiff City Centre, August 2021; Cardiff-born and Cardiff-based artists"; "currently unfunded"
+- Hypha residency events programme Sep 2024–Sep 2025 (Queer Futures, Red Ribbon Project, BSL Creative Play): https://www.pwshcardiff.co.uk/hypha (accessed 2026-12-05)
+- ACW Create Summer 2023 murals (Aubergine Café, Womanby Street, Cardiff Indoor Market, Llanishen High School): https://www.pwshcardiff.co.uk/news (accessed 2026-12-05)
+- Creative Cardiff / Hypha Studios selection announcement: http://www.creativecardiff.org.uk/creative-cardiff-partners-hypha-studios-offer-free-gallery-and-studio-space-cardiff-creatives (accessed 2026-12-05)
+- C3SC membership: https://membership.c3sc.org.uk/charity/pwsh (accessed 2026-12-05)
+- Welsh Women's Aid 16 Days of Activism collaboration: pwshcardiff.co.uk/news (accessed 2026-12-05)
+- Unincorporated project/collective; included per ORG-261 CCJO precedent (4+ years, FOR Cardiff + ACW funded, 15+ paid artists)
+### ORG-284 HWBCLWB CIC
+- Companies House company 16271519: https://find-and-update.company-information.service.gov.uk/company/16271519 (accessed 2026-12-05): CIC Active, inc. 24 Feb 2025, Unit 3 Alexandra House Cowbridge Road East Cardiff CF5 1JD, SIC 47781 + 90040
+- Website: https://artholecardiff.com/pages/hwbclwb (accessed 2026-12-05): "flexible studio and event space co-founded with The Printhaus (ORG-077); started HwbClwb in 2022 as a free weekly printmaking club"
+- HWBCLWB Wednesdays weekly programme Jan–Dec 2026 at ArtHole: https://happeningnext.com/event/hwbclwb-wednesdays-eid1ef0krsg46va (accessed 2026-12-05)
+- FLAG: CIC incorporated Feb 2025 as legal form of project active from 2022 (SHIFT ORG-255 precedent); shares premises with ArtHole CIC (ORG-065) but separate legal entity with own programme
+### ORG-285 Going Public Trust Limited
+- Charity Commission reg. 1019789 (company 02802394): https://register-of-charities.charitycommission.gov.uk (accessed 2026-12-05): Glenwood Church Circle Way West Llanedeyrn Cardiff CF23 6UW, on register since 7 Apr 1993
+- OpenCharity profile: https://opencharity.wales/charity/1019789 (accessed 2026-12-05): "Theatre in Education resources for schools covering the PSE curriculum; Theatre/Singing Company touring nationally"; works on Arts, culture, heritage and science
+- FY 31 Mar 2025 accounts (Coding, Clay & Design workshops; Screen Printing with The Printhaus in schools; Wellbeing Fayre 600 students): https://register-of-charities.charitycommission.gov.uk (accessed 2026-12-05)
+- FY 31 Mar 2024 accounts (Book Creation Course, Design Club, Poetry with Harry Baker in schools): https://register-of-charities.charitycommission.gov.uk (accessed 2026-12-05)
+- FLAG: faith-based charity; arts programmes (TIE, workshops) delivered alongside religious activities — included for substantive Cardiff schools arts programme
+### Drops (Batch 217)
+**Dissolved / strike-off:**
+- BEWT Creative C.I.C. (company 15901321): dissolved 20 Jan 2026 (Cardiff Bay studios CIC, Aug 2024–Jan 2026)
+- Cardiff Umbrella CIC (company 14867587): Active proposal to strike off
+- Romani Cultural and Arts Company: dissolved 17 Feb 2026 (carried from batch 215)
+**Incorporated in current calendar year (2026) — no track record:**
+- Canton Pride (Cardiff) C.I.C. (company 17408881): incorporated 19 Aug 2026; festival track record exists but entity is 3.5 months old
+- The Insight Arts CIC (16930609): incorporated 24 Dec 2025; welfare-primary SIC codes; no confirmed cultural programme
+**Previously covered:**
+- Cardiff Queer Orchestra CIC (16424189) — already ORG-067
+- Radio Cardiff — already ORG-202
+- The Printhaus — already ORG-077
+- Cardiff Animation Festival — already ORG-060
+- Breakthrough Theatre Arts — already ORG-256
+- Fflamingo CIC — already ORG-262
+**Other:**
+- Don't Watch That CIC (16212556): registered Brighton BN1/BN3 — CICTools listed "Cardiff", geographic drop
+- Rhythm of Hope CIC (16465114): Caribbean diaspora London focus per CICTools description
+- Neurospicy Play Dates: emerging collective, no registration, shares PWSH identity — covered within ORG-283 entry
+- Future Arts Collective Cymru (FaCC): collective, no registration found; Hypha residency ended Sep 2025
+- Y Parlwr (Splott Old Library): house-concert venue within community building, no separate org identified
+- Braeval Street Community Darkroom: volunteer project of Pam Common Art Collective (ORG-040), not separate org
+- Shortwave Collective: international feminist radio art group, not Cardiff-specific
+### Candidate FAC terms (new Org_Type values introduced, Batch 217)
+- Community Folk Club (unincorporated) (ORG-281 Rumney Folk Club)
+- Community Skate Park & Artist-Led Arts Space CLG (ORG-282 Spit & Sawdust)
+- Public Art Project & Artist Collective (unincorporated) (ORG-283 PWSH Cardiff)
+- Community Printmaking Club & Studio Space CIC (ORG-284 HWBCLWB CIC)
+- Theatre in Education & Youth Arts Charity (ORG-285 Going Public Trust Limited)
