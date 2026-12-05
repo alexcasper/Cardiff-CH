@@ -12017,3 +12017,76 @@ each row's Source_Provenance.
 - **Elders' Cultural Group (sub-group of an umbrella body)**: ORG-199.
 - **Suburban Civic / Amenity Society**: ORG-200 (also fits ORG-119, ORG-152).
 - **Independent Jazz Ensemble**: ORG-201.
+
+---
+
+# Continuation batch 158 — sources
+
+Five new site entries (SITE-222..226): two toll houses (a restored ruin hosting live performance
+and a St Fagans relocated exhibit), a Grade II railway terminus, Cardiff's only listed folly,
+and a Grade II bank-building events venue in Cardiff Bay.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-222 Tongwynlais Toll House (Forest Farm)** — thecardiffian.com 'Cardiff's real
+  grass-roots venue: 200-year-old toll house hosts music and theatre' (22 January 2026, accessed
+  2026-12-04): 'TONGWYNLAIS Historical Society has revitalised a 200-year-old toll house by
+  bringing live music and theatrical events to the historical site'; 'flooring and foundations
+  of a toll house built in the 1700s'; 'a series of live performances called The Toll House
+  Sessions'; 'owned by Forest Farm'; 'the site sits on the outskirts of Tongwynlais';
+  'recognised as a historical site on Google Maps'. Parent_Site_ID=SITE-166 (Forest Farm
+  Country Park and Glamorganshire Canal LNR).
+
+- **SITE-223 Penparcau Tollhouse (St Fagans)** — Cadw FullReport id=13854 (accessed
+  2026-12-04): 'Penparcau Tollhouse; Grade II; Designated 06/10/1977; Community St Fagans;
+  Locality Museum of Welsh Life, St Fagans; built in 1771-2 as the Aberystwyth South Gate;
+  re-erected at the Museum in 1968; one of the first complete buildings re-erected at the
+  Museum of Welsh Life.' britishlistedbuildings.co.uk/300013854 (accessed 2026-12-04):
+  'Grade II Listed Building in St Fagans (Sain Ffagan), Cardiff.' Parent_Site_ID=SITE-002
+  (St Fagans National Museum of History).
+
+- **SITE-224 Cardiff Central Railway Station** — tfw.wales/places/stations/cardiff-central
+  (accessed 2026-12-04): 'a Grade II listed building opened in 1850; the busiest in Wales;
+  Central Square, Cardiff, CF10 1EP.' planindex.co.uk 25/02198/LBC (accessed 2026-12-04):
+  'Cardiff granted permission on 24 April 2026 — Listed Building Consent' (active heritage-
+  protected use confirmed).
+
+- **SITE-225 Megalithic Folly at James Howell House** — Cadw FullReport id=26663 (accessed
+  2026-12-04): 'Megalithic folly at James Howell House; Grade II; Designated 24/05/2002;
+  Community Roath; Locality Tredegarville; In the forecourt of the house, set behind railings
+  to the street; James Howell House is at the corner of the junction with West Grove.'
+  thewrennreport.co.uk/building-type/folly (accessed 2026-12-04): 'Cardiff 1 building' —
+  Cardiff's only listed folly. britishlistedbuildings.co.uk/300026656 (accessed 2026-12-04):
+  '28, The Parade, Tredegarville, Cardiff, CF24 3AB.'
+
+- **SITE-226 Portland House** — portlandhousecardiff.com (accessed 2026-12-04): 'Grade II
+  listed building in the heart of Cardiff Bay; multi-functional venue hosting Weddings, Live
+  music events, Proms, Festivals; popular filming location; 113-116 Bute Street, Cardiff,
+  CF10 5EQ.' dnbevents.uk/venues/the-vaults-cardiff/ (checked 7 Oct 2026, accessed 2026-12-04):
+  'Underground club in two former bank vaults beneath Portland House; 1 upcoming drum & bass
+  night.' crescat.io/venues/portland-house-cardiff (accessed 2026-12-04): 'Grade II listed
+  former bank of 1926; Banking Hall 4000 square foot.' Note: crescat.io describes Portland
+  House as 'Grade II*' while portlandhousecardiff.com and dnbevents say 'Grade II' — Cadw
+  grade not independently confirmed; 'Grade II' used (operator + event listings agree); flagged
+  for alex to check the Cadw grade if it matters downstream.
+
+## Candidate FAC terms (needs alex)
+- None added this batch. Toll houses, follies, and railway stations all fall under existing
+  Heritage & Archaeology / Architecture / Music labels.
+
+## Drops with reasons
+- Cardiff Bay Railway Station = SITE-189 (already in table).
+- Clwb Ifor Bach = SITE-008 (already in table).
+- The Gate Arts Centre = SITE-010; Tramshed Cardiff = SITE-018; The Globe = SITE-024 (all
+  already in table).
+- Forest Farm Country Park = SITE-166 (already in table); Tongwynlais Toll House is entered
+  as a sub-site with Parent_Site_ID=SITE-166.
+- Glamorganshire Canal Sea Lock No.52 — destroyed by the Cardiff Bay approach road (Coflein
+  80401); DROPPED.
+- Site of Cardiff Baths (Guildford Crescent) — baths closed in the 1980s; site now occupied
+  by the ibis Cardiff hotel; no surviving heritage fabric; DROPPED (historypoints.org).
+- Mount Stuart Graving Docks (Allas Pool Cardiff £17m sauna plan) — planning application not
+  yet submitted as of September 2026; site fenced off, no public access; DROPPED until
+  operational.
+- Maindy swimming baths — no verifiable active heritage listing found in session; DROPPED.
+
