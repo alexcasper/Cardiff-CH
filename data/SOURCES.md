@@ -14955,3 +14955,58 @@ Orgs added: Norwegian Church Cardiff Bay (ORG-249), Orbit Theatre (ORG-250), Can
 - Auditioned Chamber Choir Charity / CIO (new Org_Type: Cantemus, ORG-251)
 - Open Mixed Choir Charity / CIO (new Org_Type: Côr y Gleision, ORG-252)
 - Diaspora Cultural Community Association (new Org_Type: GCAW, ORG-253)
+
+---
+
+# Continuation batch 204 — archives/resources (RES-276..280)
+
+Five new entries, all accessed 2026-12-05. Accession lines come from the Glamorgan Archivist's
+quarterly report 1 March-31 May 2026, read from the Joint Committee public reports pack for
+12 Jun 2026 (the standalone report URL mgConvert2PDF.aspx?ID=94654 returns 403 to curl; the
+pack PDF returned 200 and was text-extracted with pdfplumber). Catalogue titles and scope were
+read from glamorgan.epexio.com record-page HTML meta via curl (HTTP 200; JS body not rendered).
+
+## data/seeds/archives_resources.csv
+
+- **RES-276 Women's Arts Association Wales Records (D2124)** — pack
+  https://cardiff.moderngov.co.uk/documents/g8985/Public%20reports%20pack%2012th-Jun-2026%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2026/46, 1985-present; https://glamorgan.epexio.com/en/records/D2124
+  (accessed 2026-12-05); creator history and Cardiff base https://womensarts.co.uk/about/ (accessed
+  2026-12-05: 1984 origin, IWD festival from 1986, charity 1060383, Bute Street 2004-2016, Llanover Hall
+  CF5 1FH); current activity https://womensarts.co.uk/international-womens-day/ (accessed 2026-12-05).
+- **RES-277 Fitzalan Technical High School Records (D2197)** — same pack URL (accessed 2026-12-05):
+  accession 2026/39, 1957-1965; https://glamorgan.epexio.com/en/records/D2197 (accessed 2026-12-05);
+  school history https://en.wikipedia.org/wiki/Fitzalan_High_School (raw wikitext, accessed 2026-12-05).
+- **RES-278 Cardiff High School for Boys Records (D2203)** — same pack URL (accessed 2026-12-05):
+  accession 2026/50, log book 1903-1909 and inspectors' notes 1911-1913;
+  https://glamorgan.epexio.com/en/records/D2203 (accessed 2026-12-05).
+- **RES-279 County Borough of Cardiff Plans of Public Conveniences (D2208)** — same pack URL
+  (accessed 2026-12-05): accession 2026/62, 1888-1924; https://glamorgan.epexio.com/en/records/D2208
+  (accessed 2026-12-05).
+- **RES-280 Rookwood Hospital Photographs and Ceridwen Lewis, Matron, Papers (D2192)** — same pack
+  URL (accessed 2026-12-05): accession 2026/31, photographs of patients and staff c1950s-2005; accrual
+  2026/88 in https://cardiff.moderngov.co.uk/documents/s96696/Report%20of%20the%20Glamorgan%20Archivist%20for%20the%20period%201st%20June%202026%20to%2031st%20August%202026.pdf
+  (accessed 2026-12-05); https://glamorgan.epexio.com/en/records/D2192 (accessed 2026-12-05); Llandaff
+  location https://glamarchives.wordpress.com/2018/08/22/a-most-charming-and-unique-property-rookwood-through-the-keyhole-july-1917/
+  (accessed 2026-12-05). RE-EVALUATED b200 drop: b200 dropped D2192 as a 'single-person MBE file', but the
+  Mar-May 2026 report shows the earlier accession is a hospital photograph series c1950s-2005.
+
+Name_CY: catalogue titles are English-only; EN title repeated with 'Archifau Morgannwg' (no coined
+translations).
+
+## Dropped / not added
+- Cofnodion Ysgol Sul Eglwys Ebeneser, Caerdydd (D2196): the chapel's records are already RES-184
+  (NLW); a Sunday-school deposit for the same church risks a semantic duplicate - held for the coordinator.
+- Dr David Warrell of Cardiff, Papers (D2207; Rotary Club of Llandaff) and Alice Tovey of Cardiff,
+  Autograph Album (D2210): Cardiff, but civic/personal rather than cultural; revisit candidates.
+- Walliker Family papers (D2209): Cardiff dinners/societies scrapbook but a Tyneside engineering family;
+  not researched further this round.
+- D1983 Chapter Arts Centre accrual: Chapter archive already covered (RES-024/RES-058).
+- Other Mar-May 2026 accessions (Rhydfelen, Kenfig Hill, Merthyr, Bridgend, Treforest, Ogmore Vale,
+  Abercynon, Cowbridge, Llanbradach, Dowlais, Valleys Kids, Llanblethian, Bargoed refs): outside Cardiff.
+  D1026, CORCV, D37/1: already in the table.
+- Carried from b202: D2222 (Parbery), DX736 (Pucknell), D1894 (Jarrett) still unused revisit candidates.
+
+## Candidate FAC terms (needs alex)
+- None. (ORG-table candidate, not a FAC term: Women's Arts Association Wales, charity 1060383, Llanover
+  Hall - no ORG row exists.)
