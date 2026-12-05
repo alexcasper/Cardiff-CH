@@ -11687,3 +11687,75 @@ Saint Line shipping magazine, and Victorian Cardiff mutual aid society records.
 - Cardiff Co-operative Society records at SWCC (Swansea University): records held in Swansea,
   not Cardiff; DROPPED per Cardiff custodian scope.
 
+
+---
+
+# Continuation batch 153 — sources (sites, thirty-fourth round)
+
+Five new site entries (SITE-212..SITE-216): faith buildings with heritage or
+community-history significance (Greek Orthodox, Hindu, Reform and Orthodox
+Jewish, Sikh). None of these traditions had a site in the table before this
+batch. All URLs accessed 2026-12-04; full quotes are in each row's
+Source_Provenance.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-212 Greek Orthodox Church of St Nicholas, Butetown**:
+  https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13986
+  (Cadw 13986, Grade II, designated 27/02/1991; built 1906 by James and
+  Morgan); https://cadw.gov.wales/open-doors-st-nicholas-greek-orthodox-church
+  (Open Doors, 26 Sep 2026; page returns 403 to curl, read via the search
+  index); https://greekorthodoxchurchcardiff.co.uk/ (live; services December
+  2026).
+- **SITE-213 Shri Swaminarayan Mandir, Cardiff**:
+  https://en.wikipedia.org/wiki/Shri_Swaminarayan_Mandir,_Cardiff (first
+  Hindu temple in Wales; on the current site since 1993);
+  https://www.swaminarayan.in/mandirs/europe/shree-swaminarayan-mandir-cardiff
+  (4 Merches Place, CF11 6RD); https://swaminarayan.wales/ (live; Tulsi
+  Vivah, 21-22 Nov 2026; school visits);
+  https://rcahmw.gov.uk/the-shri-swaminarayan-mandir-cardiff/ (RCAHMW page;
+  returned 520 to curl, read via the search index). A third-party heritage
+  blog (inheritage.foundation) gives a different street number and history
+  that contradict Wikipedia and the temple's parent body; it was not used.
+- **SITE-214 Cardiff Reform Synagogue (former Salem Chapel)**:
+  https://en.wikipedia.org/wiki/Cardiff_Reform_Synagogue (former Salem Welsh
+  Baptist Chapel, built 1861, bought 1952; Welsh name Synagog Ddiwygiedig
+  Caerdydd); https://www.jewishgen.org/JCR-UK/Community/card1/index.htm
+  (consecrated 14 Sep 1952); https://cardiffreformsynagogue.uk/ (live;
+  visits by enquiry). Sources disagree on the chapel: JCR-UK says 'Methodist
+  chapel', Wikipedia says Salem Welsh Baptist. The row follows Wikipedia. FLAG:
+  Adamsdown has no District label; 'Roath' used as the nearest established
+  value (alex may want an Adamsdown / inner-east label).
+- **SITE-215 Sri Dasmesh Singh Sabha Gurdwara, Tudor Street**:
+  https://replay.bfi.org.uk/video/125/2c3fe2e6-4cc4-5ec7-9ed9-e60552bd84d5
+  (NLW Screen and Sound Archive film of the September 1989 opening);
+  https://www.walesonline.co.uk/whats-on/arts-culture-news/nagar-kirtan-sikh-parade-cardiff-16823905
+  (2019 Nagar Kirtan; 30th anniversary of the Tudor Street gurdwara);
+  https://gurdwaras.com/directory/united-kingdom/wales/cardiff (CF11 6AE).
+  No official website, so Website is empty. The name is spelled
+  Dasmais / Dasmesh in different sources. FLAG: Riverside has no District
+  label; 'Canton' used as the nearest established value.
+- **SITE-216 Cardiff United Synagogue (Cyncoed Gardens)**:
+  https://en.wikipedia.org/wiki/Cardiff_United_Synagogue (dedicated by Chief
+  Rabbi Jonathan Sacks, 2003); https://www.jewishgen.org/JCR-UK/Community/card/index.htm
+  (CF23 5SL; formed 1942); https://cardiffshul.org/ (live). District 'Roath'
+  follows the SITE-162 precedent for Penylan / Cyncoed.
+
+## Dropped / not added (batch 153)
+
+- **YMCA Mike Barlow Theatre, The Walk, Roath**: only undated reviews in
+  The Cardiffian; the YMCA Cardiff venue-hire page doesn't mention the
+  theatre. Current operation couldn't be confirmed.
+- **Working Men's Club & Institute Union buildings, drill halls, temperance
+  buildings**: none in Cardiff with a verifiable current cultural programme
+  turned up. The Dumfries Place Drill Hall was demolished in the 1970s
+  (Glamorgan Archives blog). Maindy Barracks is an active MoD site and not
+  publicly accessible, so it was not added.
+
+## Candidate FAC terms (needs alex)
+
+- **Place of Worship (Community Heritage)**: SITE-212..SITE-216. These are
+  currently typed under Intangible Heritage / Heritage & Archaeology.
+- **Adaptive-reuse Faith Building**: SITE-213 (former Irish club), SITE-214
+  (former Welsh chapel).
+- **District labels for Adamsdown and Riverside**: SITE-214, SITE-215.
