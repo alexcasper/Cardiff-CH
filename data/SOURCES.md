@@ -13651,3 +13651,53 @@ are in each row's Source_Provenance.
 
 - **Women's Institute / Women's Civic Association**: ORG-222..ORG-224.
 - **Student Cultural Society / Urdd Aelwyd**: ORG-225, ORG-226.
+
+---
+
+# Continuation batch 182 — sources
+
+Five new archive/resource entries (RES-241..245): Cardiff department store records, a Butetown
+Congregational church, a women graduates association, a Cardiff LGBTQ+ helpline archive, and
+the Red Choir's performance archive.
+
+## data/seeds/archives_resources.csv
+
+- **RES-241 David Morgan Ltd, Cardiff, Records (DDM)** — discovery.nationalarchives.gov.uk/
+  download/GB%200214%20DDM (accessed 2026-12-05): 'David Morgan Ltd, Cardiff; Ref GB 0214 DDM;
+  Dates 1826-2005; 11.05 cubic metres; management records, financial, staff, photographs, plans.'
+  nationalarchives.gov.uk/accessions/2007/07digests/business.htm (accessed 2026-12-05):
+  '2007 accession: additional photographs, deeds, financial papers, historical notes, staff papers,
+  advertising c1820-2005 (DDM, D466).' Store founded 1879 on The Hayes, closed 2005.
+
+- **RES-242 Hannah Street Congregational Church, Cardiff, Records (DECONG18)** —
+  glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf (accessed 2026-12-05):
+  'Records of Hannah Street Congregational Church (ref. DECONG18) include minute books, record
+  books, Sunday School records and papers relating to church events; names including Singh and
+  Mohamed reflect the diversity of the congregation.' nationalarchives.gov.uk/accessions/
+  2004/04returns/04ac214.htm (accessed 2026-12-05): 'Hannah Street Congregational Church,
+  Cardiff: minutes, financial records, membership records and misc papers 1867-1991 (DECONG18).'
+  Chapel opened 1868 in Docks area; final service 2002.
+
+- **RES-243 British Federation of Women Graduates, Cardiff and District Association Records (D325)** —
+  nationalarchives.gov.uk/accessions/2004/04returns/04ac214.htm (accessed 2026-12-05):
+  'British Federation of Women Graduates: minutes and bye-laws of the Cardiff and District
+  Association 1909-1991 (D325).' Docs Cardiff-based women's university graduates association
+  across 82 years.
+
+- **RES-244 Friend South Wales (Gay and Lesbian Helpline), Cardiff, Papers (D320)** —
+  nationalarchives.gov.uk/accessions/2004/04returns/04ac214.htm (accessed 2026-12-05):
+  'Friend South Wales (Gay and Lesbian Helpline), Cardiff: papers incl minutes, corresp and
+  log books c1970-2004 (D320).' Significant LGBTQ+ community heritage for Cardiff/South Wales.
+
+- **RES-245 Côr Cochion Caerdydd (Cardiff Red Choir) Records (D254)** — nationalarchives.gov.uk/
+  accessions/2004/04returns/04ac214.htm (accessed 2026-12-05): 'Cor Cochion Caerdydd (Cardiff
+  Red Choir): additional photographs, minutes and songsheets 1980-2004 (D254).' Choir (ORG-205)
+  confirmed active 2026 at corcochion.wordpress.com.
+
+## Drops with reasons
+- Cardiff and District Congregational Board (DECONG17): already RES-179 in table.
+- Rail Passengers Committee Wales, Cardiff (DRPC): primarily transport advocacy, insufficient
+  cultural breadth for this dataset's scope; deferred.
+- Women's Archive of Wales (DWAW): covers all of Wales, not specifically Cardiff-focused;
+  already has items in the dataset context; deferred.
+
