@@ -12968,3 +12968,59 @@ precedent RES-196..210). Full quotes are in each row's Notes.
 
 - **Collecting-Society Records** (philately etc.): RES-217.
 - **Statutory Register / Finding Aid**: RES-220.
+
+---
+
+# Continuation batch 172 — sources
+
+Five new site entries (SITE-252..256): four Cathays Park/civic centre heritage buildings
+(three Cardiff University, one Grade I former county hall) and one city-centre heritage hotel.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-252 Bute Building (Cardiff School of Architecture)** — Cadw FullReport id=13739
+  (accessed 2026-12-05): 'Bute Building; Grade II; Designated 25/01/1966; Between Temple of
+  Peace and Health and Glamorgan County Hall; Built as Technical Institute.' cardiff.ac.uk/
+  architecture/about-us (accessed 2026-12-05): 'Sir Percy Thomas-designed Bute Building;
+  Grade II listed historic building; King Edward VII Avenue, Cardiff, CF10 3NB.'
+
+- **SITE-253 Aberdare Hall** — Cadw FullReport id=13678 (accessed 2026-12-05): 'Aberdare
+  Hall; Grade II; Designated 19/05/1975; Set back from the road E of the entrance to Queen
+  Anne Square; Built in 1893-5 by H.W. Wills as a women's hall of residence for Cardiff
+  University; strong Jacobean character, retaining high-quality terracotta detail.'
+  cardiff.ac.uk/study/accommodation/residences/aberdare-hall (accessed 2026-12-05): active
+  accommodation Sep 2026–Jun 2027; CF10 3UP.
+
+- **SITE-254 Former Glamorgan County Hall (Glamorgan Building)** — Cadw FullReport id=13738
+  (accessed 2026-12-05): 'Former Glamorgan County Hall; Grade I; Designated 25/01/1966;
+  Between Bute Building (N) and University Registry (S); competition won by E V Harris and
+  T A Moodie; opened 1912; Graded I as amongst the finest examples of Early C20 civic
+  architecture in Britain.' wikipedia.org/wiki/Glamorgan_Building (accessed 2026-12-05):
+  'acquired by Cardiff University in 1997; now home to School of Social Sciences and School
+  of Geography and Planning; Cadw Building ID 13738.'
+
+- **SITE-255 Redwood Building, Cardiff University (formerly UWIST)** — Cadw FullReport
+  id=87960 (accessed 2026-12-05): 'Redwood Building (formerly Welsh College of Advanced
+  Technology), Cardiff University; Grade II; Designated 24/06/2026 [brand new listing];
+  At northwest corner of Cathays Park civic centre, directly north of the Temple of Peace;
+  The Welsh College of Advanced Technology became UWIST in 1967 and merged with University
+  College Cardiff in 1988, becoming Cardiff University in 2005.'
+
+- **SITE-256 Royal Hotel (85–86 St Mary Street)** — Cadw FullReport id=21663 (accessed
+  2026-12-05): 'Royal Hotel; Grade II; Designated 30/04/1999; 85&86 St Mary Street;
+  On corner of St Mary Street and Wood Street.' wikidata.org/wiki/Q20084478 (accessed
+  2026-12-05): 'postal code CF10 1DW; Cadw Building ID 21663.'
+
+## Drops with reasons
+- Cardiff Quakers Meeting House (43 Charles Street CF10 2GB): Cadw heritage.quaker.org.uk
+  report confirms "not listed" and "not a candidate for listing"; DROPPED.
+- Maindy Centre swimming baths (Crown Way CF14 3AJ): no Cadw listing found; active 2026
+  as a sports centre but not heritage-designated; DROPPED (Maindee Pools Cadw 26242 is
+  in Newport, not Cardiff).
+- Empire Pool: demolished 1998; DROPPED.
+- University of Wales Registry (Cadw 13737): confirmed at King Edward VII Avenue; deferred
+  to avoid over-clustering Cathays Park entries in one batch (save for b174+).
+- Redwood Building clarification note: Cadw description clarifies that the 1916 Percy
+  Thomas Technical Institute building is now the Bute Building (13739); the Redwood
+  Building (87960) is a separate, later UWIST building in Cathays Park, just listed June 2026.
+
