@@ -15147,3 +15147,49 @@ Orgs added: Welsh Singers Showcase / Llwyfan Cantorion Cymreig (ORG-259), Welsh 
 - Professional-led Community Big Band (new Org_Type: CCJO, ORG-261)
 - Inclusive Performance Arts CIC (Disability & LGBTQ+) (new Org_Type: Fflamingo CIC, ORG-262)
 - Women's Visual Arts Membership Association (new Org_Type: WAAW, ORG-263)
+
+---
+
+# Continuation batch 208 — archives/resources (RES-286..290)
+
+Five new entries, all accessed 2026-12-05. Accession lines come from the Appendix I accession
+lists in Glamorgan Archives Joint Committee public reports packs (curl HTTP 200, pdfplumber text):
+20 Sep 2024 (report 1 Jun-31 Aug 2024), 31 Jan 2025, and 13 Jun 2025 (report 1 Mar-31 May 2025).
+Catalogue titles/scope read from glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-286 Laurence Kahn Cardiff Jewish Community Records (D1707)** — https://cardiff.moderngov.co.uk/documents/g8375/Public%20reports%20pack%2020th-Sep-2024%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (accessed 2026-12-05):
+  accession 2024/119, late 19th century-2008 (CAJEX papers, Cardiff Jewish Student's Society, Cardiff
+  Jewish Youth Welfare Association); https://glamorgan.epexio.com/en/records/D1707 (accessed 2026-12-05).
+  Distinct deposit from RES-033/RES-247/RES-248.
+- **RES-287 Llandaff and Monmouth Diocesan Association of Church Bell Ringers (D2045)** —
+  https://glamorgan.epexio.com/en/records/D2045 (accessed 2026-12-05): annual reports 1988-2025, 1993
+  guide to the rings of bells, 'Look To' magazine of the Llandaff Branch; first deposit in https://cardiff.moderngov.co.uk/documents/g8375/Public%20reports%20pack%2020th-Sep-2024%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 and
+  accrual 2025/48 in https://cardiff.moderngov.co.uk/documents/g8730/Public%20reports%20pack%2013th-Jun-2025%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (both accessed 2026-12-05).
+- **RES-288 The Dolphin Sub Aqua Club, Cardiff, Records (D1922)** — https://cardiff.moderngov.co.uk/documents/g8624/Public+reports+pack+31st-Jan-2025+14.00+Glamorgan+Archives+Joint+Committee.pdf?T=10 (accessed 2026-12-05):
+  accession 2024/165, 1955-2012; https://glamorgan.epexio.com/en/records/D1922 (accessed 2026-12-05):
+  minutes 1969-2012, membership 1969-2001, diving logs 1970-1993, newsletters 1970-1980.
+- **RES-289 Richards Family Photographic Collection (DX23)** — https://cardiff.moderngov.co.uk/documents/g8375/Public%20reports%20pack%2020th-Sep-2024%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (accessed 2026-12-05): accession
+  2024/86, 1910s-1920s, Radyr Primary School, Tongwynlais; https://glamorgan.epexio.com/en/records/DX23
+  (accessed 2026-12-05): Cwmfynnonau Farm, Radyr harvest photographs, 1907.
+- **RES-290 Simon Richards Collection of Bus Photographs (D2043)** — https://cardiff.moderngov.co.uk/documents/g8375/Public%20reports%20pack%2020th-Sep-2024%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10 (accessed 2026-12-05):
+  accession 2024/98, 2022-2024, mainly Cardiff Bus vehicles; https://glamorgan.epexio.com/en/records/D2043
+  (accessed 2026-12-05).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- Port of Cardiff Pilotage Boarding Cards (D2120, 1876): overlaps RES-132 (Cardiff Pilotage Authority,
+  DPIL).
+- Cofnodion Capel Ebeneser, Caerdydd (D2090): same church as RES-184 (NLW) - possible semantic duplicate.
+- Ainon Baptist Church, Tongwynlais (D2062): only a duplicate marriage register 2009-2017 - not cultural.
+- Postcards of Old Whitchurch (D2042): two postcards - too slight for a row.
+- Grangetown LHS Records (D2064) and D1026 accruals: society already covered (RES-022).
+- Glamorgan County History Trust (DGCHT) and GD/E education music records: county-wide, no explicit
+  Cardiff scope in what was read; not researched further.
+- Remaining Jun 2024-May 2025 accessions: outside Cardiff (Pontypridd, Vale, Valleys, Barry,
+  Cowbridge, Penarth) or deeds/court/electoral series.
+
+## Candidate FAC terms (needs alex)
+- None.
