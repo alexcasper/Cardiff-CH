@@ -12090,3 +12090,64 @@ and a Grade II bank-building events venue in Cardiff Bay.
   operational.
 - Maindy swimming baths — no verifiable active heritage listing found in session; DROPPED.
 
+
+---
+
+# Continuation batch 159 — sources (archives/resources, thirty-fifth round)
+
+Five new resource entries (RES-196..RES-200): three collections evidenced in
+published Glamorgan Archives committee/annual reports, an oral-history
+project archive and an open photographic dataset on People's Collection
+Wales. All URLs accessed 2026-12-04; full quotes are in each row's Notes.
+
+## data/seeds/archives_resources.csv
+
+- **RES-196 Cardiff and County Club Records (D2006)**:
+  https://cardiff.moderngov.co.uk/documents/s76613/Report.pdf (Glamorgan
+  Archives Joint Committee report, 1 Dec 2023 - 29 Feb 2024; accession
+  2024/21, D2006, records c1850s-2000s; club founded 1866, Westgate Street
+  since 1892). Also in the Glamorgan Archives Annual Report 2024:
+  https://cardiff.moderngov.co.uk/documents/s84104/AnnualReport2024_paper.pdf.
+- **RES-197 St John's Chapter of Royal Arch Masons No 36, Cardiff**:
+  https://cardiff.moderngov.co.uk/documents/s80699/Report.pdf (Glamorgan
+  Archives Annual Report 2023: 'administrative records of St John's Chapter
+  of Royal Arch Masons, Cardiff, 1856-2011').
+- **RES-198 Peter Langham Photographic Collection**:
+  https://cardiff.moderngov.co.uk/documents/s80699/Report.pdf (same annual
+  report: 'records of Peter Langham of Cardiff, photographer, 1950-c1965
+  including images of civic buildings, highways, transportation, industry').
+- **RES-199 Cardiff People First Ely Hospital Project Records**:
+  https://www.heritagefund.org.uk/cy/news/young-people-bring-hidden-history-ely-hospital-life
+  (24 Feb 2012; HLF £25,400; Ely Workhouse master journal 'now stored by the
+  Glamorgan Archive');
+  https://glamarchives.gov.uk/wp-content/uploads/2015/10/Glamorgan-Archives-2012-annual-report-final.pdf
+  ('several deposits relating to the hospital have been received');
+  https://www.heritagefund.org.uk/projects/heritage-1st.
+- **RES-200 'Cardiff in the 19th century' (People's Collection Wales)**:
+  https://www.peoplescollection.wales/collections/377227 (live, 200;
+  Gathering the Jewels items).
+
+## Notes for the coordinator (batch 159)
+
+- **Canfod unreachable**: canfod.glamarchives.gov.uk returned HTTP 000 on
+  2026-12-04, so no Canfod reference numbers could be confirmed for
+  RES-196/197/198. Following the RES-190/RES-193 precedent, the URL field
+  uses the generic Canfod collections browse page, which means the same URL
+  is shared by several rows. D2006 for RES-196 is from the committee report.
+- **Sherman Theatre**: no formal Cardiff-held archive found; only scattered
+  items (one brochure at Swansea University archives; a programme in the
+  Willy Russell papers at LJMU). Not added.
+- **St David's Hall and Chapter/New Theatre**: already RES-092/RES-165,
+  RES-024 and RES-038; Chapter's deposit continues to grow (2023/146,
+  being catalogued in the 'Behind the Curtain' project:
+  https://archives.wales/2026/09/15/behind-the-curtain-exploring-theatre-archives-in-wales/).
+- **Gair Rhydd and student publications**: already RES-088 and RES-186.
+- **Cardiff Naturalists' Society**: already RES-028.
+
+## Candidate FAC terms (needs alex)
+
+- **Gentlemen's Club Archive**: RES-196.
+- **Masonic Chapter Deposit**: RES-197.
+- **Municipal Photographer Collection**: RES-198.
+- **Self-Advocacy / Learning-Disability Oral History**: RES-199.
+- **Heritage-Derivative Photo Dataset**: RES-200.
