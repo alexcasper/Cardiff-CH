@@ -10146,8 +10146,9 @@ Five new organisation entries (ORG-163..ORG-167): diaspora and community heritag
   up to date (on time); complementary education for children of primary school age in South East
   Wales; programme includes Polish language, geography, history, culture and traditions; premises
   St David's Catholic College, Cardiff; Unit 10 Stadium Close Cardiff CF11 8TS; also known as
-  Polska Szkoła Sobotnia Cardiff.' No live website found; empty Website + SOURCES citation is the
-  accepted pattern.
+  Polska Szkoła Sobotnia Cardiff.' School website https://polskaszkolacardiff.co.uk/ (live; listed on
+  the register; teaching address St David's Catholic College, Ty-Gwyn Rd, CF23 5QD; ages 4-11) -
+  corrected in the batch 129-140 re-verification (was wrongly recorded as 'no live website').
 
 - **ORG-167 South Wales Chinese Association (SWCA) Chinese School** —
   membership.c3sc.org.uk/charity/south-wales-chinese-association/ (accessed 2026-12-04): 'SWCA
@@ -10157,8 +10158,8 @@ Five new organisation entries (ORG-163..ORG-167): diaspora and community heritag
   'SWCA CHINESE SCHOOL LTD, company 13577641; 25 Aberdore Road, Cardiff CF14 2SQ; Active.' ITV
   Wales quote (via manchestermirror.co.uk, accessed 2026-12-04): 'Organiser Chen Wei of the
   Cardiff Chinese School: Fusing Dewi Sant with CNY creates lasting bonds' — active 2026 (CNY
-  festival 22 Feb 2026). No live school website found; empty Website + SOURCES citation is the
-  accepted pattern.
+  festival 22 Feb 2026). Official site https://southwaleschineseassociation.org/ (live, 2026 content) -
+  corrected in the batch 129-140 re-verification (was wrongly recorded as 'no live website').
 
 ## Drops with reasons
 - Cardiff Chinese School as standalone name: identity conflates with SWCA Chinese School Ltd; no
@@ -10257,7 +10258,7 @@ heritage, tramway heritage, and a statutory-listed water feature.
 ## data/seeds/sites_venues.csv
 
 - **SITE-187 The Cottage (St Mary Street)** — camra.org.uk/pubs/cottage-cardiff-132868 (accessed
-  2026-12-04; last updated 15/11/2026, last surveyed 23/06/2026): 'The Cottage, 25 St Mary Street,
+  2026-12-04; last surveyed 19/12/2023 - survey dates corrected in re-verification): 'The Cottage, 25 St Mary Street,
   City Centre, Cardiff CF10 1AA; ornate wood and glass frontage, long narrow interior; built around
   1750, one of the oldest inns in Cardiff; Grade II Listed (circa 1895); Cadw reference 21648; Asset
   of Community Value.' No live pub website found; empty Website + SOURCES citation is the accepted
@@ -10273,7 +10274,7 @@ heritage, tramway heritage, and a statutory-listed water feature.
 - **SITE-189 Cardiff Bay Railway Station (Bute Street)** — en.wikipedia.org/wiki/Cardiff_Bay_
   railway_station (accessed 2026-12-04): '1840s station building is a Grade II* listed building;
   origin of first steam-powered passenger train service in Wales; TfW services; Platform 2 opened
-  26 May 2025; 2025/26 passengers 0.685 million.' seearoundbritain.com (accessed 2026-12-04):
+  26 May 2025; 2024/25 passengers 0.756 million.' (passenger figure corrected in re-verification) seearoundbritain.com (accessed 2026-12-04):
   '2026: Bute Street station building, Grade II* listed.' Wikipedia listed-buildings-in-Cardiff
   (accessed 2026-12-04): Grade II*, 1840, Butetown, HB 13963.
 
@@ -10282,8 +10283,9 @@ heritage, tramway heritage, and a statutory-listed water feature.
   operated by Cardiff City Tramways (1911-1942); became snack bar after cessation; rare survival of
   Cardiff's tramway system; group value with other Hayes Island listed buildings.' nearbywiki
   (accessed 2026-12-04): 'operated by the Worton family since 2013 under licence from Cardiff
-  Council; oldest operating snack bar in Wales; The Hayes CF10 1AH.' Note: Welsh name field is
-  indicative translation; no confirmed official Welsh trading name found.
+  Council; oldest operating snack bar in Wales; The Hayes CF10 1AH.' No confirmed Welsh name found,
+  so the English name is repeated in the CY column (re-verification removed an unverified
+  translation, 'Bar Bwyd Ynys Y Gwaun').
 
 - **SITE-191 Italianate Marble Fountain, Dutch Garden (St Fagans Castle)** — cadwpublic-api.
   azurewebsites.net id=82224 (accessed 2026-12-04): 'Fountain to north of St Fagans Castle in the
@@ -10337,8 +10339,10 @@ was left unused rather than padded. All URLs accessed 2026-12-04.
 - **RES-160 RWCMD Special Collections and Archives**:
   https://www.rwcmd.ac.uk/library/our-collections/special-collections-and-archives
   https://www.rwcmd.ac.uk/library/our-collections/the-foyle-opera-rara-collection
-  Foyle acquisition (£500,000 grant) and Colwinston/NMCT funding: RWCMD
-  accounts on the Charity Commission register.
+  Foyle acquisition (£500,000 grant; purchased from Opera Rara in 2018, announced
+  21/11/2018 - date corrected from 2012 in re-verification) and Colwinston/NMCT funding:
+  RWCMD accounts on the Charity Commission register;
+  https://www.rwcmd.ac.uk/news/royal-welsh-college-announces-the-foyle-opera-rara-collection
   Overlap note: Alun Hoddinott manuscripts are also at NLW (RES-072); the
   College separately holds Hoddinott material, flagged rather than edited.
 
@@ -10600,14 +10604,16 @@ Five new event entries (EVT-170..EVT-174). All URLs accessed 2026-12-04.
   campaign site (11th year; 19-20 Sep 2026; 250+ mosques):
   https://vmm.mcb.org.uk/
   Cardiff participation (Al-Ikhlas Culture and Education Centre,
-  Mackintosh Place, Adamsdown, Sat 19 Sep 2026, 11am-3pm; 2021-census
+  92 Broadway, Adamsdown CF24 1NH per https://www.alikhlas.org.uk/ - address corrected in
+  re-verification; Sat 19 Sep 2026, 11am-3pm; 2021-census
   context): https://hyphenonline.com/2026/09/15/visit-my-mosque-2026-weekend-event-muslim-council-of-britain/
   Earlier Cardiff participants Dar Ul-Isra and Shah Jalal Mosque (SITE-145):
   worldinterfaithharmonyweek.com event pages (2018).
   Distinct from EVT-129 (Eid al-Fitr open-air prayer).
 - **EVT-173 Cardiff Holi Festival (Lo Lounge)**: promoter page
   https://www.fatsoma.com/e/ujvijvol/cardiff-s-biggest-holi-festival-2026-biggest-holi-celebration-in-wales
-  (G.O.A.T Events UK; third year - 1,200+ attendees 2024 and 2025; Sun
+  (G.O.A.T Events UK; 'Sold out last year with over 600+ attendees. This year ... 1,000' -
+  attendance corrected in re-verification; Sun
   1 Mar 2026, 3pm-11pm; Lo Lounge, Porth Teigr Way CF10 4GA).
   Language English. Scale Commercial (ticketed promoter event, not the
   Hindu Cultural Association's religious observances).
@@ -10675,8 +10681,9 @@ community craft and making groups, an immersive digital-art studio, and communit
   accessed 2026-12-04): 'registered charity 1196824 since 29 Nov 2021; works in Cardiff;
   woodcraft, friendship, chat and tea.' selcobw.com/info/selco-news (27 Nov 2026, accessed
   2026-12-04): 'Based in Lisvane, Cardiff; around thirty men; items from recycled wood donated to
-  local causes or sold; 2026 Community Heroes finalist.' No dedicated website found; empty
-  Website + SOURCES citation is the accepted pattern.
+  local causes or sold; 2026 Community Heroes finalist.' Group website https://lisvanemensshed.co.uk/
+  (live; listed on the register) - corrected in the batch 129-140 re-verification (was wrongly
+  recorded as 'no dedicated website').
 
 - **ORG-175 Grangetown Muslim Cultural Centre** — register-of-charities.charitycommission.gov.uk
   charity 700085 (accessed 2026-12-04): 'reporting up to date (FY2025 on time); Day Centre for the
@@ -10711,19 +10718,23 @@ Five new event entries (EVT-175..EVT-179). All URLs accessed 2026-12-04.
 ## data/seeds/events_festivals.csv
 
 - **EVT-175 Llais**: organiser page
-  https://www.wmc.org.uk/en/whats-on/seasons/llais (7-11 Oct 2026
+  https://www.wmc.org.uk/llais (re-verification: the URL originally cited,
+  /en/whats-on/seasons/llais, returns 404) (7-11 Oct 2026
   programme; successor to Festival of Voice; part of Cardiff Music City
   Festival, cf. EVT-006).
   https://www.visitcardiff.com/2026/07/llais-returns/
   https://cardiffmusiccity.wales/festival-2026/llais-2026/
 - **EVT-176 Cardiff Cocktail Week**: organiser
-  https://cocktailweek.com/cardiff/2026 (ran 21-30 Aug 2026; 30 venues;
+  https://cocktailweek.com/cardiff/2026 (ran 21-30 Aug 2026; 30 venues, 29 with a signature
+  mocktail; rum used in 10 signatures;
   next edition 20-29 Aug 2027 already announced).
 - **EVT-177 Rum & Reggae Fest**: organiser page
   https://rumandreggaefest.com/events/rum-reggae-2026-depot-cardiff-41485722/
   and venue page https://depotcardiff.com/event/rum-reggae-fest-2026/
   (16 May 2026, 2pm-10pm; Live Republic; 20,000+ tickets across 10 cities
-  in 2026). First Cardiff edition: Tramshed, Sun 24 Aug 2025 (culturecardiff.co.uk/latest/rum-and-reggae-fest-tramshed-cardiff-2025).
+  in 2026). Re-verification: the organiser URL now serves the 2027 homepage
+  (three England-only festivals in 2027, no Cardiff date announced), so the row
+  Website now points to the DEPOT venue page. First Cardiff edition: Tramshed, Sun 24 Aug 2025 (culturecardiff.co.uk/latest/rum-and-reggae-fest-tramshed-cardiff-2025).
 - **EVT-178 Cardiff Ukulele Wolves Festival**: club listing (venue
   The Pendragon, Mondays) https://ukuleleproject.co.uk/club/cardiff-ukulele-wolves/
   2026 festival (Sun 7 Jun 2026, 11am-5pm, Cornerstone Cardiff Charles
@@ -10734,9 +10745,9 @@ Five new event entries (EVT-175..EVT-179). All URLs accessed 2026-12-04.
   https://www.eventbrite.se/d/united-kingdom--cardiff--85683787/festivals/
   ('Ukulele Wolves 12th Annual Festival 2025').
 - **EVT-179 Candlelight Concerts Cardiff**: organiser
-  https://feverup.com/en/cardiff/candlelight (23 Cardiff concerts 12 Dec
-  2026-21 Feb 2027 at Llandaff Cathedral, Cornerstone Cardiff and the
-  Temple of Peace; further dates to May 2027 at St John the Baptist City
+  https://feverup.com/en/cardiff/candlelight (re-verified: 17 Cardiff
+  experiences with dates 12 Dec 2026-18 Mar 2027 at Llandaff Cathedral,
+  Cornerstone Cardiff and the Temple of Peace; further dates to May 2027 at St John the Baptist City
   Parish Church). Supporting aggregate: concertsearch.co.uk/cardiff/candlelight.
 
 ## Dropped / not added (batch 138)
@@ -10793,13 +10804,19 @@ Five new resource entries (RES-166..RES-170). All URLs accessed 2026-12-04.
   Pay, Equal Rights? Welsh Government funded).
   https://www.womensarchivewales.org/en/our-collections
   Distinct from RES-067 (WAW physical collections deposited at Glamorgan
-  Archives).
+  Archives). Re-verification: WAW is not Cardiff-based - charity 1158204,
+  correspondence address c/o Richard Burton Archives, Swansea University SA2 8PP
+  (https://www.womensarchivewales.org/en/contact-us); founded 1997
+  (https://www.womensarchivewales.org/en/about).
 - **RES-168 Roath Local History Society Project Newsletters**:
   https://www.peoplescollection.wales/items/1755561 (Vol 1 No 5, Mar 1984;
   'The findings were published in 28 Project Newsletters'; external
   source roathlocalhistorysociety.org).
   https://roathlocalhistorysociety.org/ (founded 1978; old parish of
-  Roath). Society = ORG-149.
+  Roath). Society = ORG-149. Re-verification: the newsletters start at Vol 1
+  No 1 (October 1983) and run into Volumes 2-3; PCW holds at least Vol 1
+  Nos 1-10 (Oct 1983-Oct 1984), e.g. https://www.peoplescollection.wales/items/1722036;
+  topic list at https://roathlocalhistorysociety.org/local-history/project-newsletters/.
 - **RES-169 Lavernock-Flat Holm Marconi Wireless Collection**:
   https://museum.wales/collections/online/object/8ead14f9-c4ad-3e64-942c-fe8b3b18fcfb/
   (centenary mug 1997.88; Marconi/Kemp/Lavernock associations).
@@ -10817,9 +10834,13 @@ Five new resource entries (RES-166..RES-170). All URLs accessed 2026-12-04.
   (founded 1986 as the Women's Jazz Archive; UWTSD since 2008).
   NOTE: physically based at the Dylan Thomas Centre / UWTSD, Swansea -
   outside Cardiff. Included as the principal Welsh jazz archive per the
-  brief's 'jazz archives' theme; its research remit covers Welsh port-city
-  jazz including Cardiff (Wilson's 'Syncopated Ladies'). Flag for alex if
-  a stricter Cardiff-only rule is wanted.
+  brief's 'jazz archives' theme. Re-verification replaced an unsupported
+  'port-city/Cardiff remit' claim with the NLW catalogue description
+  (https://archives.library.wales/index.php/jazz-heritage-wales-archive-archif-menywod-cymru-womens-archive-of-wales:
+  'the only multi-media resource in Britain which focuses on the contribution
+  made by Wales to British jazz culture'; patrons include Paula Gardiner, Head of
+  Jazz Studies at RWCMD Cardiff). Flag for alex if a stricter Cardiff-only rule
+  is wanted.
 
 ## Dropped / not added (batch 140)
 
@@ -10968,3 +10989,57 @@ buildings, a national indoor athletics facility, and a community church hall.
 - Cardiff Masonic Hall = SITE-084 (already in table).
 - Chapter Arts Centre = SITE-004 (already in table).
 
+---
+
+# Re-verification corrections for batches 129-140 (fallback-turn audit)
+
+Audit of rows merged since 1f7d7ab (batches 129-138 and 140; 57 rows), re-checked
+against live official sources on 2026-12-05 (dates cited above stay 2026-12-04 where
+the original evidence still holds). Rows whose facts checked out were not edited.
+
+Corrections (seed rows plus the matching entries above):
+
+- ORG-166: Website was empty and SOURCES claimed no live site. Added
+  https://polskaszkolacardiff.co.uk/ (listed on the charity register) and the teaching
+  address (St David's Catholic College, Ty-Gwyn Road, CF23 5QD).
+- ORG-167: Website was empty. Added https://southwaleschineseassociation.org/.
+- ORG-174: Website was empty. Added https://lisvanemensshed.co.uk/ (listed on the
+  charity register).
+- EVT-172: Al-Ikhlas Centre address was wrong ("Mackintosh Place"); corrected to
+  92 Broadway, Adamsdown (https://www.alikhlas.org.uk/).
+- EVT-173: attendance claim was wrong ("third year; 1,200+ in 2024 and 2025; 2,000
+  targeted"); the promoter page says the 2025 edition sold out with 600+ and 1,000 were
+  targeted for 2026.
+- EVT-175: Website returned 404; corrected to https://www.wmc.org.uk/llais.
+- EVT-176: "alcohol-free version in every venue" is the 2027 promise; in 2026, 29 of 30
+  venues made a signature mocktail.
+- EVT-177: the organiser event URL now serves the 2027 homepage (England-only 2027
+  dates); Website switched to the DEPOT venue page. No 2027 Cardiff edition is
+  announced, so the "Annual" pattern (2025 Tramshed, 2026 DEPOT) should be re-checked.
+- EVT-179: the "23 concerts, season to 21 Feb 2027" claim did not match Fever; Fever
+  lists 17 Cardiff experiences with dates from 12 Dec 2026 to 18 Mar 2027.
+- SITE-187 / SITE-188: the CY street name "Stryd y Santes Fair" is not the official name;
+  Cardiff's Welsh name for St Mary Street is Heol Eglwys Fair (Welsh and English
+  Wikipedia; Cardiff Council traffic-order plans). SITE-187's CAMRA survey dates were
+  also wrong (last surveyed 19/12/2023).
+- SITE-189: passenger figure "2025/26 0.685m" was not on Wikipedia; the latest figure
+  is 2024/25 at 0.756m.
+- SITE-190: the Welsh name "Bar Bwyd Ynys Y Gwaun" was an unverified translation;
+  replaced with the English name per convention.
+- RES-160: Foyle Opera Rara Collection was acquired in 2018, not 2012 (RWCMD news
+  21/11/2018; RWCMD accounts).
+- RES-167: WAW is not Cardiff-based; its correspondence address is c/o Richard
+  Burton Archives, Swansea University (charity 1158204).
+- RES-168: newsletter run misdescribed ("Vol 1 Nos 1-28, Dec 1983-1984"); corrected
+  to 28 newsletters from Vol 1 No 1 (Oct 1983) across Volumes 1-3, with at least
+  Vol 1 Nos 1-10 on PCW.
+- RES-170: unsupported "port cities including Cardiff" remit claim replaced with the
+  NLW description and the RWCMD patron link.
+
+Notes, not edited:
+- ORG-172: the Roath district mapping for Rhydypennau Hub (Cyncoed) is a convention
+  call.
+- ORG-166: the District_Base Canton follows the registered office, but teaching
+  takes place in Penylan (CF23).
+- EVT-178: "13th festival" is inferred from the 2025 "12th Annual Festival" billing
+  (held 29 Mar 2025 at Cardiff Masonic Hall), so the month varies.
