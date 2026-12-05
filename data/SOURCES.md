@@ -11374,3 +11374,61 @@ listing record plus a live parish or ministry-area page. All URLs accessed
 - **Geography: East Cardiff (Rumney / St Mellons / Llanedeyrn)**: SITE-202,
   SITE-203 and SITE-204; also SITE-197.
 - **Medieval Parish Church (living congregation)**: SITE-202..206.
+
+---
+
+# Continuation batch 148 — sources
+
+Five new organisation entries (ORG-182..186): two town-twinning cultural associations, a
+biennial performing arts production by scouts/guides, and two Lisvane-based groups (drama
+and choir).
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-182 Cardiff Nantes Exchange** — cardiff-nantes.org (accessed 2026-12-04): 'Cardiff –
+  Nantes exchange – 60 Years of twinning; Visit Reports from the 2026 Cardiff Nantes Exchange
+  (Jul 28, 2026): Musee Dobree, Lac de Grand Lieu, Loheac Motor Museum, Pornic (June 2026
+  visits).' Also: 'Exchange Dates for 2027 — In August 2026, we will be seeking names for the
+  2027 Exchange.'
+
+- **ORG-183 Cardiff-Stuttgart Association** — cardiff-stuttgart.org/about-us/ (accessed
+  2026-12-04): 'formed 2007; since 1984 members meeting monthly.' cardiff-stuttgart.org/
+  category/events/ (accessed 2026-12-04): 'CSA Adventsfeier, 17 Dec [2025], Conway Road
+  Methodist Church; meetings at Friends Meeting House, 43 Charles Street, Cardiff CF10 2GB.'
+  stuttgart.de/en/leben/ (checked 13 Oct 2026, accessed 2026-12-04): '70 Years of Sister City
+  Partnership with Cardiff — international partnerships in Stuttgart are very much alive.'
+  Note: website's latest post dated Nov 2025; Stuttgart city confirms ongoing partnership as
+  of Oct 2026.
+
+- **ORG-184 Cardiff Scout and Guide Gang Show** — cardiffgangshow.co.uk/nextshow/ (accessed
+  2026-12-04): 'In November 2026 we will be performing at New Theatre, Cardiff; Gang Show 2026
+  performed 4th–7th November.' theeditwales.com (accessed 2026-12-04): 'Beyond the Toy Box;
+  4–7 November; cherished fixture at New Theatre Cardiff since 1973; cast of more than 100
+  Scouts and Guides; returning every two years.' Cardiff & Vale Area Scout Council annual
+  accounts 2023 (charity 512034, Charity Commission, accessed 2026-12-04): 'Cardiff Gang Show
+  (50% joint venture with Girlguiding Cardiff and East Glamorgan).'
+
+- **ORG-185 Lisvane Players** — enjoy.ly (accessed 2026-12-04): 'Lisvane Players present Blithe
+  Spirit By Noel Coward, Thu 26th–Sat 28th November 2026, Lisvane Memorial Hall, Heol y Delyn,
+  Lisvane, Cardiff CF14 0SQ.' lisvanememorialhall.co.uk (accessed 2026-12-04): 'Lisvane Players'
+  listed as regular user of the hall. No dedicated website found; empty Website + SOURCES
+  citation is the accepted pattern.
+
+- **ORG-186 Llysfaen Singers** — opencharities.uk/ew/1162703 (accessed 2026-12-04): 'Charity
+  1162703; registered July 16, 2015; Cardiff; Memorial Hall Heol Y Delyn Lisvane CF14 0SQ;
+  community choir; FY Apr 2025: income £10,184; trustees: Alistair Davies appointed Jul 6, 2026;
+  Graham Neville Hill appointed Jul 6, 2026.' register-of-charities.charitycommission.gov.uk
+  charity 1162703 (accessed 2026-12-04): 'LLYSFAEN SINGERS.' lisvanememorialhall.co.uk
+  (accessed 2026-12-04): 'Lisvane Singers' listed as regular user. No separate website found;
+  empty Website + SOURCES citation is the accepted pattern.
+
+## Drops with reasons
+- Cardiff Players Theatre: website active 2026 but no specific 2026 productions listed, no
+  charity registration, no street address verifiable — insufficient primary evidence; potential
+  future candidate if 2026/27 productions announced.
+- Penarth Operatic and Dramatic Society: Penarth-based, not Cardiff; DROPPED per Cardiff-only
+  scope rule.
+- Cardiff-Stuttgart Association 2026 activity: last confirmed website post Nov 2025 (Adventsfeier
+  Dec 2025); included based on Stuttgart city website Oct 2026 confirming partnership is ongoing,
+  and established monthly meeting pattern since 1984; flagged for coordinator awareness.
+
