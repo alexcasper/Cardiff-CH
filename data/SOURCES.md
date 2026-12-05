@@ -12507,8 +12507,12 @@ a pub-heritage campaigning branch and three choirs. All URLs accessed
   https://camra.org.uk/pubs/branch/cardiff-121 ('pubs and clubs as social
   centres and part of the UK's cultural heritage').
 - **ORG-204 Côr Caerdydd**: https://www.choirs.org.uk/C.html (British
-  Choirs on the Net: formed 1992; ~65 members; ten National Eisteddfod
-  wins; Proms; Wednesday rehearsals); https://mentercaerdydd.cymru/en/directory
+  Choirs on the Net: formed 1992; ~65 members; Proms; Wednesday
+  rehearsals); win count CORRECTED to fourteen per rmfestival.org.uk
+  (May 2026): '14 first prizes at the National Eisteddfod', and
+  nation.cymru/culture/welsh-choir-marks-end-of-an-era-with-new-recordings/
+  (accessed 2026-12-04): 'fourteen occasions, most recently at the 2024
+  Rhondda Cynon Taf National Eisteddfod'; choirs.org.uk figure was stale; https://mentercaerdydd.cymru/en/directory
   (Wesley Methodist Church, Cowbridge Road East);
   https://nation.cymru/culture/welsh-choir-marks-end-of-an-era-with-new-recordings/
   (2026 recordings; founding conductor stepping down after ~35 years). No
