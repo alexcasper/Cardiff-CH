@@ -15567,3 +15567,60 @@ Companies House targeted search for new Cardiff performing arts / visual arts CI
 - Deaf-Led Visual Arts Organisation (ORG-278 Our Visual World Ltd)
 - BAME Community Immersive Arts CIC (ORG-279 Art360 Studio CIC)
 - National Cricket Governance Charity (ORG-280 Cricket Wales)
+
+---
+
+# Continuation batch 216 — archives/resources (RES-306..310)
+
+Five new entries, all accessed 2026-12-05. No Cardiff-link flags: all five creators/bodies are
+Cardiff or Cardiff-subject. New source stratum this batch: the 2017 and 2019 quarterly reports
+(previously unmined). Accession lines from Appendix accession lists in Joint Committee public
+reports packs (curl HTTP 200, pdfplumber text): 13 Sep 2019 (report 1 Jun-31 Aug 2019) and
+15 Sep 2017 (report 1 Jun-31 Aug 2017). Catalogue titles/scope from glamorgan.epexio.com
+record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-306 John Armstrong Raven, Collection of Cardiff Theatre Programmes (D1696)** —
+  https://cardiff.moderngov.co.uk/documents/g3980/Public%20reports%20pack%2013th-Sep-2019%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05); https://glamorgan.epexio.com/en/records/D1696 (accessed 2026-12-05).
+- **RES-307 Cardiff Rugby Football Club Records (D1702)** — same Sep 2019 pack URL (accessed
+  2026-12-05): accession 2019/110, Cardiff RFC minutes and House Committee minutes, 20th century;
+  https://glamorgan.epexio.com/en/records/D1702 (accessed 2026-12-05). Distinct from RES-040 (the
+  supporters' digital museum).
+- **RES-308 Colin Sendell of Cardiff, Papers (D1473)** —
+  https://cardiff.moderngov.co.uk/documents/g3195/Public%20reports%20pack%2015th-Sep-2017%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05); https://glamorgan.epexio.com/en/records/D1473 (accessed 2026-12-05). St James'
+  Amateur Operatic Society photographs, newscuttings and cards.
+- **RES-309 Societe Franco-Britannique de Cardiff, Records (D593)** — same Sep 2017 pack URL
+  (accessed 2026-12-05; the report gives the society as 'Societe Franco-Anglaise de Cardiff' - the
+  catalogue's Franco-Britannique form is used); https://glamorgan.epexio.com/en/records/D593 (accessed
+  2026-12-05): committee minutes 1916-1995, AGM minutes 1959-1994, membership books. Language coded
+  English against the EN/CY convention; the society's records include French-language material.
+- **RES-310 Frederick Wilson of Cardiff, Collection (D1475)** — same Sep 2017 pack URL (accessed
+  2026-12-05); https://glamorgan.epexio.com/en/records/D1475 (accessed 2026-12-05). 'Views of Cardiff',
+  Boyles' Stores photographs, Cardiff schools album; Aberavon street-scene glass negatives are outside
+  Cardiff (noted in the row).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- TNA 'Major accessions to Cardiff University' returns (2013-2023) were swept: Morfydd Llwyn Owen
+  (RES-031), Hugh Cudlipp (RES-086), David Wynne (RES-084), Tom Hopkinson (RES-090) already in the
+  table. Kept as possible later rows: Barbier family of Cardiff papers 1850-1950 (2017/463), Bernard
+  Knight literary papers (2013/454), Cardiff Universities Social Services records (2018/108).
+- Stanley Soffa / Anthony Schwartz / Tony Blasebalk Cardiff Jewish Community deposits (D1706/D1709/
+  D1710) and Pontypridd and Cardiff Jewish Community Photographs (D1717): a fourth/fifth deposit for
+  the Jewish community already covered by RES-033, RES-286, RES-247, RES-248 - held for the coordinator.
+- Dr D P Evans of Porth (D1681, Cardiff climate-strike photographs) and Alan Roy Thorne of Penarth
+  (D1230): non-Cardiff creators whose qualifying link is subject matter only; held back to keep this
+  batch flag-free, revisit candidates.
+- Sir Hebert Hiles Lord Mayor papers (D1721), Cllr Phil Bale papers (D1732), Lord Mayor's secretary
+  (D1803, dropped b214): civic.
+- Cardiff Docks plan/photos (D1690), Castle Street photograph 1863 (D1684), Brush Electric Light Co
+  (D1713), school records (EC19, D1727), deeds (D1726): civic/infrastructure/single items.
+- Cardiff and District Table Tennis League (D1683): sport but handbook-led; revisit candidate.
+- Remaining 2017/2019 accessions: outside Cardiff.
+
+## Candidate FAC terms (needs alex)
+- None.
