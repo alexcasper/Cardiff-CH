@@ -13893,3 +13893,53 @@ Notes.
 - **Faith Community (Jewish) Records**: RES-247, RES-248 (cf. RES-033).
 - **Municipal Planning Drawings**: RES-249.
 - **Accruing Church Magazine Series**: RES-250.
+
+---
+
+# Continuation batch 186 — sources
+
+Five new site entries (SITE-270..274): a Grade II heritage hotel, a Victorian civic statue,
+two Glamorganshire Canal towpath bridges (Whitchurch), and a Butetown commercial building.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-270 Park Hotel (Corner of Park Place and Queen Street)** — Cadw FullReport id=13771
+  (accessed 2026-12-05): 'Park Hotel; Grade II; Designated 25/06/1974; corner of Park Place
+  and Queen Street; Castle.' wikipedia.org/wiki/Listed_buildings_in_Cardiff (accessed
+  2026-12-05): 'Parc Hotel, Queen Street; c.1884; Grade II; Castle Quarter; Cadw ref 13771.'
+
+- **SITE-271 Statue of John Batchelor (The Hayes, City Centre)** — Cadw FullReport id=13721
+  (accessed 2026-12-05): 'Statue of John Batchelor; Grade II; Designated 19/05/1975;
+  Opposite entrance to Hills Street; Castle.' britishlistedbuildings.co.uk/300013721
+  (accessed 2026-12-05): 'Castle, Cardiff; Cadw Source ID 13721.' historypoints.org/statue-
+  of-john-batchelor-cardiff (accessed 2026-12-05): 'The Hayes Cardiff CF10 1AH; unveiled
+  October 1886; sculptor James Milo Griffith.'
+
+- **SITE-272 Towpath Bridge of Glamorganshire Canal (Near Forest Farm Road)** — Cadw FullReport
+  id=14090 (accessed 2026-12-05): 'Grade II; Designated 30/09/1981; Whitchurch; Cast-iron
+  towing path bridge with stone abutments over overflow from Glamorganshire Canal; dated 1851.'
+  treealive.com/heritage/wls/14090 (accessed 2026-12-05, Cadw GIS 2026-09-07): 'Grade II;
+  Cadw reference 14090; Coordinates 51.51632, -3.23607.' Parent SITE-166.
+
+- **SITE-273 Former Towpath Bridge to Glamorganshire Canal (Near Melingriffith Lock)** — Cadw
+  FullReport id=26716 (accessed 2026-12-05): 'Former Towpath Bridge to Glamorganshire Canal;
+  Grade II; Designated 31/05/2002; Whitchurch; Cast-iron bridge immediately north of Melingriffith
+  Lock; in situ.' treealive.com/heritage/wls/26716 (accessed 2026-12-05, Cadw GIS 2026-09-07):
+  'Grade II; Cadw reference 26716; Coordinates 51.51194, -3.23789.' Parent SITE-166.
+
+- **SITE-274 Cory's Building (57 Bute Street, Butetown)** — Cadw FullReport id=13972 (accessed
+  2026-12-05): 'Cory's Building; Grade II; Designated 20/08/1992; 57 Bute Street; Butetown;
+  Dominant commercial building NE corner with Bute Place; Opened 1889; Bruton and Williams
+  architects for Cory Brothers Ltd.' treealive.com/heritage/wls/13972 (accessed 2026-12-05,
+  Cadw GIS 2026-09-07): 'Cory's Building; Butetown, Cardiff; Grade II; Cadw reference 13972.'
+  Note: distinct from SITE-266 (Former Midland Bank, corner Bute Street and James Street,
+  Cadw 13973 — former Cory Bros. EXPORT offices); Cory's Building 57 Bute Street is a
+  separate Grade II commercial building.
+
+## Drops with reasons
+- Cardiff Central Market: already SITE-041 in table.
+- Royal Arcade: already SITE-139 in table.
+- Cardiff Coal Exchange: already SITE-046 in table.
+- Mount Stuart Square: already SITE-141 in table.
+- Parc Hotel confirmed not in table (Cadw 13771 / 13771 not found in existing Source_Provenance).
+
