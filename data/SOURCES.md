@@ -14836,3 +14836,72 @@ Drops / checked:
 ## Candidate FAC terms (needs alex)
 - Park Friends Group.
 - Amenity / Footpaths Protection Society.
+
+---
+
+# Continuation batch 202 — archives/resources (RES-271..275)
+
+Five new entries. All accessed 2026-12-05. Glamorgan Archives epexio record pages
+(glamorgan.epexio.com/en/records/<REF>) are JS-rendered: title and scope were read from the
+HTML meta (`<title>` / `og:description`) via curl, HTTP 200; no browser render this session.
+
+## data/seeds/archives_resources.csv
+
+- **RES-271 NoFit State Circus, Records (D1309)** — https://glamorgan.epexio.com/en/records/D1309
+  (HTTP 200 meta, accessed 2026-12-05): title 'NoFit State Circus, Records'; 'Board papers;
+  newscuttings; papers relating to performances including scripts, planning papers, publicity
+  material, newscuttings and photographs; programmes; posters.' Accrual:
+  https://www.nationalarchives.gov.uk/accessions/2018/18returns/18ac214.htm (accessed 2026-12-05):
+  'NoFit State Circus: project papers and photographs rel to 'Circus: 250 Years Young' 2018 (D1309)'.
+  Deposit origin: http://nofitstatearchive.com/about (accessed 2026-12-05). Current reference:
+  https://cardiff.moderngov.co.uk/documents/s96696/Report%20of%20the%20Glamorgan%20Archivist%20for%20the%20period%201st%20June%202026%20to%2031st%20August%202026.pdf
+  (accessed 2026-12-05): 40th-anniversary project 'would draw on the records already deposited at
+  Glamorgan Archives'. Cross-refs ORG-069, SITE-176.
+- **RES-272 NoFit State Circus Archive: 'From Ball's Up to Bianco'** — http://nofitstatearchive.com/about
+  and http://nofitstatearchive.com/about/education-and-outreach (HTTP 200, web_extract, accessed
+  2026-12-05). Year-long 2015 HLF-funded heritage project, 200+ current/ex members, oral histories
+  online; English + Welsh text on the page (Welsh project title 'O Balls Up i Bianco'). Distinct
+  online resource from the physical deposit RES-271 (overlap noted in both rows' Notes).
+- **RES-273 Stephenson & Alexander, Auctioneers and Chartered Surveyors, Records (DSA)** —
+  https://discovery.nationalarchives.gov.uk/download/GB%200214%20DSA_cld (collection-level PDF,
+  curl, accessed 2026-12-05): fonds, [late 19th century]-[late 20th century]; auction particulars
+  1851-1943, auction indices 1878-1984, sale books 1874-1988, client files, OS maps; firm formed 1877.
+  Title confirmed at https://glamorgan.epexio.com/en/records/DSA (HTTP 200 meta, accessed 2026-12-05).
+  Cardiff base: https://glamarchives.wordpress.com/2018/08/22/a-most-charming-and-unique-property-rookwood-through-the-keyhole-july-1917/
+  (accessed 2026-12-05): 'Auctioneers and Chartered Surveyors of High Street, Cardiff'.
+- **RES-274 Pat Allen of Cardiff Collection (D2215)** — same Jun-Aug 2026 quarterly report as
+  RES-271, https://cardiff.moderngov.co.uk/documents/s96696/Report%20of%20the%20Glamorgan%20Archivist%20for%20the%20period%201st%20June%202026%20to%2031st%20August%202026.pdf
+  (accessed 2026-12-05), Appendix I: accession 2026/75, 'Cardiff theatre programmes ... Midget Car
+  Racing programme, Cardiff Speedway, Penarth Road, Cardiff', 1950s-1960s; plus
+  https://glamorgan.epexio.com/en/records/D2215 (HTTP 200 meta, accessed 2026-12-05). RE-EVALUATED
+  b200 drop: batch 200 dropped D2215 as 'non-Cardiff items (Midget Car Racing)', but the report
+  itself places that speedway at Penarth Road, Cardiff, so every listed item is Cardiff material.
+- **RES-275 Richard Shepherd, Sports Commentator, Papers (D2227)** — same quarterly report,
+  https://cardiff.moderngov.co.uk/documents/s96696/Report%20of%20the%20Glamorgan%20Archivist%20for%20the%20period%201st%20June%202026%20to%2031st%20August%202026.pdf
+  (accessed 2026-12-05): accession 2026/96, 20th century (report title says 'Records', catalogue
+  says 'Papers'; catalogue form used). https://glamorgan.epexio.com/en/records/D2227 (HTTP 200
+  meta, accessed 2026-12-05): 'Cardiff City FC photographs (30 box files); family papers (1 bundle).'
+  Creator: https://www.cardiffcityfc.co.uk/news/memory-richard-shepherd (accessed 2026-12-05).
+
+Name_CY: all catalogue titles are English-only; EN title repeated with the custodian's Welsh name
+'Archifau Morgannwg' (no coined translations). RES-272 uses the site's own Welsh project title.
+
+## Dropped / not added
+- Rookwood Hospital Photographs and Ceridwen Lewis, Matron, Papers (D2192): dropped in b200; not
+  re-added this round (kept the slot for broader-scope collections) — still a valid revisit candidate.
+- Mary and Denis Parbery Papers (D2222), Ms Jayne Pucknell papers (DX736), Brian Jarrett of Cardiff
+  Collection (D1894): Cardiff-related but surplus to five; revisit candidates. D1894's catalogue
+  meta leads with Welsh Counties Car Club and RAFA Bargoed items, so Cardiff scope needs checking.
+- Leslie Price photographs (D1544): Ton Pentre coal miner/photographer; Rhondda, not Cardiff.
+- Robert Drane diaries: named only in the volunteer-project lists of the Jun-Aug 2026 report; no
+  catalogue reference found this round.
+- Burges Cardiff Castle plans (NMCT project): not catalogued yet (Archives Revealed bid planned).
+- Other Jun-Aug 2026 accessions (Merthyr, Maesteg, Pyle, Aberbargoed, Pontlottyn, Penarth, Vale,
+  Caerphilly, Treforest, Dowlais, Ynyslwyd refs): outside Cardiff. D1026 (Grangetown LHS) and D2233
+  (Bethell) are already in the table (RES-022, RES-194). D2183 (City URC magazine Jul-Aug 2026) is an
+  accrual to the body already covered by RES-250 (D957). D2177 (Taylor Family of Cardiff) accrual is
+  a Dyffryn Gardens / Tonypandy school leaflet — no Cardiff cultural content in the listed item;
+  the parent collection was not researched this round.
+
+## Candidate FAC terms (needs alex)
+- None this batch.
