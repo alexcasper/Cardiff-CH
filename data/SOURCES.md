@@ -15106,3 +15106,44 @@ catalogue's own Welsh title.
 
 ## Candidate FAC terms (needs alex)
 - None.
+## Batch 207 — ORG-259..263 (5 entries, 2026-12-05)
+Orgs added: Welsh Singers Showcase / Llwyfan Cantorion Cymreig (ORG-259), Welsh Music Guild (ORG-260), Capital City Jazz Orchestra CCJO (ORG-261), Fflamingo CIC (ORG-262), Women's Arts Association Wales WAAW (ORG-263).
+**ORG-259 Welsh Singers Showcase / Llwyfan Cantorion Cymreig**
+- Charity Commission reg. 1179521 (CIO, registered 13 Aug 2018; on-time annual returns; 5 trustees incl. Rebecca Evans CBE, Richard Watkins, Katherine Harri) / opencharity.wales/charity/1179521 (accessed 2026-12-05): 'Welsh Singers Showcase organizes a classical singing competition which is held biennially at St. David's Hall in Cardiff. The event features four or five young singers, chosen following auditions, who perform with the BBC National Orchestra of Wales. The winner represents Wales in the BBC Cardiff Singer of the World the following year. Income £12,731 (y/e 31 Jul 2025).'
+- welshsingersshowcase.com (HTTP 200, accessed 2026-12-05): 2026 finalists (Scarlett Jones, Sophie Kidwell, Steffan Lloyd Owen, Eiry Price, Lowri Probert, Twm Tegid); final at Cardiff University Concert Hall, 29 Nov 2026 at 2.30pm.
+- ticketsource.com/welsh-singers-competition (accessed 2026-12-05): 'Welsh Singers Competition at Cardiff University Concert Hall, Sunday 29th November 2026 6 of Wales's most talented young welsh classical singers.'
+**ORG-260 Welsh Music Guild / Cymdeithas Cerddoriaeth Cymru**
+- Charity Commission reg. 1081291 (registered 28 Jun 2000; 20 trustees; on-time annual returns; contact address Heol Isaf Cardiff CF15 8DW) / opencharity.wales/charity/1081291 (accessed 2026-12-05): 'The Guild is established for the purpose of advancing the education of the public by encouraging the understanding and appreciation of the music of composers of Welsh origin and of any nationality resident in Wales. Income £6,647 (y/e 31 Dec 2025).'
+- welshmusicguild.wales/history (HTTP 200, accessed 2026-12-05): 'Founded by John Edwards in 1955 … grew out of the Welsh Recorded Music Society … partnerships with Cardiff University School of Music and RWCMD … database of contemporary Welsh music … Welsh Music Guild Anthology of Welsh Music.'
+- LinkedIn linkedin.com/company/welsh-music-guild (accessed 2026-12-05): 'Sunday 26 July 2026 … The Cardiff and County Club, Cardiff … 2026 Welsh Music Guild Awards … celebrating Welsh music.' (confirms 2026 programme).
+- FLAG: charity register website welshmusic.tp-web.co.uk appears to be an old CMS URL; active site is welshmusicguild.wales.
+**ORG-261 Capital City Jazz Orchestra (CCJO)**
+- ccjo.co.uk (accessed 2026-12-05): 'CAPITAL CITY JAZZ ORCHESTRA. This 16-piece Big Band was formed in 2007 and features some of the finest jazz musicians in South Wales … finalists in S4C's Band Cymru competition … Swansea International Jazz Festival and Brecon Jazz Festival … Jazz on the Level concerts at St Davids Hall … Bobby Shew, Alan Barnes, Mark Nightingale and Tim Garland. DATES 03.09 Earl Haig Club Whitchurch … 05.11 Earl Haig Club Whitchurch.'
+- happeningnext.com (accessed 2026-12-05): confirms CCJO at Earl Haig Club Concert Room, 23 Penlline Road Whitchurch Cardiff CF14 2AA, Thu 2 Jul 2026 and Thu 5 Nov 2026, Entry £10 on the door.
+- thegate.org.uk/whats-on (accessed 2026-12-05): 'Capital City Jazz Orchestra … Saturday 20th February 2027 … 20 years of performing together … The Gate, Keppoch Street Cardiff CF24 3JW.'
+- gigantic.com (accessed 2026-12-05): confirms Feb 2027 anniversary concert at The Gate Cardiff.
+- pure.southwales.ac.uk (academic source, accessed 2026-12-05): 'Capital City Jazz Orchestra … mainly resident in Cardiff.'
+- FLAG: unincorporated ensemble; no charity or Companies House registration found; row included on basis of website (ccjo.co.uk), event listings (happeningnext.com) and academic source.
+**ORG-262 Fflamingo CIC**
+- Companies House company 14394194 (SIC 90010/90020/90030 Performing arts; incorporated 3 Oct 2022; registered office 40 Maes Glas Cardiff CF14 1NX; Active, accessed 2026-12-05).
+- fflamingocic.com (HTTP 200, accessed 2026-12-05): 'Fflamingo CIC is a Cardiff-based, multi award winning community interest company creating bold, inclusive and genuinely co-produced opportunities for people with learning disabilities, disabled people and LGBTQ+ communities … House of Deviant challenges assumptions about who gets to take up space … presented at Wales Millennium Centre, Riverfront Theatre and Hijinx's Unity Festival.'
+- houseofdeviant.com/opportunities (HTTP 200, accessed 2026-12-05): 'We have been awarded funding from Arts Council of Wales to continue our programme … Ffyrnig/Ffierce project (supported by Arts Council Wales, Wales Millennium Centre and Riverfront Theatre).'
+- FLAG: registered office CF14 1NX is a residential address; operational work is city-wide.
+**ORG-263 Women's Arts Association Wales (WAAW)**
+- Charity Commission reg. 1060383 (registered 27 Jan 1997; contact address Llanover Hall Arts Centre Romilly Rd Cardiff CF5 1FH).
+- womensarts.co.uk (HTTP 200, accessed 2026-12-05): 'Women's Arts Association Wales, Charity number 1060383. Llanover Hall Arts Centre. Romilly Rd. Cardiff CF5 1FH. WAAW is a vibrant and responsive organisation committed to addressing isolation and exclusion experienced by women in the arts.'
+- womensarts.co.uk/international-womens-day/ (accessed 2026-12-05): 'WAAW INTERNATIONAL WOMEN'S DAY OPEN EXHIBITIONS 2026 … Llanover Hall, Cardiff and Art Central, Barry … All women aged 18 and over can enter.'
+- valeofglamorgan.gov.uk/en/our_council/press_and_communications/latest_news/2026/March/Celebrating-International-Womens-Day-2026-at-Art-Central-Gallery.aspx (accessed 2026-12-05): 'The Women's Arts Association is a vibrant voluntary organisation … has been running International Women's Day and celebrating and supporting women in the arts through exhibitions and events for over forty years.' (IWD Open Exhibition at Llanover Hall and Art Central Barry, opening 7 Mar 2026.)
+- womensarts.co.uk/waaw-news-and-events/ (accessed 2026-12-05): confirms Plant Sale at Llanover Hall 3 May 2026 and Autumn Show at Llanover Hall Oct-Dec 2026.
+## Dropped / not added (batch 207)
+- **Welsh Battlefields Society** (charity 1204159): income £170, 2 volunteers only — insufficient evidence of active Cardiff programme.
+- **Women's Arts Association Wales membership income pool**: income £2,600 is very low; included primarily on basis of active 2026 event programme, not financial size.
+- **Somali Progressive Association** (charity 1057081, Cardiff): primarily social welfare/advice service, not cultural programming focus — dropped.
+- **Dovetail Cardiff**: an Arts Active Trust programme (ORG-006), not a separate organization — dropped.
+- **Women's Arts Association Wales** only partially overlaps charity 1060383 declared activities: Wales-wide activities included; row focuses on Cardiff programme (Llanover Hall venue is Cardiff).
+## Candidate FAC terms (needs alex)
+- Classical Singing Competition Charity / CIO (new Org_Type: Welsh Singers Showcase, ORG-259)
+- Welsh Classical Music Membership Charity (new Org_Type: Welsh Music Guild, ORG-260)
+- Professional-led Community Big Band (new Org_Type: CCJO, ORG-261)
+- Inclusive Performance Arts CIC (Disability & LGBTQ+) (new Org_Type: Fflamingo CIC, ORG-262)
+- Women's Visual Arts Membership Association (new Org_Type: WAAW, ORG-263)
