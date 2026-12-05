@@ -11939,3 +11939,81 @@ architect papers), and an amateur football records fonds.
 - Cardiff Airport/airline heritage: no accessible archive collection found in Cardiff-based
   custodians with verifiable 2026 access; DROPPED.
 
+
+---
+
+# Continuation batch 157 — sources (organisations, thirty-seventh round)
+
+Five new organisation entries (ORG-197..ORG-201): a sketching group, a
+South Asian heritage CIC, a Windrush elders' group, a suburban civic society
+and a jazz brass ensemble. All URLs accessed 2026-12-04; full quotes are in
+each row's Source_Provenance.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-197 Urban Sketchers Cardiff (USK Cardiff)**:
+  https://uskcardiff.weebly.com/ (live; monthly free sketchmeets);
+  https://belong.events/event/cardiff-market-dec-2026-sketchmeet-16bcddf1-1698-4666-acb9-330a11573368
+  (Cardiff Market, 5 Dec 2026); https://www.cardiffboxoffice.com/events/6340/57213/
+  (joint session with the Cardiff University SU Art Society). The group
+  meets in a different place each month; District 'City Centre' follows its
+  meeting points.
+- **ORG-198 Route47 CIC**:
+  https://find-and-update.company-information.service.gov.uk/company/15073408
+  (incorporated 15 Aug 2023; registered office CF24 5PJ);
+  https://clarity-project.co.uk/company/15073408 (SIC 85520 cultural
+  education); https://route47.org.uk/ (returned HTTP 522 to direct fetch on
+  2026-12-04, twice; mission text read via the search index);
+  https://www.gov.wales/sites/default/files/publications/2026-09/atisn27362doc1_0.pdf
+  (Welsh Government culture grants: Hidden Voices, £5,000, 2023/24). FLAG:
+  the website was down at verification; CH record active. The registered
+  office is a shared business address (29 companies), so District 'Roath'
+  (Splott/Pengam area, SITE-120/174 precedent) is provisional.
+- **ORG-199 Windrush Cymru Elders**:
+  https://racecouncilcymru.org.uk/windrush-cymru-elders (founded 2017 by
+  Roma Taylor as part of Race Council Cymru; meets weekly in Cardiff; RWCMD
+  provides meeting facilities); https://otidentertainment.com/ (Windrush
+  Cymru @78 programme at Tafwyl, Cardiff Castle, 2026). Distinct from ORG-009
+  (parent) and EVT-114. District follows ORG-009 (Cardiff Bay).
+- **ORG-200 The Rhiwbina Society (Cymdeithas Rhiwbeina)**:
+  https://www.therhiwbinasociety.org/ (established September 1997; blue
+  plaques; Cardiff Civic Society partner);
+  https://www.therhiwbinasociety.org/upcoming-events (talks Dec 2026-Mar
+  2027 at Canolfan Beulah);
+  https://livingmags.co.uk/rhiwbina-societys-spring-programme/ (2026
+  programme). Distinct from ORG-138 (Rhiwbina Memorial Hall and Community
+  Association).
+- **ORG-201 Brass Band Bychan**:
+  https://stayhappening.com/e/brass-band-bychan-live-E118SB4IY8Y4T (line-up;
+  'a contemporary jazz ensemble from Cardiff'; 8 Oct 2026);
+  https://www.eventbrite.co.uk/e/brass-band-bychan-tickets-1979573533728
+  (22 Jan 2026, Palladino's, Whitchurch);
+  https://eventslist.co.uk/cardiff/events/brass-band-bychan-live-2026-10-08.
+  No own website, so Website is empty. District follows the repeat venue in
+  Whitchurch; the band's own base is not published.
+
+## Dropped / not added (batch 157)
+
+- **South Wales Art Society (founded Cardiff 1888)**: its domain
+  southwalesartsociety.co.uk now serves an online-casino page (squatted),
+  and the only 2026 evidence is an artist's CV listing a Penarth Pavilion
+  show, outside Cardiff. No current Cardiff base could be verified. History
+  is on https://en.wikipedia.org/wiki/Art_in_Cardiff and
+  https://turnerhouse.wales/swas/. Strong candidate if a live official
+  source appears.
+- **Cardiff u3a writers' groups (Writers Enjoying Words, Wordsmiths)**:
+  sub-groups of ORG-146, not separate organisations.
+- **Urban Wordsmiths (spoken word)**: already EVT-059.
+- **SOEL Connect, Heritage and Cultural Exchange, Whitchurch History Cymru,
+  Llandaff Society, Cardiff Baroque**: already in the organisations table.
+- **Batala (samba-reggae)**: no Cardiff chapter found.
+- **Community cinemas / film clubs**: only Chapter's Bad Film Club (a
+  Chapter ORG-022 programme) and Cardiff Met one-off screenings found.
+
+## Candidate FAC terms (needs alex)
+
+- **Urban Sketching Group**: ORG-197.
+- **Diaspora Heritage CIC / Oral-history Collective**: ORG-198.
+- **Elders' Cultural Group (sub-group of an umbrella body)**: ORG-199.
+- **Suburban Civic / Amenity Society**: ORG-200 (also fits ORG-119, ORG-152).
+- **Independent Jazz Ensemble**: ORG-201.
