@@ -16312,3 +16312,56 @@ Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 229 — archives/resources (RES-351..355)
+
+Five new entries, all accessed 2026-12-05. No Cardiff-link flags: all five creators/bodies are
+Cardiff-based (Beti Rhys, RES-351, born Port Talbot, educated and ran her bookshops in Cardiff per the
+report's notable-accessions note). Source stratum: legacy quarterly reports (then 'Glamorgan Record
+Office' reports) under cardiff.moderngov.co.uk/Data/Glamorgan Archives Joint Committee/ for 2008, 2009
+and Jun-Aug 2013 - newly mined. Catalogue titles/scope from glamorgan.epexio.com record-page HTML meta
+via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-351 Papurau Beti Rhys o Gaerdydd / Beti Rhys of Cardiff Papers (D980)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20130913/Agenda/Quarterly%20Report%20(225k).pdf
+  (accessed 2026-12-05; report 1 Jun-31 Aug 2013): accession 2013/124, c1850-1993, plus notable-accessions
+  note (Castle Arcade bookshop, 1950); https://glamorgan.epexio.com/en/records/D980 (accessed 2026-12-05;
+  bilingual title, Welsh description). Language coded Welsh-first (Cymraeg).
+- **RES-352 Margaret Rein of Grangetown, Cardiff, Papers (D985)** — same Jun-Aug 2013 report URL
+  (accessed 2026-12-05): accession 2013/120, theatre and concert programmes etc., 1914-1958;
+  https://glamorgan.epexio.com/en/records/D985 (accessed 2026-12-05).
+- **RES-353 Historic Houses, research papers (D999)** — same Jun-Aug 2013 report URL (accessed
+  2026-12-05): accession 2013/187, research notes compiled by John I Howells of Cardiff;
+  https://glamorgan.epexio.com/en/records/D999 (accessed 2026-12-05).
+- **RES-354 Idris Bowen Papers (D464)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20081212/Agenda/Report%20for%20the%20Period%201%20September%20to%2030%20November%202008%20(599k).pdf
+  (accessed 2026-12-05; report 1 Sep-30 Nov 2008): accession 2008/171 (D464/8), 107 glass plate
+  negatives of Cardiff; https://glamorgan.epexio.com/en/records/D464 (accessed 2026-12-05); creator
+  https://museum.wales/curatorial/biosyb/vascular/collections/botanical-slides (accessed 2026-12-05).
+- **RES-355 Cardiff Reservoir Action Group, Records (D630)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20091002/Agenda/Report%20for%20the%20Period%201%20June%202009%20to%2031%20August%202009%20(92k).pdf
+  (accessed 2026-12-05; report 1 Jun-31 Aug 2009): accessions 2009/95 and 2009/99, 2001-2009;
+  https://glamorgan.epexio.com/en/records/D630 (accessed 2026-12-05); creator https://llanishenrag.com
+  (accessed 2026-12-05: founded 4 December 2001).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'; RES-351 uses the
+catalogue's own Welsh title.
+
+## Dropped / not added
+- D987 Mrs J Pugh of Pontypridd poster and programme collection (Cardiff and South Glamorgan events):
+  non-Cardiff creator - flag-row candidate.
+- D629 C N Fookes of Cardiff (athletic, cricket and hockey club handbooks): sport ephemera; revisit.
+- D1001 Howell's School collection (drama programmes): school already RES-171.
+- D454 Geoffrey Evans of Aberdare (New Theatre programmes), D559 Stephen Luke of Maesteg: non-Cardiff
+  creators, mostly non-Cardiff content.
+- D653 Mrs Pooley's 1959 Lugansk visit photographs: accrual-type to the twinning story (RES-297).
+- D600 Tradesmen's Local Advertiser handbills, D632 AWE Llanishen photographs, D642 Bath and West show
+  catalogue (single 1948 item): single items/industrial.
+- School, council, electoral and family deposits: civic/personal.
+
+## Candidate FAC terms (needs alex)
+- None.
