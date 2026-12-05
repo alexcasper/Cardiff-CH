@@ -13943,3 +13943,79 @@ two Glamorganshire Canal towpath bridges (Whitchurch), and a Butetown commercial
 - Mount Stuart Square: already SITE-141 in table.
 - Parc Hotel confirmed not in table (Cadw 13771 / 13771 not found in existing Source_Provenance).
 
+# Continuation batch 187 — sources (events, thirty-seventh round; probe batch)
+
+Probe outcome: five verifiable recurring events were found (EVT-193..197).
+Three are university-term public lecture series, an under-covered space;
+two are community Bonfire Night displays alongside the existing EVT-043
+Sophiaworks. Each entry below states its own URL and access date.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-193 Cardiff Scientific Society Lecture Programme**:
+  https://www.cardiffscientificsociety.org/programme (HTTP 200, accessed
+  2026-12-05); programme leaflet
+  https://www.cardiffscientificsociety.org/media/CSS2026-27.pdf (HTTP 200,
+  accessed 2026-12-05; 'Centenary Anniversary Programme 2026-27', 12
+  lectures 30 Sept-17 Mar, Wallace Lecture Theatre 0.13, 6:45pm, £20
+  membership, free for students and under-18s);
+  https://www.cardiffscientificsociety.org/ (HTTP 200, accessed 2026-12-05;
+  the AGM precedes the final lecture of each season).
+- **EVT-194 Royal Institute of Philosophy Cardiff Annual Lecture**:
+  https://royalinstitutephilosophy.org/events/cardiff-annual-lectures/ (HTTP
+  200, accessed 2026-12-05; 'In 2018, Michael P. Lynch gave the first ...
+  Annual Lecture'; 17 Nov 2026 online);
+  https://www.publicphilosophycardiff.co.uk/ (HTTP 200, accessed
+  2026-12-05; 2026 Heinämaa lecture; earlier lectures 2019 (Wallace Lecture
+  Theatre) to 2025). The event page at events.cardiff.ac.uk returns 403 to
+  curl; it was quoted via the search index.
+- **EVT-195 The Hodge Public Lecture (NMHII)**: events.cardiff.ac.uk event
+  pages for 2026 (Prof. Oliver Howes, 26 Nov 2026) and 2025 (Prof. David
+  Nutt, 6 Nov 2025), and the NMHII public-lectures page
+  https://www.cardiff.ac.uk/neuroscience-mental-health/events/public-lectures
+  (2021 lecture) - all return 403 to curl and were quoted via the search
+  index, accessed 2026-12-05. Live corroboration:
+  https://www.eventbrite.co.uk/e/professor-david-nutt-hodge-public-lecture-tickets-1488781458419
+  (HTTP 200, accessed 2026-12-05; Hadyn Ellis Lecture Theatre, 6 Nov 2025,
+  organised by NMHII). FLAG: the Website column is the institute's page,
+  which returns 403 to scripts (it is a cardiff.ac.uk domain, live in a
+  browser).
+- **EVT-196 Whitchurch Golf Club Fireworks Night**:
+  https://www.whitchurchcardiffgolfclub.co.uk/fireworks-night/ (HTTP 200,
+  accessed 2026-12-05; 5 Nov 2026, open to non-members, ticket prices);
+  corroboration:
+  https://uk.news.yahoo.com/bonfire-night-2026-firework-displays-042000928.html
+  (HTTP 200, accessed 2026-12-05; 'popular display is back for 2026').
+- **EVT-197 Trelai Park Firework Display (Caerau & Ely Community Trust)**:
+  https://www.trybooking.com/uk/FYFS (HTTP 200, accessed 2026-12-05;
+  organiser booking page, 5 Nov 2026, 'We're back! With fireworks!',
+  proceeds to the Christmas Giving appeal);
+  https://uk.news.yahoo.com/bonfire-night-fireworks-happening-week-103425722.html
+  (HTTP 200, accessed 2026-12-05; 2025 edition at Trelai Park). The Trust's
+  own site (caerauelycommunitytrust.org.uk) does not resolve.
+
+## Dropped / not added (batch 187)
+
+- **Cardiff Harlequins RFC fireworks (Diamond Ground)** and **Rumney RFC
+  fireworks**: only aggregator/news coverage (Skiddle, Yahoo); no organiser
+  page found - dropped under the 'organiser pages beat aggregators' rule.
+- **Lo Lounge fireworks week**: a commercial venue promotion.
+  **Penarth Bonfire Night, Llanerch Vineyard**: outside Cardiff.
+- **Literary Escape Festival Cardiff (26 Sep 2026)**: first Cardiff edition
+  (touring since 2025) - not yet recurring.
+- **Vaisakhi Nagar Kirtan, St Patrick's Day parade, public Chanukah menorah
+  lighting**: no current Cardiff-specific organiser source found (only a
+  2021 one-off menorah lighting at Cardiff Castle, and pub/gig listings for
+  St Patrick's Day).
+- **Cardiff Christmas Market, Pride Cymru, Trans Pride, Cardiff Mela,
+  Diwali Mela, Sophiaworks, Science in Health lectures**: already covered
+  (EVT-008, 021, 099, 014, 034, 043, 182).
+- **Cardiff University 'Public Lecture Series' (planetary habitability) and
+  Waterloo Foundation lecture**: the organising school and recurrence were
+  not verified from live sources - held back.
+
+## Candidate FAC terms (needs alex)
+
+- **Public Lecture Series**: EVT-193..EVT-195 (cf. EVT-182).
+- **Seasonal Community Custom (Bonfire Night)**: EVT-196, EVT-197 (cf.
+  EVT-043).
