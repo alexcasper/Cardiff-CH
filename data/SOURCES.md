@@ -12918,7 +12918,12 @@ precedent RES-196..210). Full quotes are in each row's Notes.
 - **RES-217 British Railways Philatelic Society (Cardiff Branch) records,
   Martin Taylor of Llanishen Papers (D1981, accession 2023/142)**: branch
   minutes 1975-2015, programmes 1976-2015, closure note 2018; Federation of
-  South Wales Philatelic Societies papers 2007-2016.
+  South Wales Philatelic Societies papers 2007-2016. Source:
+  https://cardiff.moderngov.co.uk/documents/s74878/Item%204%20Report.pdf
+  (accessed 2026-12-05; Appendix 1, 'Martin Taylor of Llanishen,
+  Philatelist, Papers; Accession No: 2023/142; Reference No: D1981') - same
+  report as RES-216. No Canfod collection URL for D1981 could be verified
+  (canfod.glamarchives.gov.uk returns HTTP 000).
 - **RES-218 R.P. Culley Presentation Book (D1980, accession 2023/141)**:
   1906 presentation book to Richard Palethorpe Culley, Cardiff hotelier,
   for twenty years in business, presented at a Cardiff Coal Exchange
