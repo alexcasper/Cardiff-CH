@@ -12607,3 +12607,78 @@ freemen index, sporting biography).
 - Cardiff Devils: no dedicated club archive found; only Museum of Cardiff objects (e.g. 2006
   anniversary puck CARCM:2008.18) within RES-008/RES-166 scope; DROPPED.
 
+
+---
+
+# Continuation batch 167 — sources (sites, fortieth round)
+
+Five new site entries (SITE-242..SITE-246): four relocated buildings at St
+Fagans National Museum of History not yet in the table, and a listed
+lychgate in Old St Mellons. All URLs accessed 2026-12-04; full quotes are in
+each row's Source_Provenance.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-242 Esgair Moel Woollen Mill**: Cadw 13897, Grade II, designated
+  06/10/1977 (FullReport API, live): built about 1760 at Llanwrtyd,
+  Brecknockshire, one of the first complete buildings re-erected at the
+  Museum of Welsh Life; https://museum.wales/collections/historic-buildings/9/Esgair-Moel-Woollen-Mill/
+  (moved to St Fagans 1949, opened 1952; 'still a working building where
+  Dewi, the Museum weaver continues to make a variety of woollen goods');
+  https://en.wikipedia.org/wiki/Esgair_Moel. Sub-site of SITE-002.
+- **SITE-243 Hendre'r-ywydd Uchaf Farmhouse**: Cadw 13852, Grade II,
+  06/10/1977 (FullReport API, live); https://museum.wales/collections/historic-buildings/13/Hendrer-ywydd-Uchaf-Farmhouse/
+  (cruck-framed hall-house of 1508 from Llangynhafal, Denbighshire; moved
+  1956, opened 1962); https://en.wikipedia.org/wiki/Hendre'r-ywydd_Uchaf_Farmhouse
+  (beam dated to 1508 by dendrochronology; seventh reconstructed building).
+  Sub-site of SITE-002.
+- **SITE-244 Maestir School**: https://museum.wales/collections/historic-buildings/21/Maestir-School/
+  (school of 1880 near Lampeter built by Sir Charles Harford; the Welsh
+  Not; closed 1916; moved 1981, opened 1984; Victorian-style lessons today);
+  https://museum.wales/stfagans/stfagans-history/; https://en.wikipedia.org/wiki/Maestir.
+  Sub-site of SITE-002.
+- **SITE-245 Nantwallter Cottage**: https://museum.wales/collections/historic-buildings/23/Nantwallter-Cottage/
+  (farmworker's cottage of c.1770 from Taliaris, Carmarthenshire; clom
+  walls; moved 1990, opened 1993);
+  https://museum.wales/stfagans/stfagans-history/ ('Until 1993, St Fagans
+  did not have a house which illustrated the life of the rural poor').
+  Sub-site of SITE-002.
+- **SITE-246 Lychgate to St Mellons Church**: Cadw 13943, Grade II,
+  06/10/1977 (FullReport API, live): 'Lychgate at entry to Church Lane ...
+  group value with the church and other listed items in the churchyard';
+  https://britishlistedbuildings.co.uk/300013943-lychgate-to-st-mellons-church-old-st-mellons.
+  Parent_Site_ID SITE-202 (Church of St Mellon, Old St Mellons). FLAG: Old
+  St Mellons has no District label; 'Roath' used per the SITE-202/203/204
+  precedent.
+
+## Dropped / not added (batch 167)
+
+- **Rummer Tavern, Duke Street** (Cardiff's oldest pub, 1713, coaching-inn
+  history incl. the 'Hero' coach to Worcester and the Cardiff 100 Miles
+  Cycling Club): currently CLOSED (WalesOnline: 'oldest pub closed for
+  months as company makes desperate plea for landlord',
+  https://www.walesonline.co.uk/lifestyle/welsh-homes/cardiff-city-centres-oldest-pub-34991512),
+  and a listing reference was not confirmed. Held back until its status
+  resolves. History sources:
+  https://historypoints.org/index.php?page=the-rummer-tavern-cardiff ;
+  https://www.british-history.ac.uk/cardiff-recordss/vol5/pp438-445 (Cardiff
+  Records vol 5, 'The older inns of Cardiff' - the Rummer 'happily still
+  exists in its original form, unspoilt').
+- **St German's Church, Roath and St Teilo's Church**: already in the table
+  (SITE-095 and SITE-082 respectively - St Teilo's being the relocated
+  church at St Fagans).
+- **Other listed lychgates/churchyard crosses**: no further Cardiff example
+  verified at Cadw beyond St Mellons (13943) this round.
+- **War memorial halls**: no Whitchurch/Llandaff memorial hall with a
+  verifiable current cultural programme found beyond the already-listed
+  memorial halls (SITE-143/144).
+- **Taff weirs**: Blackweir's hydropower works and the Radyr weir fish pass
+  are civil-engineering schemes rather than heritage visitor points; no
+  heritage-access offer verified, so not added.
+
+## Candidate FAC terms (needs alex)
+
+- **Museum Relocated Building** sub-type for the St Fagans collection
+  (currently generic 'Cultural Site / Venue' with Parent_Site_ID SITE-002).
+- **Lychgate / Churchyard Structure**: SITE-246.
+- **District labels for Old St Mellons** (SITE-246, also SITE-202).
