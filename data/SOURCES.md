@@ -14411,3 +14411,62 @@ official sources. Corrections are made in place in the seeds and the batch-192 e
 - ORG-238: facts confirmed (glamfhs.org.uk event page HTTP 200; branch meetings at Glamorgan
   Archives 7 Jul and 1 Sep 2026); removed a dangling 'SITE-' reference in Key_Roles.
 - ORG-239: removed the unsupported name qualifier 'Artslane'.
+
+---
+
+# Continuation batch 194 — sources
+
+Five new site entries (SITE-280..284): the Grade II* Cardiff University Main Building, the
+St Fagans stable court, the rare medieval Leckwith Bridge, a Grade II listed civic conveniences
+block in Cathays Park, and the Cardiff Quakers Meeting House.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-280 Cardiff University Main Building (University of Wales, Cardiff)** — Cadw FullReport
+  id=13757 (accessed 2026-12-05): 'University of Wales, Cardiff, including Forecourt Walls;
+  Grade II*; Designated 25/01/1966; opposite E side of Alexandra Gardens, backing on to Park
+  Place; competition won 1903 by W D Caroe; construction began 1905; Graded II* as important
+  public building by prominent architect on key site in civic centre.' britishlistedbuildings.co.uk/
+  300013757 (accessed 2026-12-05): 'Grade II*; Cadw Source ID 13757; Also known as: Main
+  Building, Cardiff University / Prif Adeilad Prifysgol Caerdydd.' docs.planning.org.uk Heritage
+  Impact Statement May 2026 also confirms.
+
+- **SITE-281 Stable Court at St Fagans Castle** — Cadw FullReport id=13841 (accessed 2026-12-05):
+  'Grade II; Designated 06/10/1977; St. Fagans; built 1868-9 by W P James; stylistic qualities
+  akin to Plymouth Estate cottages; good C19 stable block and one of the structures associated
+  with the gardens and estate of St. Fagans Castle.' britishlistedbuildings.co.uk/300013841
+  (accessed 2026-12-05): 'Grade II; Cadw Source ID 13841; St Fagans, Cardiff.'
+  Parent SITE-002 (St Fagans National Museum of History).
+
+- **SITE-282 Old Leckwith Bridge (Canton, Cardiff)** — Cadw FullReport id=13748 (accessed
+  2026-12-05): 'Grade II*; Designated 12/02/1952; Canton community, Cardiff; at the southern
+  end of Canton crossing River Ely; Medieval in origin, possibly partly reconstructed C17,
+  central arch probably rebuilt C18; by-passed 1934; Leland recorded as soundly built of stone
+  1536; Included and highly graded as a fine and rare medieval bridge; Scheduled Ancient Monument
+  GM014(GLA).' Note: bridge straddles Cardiff/Vale of Glamorgan boundary; Cadw designates
+  it to Canton community, Cardiff.
+
+- **SITE-283 Public Conveniences, Museum Avenue (Cathays Park)** — britishlistedbuildings.co.uk/
+  300021670 (accessed 2026-12-05): 'Grade II; Listing Date 30 April 1999; Cadw Source ID 21670;
+  Castle, Cardiff; To rear (N) of National Museum; Early C20 public convenience block;
+  Single-storey block in concrete imitating Portland Stone; Classical detailing; Listed for
+  group value with other buildings in Cathays Park.' en.wikipedia.org/wiki/Cathays_Park
+  (accessed 2026-12-05): 'Public conveniences on Museum Avenue; II; Cardiff City Council's
+  architect's department; Early 1930s.'
+
+- **SITE-284 Cardiff Friends Meeting House (43 Charles Street)** — cardiffquakers.com (accessed
+  2026-12-05): 'Cardiff local meeting of the Religious Society of Friends (Quakers); Meetings
+  for Worship every Sunday at 11am; 43 Charles St, Cardiff CF10 2GB.' heritage.quaker.org.uk/
+  files/Cardiff%20LM.pdf (accessed 2026-12-05): 'Victorian vicarage of c.1860; acquired for
+  Quaker use in 1931; Cardiff Charles Street Conservation Area; Quakers in Cardiff since c.1657;
+  average community lettings use 30-40 hours per week.' Note: not Cadw-listed (confirmed).
+
+## Drops with reasons
+- Cardiff Quaker Meeting House: included despite not being Cadw-listed — active community
+  venue confirmed operational 2026 at a fixed Cardiff address with 90+ years of Quaker use
+  and 350+ years of Cardiff Quaker history; meets 'Cultural Site / Venue' Core_Class.
+- Cardiff University main building was Cadw 13757 — confirmed NOT previously in table (seed
+  AND extracted tables scanned; Cadw ref absent from all Source_Provenance fields).
+- Cwrt-yr-Ala / Callaghan Square: no specific Cadw-listed structure at Callaghan Square
+  identified; modern commercial development; DROPPED.
+
