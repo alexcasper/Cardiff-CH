@@ -12555,3 +12555,55 @@ a pub-heritage campaigning branch and three choirs. All URLs accessed
 - **Campaign Street Choir**: ORG-205.
 - **Sports-Club Choir**: ORG-206 (would let rugby-club choirs sit outside
   plain 'choir' typing).
+
+---
+
+# Continuation batch 166 — sources
+
+Five new archive/resource entries (RES-211..215): two diocesan series at Glamorgan Archives and
+three Cardiff-relevant NLW manuscript/printed resources (wartime hospital scrapbook, civic
+freemen index, sporting biography).
+
+## data/seeds/archives_resources.csv
+
+- **RES-211 Diocese of Llandaff Quinquennial Inspection Reports** — cardiff.moderngov.co.uk/
+  documents/s55787/Item 4.pdf (Glamorgan Archives Joint Committee February 2022, accessed
+  2026-12-04): 'Diocese of Llandaff Quinquennial Inspection Reports; Accession No 2021/102;
+  Reference No P; Inspection reports; Date of records: c2000-2021'; also 'Regular meetings
+  continue to be held with representatives from the Diocese of Llandaff to ensure the
+  continued transfer of relevant parish records to the Archives.' Distinct from RES-035
+  (Diocese of Llandaff Records at NLW).
+
+- **RES-212 Widows, Orphans and Dependants Society, Diocese of Llandaff** — canfod
+  .glamarchives.gov.uk/collections (accessed 2026-12-04): 'Widows, Orphans and Dependants
+  Society, Diocese of Llandaff, Records; 1783-1989.'
+
+- **RES-213 Scrapbook Relating to the Prince of Wales's Hospital, Cardiff** — archives
+  .library.wales/index.php/cardiff-wales (accessed 2026-12-04): 'Scrapbook relating to the
+  Prince of Wales's Hospital, Cardiff; Part of Sir John Lynn-Thomas manuscripts; A scrapbook
+  of press cuttings relating to the Prince of Wales's hospital for limbless sailors and
+  soldiers at Cardiff, 1916-1919.' Sir John Lynn-Thomas (1861-1939): eminent Cardiff surgeon
+  (NLW ex 2783 biographical scrapbook record confirms dates).
+
+- **RES-214 Index of Cardiff Freemen, 1777–1993** — archives.library.wales/index.php/
+  cardiff-wales (accessed 2026-12-04): 'An index of Cardiff Freemen, 1777-1993, transcribed
+  by the Glamorgan Family History Society, 1997.' Distinct from RES-208 (GFHS Records at
+  Glamorgan Archives) — this entry covers the specific NLW-held freemen index transcription.
+
+- **RES-215 Billy Boston Story (NLW ex 3119)** — library.wales/news/article/archives-and-
+  manuscripts-catalogued-in-2025-continued (5 January 2026, accessed 2026-12-04): 'Billy
+  Boston Story (NLW ex 3119); Jack Winstanley's biography of Billy Boston, the groundbreaking
+  black Welshman who became a Rugby League legend for Wigan and Great Britain in the 1950s.'
+  Billy Boston born Butetown, Cardiff 1934 (Wikipedia, accessed 2026-12-04).
+
+## Drops with reasons
+- Diocese of Llandaff Records (NLW) = RES-035 (already in table).
+- Cardiff Bay Opera House Trust Archive (NLW) = RES-056 (already in table).
+- Museum of Cardiff Social History Collection = RES-008 / RES-166 (already in table).
+- Grace Williams Music Manuscripts (NLW): composer born Barry, primary career connection is
+  Aberystwyth/London; Cardiff provenance marginal; DROPPED to avoid stretching scope.
+- Scrapbook Relating to the Welsh Army Corps &c (also Lynn-Thomas papers, NLW): same parent
+  manuscript collection as RES-213; held back to avoid cluster-duplication.
+- Cardiff Devils: no dedicated club archive found; only Museum of Cardiff objects (e.g. 2006
+  anniversary puck CARCM:2008.18) within RES-008/RES-166 scope; DROPPED.
+
