@@ -14178,3 +14178,76 @@ a Grade II Gorsedd Gardens hut.
   unitary authority; DROPPED (boundary).
 - Pontcanna/Llandaff Fields = SITE-163 (already in table).
 
+# Continuation batch 191 — sources (events, thirty-eighth round)
+
+Five new recurring events (EVT-198..EVT-202): two further learned-society
+lecture programmes continuing the b187 space, the Santa Dash run, and the
+two local-history-society talk programmes (Roath and Rumney). Each entry
+below states its own URL and access date. Notes were cross-checked against
+ORG-039 (Cardiff Naturalists' Society) and ORG-149/ORG-214 (the two local
+history societies), which already have rows.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-198 Cardiff Astronomical Society Fortnightly Talks**:
+  https://www.cardiff-astronomical-society.co.uk/2026-2027-talks (HTTP 200,
+  accessed 2026-12-05; full 2026/27 programme, Trevithick Theatre / Queen's
+  Buildings, 7:30pm, 'Booking is not required', charity 1169953);
+  https://www.cardiff-astronomical-society.co.uk/ (HTTP 200, accessed
+  2026-12-05; 'talks on Thursday evenings (except in August)', membership
+  £18/£3/£24).
+- **EVT-199 Cardiff Naturalists' Society Winter Lecture Programme**:
+  https://cardiffnaturalists.org.uk/pdf/newsletters/cnsnewsletter138.pdf
+  (HTTP 200, accessed 2026-12-05; Sept 2026 newsletter: Ararat Community
+  Centre, Plas Treoda, Whitchurch, meetings and 2026/27 speakers);
+  http://cardiffnaturalists.blogspot.com/p/programme.html (HTTP 200,
+  accessed 2026-12-05; Programme 2026-2027 table and New Year's Birdwalk at
+  Roath Park, 9 Jan 2027).
+- **EVT-200 Calon Hearts Santa Dash Cardiff Bay**:
+  https://calonhearts.org/event/santa-dash-26 (HTTP 200, accessed
+  2026-12-05; organiser page: Sun 6 Dec 2026, 12:00, Roald Dahl Plass,
+  £12/£40, under-5s free);
+  https://newsfromwales.co.uk/get-ready-cardiff-santa-claus-is-running-to-town/
+  (HTTP 200, accessed 2026-12-05; 'returns for its 16th year'; the 2025
+  edition ran as the Welsh Hearts Santa Run, per its Getty caption);
+  https://www.wales247.co.uk/santa-spirit-shines-at-the-calon-hearts-santa-dash-2025-in-cardiff-bay
+  (HTTP 200, accessed 2026-12-05; 7 Dec 2025 edition - recurrence).
+- **EVT-201 Roath Local History Society Monthly Talks**:
+  https://roathlocalhistorysociety.org/wp-content/uploads/2026/10/roath-local-history-society-newsletter-september-2026.pdf
+  (HTTP 200, accessed 2026-12-05; 'second Wednesday of the month from
+  September through to May ... St Edward's church, Westville Road ...
+  Annual membership is just £13 and visitors are welcome to attend any
+  meeting, in person or on Zoom for £3').
+- **EVT-202 Rumney and District Local History Society Monthly Talks**:
+  https://roathlocalhistorysociety.org/wp-content/uploads/2026/10/roath-local-history-society-newsletter-september-2026.pdf
+  (HTTP 200, accessed 2026-12-05; 'Their meetings are held at 7:30pm on the
+  second Thursday of every month (excepting January and August) at Rumney
+  Baptist Church Hall, Tyr-Y-Sarn Road, Rumney, CF3 3BD ... 9 July 2026
+  ... history of the Cardiff Cine Society 1946-2006 ... annual subscription
+  is £20 and visitors can pay £3 per meeting');
+  https://www.facebook.com/rumneyhistory (the society's only web presence;
+  listed as ORG-214's Website; access date 2026-12-05).
+
+## Dropped / not added (batch 191)
+
+- **Cardiff Medical Society Programme 2026-2027** (monthly lectures at
+  UHW, cardiffmedicalsociety.org, HTTP 200): a professional society for
+  300+ doctors; nothing indicates the programme is open to the public, so
+  the cultural-events rule does not bite. Not added.
+- **South Wales Geologists' Association**: no current Cardiff lecture
+  programme found from a live primary source.
+- **Breakfast with Speedboat Santa (Lisvane & Llanishen Reservoirs)**: a
+  £24.95-£26.95 commercial Dŵr Cymru visitor attraction, seasonal ticketed
+  breakfast sittings; not a community cultural event.
+- **Museum Lates, Candlelight, Christmas at Bute Park, National St David's
+  Day Parade, open-garden schemes, Riverside/Whitchurch food fairs, Eid and
+  Visit My Mosque**: already covered (EVT-187, EVT-179, EVT-009, EVT-029,
+  EVT-017, EVT-022/EVT-081, EVT-129).
+
+## Candidate FAC terms (needs alex)
+
+- **Learned Society Lecture Programme**: EVT-198, EVT-199 (cf. EVT-193,
+  EVT-182).
+- **Charity Fun Run**: EVT-200 (cf. EVT-122..EVT-124, EVT-185).
+- **Local History Society Talk Season**: EVT-201, EVT-202 (cf. ORG-149,
+  ORG-214).
