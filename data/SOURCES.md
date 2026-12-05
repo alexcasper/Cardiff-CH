@@ -14262,9 +14262,14 @@ the South Wales Coal Annual trade publication.
 
 ## data/seeds/archives_resources.csv
 
-- **RES-256 Bethel Baptist Church, Butetown, Cardiff, Records (D764)** — canfod.glamarchives.gov.uk/
-  collections (accessed 2026-12-05): 'Bethel Baptist Church, Butetown, Cardiff, Records;
-  1855-2006; D764.' Baptist chapel in Tiger Bay with 151-year record run.
+- **RES-256 Bethel Baptist Church, Butetown, Cardiff, Records (D472)** — CORRECTED 2026-12-05
+  (re-verification; was D764). https://glamarchives.wordpress.com/2018/05/ (accessed 2026-12-05):
+  'Bethel Baptist Church, Butetown, Cardiff Records, minutes, 1855-65 [D472/1/1]' and church
+  history 2000 [D472/11]; https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf
+  (accessed 2026-12-05): membership register 'ref. D472/3'; date range 1855-2006 from the
+  canfod.glamarchives.gov.uk/collections browse listing (accessed 2026-12-05). D764 is Bethel
+  Methodist Chapel, Garden Village, Gilfach Goch (accession 2011/16, GA quarterly report
+  Dec 2010-Feb 2011 on cardiff.moderngov.co.uk).
 
 - **RES-257 Principality Building Society, Cardiff, Records (D1746)** — nationalarchives.gov.uk/
   accessions/2021/21returns/21ac214.htm (accessed 2026-12-05): 'Principality Building Society,
@@ -14274,16 +14279,27 @@ the South Wales Coal Annual trade publication.
   cardiff.moderngov.co.uk/documents/s54064/GAJC_FinalReport_Nov21_completed.pdf (accessed
   2026-12-05): 'Principality Building Society Records; Accession 2021/52, 78, 81; D1746.'
 
-- **RES-258 2nd Llandaff Scout Group, Records (D443)** — canfod.glamarchives.gov.uk/collections
-  (accessed 2026-12-05): '2nd Llandaff Scout Group, Records; 1927-1984; D443.'
+- **RES-258 2nd Llandaff Scout Group, Records (D1586)** — CORRECTED 2026-12-05 (re-verification;
+  was D443). canfod.glamarchives.gov.uk/collections (accessed 2026-12-05): '2nd Llandaff Scout
+  Group, Records, 1927-1984' (on that browse page each reference prints after the preceding
+  entry, which caused the misread); https://cardiff.moderngov.co.uk/documents/s30915/Adroddiad%20Chwarterol.pdf
+  (HTTP 200, accessed 2026-12-05): conservation table 'D515, D1586, DGUIC, DSCO - Scouts and
+  Guides records'.
 
-- **RES-259 Cardiff, Coroner's Records (D801)** — canfod.glamarchives.gov.uk/collections
-  (accessed 2026-12-05): 'Cardiff, Coroner's Records; 1951-1972; D801.' Official records;
-  key source for dock/industrial death inquests and social history.
+- **RES-259 Cardiff, Coroner's Records (CORC)** — CORRECTED 2026-12-05 (re-verification; was
+  D801). Catalogue record canfod.glamarchives.gov.uk/en/records/CORC ('Cardiff,Coroner's
+  Records', accessed 2026-12-05 via search index); https://discovery.nationalarchives.gov.uk/details/c/F269510
+  (accessed 2026-12-05): '1954-1972: registers of deaths, etc ... Glamorgan Archives ... CORC'.
+  Canfod browse gives 1951-1972; both ranges noted in the row. Unverified 'dock/industrial
+  inquests' characterisation removed.
 
-- **RES-260 South Wales Coal Annual (D809)** — canfod.glamarchives.gov.uk/collections (accessed
-  2026-12-05): 'South Wales Coal Annual; 1903-1932; D809.' Coalfield trade annual; Cardiff
-  was the coal-exporting metropolis the industry sustained.
+- **RES-260 South Wales Coal Annual (D3)** — CORRECTED 2026-12-05 (re-verification; was D809,
+  which is the South Wales Institute of Architects Records, cf. canfod record D809/10 and blog
+  ref D809/8/85). https://cardiff.moderngov.co.uk/documents/s84175/Item%204%20cover%20report.pdf
+  (HTTP 200, accessed 2026-12-05): 'indexes to the South Wales Coal Annual, 1903-1932
+  (D3/1-27)'; canfod.glamarchives.gov.uk/en/records/D3/6 ('South Wales Coal Annual 1909-1910',
+  accessed 2026-12-05 via search index). CY name 'Blythyddol Glo De Cymru' was unverified and
+  misspelt; EN repeated per convention.
 
 ## Drops with reasons
 - Butetown History and Arts Centre Collection (D1856): already RES-021 in table.
@@ -14372,3 +14388,26 @@ access date.
 - **Service Club (Breakfast Rotary)**: ORG-237 (cf. ORG-213).
 - **Genealogy Society Branch**: ORG-238 (cf. ORG-144).
 - **Welsh Learners' Conversation Circle**: ORG-239 (cf. ORG-004).
+
+---
+
+# Re-verification of batches 192-193 (fallback-turn audit, 2026-12-05)
+
+Every row of batches 192 (RES-256..260) and 193 (ORG-237..239) was re-checked against live
+official sources. Corrections are made in place in the seeds and the batch-192 entries above.
+
+- RES-256, RES-258, RES-259, RES-260: wrong Glamorgan Archives references (D764, D443, D801 and
+  D809 were misread from the Canfod browse page, where each reference prints after the
+  preceding entry). Corrected to D472, D1586, CORC and D3 (sources above). RES-260 CY name
+  corrected.
+- RES-257 (D1746): CLEAN - confirmed by
+  https://www.nationalarchives.gov.uk/accessions/2021/21returns/21ac214.htm and
+  https://cardiff.moderngov.co.uk/documents/s54064/GAJC_FinalReport_Nov21_completed.pdf
+  (both HTTP 200, accessed 2026-12-05).
+- ORG-237: removed unverified 'District 1150' and ORG-213 partnership claims and unverified
+  Oct 2026 dates; added 'chartered in 1997 ... 23 active members' and the Remembrance service
+  at Whitchurch War Memorial, per https://rotary-ribi.org/clubs/homepage.php?ClubID=1817
+  (HTTP 200, accessed 2026-12-05).
+- ORG-238: facts confirmed (glamfhs.org.uk event page HTTP 200; branch meetings at Glamorgan
+  Archives 7 Jul and 1 Sep 2026); removed a dangling 'SITE-' reference in Key_Roles.
+- ORG-239: removed the unsupported name qualifier 'Artslane'.
