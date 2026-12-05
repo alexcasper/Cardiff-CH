@@ -10704,3 +10704,69 @@ community craft and making groups, an immersive digital-art studio, and communit
   standalone organisation.
 - Sight Life knit and natter: activity hosted by Sight Life charity, not a separate body.
 
+# Continuation batch 138 — sources (events, thirty-second round)
+
+Five new event entries (EVT-175..EVT-179). All URLs accessed 2026-12-04.
+
+## data/seeds/events_festivals.csv
+
+- **EVT-175 Llais**: organiser page
+  https://www.wmc.org.uk/en/whats-on/seasons/llais (7-11 Oct 2026
+  programme; successor to Festival of Voice; part of Cardiff Music City
+  Festival, cf. EVT-006).
+  https://www.visitcardiff.com/2026/07/llais-returns/
+  https://cardiffmusiccity.wales/festival-2026/llais-2026/
+- **EVT-176 Cardiff Cocktail Week**: organiser
+  https://cocktailweek.com/cardiff/2026 (ran 21-30 Aug 2026; 30 venues;
+  next edition 20-29 Aug 2027 already announced).
+- **EVT-177 Rum & Reggae Fest**: organiser page
+  https://rumandreggaefest.com/events/rum-reggae-2026-depot-cardiff-41485722/
+  and venue page https://depotcardiff.com/event/rum-reggae-fest-2026/
+  (16 May 2026, 2pm-10pm; Live Republic; 20,000+ tickets across 10 cities
+  in 2026). First Cardiff edition: Tramshed, Sun 24 Aug 2025 (culturecardiff.co.uk/latest/rum-and-reggae-fest-tramshed-cardiff-2025).
+- **EVT-178 Cardiff Ukulele Wolves Festival**: club listing (venue
+  The Pendragon, Mondays) https://ukuleleproject.co.uk/club/cardiff-ukulele-wolves/
+  2026 festival (Sun 7 Jun 2026, 11am-5pm, Cornerstone Cardiff Charles
+  Street, workshops with Phil Doleman, tickets from £10):
+  https://spiros.co.uk/events/p/cardiff-ukelele-wolves-festival (404 since
+  the event passed; read via the search index) — WEAKER EVIDENCE, flagged.
+  12th Annual Festival billing (2025): Eventbrite organiser listing
+  https://www.eventbrite.se/d/united-kingdom--cardiff--85683787/festivals/
+  ('Ukulele Wolves 12th Annual Festival 2025').
+- **EVT-179 Candlelight Concerts Cardiff**: organiser
+  https://feverup.com/en/cardiff/candlelight (23 Cardiff concerts 12 Dec
+  2026-21 Feb 2027 at Llandaff Cathedral, Cornerstone Cardiff and the
+  Temple of Peace; further dates to May 2027 at St John the Baptist City
+  Parish Church). Supporting aggregate: concertsearch.co.uk/cardiff/candlelight.
+
+## Dropped / not added (batch 138)
+
+- **Gin & Rum Festival (Cardiff SU)**: touring festival (8th year UK-wide)
+  with a 2025 Cardiff Students' Union edition, but no verified 2026
+  Cardiff date (the SU event page carries no date; Eventbrite lists other
+  cities for 2026).
+- **Cardiff Coffee Festival** (Insole Court, Sun 14 Jun 2026, sold out):
+  the 2026 edition was the debut ('the debut Cardiff Coffee Festival',
+  Buzz magazine); a second edition is not yet announced, so recurrence is
+  not established. Strong candidate for a future batch once a 2027
+  edition is announced.
+- **South Wales Vegan Festival 2026** (Sat 5 Sep 2026): the 'Cardiff'
+  festival actually takes place at Penarth Leisure Centre, Cogan - outside
+  Cardiff.
+- **Wassail events** (Bute Park Community Orchard, 17 Jan 2026; Global
+  Gardens, 31 Jan 2026): current-year organiser sources exist but no
+  evidence of an established annual series yet ('Let's make this Cardiff's
+  biggest Wassail'). Re-check in a future batch.
+- **Mermaid Quay Christmas Market**: adjacent to EVT-064 Christmas Magic
+  by the Bay at the same venue; not disambiguated.
+- **Street Food Circus / Fantastic Fete**: 2026 editions at Merthyr Mawr,
+  Caldicot, Pembrey, St Donat's and Saundersfoot - none in Cardiff.
+- **Cardiff Big Weekend**: rested since 2017 (also dropped in batch 136).
+
+## Candidate FAC terms (needs alex)
+
+- **Curation Festival (Music)**: EVT-175.
+- **Citywide Drink Trail (Cocktail Week)**: EVT-176.
+- **Day-Party Festival (venue-based)**: EVT-177.
+- **Instrument-Community Festival**: EVT-178.
+- **Atmospheric Concert Series (candlelight)**: EVT-179.
