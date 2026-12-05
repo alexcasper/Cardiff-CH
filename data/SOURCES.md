@@ -13024,3 +13024,91 @@ Five new site entries (SITE-252..256): four Cathays Park/civic centre heritage b
   Thomas Technical Institute building is now the Bute Building (13739); the Redwood
   Building (87960) is a separate, later UWIST building in Cathays Park, just listed June 2026.
 
+
+---
+
+# Continuation batch 173 — sources (archives/resources, fortieth round)
+
+Five new archive/resource entries (RES-221..RES-225), all Glamorgan Archives
+accessions from late 2024 and early 2025, taken from two Glamorgan
+Archivist's quarterly reports. Each entry below states its own URL and access
+date. The catalogue URL in each row is the generic Canfod browse page
+(https://canfod.glamarchives.gov.uk/collections; Canfod returns HTTP 000 to
+curl, precedent RES-196..220). Full quotes are in each row's Notes.
+
+## data/seeds/archives_resources.csv
+
+- **RES-221 Peculiar Productions of Cardiff Records (D2057, accession
+  2024/135)**: posters, leaflets, programmes and ticket stubs, 2014-2020.
+  Source: Glamorgan Archivist's quarterly report, Sep-Nov 2024, Appendix 1
+  and Notable accessions -
+  https://cardiff.moderngov.co.uk/documents/s83446/Item%204%20Report.pdf
+  (HTTP 200, accessed 2026-12-05). Company still active:
+  https://peculiarproductions.co.uk/about/ (HTTP 200, accessed 2026-12-05;
+  'a Cardiff-based theatre and production company'; Pratchett adaptations
+  at The Gate, Roath).
+- **RES-222 Preservation Jazz Society Records (D2082, accession
+  2024/173)**: scrapbooks of minutes, correspondence, flyers, tickets and
+  photographs, 1976-1994. Source:
+  https://cardiff.moderngov.co.uk/documents/s83446/Item%204%20Report.pdf
+  (HTTP 200, accessed 2026-12-05; same report as RES-221). Cardiff identity:
+  https://breconjazz.org/wp-content/uploads/2020/08/PRESERVATION-JAZZ-SOCIETY-a-short-history.pdf
+  (HTTP 200, accessed 2026-12-05; founded 1989 at the Philharmonic Pub,
+  Cardiff; Café Jazz from 1995);
+  https://www.thejazzmann.com/features/article/saturday-at-virtual-brecon-jazz-festival-08-08-2020
+  (HTTP 200, accessed 2026-12-05). FLAG: the deposit's start date (1976)
+  is earlier than the 1989 founding date - unresolved.
+- **RES-223 Papurau Miss Eira Jones o Gaerdydd (D2080, accession
+  2024/170)**: Welsh-language scrapbooks of her life and of Eglwys
+  Ebeneser, Caerdydd, with poems and talks, 1932-2018. Source:
+  https://cardiff.moderngov.co.uk/documents/s83446/Item%204%20Report.pdf
+  (HTTP 200, accessed 2026-12-05; same report as RES-221). Context:
+  https://www.annibynwyr.org/image/Y%20Tyst/Tyst%2009-15-2022%20i'r%20we.pdf
+  (Y Tyst, 15 Sep 2022; HTTP 200, accessed 2026-12-05; first woman deacon
+  of Ebeneser, ordained 1970);
+  http://dinesydd.cymru/Dinesyddpdf/2024m02Dinesydd484.pdf (Y Dinesydd,
+  Feb 2024; HTTP 200, accessed 2026-12-05; died 18 Dec 2023 aged 91).
+- **RES-224 Huw Thomas of Cardiff Records - Cardiff Miners Support
+  Committee, 1984-85 (D800, accession 2024/154)**: Committee bulletin and
+  minutes, Rhymney Valley Miners Support Group cards, NUM food-collection
+  poster. Source:
+  https://cardiff.moderngov.co.uk/documents/s83446/Item%204%20Report.pdf
+  (HTTP 200, accessed 2026-12-05; same report as RES-221). FLAG: accessioned
+  under the existing reference D800, which also holds 'Dal Mar' (D800/1/4),
+  per the Glamorgan Archives minority ethnic research guide,
+  https://glamarchives.gov.uk/wp-content/uploads/2024/03/Guide-FINAL-1.pdf
+  (accessed 2026-12-05). The overall scope of D800 is not verified.
+- **RES-225 Thomas James, Blacksmith, of Llandaff, Family Papers (D2093,
+  accession 2025/1)**: 1833 exercise book with recipes, gravestone verses
+  and cast-steel welding notes to 1883, plus family papers to the 1980s.
+  Source: Glamorgan Archivist's quarterly report, Dec 2024-Feb 2025,
+  Appendix 1 and Notable accessions -
+  https://cardiff.moderngov.co.uk/documents/s84175/Item%204%20cover%20report.pdf
+  (HTTP 200, accessed 2026-12-05).
+
+## Dropped / not added (batch 173)
+
+- **Grangetown Local History Society receipt books (D2064)**, **Grange
+  Bowling Club photograph (D1026/9)** and **Welsh National War Memorial
+  order of service (D1026/10)**: additions to the existing Grangetown Local
+  History Society collection (RES-022, D1026).
+- **City United Reformed Church magazine (D957)**, **Splott Road Baptist
+  (DBAP49)**, **Ainon Baptist Tongwynlais duplicate marriage register
+  (D2062)**: single serial/register additions - too thin.
+- **Ludlow Street Sisterhood, Grangetown, minute book 1929-1974 (D2085)**:
+  a single minute book; held for a possible later women's-groups round.
+- **Dolphin Sub Aqua Club (D1922)**: Cardiff location not stated in the
+  report and not verified - dropped.
+- **Women's Institutes, Glamorgan Records (DXNO)**: the listed WIs
+  (Boverton, Porthcawl, Sully, Colwinston, Miskin, Llantwit Major) are all
+  outside Cardiff; Tonteg WI is in Rhondda Cynon Taf - not Cardiff.
+- **Ebeneser address of 1919 (D2090)**: a single item; Ebeneser is covered
+  by RES-184 and now RES-223.
+- **Stanwell School (D2100), Penarth Grammar School**: Vale of Glamorgan,
+  not Cardiff.
+
+## Candidate FAC terms (needs alex)
+
+- **Amateur Company Ephemera Deposit**: RES-221.
+- **Solidarity / Campaign Ephemera**: RES-224.
+- **Vernacular Commonplace Book**: RES-225.
