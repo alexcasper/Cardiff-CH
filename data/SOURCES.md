@@ -13112,3 +13112,57 @@ curl, precedent RES-196..220). Full quotes are in each row's Notes.
 - **Amateur Company Ephemera Deposit**: RES-221.
 - **Solidarity / Campaign Ephemera**: RES-224.
 - **Vernacular Commonplace Book**: RES-225.
+
+---
+
+# Continuation batch 174 — sources
+
+Five new site entries (SITE-257..261): two more Cathays Park civic-centre buildings
+(University Registry and Crown Buildings), one Bute Park gate lodge, one Llandaff Cathedral
+Close prebendal house, and one Canton Cross heritage pub.
+
+## data/seeds/sites_venues.csv
+
+- **SITE-257 University of Wales Registry (King Edward VII Avenue)** — treealive.com/
+  heritage/wls/13737 (accessed 2026-12-05, Cadw GIS 2026-09-07): 'University Of Wales
+  Registry, including forecourt walls and Dragon posts; Grade II; Designated 25/01/1966;
+  Between Police HQ Building and Former Glamorgan County Hall.' britishlistedbuildings.co.uk/
+  300013737 (accessed 2026-12-05): 'Building Class: Education; Source ID: 13737.' plota.co.uk/
+  application/3vwqtnbb (accessed 2026-12-05, checked 2 November 2026): University Of Wales
+  Registry confirmed at King Edward VII Avenue, 50m from Glamorgan Building (13738).
+
+- **SITE-258 Cathays Park Welsh Government Offices (Crown Buildings)** — Cadw FullReport
+  id=13741 (accessed 2026-12-05): 'Cathays Park Welsh Government Offices (Crown Buildings);
+  Grade II; Designated 19/05/1975; amended 22/07/2025; front block 1935-38 as Welsh Board
+  of Health (Art Deco influenced), rear block 1972-79 for the Welsh Office (Brutalist);
+  Listed for special architectural and historic interest of both phases; CF10 3NQ.'
+
+- **SITE-259 West Lodge to Cardiff Castle (South Entrance to Bute Park)** — treealive.com/
+  heritage/wls/21697 (accessed 2026-12-05, Cadw GIS 2026-09-07): 'West Lodge to Cardiff
+  Castle, including attached Walls & Gateway; Grade II*; Designated 12/02/1952; At S
+  entrance to Bute Park; 1860-63; Grade II* as integral part of Cardiff Castle and Bute
+  Park development in C19; Group value with Animal Wall and Castle.' bute-park.com/guidance
+  (accessed 2026-12-05): confirms West Gate as named park entrance from Castle Street, active.
+
+- **SITE-260 Prebendal House (Llandaff Cathedral Close)** — Cadw FullReport id=13709
+  (accessed 2026-12-05): 'Prebendal House; Grade II; Designated 19/05/1975; Llandaff;
+  Sited below the west end of the Cathedral beside the mill-stream; Included for its
+  special interest as a Prebendal House.' thewrennreport.co.uk (accessed 2026-12-05):
+  'original structure on east side facing the Cathedral; single storey; central
+  six-panelled door; Grade II listed building; Cardiff.'
+
+- **SITE-261 The Corporation Public House (Canton Cross)** — treealive.com/heritage/wls/
+  25857 (accessed 2026-12-05, Cadw GIS 2026-09-07): 'The Corporation P.H.; Canton, Cardiff;
+  Grade II; Designated 08/11/2001; Built as commercial hotel in 1889 and unaltered
+  externally; Convex curved frontage on corner of Cowbridge Road East and Llandaff Road;
+  ground floor joinery and one fireplace surviving; group value with Canton Library.'
+
+## Drops with reasons
+- Former Wyndham Public House, 107 Cowbridge Road East (Cadw 14079): "public house interior
+  was lost when converted to office use in c1980" — no surviving interior heritage value;
+  DROPPED as a cultural venue.
+- 190 Cowbridge Road East (Cadw 25859): commercial terrace building with no public
+  cultural access; DROPPED in favour of the adjacent Corporation PH which has surviving
+  heritage interior and confirmed public access.
+- Park Lodge Gabalfa (Cadw 13751): already SITE-238; confirmed not duplicated.
+
