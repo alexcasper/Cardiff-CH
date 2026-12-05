@@ -15743,3 +15743,73 @@ the catalogue's own bilingual title pair.
 
 ## Candidate FAC terms (needs alex)
 - None.
+---
+## Batch 219 (ORG-286..290) — 2026-12-05
+Pools mined: Charity Commission cross-charity funds-received ledgers (Ty Cerdd,
+Chapter), FCA Mutuals Public Register (sports heritage bodies), opencharity.wales
+newest-registered Cardiff arts list (212 charities screened by registration date),
+targeted checks on Community Music Wales, Brainwave Project Trust, sports
+foundations and diaspora supplementary schools.
+### ORG-286 Vale of Glamorgan Festival Limited
+- Charity Commission reg. 519044 (company 01862934): https://register-of-charities.charitycommission.gov.uk (accessed 2026-12-05): "Registered Office Beech House Cotswold Avenue Lisvane Cardiff CF14 0TA; objects: annual series of public concerts of the music of living composers; founded 1969 by John Metcalf MBE"
+- Companies House: https://find-and-update.company-information.service.gov.uk/company/01862934 (accessed 2026-12-05): Active, SIC 90010 Performing arts
+- Programme evidence: https://arts.wales/news-jobs-opportunities/works-36-living-composers-be-featured-years-vale-glamorgan-festival (accessed 2026-12-05): 36 living composers, Tredegar Town Band, Sinfonia Cymru at Penarth Pier Pavilion, RWCMD
+- Continued activity: Ty Cerdd charity register shows "15 April 2025: Funds received from 519044 VALE OF GLAMORGAN FESTIVAL LIMITED" (accessed 2026-12-05)
+### ORG-287 Glamorgan County Cricket Club Limited
+- FCA Mutuals Public Register IP30396R / Companies House: https://find-and-update.company-information.service.gov.uk/company/IP30396R (accessed 2026-12-05): Registered Society, Active
+- Heritage funding: https://findthatcharity.uk/orgid/GB-COH-IP30396R (accessed 2026-12-05): NLHF £50,000 Museum of Welsh Cricket Heritage Gallery (2007), £8,000 CC4 Museum library & research facility (2019), Sport Wales grants
+- Club history: https://en.wikipedia.org/wiki/Glamorgan_County_Cricket_Club (accessed 2026-12-05): "Founded 1888 at Angel Hotel Cardiff; only Welsh first-class county club; Championship winners 1948, 1969, 1997; Sophia Gardens"
+- Website: https://glamorgancricket.com (accessed 2026-12-05)
+- Distinct from Cricket Wales (ORG-280, governing body)
+### ORG-288 Artistic Museum of Contemporary Art (AMOCA)
+- Charity Commission reg. 1214619: https://opencharity.wales/charity/1214619 (accessed 2026-12-05): CIO Foundation registered 20 Aug 2025, Cardiff; objects "advance contemporary arts... by the exhibition and display of contemporary works of art"
+- Programme: https://amoca.wales/about (accessed 2026-12-05): "inaugural popup at Marble Hall, Temple of Peace, June 2025: AMOCA Dialogues: Black Voices; April 2026 second popup: New Voices (female and non-binary artists)"
+- Guardian feature: https://theguardian.com/culture/2025/jun/06/cardiff-first-modern-art-museum-showcase-welsh-talent (accessed 2026-12-05): "1,000 works from co-founder Anders Hedlund's collection; expected to open 2026"
+### ORG-289 Little Live Projects
+- Charity Commission reg. 1194634 accounts: https://files.opencharities.uk/ew/1194634/2025-03-31-accounts.pdf (accessed 2026-12-05): FY2024-25: 102 sessions, 662 children, 22 concerts (1,064 audience), £2,990 bursaries, 56% supported, 26 training places; approved 20 Nov 2025
+- Website: https://littleliveprojects.wixsite.com/littleliveprojects (accessed 2026-12-05): Urban Crofters Crofts St CF24 3DZ; Plasnewydd neighbourhood focus
+- Cardiff Children's Choir: https://www.cardiffchildrenschoir.com (accessed 2026-12-05): "Funded by Tŷ Cerdd Music through the Inspire fund"; Artistic Director Julia Plaut
+### ORG-290 Sudanese School Cardiff
+- Charity Commission reg. 1203500: https://opencharity.wales/charity/1203500 (accessed 2026-12-05): CIO Association registered 9 Jun 2023, Cardiff; objects "education in the Arabic language and Arabic culture and heritage, including Arabic GCSE preparation"
+- 2024 accounts: https://opencharities.uk/ew/1203500/files/2024-12-31-accounts.pdf (accessed 2026-12-05): "120+ students weekly Saturday classes at Cathays High School; Eid celebrations, Arabic reading competitions, Independence Day activities"
+- Grants: https://findthatcharity.uk/orgid/GB-CHC-1203500 (accessed 2026-12-05): NLCF Awards for All Wales £19,960 Sep 2024–Jun 2025; Sport Wales £1,500
+- Figures: income £29,186 / spending £42,469 (y/e 31 Dec 2025), 6 trustees (opencharity.wales, accessed 2026-12-05)
+### Drops (Batch 219)
+**Removed / dormant / dissolved:**
+- The Brainwave Project Trust (charity 1053890, Cyncoed CF23 6NG): REMOVED from charity register; £0 income/spending FY2025; literature/arts education objects — removed charity, hard drop
+- Ty'r Cymry (charity 1203618, 11 Gordon Road Roath): £0 income £0 spending FY2024; historic Welsh-community house (est. 1936) but new CIO has no activity yet — aspirational only, no demonstrated programme
+- Community Cultures and Heritage Organisation (charity 1215458): registered Oct 2025; African arts/culture objects but no accounts, no demonstrated activities — thin
+**Incorporated in current calendar year (2026):**
+- Canolfan Canna (charity 1220259, 26 Oct 2026)
+- The Dean and Chapter of Llandaff Cathedral (charity 1219575, 8 Sep 2026) — also religious body
+- Ukrainian Hub Cymru Wales (1219099) — carried from batch 213
+- Ministry of Life Education (1217269, 18 Mar 2026)
+- The Palaeontographical Society (1216779, 9 Feb 2026)
+- The Gains Heritage Foundation (1216359, 2 Jan 2026)
+**Primarily welfare / not cultural arts:**
+- Cardiff City FC Community Foundation (charity 1128443): health/education/employability football foundation — sport-for-good, not cultural
+- Cardiff Rugby Community Foundation: same profile — sport-for-good
+- Struggles 2 Smiles (charity 1196092): street food cookery training and food poverty — not cultural
+- Gaidz UK (charity 1201340): Armenian Bible manuscript study — religious/academic, not cultural arts
+- Caerau and Ely Sports Trust (1181604): sports trust
+- Sudanese Nubian Association Cardiff — already ORG-219
+**Geographic:**
+- Taff's Well Community Singers (1208160): Taffs Well is RCT (CF15 7PL) — geographic drop
+- Penrhys Pilgrimage Project (1180932): Penrhys, Rhondda — geographic drop
+- Community Music Wales (1009867): registered office Caerphilly CF83 — carried drop from batch 209
+**Previously covered:**
+- Cardiff Arms Park Male Choir (1210585) — already ORG-047
+- Anthem Music Fund Wales (1182024) — already ORG-063
+- Côrdydd (1177910) — already ORG-066
+- Papertrail / Llwybr Papur Cyf (charity arm 1216054) — already ORG-095
+- Jones the Dance Cyf (1196139) — already ORG-121
+- Friends of Llandaff Cathedral (1195865) — already ORG-171
+- Taking Flight Theatre (1131762) — already ORG-026
+- Welsh Battlefields Society (1204159) — dropped batch 209 (carried)
+- Anna's Song (1213211) — dropped batch 209 (carried)
+### Candidate FAC terms (new Org_Type values introduced, Batch 219)
+- Contemporary Music Festival Charity (ORG-286 Vale of Glamorgan Festival)
+- First-Class Cricket Club & Cricket Heritage Society (ORG-287 Glamorgan CCC)
+- Contemporary Art Museum Charity (CIO) (ORG-288 AMOCA)
+- Children's Music Education Charity (ORG-289 Little Live Projects)
+- Diaspora Supplementary School & Cultural Heritage Charity (ORG-290 Sudanese School Cardiff)
