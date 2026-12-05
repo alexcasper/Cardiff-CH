@@ -10648,3 +10648,59 @@ Five new event entries (EVT-170..EVT-174). All URLs accessed 2026-12-04.
 - **Interfaith Open Doors Day**: EVT-172.
 - **Colours Festival (Holi)**: EVT-173.
 - **Yard/Quarter Weekend Market**: EVT-174.
+
+---
+
+# Continuation batch 137 — sources
+
+Five new organisation entries (ORG-172..ORG-176), filling the unclaimed ORG-172 gap first:
+community craft and making groups, an immersive digital-art studio, and community cultural centres.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-172 Let's Get Crafty (Rhydypennau Hub Craft Group)** — cardiffnewsroom.co.uk/releases/
+  c25/37765.html (Cardiff Council newsroom, 4 Sep 2026, accessed 2026-12-04): 'By Yer Tapestry,
+  created by members of the Let's Get Crafty group at Rhydypennau Hub, has gone on display;
+  months of stitching, quilting, knitting, crochet, applique; each member recreated a Cardiff
+  landmark; members meet regularly at Rhydypennau Hub, raising money for charitable causes.'
+  No live group website found; empty Website + SOURCES citation is the accepted pattern.
+
+- **ORG-173 4Pi Productions** — find-and-update.company-information.service.gov.uk/company/08686986
+  (accessed 2026-12-04): 'Active; 13 Hanover Street, Canton, Cardiff CF5 1LS.' 4piproductions.com/
+  contact/ (accessed 2026-12-04): 'Studio 327 Penarth Rd, Cardiff CF11 8TT; immersive experiences.'
+  cultvr.cymru news (accessed 2026-12-04): 'fulldome film The Rift by Welsh studio 4Pi Productions
+  awarded Grand Prize at the NewImages Festival Paris; UK-Zimbabwe collaboration through XR Labs.'
+
+- **ORG-174 Lisvane Men's Shed** — Charity Commission register via BelongHub (checked 25 Nov 2026,
+  accessed 2026-12-04): 'registered charity 1196824 since 29 Nov 2021; works in Cardiff;
+  woodcraft, friendship, chat and tea.' selcobw.com/info/selco-news (27 Nov 2026, accessed
+  2026-12-04): 'Based in Lisvane, Cardiff; around thirty men; items from recycled wood donated to
+  local causes or sold; 2026 Community Heroes finalist.' No dedicated website found; empty
+  Website + SOURCES citation is the accepted pattern.
+
+- **ORG-175 Grangetown Muslim Cultural Centre** — register-of-charities.charitycommission.gov.uk
+  charity 700085 (accessed 2026-12-04): 'reporting up to date (FY2025 on time); Day Centre for the
+  elderly local Muslim population of Grangetown; interfaith communication; Faith Visit tours;
+  CC-classified Arts/culture/heritage/science; 2A Clydach Street Cardiff CF11 7AE; area of benefit
+  Grangetown.' No website on register; empty Website + SOURCES citation is the accepted pattern.
+
+- **ORG-176 Unstable Arts** — find-and-update.company-information.service.gov.uk/company/15928073
+  (accessed 2026-12-04): 'Active; 1b Upper Kincraig Street, Roath, Cardiff CF24 3HA.'
+  unstablearts.co.uk (accessed 2026-12-04): 'Subscription studio spaces and workshops.'
+  artcardiff.com (accessed 2026-12-04): 'Unearthed exhibition 02/10/2026-31/10/2026 at Unstable
+  Arts — Artists Studios, Gallery.'
+
+## Drops with reasons
+- Romani Cultural and Arts Company (charity 1138150): REMOVED from register 19 Mar 2026, ceased to
+  exist; DROPPED.
+- Cardiff Transport Preservation Group (charity 1063157): trustees based Caerphilly, depot leased
+  in Barry (Vale of Glamorgan); DROPPED per Cardiff-only scope rule.
+- Dar Us-Salam Cultural Centre (charity 1197623): objects explicitly religious advancement; weaker
+  cultural output than ORG-175; not included (potential future candidate if arts programming
+  verified).
+- The Mentor Ring (charity 1149605): already in table as ORG-108.
+- CULTVR: already in table as ORG-089.
+- Knit, Crochet and Natter Café (Salvation Army Grangetown): Salvation Army activity rather than
+  standalone organisation.
+- Sight Life knit and natter: activity hosted by Sight Life charity, not a separate body.
+
