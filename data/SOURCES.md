@@ -13166,3 +13166,88 @@ Close prebendal house, and one Canton Cross heritage pub.
   heritage interior and confirmed public access.
 - Park Lodge Gabalfa (Cadw 13751): already SITE-238; confirmed not duplicated.
 
+
+---
+
+# Continuation batch 175 — sources (archives/resources, forty-first round)
+
+Five new archive/resource entries (RES-226..RES-230), all Glamorgan Archives
+accessions from 2024, taken from two Glamorgan Archivist's quarterly reports.
+Each entry below states its own URL and access date. The catalogue URL in
+each row is the generic Canfod browse page
+(https://canfod.glamarchives.gov.uk/collections; Canfod returns HTTP 000 to
+curl, precedent RES-196..225). Full quotes are in each row's Notes.
+
+## data/seeds/archives_resources.csv
+
+- **RES-226 Edward Wynn Jones, Artist, sketchbooks (D2028, accession
+  2024/70)**: three sketchbooks c1959, mainly Cardiff street and pub scenes.
+  Source: Glamorgan Archivist's quarterly report, Mar-May 2024, Appendix 1 -
+  https://cardiff.moderngov.co.uk/documents/s78561/Report.pdf (HTTP 200,
+  accessed 2026-12-05). Artist's biography not verified beyond the
+  accession entry.
+- **RES-227 Cardiff Ladies Luncheon Club Records (D2030, accession
+  2024/75)**: accounts, minutes, speakers' guest book, anniversary booklets,
+  COVID-era correspondence, 1960-2023. Source:
+  https://cardiff.moderngov.co.uk/documents/s78561/Report.pdf (HTTP 200,
+  accessed 2026-12-05; same report as RES-226).
+- **RES-228 Llanishen Local History Society Collection (D1941, accession
+  2024/76)**: minutes 1991-2020, programmes 1993-2020, War Memorial Project,
+  Village Trail, sketch notelets, digital scans. Source:
+  https://cardiff.moderngov.co.uk/documents/s78561/Report.pdf (HTTP 200,
+  accessed 2026-12-05; same report as RES-226). Also named as a large
+  accession under cataloguing in
+  https://cardiff.moderngov.co.uk/documents/s80698/Report.pdf (HTTP 200,
+  accessed 2026-12-05).
+- **RES-229 Contemporary Art Society for Wales Records (DCASW, accession
+  2024/100)**: annual reports 1991-2023, newsletters 2011-2024, AGM and
+  Executive Committee minutes 1988-2014. Source: Glamorgan Archivist's
+  quarterly report, Jun-Aug 2024, Appendix 1 -
+  https://cardiff.moderngov.co.uk/documents/s80698/Report.pdf (HTTP 200,
+  accessed 2026-12-05). Cardiff base:
+  https://contemporaryartsociety.org/organisations/contemporary-art-society-wales-cymdeithas-celfyddyd-gyfoes-cymru
+  (HTTP 200, accessed 2026-12-05; 'Established 1937; Location: Cardiff');
+  https://casw.org.uk/wp-content/uploads/2016/11/CASW_AR_2003.pdf (HTTP 200,
+  accessed 2026-12-05; 18 St Andrews Crescent, Cardiff);
+  https://en.wikipedia.org/wiki/Contemporary_Art_Society_for_Wales (HTTP 200,
+  accessed 2026-12-05). Records of ORG-083.
+- **RES-230 Joan and Edward King Collection of Cardiff Bay Records (D2041,
+  accession 2024/91)**: four scrapbooks on Cardiff Bay's development
+  1986-2002, Barrage fact sheets, Mermaid News 1993, Currans Electrics
+  workers' papers and photographs. Source:
+  https://cardiff.moderngov.co.uk/documents/s80698/Report.pdf (HTTP 200,
+  accessed 2026-12-05; same report as RES-229).
+
+## Dropped / not added (batch 175)
+
+- **St David's Hall/Neuadd Dewi Sant records** (Mar-May 2024): already
+  RES-092 / RES-165.
+- **Cardiff New/Reform Synagogue records**: covered by RES-113 (Hineni,
+  Cardiff Reform Synagogue) and RES-033 (Cardiff Jewish Community Records);
+  the **Laurence Kahn Cardiff Jewish Community Records (D1707)** and the
+  **Jewish History Association of South Wales Collection (D1719)** are
+  additions in the same area - held back to avoid overlapping RES-033
+  without a clearer scope.
+- **Cardiff Bay Development Corporation drawings (DCBDC)**: additions to
+  RES-025.
+- **Grangetown Local History Society, Friends of Llandaff Cathedral, City
+  United Reformed Church**: additions to RES-022, RES-069 and existing
+  deposits.
+- **Llandaff and Monmouth Diocesan Association of Church Bell Ringers
+  (D2033, D2045)**: reports 1988-2023 and a guide to the diocese's rings of
+  bells; diocese-wide (Llandaff and Monmouth), not Cardiff-specific - held
+  back.
+- **Cardiff Christadelphian Church (D2034), Minster Road Congregational
+  (D756)**: marriage registers only - too thin.
+- **Glamorgan Youth Orchestra tour diary 1966 (GD/E)**: found in RCT's
+  music store; county-wide, not Cardiff-specific.
+- **Pooles Ltd butchers photographs (D2036)**: single shopfront set.
+- **Postcards of Old Whitchurch**: no reference number shown in the
+  extracted listing - not verified as a discrete collection.
+
+## Candidate FAC terms (needs alex)
+
+- **Artist's Sketchbook**: RES-226.
+- **Women's Club Records**: RES-227.
+- **Local History Society Archive**: RES-228 (cf. RES-022).
+- **Citizen Scrapbook of Urban Change**: RES-230.
