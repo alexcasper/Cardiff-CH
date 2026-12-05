@@ -16739,3 +16739,44 @@ Discovery HTML detail pages return a 202 bot-check; the same records were read t
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 238 — archives/resources (RES-394..398)
+
+Five new entries (5 of 5), all accessed 2026-12-05. No Cardiff-link flags: every creator is a Cardiff body
+or Cardiff resident. Pools: NLW archives catalogue keyword browse (pages 9-20 of 'Cardiff'), TNA Discovery
+API sweeps (district names, formats, local-history terms) checked against the Glamorgan Archives catalogue,
+and People's Collection Wales contributor accounts.
+
+## data/seeds/archives_resources.csv
+
+- **RES-394 Western Mail & Echo Ltd Records (NLW, GB 0210 WESCHO)** —
+  https://archives.library.wales/index.php/western-mail-echo-ltd-records-2 (accessed 2026-12-05).
+- **RES-395 Thomas Hinchey, Papers (Glamorgan Archives, D142)** — https://glamorgan.epexio.com/en/records/D142
+  (accessed 2026-12-05); https://discovery.nationalarchives.gov.uk/details/r/N13829156 (accessed 2026-12-05).
+- **RES-396 Ysgol Gymraeg Cardiff, 70 Years of Welsh Education papers (Glamorgan Archives, D1864)** —
+  https://glamorgan.epexio.com/en/records/D1864 (accessed 2026-12-05);
+  https://discovery.nationalarchives.gov.uk/details/r/N18250473 (accessed 2026-12-05).
+- **RES-397 KIRAN Cymru (People's Collection Wales)** — https://www.peoplescollection.wales/users/69761
+  (accessed 2026-12-05).
+- **RES-398 Cornerstone, Charles Street, Cardiff (People's Collection Wales)** —
+  https://www.peoplescollection.wales/users/14487 (accessed 2026-12-05).
+
+Discovery HTML detail pages return a 202 bot-check; records read through the Discovery API JSON (HTTP 200).
+
+## Dropped / not added
+- Already covered: D328 Roath Local History Society records (the 1978-c.1995 deposit is named in RES-023);
+  D800/5 miners' strike support (within D800); Jewish Chronicle Ltd / Henry Samuel scrapbooks (within DJR,
+  RES-033); PCW 1825591 Butetown dockland photographs by Fred Petersen (= RES-062, DXGC29); SWICA PCW account
+  (body covered by RES-046); Cymru Global PCW account (RES-138).
+- Held: Sir John Ballinger Papers (NLW MSS 9919-9954; Cardiff chief librarian 1884-1908, but papers mostly
+  national library/literary subjects - borderline); Wales Puja Committee PCW account (users/10131; South Wales
+  body, early pujas at 28 The Parade, Roath - regional); NLW Misc. Vol. 410 UC Cardiff Dramatic Committee minute
+  book (thin); Patti Flynn PCW collections 2118611/2202506 (single item each).
+- Not cultural / not Cardiff: Welsh Baseball Archive (national sport body), Rhys Williams fanzine collection
+  (Welsh pop, no Cardiff subject stated), Hubert Davies scrapbook (Abersychan composer), Cardiff University 802
+  anarchist magazines and Keith Waterhouse papers, D1951, D198, family/business/estate records.
+
+## Candidate FAC terms (needs alex)
+- None.
