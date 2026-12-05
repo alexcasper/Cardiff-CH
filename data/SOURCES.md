@@ -15813,3 +15813,56 @@ foundations and diaspora supplementary schools.
 - Contemporary Art Museum Charity (CIO) (ORG-288 AMOCA)
 - Children's Music Education Charity (ORG-289 Little Live Projects)
 - Diaspora Supplementary School & Cultural Heritage Charity (ORG-290 Sudanese School Cardiff)
+
+---
+
+# Continuation batch 220 — archives/resources (RES-316..320)
+
+Five new entries, all accessed 2026-12-05. No Cardiff-link flags: all five creators/bodies are
+Cardiff or Cardiff-subject. Source stratum: the 2018 quarterly reports (Sep and Dec 2018 packs,
+previously unmined) plus the Mar-May 2019 report. The two 2018 pack URLs are the Welsh-language
+public-report packs (the English pack IDs return 404); their report text is English. Catalogue
+titles/scope from glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-316 Casgliad Dafydd Prys o Gaerdydd / Dafydd Prys of Cardiff, Collection (D1671)** —
+  https://cardiff.moderngov.co.uk/documents/g3489/Public%20reports%20pack%2014th-Jun-2019%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05): accession 2019/66, Cymdeithas Dysgwyr Caerdydd a Chymdeithas Canna records
+  incl. eisteddfod material and Welsh-course handbooks, c.1973-1990; https://glamorgan.epexio.com/en/records/D1671
+  (accessed 2026-12-05). Language coded Welsh-first (Cymraeg).
+- **RES-317 Cardiff Universities Social Services / Innovate Trust Records (D1025)** —
+  https://cardiff.moderngov.co.uk/documents/g3487/Pecyn%20adroddiadau%20cyhoeddus%2014eg-Rhag-2018%2014.00%20Cydbwyllgor%20Archifau%20Morgannwg.pdf?LLL=1&T=10
+  (accessed 2026-12-05): accession 2018/187, CUSS exhibition papers incl. oral-history transcripts,
+  1960s-2000s; https://glamorgan.epexio.com/en/records/D1025 (accessed 2026-12-05).
+- **RES-318 Jim Wilmot of Cardiff Papers (D1636)** — same Dec 2018 pack URL (accessed 2026-12-05):
+  accession 2018/206, Cardiff Docks photographs [1940s]-c1965 and the Bridge St. delegation trip to
+  Stuttgart (cf. ORG-183); https://glamorgan.epexio.com/en/records/D1636 (accessed 2026-12-05).
+- **RES-319 U-Print of Cardiff Records (D1607)** —
+  https://cardiff.moderngov.co.uk/documents/g3486/Pecyn%20adroddiadau%20cyhoeddus%2014eg-Medi-2018%2014.00%20Cydbwyllgor%20Archifau%20Morgannwg.pdf?LLL=1&T=10
+  (accessed 2026-12-05): accession 2018/177, exhibition posters, community-print directory, Chapter's
+  1984/85 Welsh Arts Council grant application (cf. RES-024); https://glamorgan.epexio.com/en/records/D1607
+  (accessed 2026-12-05).
+- **RES-320 Friends of Nant Fawr Community Woodlands Records (D1578)** — same Sep 2018 pack URL
+  (accessed 2026-12-05): accession 2018/111, minutes, newsletters, maps and the Llanishen Reservoir
+  campaign correspondence, 1990s-2010s; https://glamorgan.epexio.com/en/records/D1578 (accessed 2026-12-05).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'; RES-316 uses the
+catalogue's own Welsh title.
+
+## Dropped / not added
+- D1624 Queen's Cinema Theatre flyer (1929) and D1599 Western Mail War Memorial poster: single items.
+- D1633 Harold Powell Cardiff Naturalists' Society papers: accrual-type material for the society
+  already covered by RES-028 (DCNS).
+- D1025-adjacent but skipped CU-return twin: the Innovate Trust row here supersedes the held
+  'Cardiff Universities Social Services (2018/108)' candidate - same body, now covered.
+- D1515 Colin Atkins of Sully (Cardiff Bus Station/railway photos): non-Cardiff creator, subject
+  overlaps RES-290 (bus photographs) - revisit only if the coordinator wants it flagged in.
+- D1602 Cardiff Philatelic Society: collecting hobby; revisit candidate.
+- D1721 Sir Hebert Hiles (dropped b216), D1666 Joan Mark nurse diary, D1673 Fellingham, D1627 Spinks
+  school photographs, D1577 Brown deeds, D1595 Bute Docks registers, D1601 Seamen's registers, D732
+  Taylor transport files: civic/personal/industrial; not cultural.
+- Remaining 2018-2019 accessions: outside Cardiff.
+
+## Candidate FAC terms (needs alex)
+- None.
