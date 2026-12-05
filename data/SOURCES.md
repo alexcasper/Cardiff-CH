@@ -16365,3 +16365,54 @@ catalogue's own Welsh title.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 230 — archives/resources (RES-356..359)
+
+Four new entries (4 of 5 - candidates ran dry; no padding), all accessed 2026-12-05. CARDIFF-LINK FLAG:
+RES-359 (Colin Atkins of Sully) - creator from the Vale of Glamorgan; qualifies via the Cardiff
+repository plus Cardiff subject matter (1980s Cardiff Bus Station, Cardiff views, Cefn Onn, Tremorfa).
+Sources: Glamorgan Archives quarterly reports (moderngov standalone documents and public reports packs),
+glamorgan.epexio.com record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-356 Kenneth Pennington of Cardiff, Glass Negatives (D1537)** —
+  https://cardiff.moderngov.co.uk/documents/s20495/Report%20for%20the%20period%201%20December%202017%20to%2028%20February%202018.pdf
+  (accessed 2026-12-05): accession 2018/6, 1910s-1920s, plus notable-accessions note (born Cardiff 1885,
+  145 Albany Road); https://glamorgan.epexio.com/en/records/D1537 (accessed 2026-12-05).
+- **RES-357 Llandaff Society, Records (DLDS)** — https://glamorgan.epexio.com/en/records/DLDS (accessed
+  2026-12-05); accrual in
+  https://cardiff.moderngov.co.uk/documents/g2822/Public%20reports%20pack%2016th-Dec-2016%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05; report 1 Jun-31 Aug 2016, accession 2016/173); creator https://www.llandaffsociety.co.uk/
+  (accessed 2026-12-05: founded 1977); https://www.peoplescollection.wales/collections/377019 (accessed
+  2026-12-05). Same body as ORG-152 - this row is its archive, not a duplicate organisation.
+- **RES-358 Garwyn Young of Cardiff, Collection (D1051)** —
+  https://cardiff.moderngov.co.uk/Data/Glamorgan%20Archives%20Joint%20Committee/20140627/Agenda/Report%20on%20the%20Period%201%20March%20-%2031%20May%202014%20(227k).pdf
+  (accessed 2026-12-05): accession 2014/68; https://glamorgan.epexio.com/en/records/D1051 (accessed 2026-12-05).
+- **RES-359 Colin Atkins of Sully, Photographic Collection (D1515)** —
+  https://cardiff.moderngov.co.uk/documents/g3489/Public%20reports%20pack%2014th-Jun-2019%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05; report 1 Mar-31 May 2019): accession 2019/45, 1982-1988;
+  https://glamorgan.epexio.com/en/records/D1515 (accessed 2026-12-05). FLAG.
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- D1814 William George Chamberlain, Musician (concert programmes, c1920s-1960s): no Cardiff link found
+  in the report, catalogue meta or web search - not added.
+- D1777 Bute Estate Maps Collection: neither the report nor catalogue meta states Cardiff coverage.
+- D1505 Hindu Council of Wales (Gandhi statue souvenir), D1624 Queen's Cinema Theatre (single 1929
+  flyer), D1633 Harold Powell (single 1963 appeal letter; cf. RES-028), D1543 Cardiff postcards,
+  D1599 War Memorial poster: single items.
+- D785 Remy Lloyd-Jones of Cowbridge: non-Cardiff creator, mixed Cardiff/Vale/valleys coverage.
+- D1308 Cllr Helen Pooley: councillor papers (civic/political) with incidental event programmes.
+- D1812 Wales Women's Rights Committee (1982 march against women's unemployment): political campaign,
+  Cardiff link not stated.
+- DWAW39 Beti Rhys papers (Women's Archive of Wales deposit): same creator as RES-351.
+- Theatr Iolo D1815 already RES-059; Llandaff Society DLS (2011) is the earlier ref for the same body.
+- Remaining Sep-Nov 2020, Mar-May 2024, Jun-Aug 2018, 2008-2009 accessions: civic, parish, school,
+  deeds or outside Cardiff.
+
+## Candidate FAC terms (needs alex)
+- None.
