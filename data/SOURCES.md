@@ -16617,3 +16617,42 @@ Name_CY: no confirmed Welsh titles; EN repeated.
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 235 — archives/resources (RES-380..384)
+
+Five new entries (5 of 5), all accessed 2026-12-05. No Cardiff-link flags: four are online catalogues
+of Cardiff bodies' art collections (Cardiff University, Cardiff and Vale UHB, Senedd Cymru in Cardiff
+Bay, Cardiff Metropolitan University) and one is the digitised journal of a Cardiff learned society.
+New pool: Art UK collection pages (following the RES-096 Cardiff Council precedent) and NLW Welsh
+Journals. Art UK and cardiff.ac.uk return a bot-check 403 to curl and firecrawl; Art UK pages were read
+with web_extract (HTTP 200 content).
+
+## data/seeds/archives_resources.csv
+
+- **RES-380 Cardiff University Art Collection on Art UK** —
+  https://artuk.org/visit/collection/cardiff-university-2113 (accessed 2026-12-05): 149 artworks by 88 artists.
+- **RES-381 Cardiff and Vale University Health Board Art Collection on Art UK** —
+  https://artuk.org/visit/collection/cardiff-and-vale-university-health-board-2115 (accessed 2026-12-05):
+  158 artworks by 35 artists across Cardiff hospitals.
+- **RES-382 Senedd Cymru / Welsh Parliament Art Collection on Art UK** —
+  https://artuk.org/visit/collection/senedd-cymru-welsh-parliament-2711 (accessed 2026-12-05): 17 artworks
+  by 13 artists; venue text https://artuk.org/visit/venues/senedd-7876 (accessed 2026-12-05).
+- **RES-383 Cardiff Metropolitan University Art Collection on Art UK** —
+  https://artuk.org/visit/collection/cardiff-metropolitan-university-2146 (accessed 2026-12-05): 30 artworks
+  by 13 artists.
+- **RES-384 Reports and Transactions of the Cardiff Naturalists' Society (Welsh Journals Online)** —
+  https://journals.library.wales/browse/1373290 (accessed 2026-12-05); further volumes on
+  https://www.biodiversitylibrary.org/creator/10274 (accessed 2026-12-05).
+
+Name_CY: no confirmed Welsh titles; EN repeated.
+
+## Dropped / not added
+- Art UK: Amgueddfa Cymru (covered by RES-108 Amgueddfa Cymru Images), Firing Line (= RES-149),
+  Cardiff Council (= RES-096); BBC Cymru Wales venue (collection ownership not established).
+- Internet Archive / HathiTrust copies of the Naturalists' Transactions: duplicates of RES-384.
+- Re-checked and empty this round: newest Glamorgan pack (g8985, mined), TNA digests.
+
+## Candidate FAC terms (needs alex)
+- None.
