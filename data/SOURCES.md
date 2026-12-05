@@ -11432,3 +11432,68 @@ and choir).
   Dec 2025); included based on Stuttgart city website Oct 2026 confirming partnership is ongoing,
   and established monthly meeting pattern since 1984; flagged for coordinator awareness.
 
+
+---
+
+# Continuation batch 149 — sources (archives/resources, thirty-second round)
+
+Five new resource entries (RES-181..RES-185), all National Library of Wales
+deposit collections with a Cardiff subject. Each was verified against its live
+NLW Archives & Manuscripts catalogue record. All URLs accessed 2026-12-04.
+
+## data/seeds/archives_resources.csv
+
+- **RES-181 Teliesyn Archive (NLW)**:
+  https://archives.library.wales/index.php/teliesyn-archive-2 (GB 0210 TELSYN;
+  1981-2003; 14 large boxes; administrative history: 'independent,
+  co-operative film and television company based in Cardiff', founded 1981 by
+  Colin Thomas and Paul Turner; bilingual productions 1982-2002).
+- **RES-182 National Theatre Wales (TEAM Collective Cymru) Archive (NLW)**:
+  https://archives.library.wales/index.php/national-theatre-wales-team-collective-cymru-archive
+  (GB 0210 NTWTEAM; 2010-2024; 7 large boxes, 40 large files; donated by TEAM
+  Collective Cymru, Cardiff, March 2026). Cardiff base:
+  https://www.visitcardiff.com/highlights/national-theatre-wales/ ('operate
+  from a small base in Cardiff's city centre; 30 Castle Arcade, Cardiff CF10
+  1BW'). Closure in December 2024 and successor bodies:
+  https://en.wikipedia.org/wiki/National_Theatre_Wales.
+- **RES-183 Severn Road Welsh Congregational Chapel, Canton, Records (NLW)**:
+  https://archives.library.wales/index.php/cofnodion-eglwys-gynulleidfaol-severn-road-canton-caerdydd-2
+  (GB 0210 SEVURCH; 1868-1980; founded 1867, closed 1979, building converted
+  to a mosque; minute books, annual reports, account books, Sunday School
+  registers).
+- **RES-184 Ebeneser Welsh Congregational Church, Cardiff, Records (NLW)**:
+  https://archives.library.wales/index.php/cofysgrifau-eglwys-annibynnol-ebeneser-caerdydd-2
+  (GB 0210 EBENCAER; deacons' minute books 1962-90; accounts 1964-5 and 1974;
+  chapel plans). Small modern deposit; the record has no date or extent fields.
+- **RES-185 Park End Chapel, Cardiff, Records (CMA, NLW)**:
+  https://archives.library.wales/index.php/cma-records-of-park-end-chapel-cardiff
+  (2 large boxes; financial records, minute books, photographs; deposited
+  by Mr Denis Hunt, Cardiff, August 2025). FLAG: the catalogue date field reads
+  '1924-1925' but the scope note says '1924-2025'; both are reported in the
+  row. CMA context:
+  https://archives.library.wales/index.php/calvinistic-methodist-archive.
+
+## Dropped / not added (batch 149)
+
+- **Memorial Hall Presbyterian Church, Canton (CMA, NLW)**: the deposit is
+  only two files of 1984-94 site and property papers (1 box), too thin to
+  add on its own. The church's 1891 history is noted on the NLW record:
+  https://archives.library.wales/index.php/cma-records-of-memorial-hall-presbyterian-church-cardiff-2
+- **Glamorgan Cricket's own collection**: already RES-041 (Museum of Welsh
+  Cricket).
+- **Cardiff RFC's own collection**: already RES-040.
+- **Cardiff Camera Club records**: already RES-051 (its minutes are also
+  on People's Collection Wales via VCS Chronicle).
+- **Cardiff Trades Council and Cardiff Co-operative Society records**: no
+  Cardiff-specific fonds found on NLW. Glamorgan Archives' catalogue (Canfod)
+  did not resolve from here, so nothing could be verified there; not added.
+- **Wales TUC Cymru Archives (NLW)**: all-Wales rather than Cardiff-specific;
+  held back.
+
+## Candidate FAC terms (needs alex)
+
+- **Independent Film & TV Production Company Archive**: RES-181.
+- **Defunct National Arts Company Archive**: RES-182.
+- **Welsh-language Chapel Deposit (closed or continuing congregation)**:
+  RES-183, RES-184.
+- **Calvinistic Methodist / Presbyterian Chapel Deposit (CMA)**: RES-185.
