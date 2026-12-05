@@ -16897,3 +16897,40 @@ Carmarthenshire-born; BBC Wales, Cardiff, Head of Programmes 1966-70). RES-110 p
 
 ## Candidate FAC terms (needs alex)
 - None.
+
+---
+
+# Continuation batch 242 — archives/resources (RES-414..417)
+
+Four new entries (4 of 5 — ran dry; RES-418 not used), all accessed 2026-12-05. No Cardiff-link flags.
+Pools: NLW archives keyword browse ('Cardiff' pp.51-62, district names, broadcasting terms; 2 rows), Glamorgan
+Archivist's Aug-Oct 2021 standalone report s54064 (1 row, a watch-list item now confirmed), People's
+Collection Wales held lead (1 row). TNA Discovery sweeps (12 new arts terms; Cardiff University holdings) and
+TNA Cardiff University accession returns (2015/2020-2025 all 404) gave nothing usable.
+
+## data/seeds/archives_resources.csv
+
+- **RES-414 Edgar Chappell Papers (NLW, EDGELL)** — https://archives.library.wales/index.php/edgar-chappell-papers-2 (accessed 2026-12-05).
+- **RES-415 Welsh Committee Against Racialism Papers (NLW, WELRAC)** —
+  https://archives.library.wales/index.php/welsh-committee-against-racialism-papers (accessed 2026-12-05).
+- **RES-416 H J B Wills Photographer of Cardiff Records (Glamorgan Archives, D1813)** —
+  https://cardiff.moderngov.co.uk/documents/s54064/GAJC_FinalReport_Nov21_completed.pdf (accessed 2026-12-05); epexio record
+  not yet live (https://glamorgan.epexio.com/en/records/D1813 'Page not found', accessed 2026-12-05);
+  https://commons.wikimedia.org/wiki/File:Portrait_of_David_Alfred_Thomas_(4672063).jpg (accessed 2026-12-05).
+- **RES-417 Greek Orthodox Church Cardiff (PCW)** — https://www.peoplescollection.wales/users/15800 (accessed 2026-12-05).
+
+## Dropped / not added
+- Welsh Town-Planning and Housing Trust Records (NLW TOWPLA): offices in Cardiff and London and a Rhiwbina estate,
+  but a Wales/England-wide body (Gregynog/Davies family); Rhiwbina covered by RES-130 — held.
+- RWCMD composer archives, Glamorgan Youth Orchestra archive, Foyle Opera Rara Collection: all named in RES-160.
+- NLW: Nansi Selwood (Penderyn novelist; taught at Cathays only), D. T. Guy (WEA South Wales; Cardiff link thin),
+  Elwyn Evans (BBC) and Gerallt Richards (BBC Wales, Cardiff unstated), Colin Thomas (Bristol), Hughes a'i Fab
+  (Wrexham), New Welsh Review, broadcasting politicians.
+- GA s54064: D1828-D1830 Cardiff Bay Development Corporation papers (regeneration/admin; RES-025), D1831 Oxford
+  University Society branch, D1816/D1817/D1308/D1360 family/church items. D1789 Butetown Free Open-air Carnival
+  programme and Burgess (Cardiff) 1879 weekly (journals.library.wales/browse/2375403; local affairs) still held as thin.
+- PCW Insaafi users/121891 (only a curated Pakistan collection, not Cardiff).
+- Cardiff University holdings via Discovery: academics' papers (Chrimes, Morse, Trow), Joan Reeder, NCB leaflets.
+
+## Candidate FAC terms (needs alex)
+- None.
