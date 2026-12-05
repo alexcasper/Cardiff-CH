@@ -16040,3 +16040,56 @@ NOTE: 4 entries only — 5th slot ran dry (see Drops). No padding.
 - LGBTQ+ Festival & Outreach CIC (performing arts support) (ORG-295 The Queer Emporium Foundation C.I.C.)
 - Caribbean Dominoes Heritage Club (unincorporated resident group) (ORG-296 Butetown Domino Social Club)
 - Bangladeshi Cultural Heritage & Women's Community Association (unincorporated) (ORG-297 BWAW)
+
+---
+
+# Continuation batch 224 — archives/resources (RES-326..330)
+
+Five new entries, all accessed 2026-12-05. No Cardiff-link flags: all five creators/bodies are
+Cardiff or Cardiff-subject. Source stratum: quarterly reports in the Joint Committee public reports
+packs of 13 Mar 2015 (g277), 24 Jun 2016 (g2574) and 16 Dec 2016 (g2822) — newly mined — plus a held
+candidate from the 14 Dec 2018 pack (g3487). Catalogue titles/scope from glamorgan.epexio.com
+record-page HTML meta via curl (HTTP 200).
+
+## data/seeds/archives_resources.csv
+
+- **RES-326 Prince of Wales Theatre and New Theatre, Cardiff, Programmes (D1381)** —
+  https://cardiff.moderngov.co.uk/documents/g2822/Public%20reports%20pack%2016th-Dec-2016%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05; report 1 Sep-30 Nov 2016): accession 2016/167, programmes c1940s-1950s;
+  https://glamorgan.epexio.com/en/records/D1381 (accessed 2026-12-05). Separate deposit from RES-038.
+- **RES-327 Mrs Anne Mahoney, Theatre Programmes Collection (D1222)** —
+  https://cardiff.moderngov.co.uk/documents/g277/Public%20reports%20pack%2013th-Mar-2015%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?T=10
+  (accessed 2026-12-05; report 1 Dec 2014-28 Feb 2015): accession 2015/29, Cardiff Municipal Operatic,
+  Splott and District Operatic and Llandaff Musical Society programmes 1983-2001;
+  https://glamorgan.epexio.com/en/records/D1222 (accessed 2026-12-05).
+- **RES-328 Survey of Cardiff, Records (D1387)** — same Dec 2016 pack URL (accessed 2026-12-05):
+  accession 2016/179, news cuttings books 1992-1993; https://glamorgan.epexio.com/en/records/D1387
+  (accessed 2026-12-05): 'News cuttings relating to architecture and buildings development'.
+- **RES-329 Cardiff Philatelic Society Records (D1602)** —
+  https://cardiff.moderngov.co.uk/documents/g3487/Pecyn%20adroddiadau%20cyhoeddus%2014eg-Rhag-2018%2014.00%20Cydbwyllgor%20Archifau%20Morgannwg.pdf?LLL=1&T=10
+  (accessed 2026-12-05; report 1 Jun-31 Aug 2018): accession 2018/190, minutes, accounts, attendance
+  book, booklets 1939-c2000s; https://glamorgan.epexio.com/en/records/D1602 (accessed 2026-12-05).
+  Held since b220.
+- **RES-330 Robert Thomas of Rhiwbina Garden Village, Family Papers (D1335)** —
+  https://cardiff.moderngov.co.uk/documents/g2574/Public%20reports%20pack%2024th-Jun-2016%2014.00%20Glamorgan%20Archives%20Joint%20Committee.pdf?LLL=-1&T=10
+  (accessed 2026-12-05; report 1 Mar-31 May 2016): accession 2016/68, rent books and programmes;
+  https://glamorgan.epexio.com/en/records/D1335 (accessed 2026-12-05). Complements RES-130 (DGSR).
+
+Name_CY: English-only catalogue titles repeated with 'Archifau Morgannwg'.
+
+## Dropped / not added
+- D1086 Institution of Civil Engineers award papers for the Cardiff Central Library project: single
+  submission; revisit candidate.
+- D1310 Cardiff Law Centre: legal-aid body, not cultural.
+- D1230 Alan Roy Thorne of Penarth (Gibbon and Sons builders' merchants photos): non-Cardiff creator,
+  industrial subject - remains a flag-row candidate.
+- D1202 Empire Games wine tariff (1958): single item.
+- D1215 Betty Davies Cardiff High School papers, EC15 Lansdowne Primary log books: school records.
+- D1204 Hamadryad Seamen's Hospital deposits book, BC/S planning survey, D1206 borough records,
+  DCC/PL planning photographs, D1331 road reports: civic/municipal series.
+- D1205 Thane, D1207 Hobbs, D1336 Konsbruck, D953 D and J Exports family/business papers: personal.
+- D779 O'Neill and D1386 Plaid Cymru Whitchurch Branch, DLPCW Labour records: political.
+- D957, DLDS, D131 accruals: bodies already covered (RES-250, Llandaff Society, Howell's).
+
+## Candidate FAC terms (needs alex)
+- None.
