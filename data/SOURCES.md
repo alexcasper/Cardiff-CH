@@ -11559,3 +11559,76 @@ theological college, and two Cardiff community hub libraries serving Cardiff Bay
 - **Whitchurch Library Gardens**: already in table as SITE-102 (gardens only; SITE-208 is the
   building).
 
+
+---
+
+# Continuation batch 151 — sources (organisations, thirty-fifth round)
+
+Five new organisation entries (ORG-187..ORG-191): four suburban amateur
+theatre and operatic societies and one floral-art society in north and
+north-west Cardiff. All URLs accessed 2026-12-04; full quotes are in each
+row's Source_Provenance.
+
+## data/seeds/organisations_agents.csv
+
+- **ORG-187 Whitchurch Amateur Operatic and Dramatic Society (WAODS)**:
+  https://www.waods.net/ (live; 2026 productions; Calendar Girls the Musical
+  April 2027; charity 1074472);
+  https://findthatcharity.uk/orgid/GB-CHC-1074472 (registered 1999-03-02,
+  active); https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/3952867/full-print
+  (charity 1074472). The site's search-index snippet showed Calendar Girls
+  for October 2026, but the live page now says April 2027; the row uses the
+  live page.
+- **ORG-188 Rhiwbina Amateur Theatrical Society (RATS)**:
+  https://www.rhiwbinatheatre.org.uk/about-us/rats and
+  https://www.rhiwbinatheatre.org.uk/ (formed 1957; Rhiwbina Memorial Hall;
+  part of a CIO, not named); NODA show reports
+  https://www.noda.org.uk/show-reports/curtains-1785699789 (8 Jul 2026) and
+  https://www.noda.org.uk/show-reports?regions[0]=1569&page=5 (A Midsummer
+  Night's Dream, 16 Apr 2026). The site returns 000 to scripted curl and was
+  read via the extract tool.
+- **ORG-189 Llandaff Theatre Company**:
+  https://www.noda.org.uk/show-reports/dear-evan-hansen-1778272523 (Welsh
+  premiere of Dear Evan Hansen, 11 Apr 2026, Pentyrch Village Hall);
+  https://www.ticketsource.co.uk/llandaff-theatre-company (adult panto,
+  Morganstown Village Hall, 16 Jan 2027);
+  https://happeningnext.com/event/dear-evan-hansen-meet-andamp-greet-eid3a0cuu480s;
+  https://www.theatre-wales.co.uk/amdram/index.asp. No own website, so
+  Website is empty. FLAG: NODA's society directory gives the location as
+  'Barry, Wales', but the company performs in north-west Cardiff (Pentyrch,
+  Morganstown, Llandaff). District_Base 'Llandaff' follows the company name.
+- **ORG-190 Hilltop Theatre Company**:
+  https://www.ticketsource.co.uk/hilltop-theatre-company ('based in
+  Pentyrch, Cardiff'); https://www.pentyrch.cc/pentyrch-events (2026
+  productions); https://www.noda.org.uk/show-reports/high-school-musical-jr-1774455578;
+  Pentyrch community magazine Link no. 133, Autumn 2026:
+  https://static1.squarespace.com/static/643710c5cc828b7571c62baa/t/6a8d75d5a278d87eca5181c6/1787655637194/133+-+Autumn+2026.pdf
+  (PDF returns 200; quotes taken from the search-index text). No own
+  website (social media only), so Website is empty. Pentyrch is mapped to
+  'Tongwynlais (North Cardiff)'.
+- **ORG-191 Rhiwbina Floral Society**:
+  http://www.rhiwbinafloralsociety.org.uk/ (live; NAFAS-affiliated;
+  Rhiwbina Memorial Hall; 2026-27 programme from 1 Sep 2026). Also listed at
+  https://www.rhiwbina.info/local-links (returns 403 to curl; seen via the
+  search index). Discipline 'Visual Arts' is used because floral design is
+  a decorative art; flagged for alex.
+
+## Dropped / not added (batch 151)
+
+- **Splott (and District) Amateur Operatic Society**: listed on
+  theatre-wales.co.uk, but the only recent evidence is undated Cardiffian
+  review tags, with no live site and no 2025-26 production found. Dropped as
+  possibly dormant.
+- **Radyr Musical Society**: closed (https://radyr.org.uk/clubs/closed-clubs-and-societies/music/).
+- **Rumney Drama and Radyr Drama Society**: directory listings only, with
+  no current activity found.
+- **Film societies and cine clubs**: the only Cardiff results were Cardiff
+  University student societies and Chapter (ORG-022) programmes, so there was
+  no new independent film society to add.
+
+## Candidate FAC terms (needs alex)
+
+- **Suburban Amateur Operatic / Dramatic Society**: ORG-187..ORG-190.
+- **Junior / Youth Section of an Amateur Company**: ORG-187, ORG-190.
+- **Floral Art Society (NAFAS)**: ORG-191 (would let floral design sit
+  outside 'Visual Arts').
