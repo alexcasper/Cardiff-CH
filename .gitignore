@@ -14,3 +14,8 @@ __pycache__/
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+# hygiene pass 2026-12-14 (runtime/state artifacts, non-deleting)
+.agents/
+.claude/
+.codex/
+.cursor/
